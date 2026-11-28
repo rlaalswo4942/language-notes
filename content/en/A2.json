@@ -8269,6 +8269,205 @@
     "version": 1,
     "last_revised": "2026-11-28"
    }
+  },
+  {
+   "id": "A2-043",
+   "level": "A2",
+   "track": "foundation",
+   "day": 43,
+   "title_ko": "전화 통화: Can I speak to ...? / Who's calling? / Can I take a message?",
+   "objective_ko": "전화로 통화할 사람을 찾고, 자신을 소개하고, 메시지를 남기거나 다시 전화해 달라고 말할 수 있다.",
+   "reference_sources": [
+    {
+     "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2",
+     "publisher": "British Council",
+     "supports": "문법 학습 주제",
+     "checked_at": "2026-11-29"
+    }
+   ],
+   "grammar": {
+    "explanation_ko": "전화 영어에는 굳어진 표현이 많습니다. ① 통화할 사람 찾기: Can I speak to Ms Brown, please? / Is Tom there? ② 자기소개: 전화에서는 I am ... 이 아니라 This is Mina. 라고 합니다. ③ 받은 사람이 본인일 때: Speaking. (접니다) ④ 상대 확인: Who's calling, please? (누구시죠?) ⑤ 기다리게 할 때: Hold on a moment, please. ⑥ 자리에 없을 때: I'm sorry, she isn't here. Can I take a message? / 전하고 싶은 말이 있으면 Could you ask her to call me back? (다시 전화해 달라고 전해 주세요) ⑦ 통화 중: The line is busy. ⑧ 내가 나중에 다시 걸 때: I'll call back later. 이 표현들은 문장 전체를 덩어리로 익히면 편합니다.",
+    "common_mistake_ko": "I am Mina.(X) → This is Mina.(O) — 전화에서 자신을 말할 때. / Can I speak with to Tom?(X) → Can I speak to Tom?(O) / I'll back call later.(X) → I'll call back later.(O) — call back 은 한 덩어리."
+   },
+   "vocabulary": [
+    {
+     "word": "message",
+     "part_of_speech": "명사",
+     "meaning_ko": "메시지, 전할 말",
+     "example_en": "Can I take a message?",
+     "example_ko": "메시지 남기시겠어요?"
+    },
+    {
+     "word": "hold on",
+     "part_of_speech": "동사구",
+     "meaning_ko": "잠깐 기다리다",
+     "example_en": "Hold on a moment, please.",
+     "example_ko": "잠시만 기다려 주세요."
+    },
+    {
+     "word": "call back",
+     "part_of_speech": "동사구",
+     "meaning_ko": "다시 전화하다",
+     "example_en": "I'll call back later.",
+     "example_ko": "나중에 다시 걸게요."
+    },
+    {
+     "word": "busy",
+     "part_of_speech": "형용사",
+     "meaning_ko": "통화 중인, 바쁜",
+     "example_en": "The line is busy.",
+     "example_ko": "통화 중이에요."
+    },
+    {
+     "word": "number",
+     "part_of_speech": "명사",
+     "meaning_ko": "번호",
+     "example_en": "My number is 555-0123.",
+     "example_ko": "제 번호는 555-0123이에요."
+    },
+    {
+     "word": "speak",
+     "part_of_speech": "동사",
+     "meaning_ko": "말하다, 통화하다",
+     "example_en": "Can I speak to Mr Lee, please?",
+     "example_ko": "리 씨와 통화할 수 있을까요?"
+    }
+   ],
+   "examples": [
+    {
+     "en": "Hello, can I speak to Ms Brown, please?",
+     "ko": "안녕하세요, 브라운 씨와 통화할 수 있을까요?"
+    },
+    {
+     "en": "Speaking.",
+     "ko": "접니다."
+    },
+    {
+     "en": "Who's calling, please?",
+     "ko": "누구시죠?"
+    },
+    {
+     "en": "This is Mina from the language school.",
+     "ko": "저는 어학원의 미나예요."
+    },
+    {
+     "en": "Hold on a moment, please. I'll get her.",
+     "ko": "잠시만 기다려 주세요. 바꿔 드릴게요."
+    },
+    {
+     "en": "I'm sorry, she isn't here. Can I take a message?",
+     "ko": "죄송하지만 그녀는 자리에 없어요. 메시지 남기시겠어요?"
+    },
+    {
+     "en": "Could you ask her to call me back?",
+     "ko": "저한테 다시 전화해 달라고 전해 주시겠어요?"
+    },
+    {
+     "en": "My number is five five five, zero one two three.",
+     "ko": "제 번호는 555-0123이에요."
+    },
+    {
+     "en": "The line is busy. I'll call back later.",
+     "ko": "통화 중이네요. 나중에 다시 걸게요."
+    },
+    {
+     "en": "Thank you for calling. Goodbye.",
+     "ko": "전화 주셔서 감사합니다. 안녕히 계세요."
+    }
+   ],
+   "questions": [
+    {
+     "type": "single_choice",
+     "stem": "전화로 Tom 과 통화하고 싶을 때 알맞은 문장은?",
+     "choices": [
+      "Can I speak to Tom, please?",
+      "I am speak Tom.",
+      "Is Tom speaking you?",
+      "Do I speak at Tom?"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "통화할 사람을 찾을 때는 Can I speak to ...? 를 씁니다.",
+     "error_tag": "phone-request",
+     "id": "A2-043-Q1"
+    },
+    {
+     "type": "single_choice",
+     "stem": "A: Hello. B: Hello, this ___ Anna. Is Mr Lee there?",
+     "choices": [
+      "is",
+      "am",
+      "are",
+      "be"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "전화에서 자신을 소개할 때는 This is + 이름 이라고 합니다.",
+     "error_tag": "this-is",
+     "id": "A2-043-Q2"
+    },
+    {
+     "type": "single_choice",
+     "stem": "'Hold on a moment, please.' 의 뜻은?",
+     "choices": [
+      "잠시만 기다려 주세요.",
+      "전화를 끊어 주세요.",
+      "더 크게 말해 주세요.",
+      "내일 다시 전화하세요."
+     ],
+     "answer_index": 0,
+     "explanation_ko": "hold on 은 ‘잠깐 기다리다’입니다.",
+     "error_tag": "hold-on",
+     "id": "A2-043-Q3"
+    },
+    {
+     "type": "single_choice",
+     "stem": "She isn't here. Can I take a ___?",
+     "choices": [
+      "message",
+      "busy",
+      "speaking",
+      "hold"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "‘메시지를 받아 둘까요?’는 Can I take a message? 입니다.",
+     "error_tag": "message",
+     "id": "A2-043-Q4"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 알맞은 한 단어를 쓰세요: Mina isn't free now. I'll ___ back later. (다시 전화하다의 첫 단어)",
+     "answer_text": "call",
+     "accepted_answers": [
+      "call"
+     ],
+     "explanation_ko": "call back 은 ‘다시 전화하다’입니다.",
+     "error_tag": "call-back",
+     "id": "A2-043-Q5"
+    },
+    {
+     "type": "typing",
+     "stem": "전화를 받은 사람이 본인일 때 한 단어로 답하세요. 'Can I speak to Ken?' — '___.' (접니다)",
+     "answer_text": "Speaking",
+     "accepted_answers": [
+      "speaking"
+     ],
+     "explanation_ko": "전화를 받은 사람이 본인일 때는 Speaking. 이라고 답합니다.",
+     "error_tag": "speaking",
+     "id": "A2-043-Q6"
+    }
+   ],
+   "output_task": {
+    "prompt_ko": "친구에게 전화했는데 친구가 없을 때 남길 메시지를 두 문장으로 써 보세요.",
+    "example_answer_en": "Hello, this is Mina. Could you ask him to call me back? My number is 555-0123.",
+    "note_ko": "예시 정답만 가능한 것은 아닙니다."
+   },
+   "publish_date": "2026-11-29",
+   "estimated_minutes": 15,
+   "content_kind": "original_practice",
+   "review_status": "draft",
+   "revision": {
+    "version": 1,
+    "last_revised": "2026-11-29"
+   }
   }
  ]
 }

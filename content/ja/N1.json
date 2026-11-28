@@ -9106,6 +9106,223 @@
    "content_status": "draft",
    "schema_validation": "passed",
    "editor_note_ko": "AI 초안: 자동 형식 검사만 통과, 언어 교육자 검수 전. 단계 구분은 사이트 자체 기준이며 JLPT 공식 목록이 아님."
+  },
+  {
+   "id": "JP-N1-43",
+   "day_index": 43,
+   "week_index": 7,
+   "level": "N1",
+   "unit_id": "N1-W07",
+   "lesson_type": "new",
+   "title_ko": "〜にひきかえ: ~와 달리, ~와는 대조적으로",
+   "objective_ko": "〜にひきかえ로 두 사람·상황을 뚜렷하게 대비해 말한다.",
+   "estimated_minutes": 15,
+   "prerequisite_lesson_ids": [
+    "JP-N1-42"
+   ],
+   "explanation_ko": "〜にひきかえ(引{ひ}き換{か}え)는 ‘~와는 달리, ~와는 대조적으로’라는 뜻으로, 앞의 사항과 뒤의 사항이 정반대의 모습임을 대비할 때 쓰는 문어적인 표현입니다. 명사 + にひきかえ, 또는 보통형 + のにひきかえ 로 이어집니다: 兄{あに}は社交的{しゃこうてき}なのにひきかえ、弟{おとうと}は内気{うちき}だ. 昨年{さくねん}の好況{こうきょう}にひきかえ、今年{ことし}は売{う}り上{あ}げが落{お}ち込{こ}んだ 처럼 앞뒤가 좋고 나쁨의 반대 방향인 경우가 많고, 화자의 평가가 들어갑니다. 중립적인 대비의 〜に対{たい}して 보다 감정이 실리는 경향이 있습니다. 뒤에는 객관적 사실의 서술이 오며, 명령·의지 표현은 잘 쓰지 않습니다.",
+   "usage_notes": [
+    "명사 + にひきかえ / 보통형 + のにひきかえ.",
+    "앞뒤가 정반대인 대비를 나타낸다.",
+    "화자의 평가가 들어가는 경우가 많다.",
+    "뒤에는 사실 서술이 오고 명령·의지는 부자연스럽다."
+   ],
+   "common_mistakes": [
+    "雨が降ったのにひきかえ、傘をさした(X: 대비가 아님) → 雨が降ったので、傘をさした(O)",
+    "彼にひきかえ、私も同じ意見だ(X) → 彼にひきかえ、私は反対だ(O) — 반대 내용이어야 합니다",
+    "〜にひきかえ、〜しなさい(X) — 뒤에 명령은 오지 않습니다"
+   ],
+   "new_items": [
+    {
+     "kind": "word",
+     "text": "引{ひ}き換{か}え",
+     "reading_kana": "ひきかえ",
+     "reading_romanized": "hikikae",
+     "meaning_ko": "~와 달리(대비)",
+     "part_of_speech": "명사・접속 표현",
+     "id": "w-JP-N1-43-01"
+    },
+    {
+     "kind": "word",
+     "text": "社交的{しゃこうてき}",
+     "reading_kana": "しゃこうてき",
+     "reading_romanized": "shakouteki",
+     "meaning_ko": "사교적",
+     "part_of_speech": "な형용사",
+     "id": "w-JP-N1-43-02"
+    },
+    {
+     "kind": "word",
+     "text": "内気{うちき}",
+     "reading_kana": "うちき",
+     "reading_romanized": "uchiki",
+     "meaning_ko": "내성적, 소심함",
+     "part_of_speech": "な형용사",
+     "id": "w-JP-N1-43-03"
+    },
+    {
+     "kind": "word",
+     "text": "活気{かっき}",
+     "reading_kana": "かっき",
+     "reading_romanized": "kakki",
+     "meaning_ko": "활기",
+     "part_of_speech": "명사",
+     "id": "w-JP-N1-43-04"
+    },
+    {
+     "kind": "word",
+     "text": "好況{こうきょう}",
+     "reading_kana": "こうきょう",
+     "reading_romanized": "koukyou",
+     "meaning_ko": "호황",
+     "part_of_speech": "명사",
+     "id": "w-JP-N1-43-05"
+    },
+    {
+     "kind": "word",
+     "text": "客足{きゃくあし}",
+     "reading_kana": "きゃくあし",
+     "reading_romanized": "kyakuashi",
+     "meaning_ko": "손님의 발길",
+     "part_of_speech": "명사",
+     "id": "w-JP-N1-43-06"
+    }
+   ],
+   "examples": [
+    {
+     "japanese": "兄{あに}は社交的{しゃこうてき}なのにひきかえ、弟{おとうと}は内気{うちき}で人前{ひとまえ}に出{で}たがらない。",
+     "meaning_ko": "형은 사교적인 것과 달리 동생은 내성적이라 사람들 앞에 나서기를 꺼린다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "昨年{さくねん}の好況{こうきょう}にひきかえ、今年{ことし}は売{う}り上{あ}げが大{おお}きく落{お}ち込{こ}んだ。",
+     "meaning_ko": "작년의 호황과 달리 올해는 매출이 크게 떨어졌다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "駅前{えきまえ}の商店街{しょうてんがい}が活気{かっき}にあふれているのにひきかえ、郊外{こうがい}の店{みせ}は客足{きゃくあし}が遠{とお}のいている。",
+     "meaning_ko": "역 앞 상점가가 활기로 가득한 것과 달리 교외의 가게는 손님 발길이 뜸해졌다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "都市部{としぶ}の人口{じんこう}が増{ふ}え続{つづ}けているのにひきかえ、地方{ちほう}の町{まち}では過疎化{かそか}が進{すす}んでいる。",
+     "meaning_ko": "도시 지역의 인구가 계속 늘고 있는 것과 달리 지방 마을에서는 과소화가 진행되고 있다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "真面目{まじめ}な姉{あね}にひきかえ、妹{いもうと}は宿題{しゅくだい}をすぐに忘{わす}れる。",
+     "meaning_ko": "성실한 언니와 달리 여동생은 숙제를 자주 잊어버린다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "昼間{ひるま}の賑{にぎ}やかさにひきかえ、夜{よる}の通{とお}りは人影{ひとかげ}もなく静{しず}まり返{かえ}っている。",
+     "meaning_ko": "낮의 북적임과 달리 밤의 거리는 인기척도 없이 조용하다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "去年{きょねん}の冷夏{れいか}にひきかえ、今年{ことし}は記録的{きろくてき}な猛暑{もうしょ}が続{つづ}いている。",
+     "meaning_ko": "작년의 서늘한 여름과 달리 올해는 기록적인 폭염이 이어지고 있다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "計画{けいかく}段階{だんかい}の華{はな}やかさにひきかえ、実際{じっさい}の成果{せいか}は乏{とぼ}しかった。",
+     "meaning_ko": "계획 단계의 화려함과 달리 실제 성과는 보잘것없었다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "前半{ぜんはん}の好調{こうちょう}にひきかえ、後半{こうはん}はチームの動{うご}きが鈍{にぶ}った。",
+     "meaning_ko": "전반의 호조와 달리 후반에는 팀의 움직임이 둔해졌다.",
+     "explanation_ko": ""
+    }
+   ],
+   "exercises": [
+    {
+     "type": "single_choice",
+     "prompt_ko": "「兄は社交的なのにひきかえ、弟は内気だ」의 뜻으로 알맞은 것은?",
+     "options": [
+      "형은 사교적인 것과 달리 동생은 내성적이다",
+      "형도 동생도 사교적이다",
+      "형이 사교적이라서 동생은 내성적이다",
+      "형은 내성적이고 동생은 사교적이다"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "〜にひきかえ는 앞뒤를 정반대로 대비합니다. 형=사교적, 동생=내성적입니다.",
+     "id": "JP-N1-43-Q1"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「昨年の好況（　）、今年は売り上げが落ち込んだ。」 ( )에 알맞은 말은?",
+     "options": [
+      "にひきかえ",
+      "をよそに",
+      "ともなると",
+      "ならではの"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "작년의 호황과 올해의 부진을 대비하므로 にひきかえ 입니다.",
+     "id": "JP-N1-43-Q2"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "〜にひきかえ 의 쓰임이 알맞은 문장은?",
+     "options": [
+      "去年は暖冬だったのにひきかえ、今年は厳しい寒さが続いている。",
+      "雨が降ったのにひきかえ、傘をさした。",
+      "彼にひきかえ、私も同じ意見だ。",
+      "勉強したのにひきかえ、試験に合格した。"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "앞뒤가 반대되는 대비 내용이어야 합니다. 나머지는 인과나 동의 내용이라 맞지 않습니다.",
+     "id": "JP-N1-43-Q3"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「駅前の活気（　）、郊外の店は客足が遠のいている。」 ( )에 알맞은 말은?",
+     "options": [
+      "にひきかえ",
+      "のみならず",
+      "をおいて",
+      "かたわら"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "역 앞의 활기와 교외의 부진을 대비하므로 にひきかえ 입니다.",
+     "id": "JP-N1-43-Q4"
+    },
+    {
+     "type": "typing",
+     "prompt_ko": "「内気」의 읽기를 로마자로 입력하세요.",
+     "answer_text": "uchiki",
+     "accepted_answers": [
+      "uchiki"
+     ],
+     "explanation_ko": "内気 = うちき(uchiki), ‘내성적’입니다.",
+     "id": "JP-N1-43-Q5"
+    },
+    {
+     "type": "typing",
+     "prompt_ko": "「活気」의 읽기를 로마자로 입력하세요.",
+     "answer_text": "kakki",
+     "accepted_answers": [
+      "kakki"
+     ],
+     "explanation_ko": "活気 = かっき(kakki), ‘활기’입니다.",
+     "id": "JP-N1-43-Q6"
+    }
+   ],
+   "review_offsets_days": [
+    1,
+    3,
+    7,
+    14,
+    30
+   ],
+   "source_refs": [
+    "JF_IRODORI",
+    "JLPT_LEVELS"
+   ],
+   "content_status": "draft",
+   "schema_validation": "passed",
+   "editor_note_ko": "AI 초안: 자동 형식 검사만 통과, 언어 교육자 검수 전. 단계 구분은 사이트 자체 기준이며 JLPT 공식 목록이 아님."
   }
  ]
 }

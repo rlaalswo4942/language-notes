@@ -9190,6 +9190,231 @@
    "content_status": "draft",
    "schema_validation": "passed",
    "editor_note_ko": "AI 초안: 자동 형식 검사만 통과, 언어 교육자 검수 전. 단계 구분은 사이트 자체 기준이며 JLPT 공식 목록이 아님."
+  },
+  {
+   "id": "JP-N4-43",
+   "day_index": 43,
+   "week_index": 7,
+   "level": "N4",
+   "unit_id": "N4-W07",
+   "lesson_type": "new",
+   "title_ko": "意向形(〜(よ)う): 권유와 의지 말하기",
+   "objective_ko": "동사의 의향형을 만들어 〜(よ)う(권유·의지), 〜(よ)うか(제안), 〜(よ)うと 思います(의지)로 말한다.",
+   "estimated_minutes": 15,
+   "prerequisite_lesson_ids": [
+    "JP-N4-42"
+   ],
+   "explanation_ko": "意向形{いこうけい}는 ‘~하자’, ‘~해야지’라는 권유·의지를 나타내는 형태입니다. 만드는 법은 그룹마다 다릅니다. 1그룹은 어미 う단을 お단으로 바꾸고 う 를 붙입니다: 行{い}く → 行{い}こう, 飲{の}む → 飲{の}もう, 買{か}う → 買{か}おう, 頑張{がんば}る → 頑張{がんば}ろう. 2그룹은 る 를 떼고 よう 를 붙입니다: 食{た}べる → 食{た}べよう, 決{き}める → 決{き}めよう. 불규칙은 する → しよう, 来{く}る → 来{こ}よう 입니다. 쓰임은 ① 친구에게 ‘~하자’(一緒{いっしょ}に 散歩{さんぽ}しよう) ② 혼잣말의 의지(もう 少{すこ}し 頑張{がんば}ろう) ③ 〜(よ)うか: ~할까?(何{なに}を 食{た}べようか) ④ 〜(よ)うと 思{おも}います: ~하려고 해요(日本{にほん}へ 行{い}こうと 思{おも}います). 의향형은 보통체(반말)이므로 윗사람에게는 〜ましょう 를 씁니다.",
+   "usage_notes": [
+    "1그룹: 어미를 お단 + う (行く→行こう).",
+    "2그룹: る → よう (食べる→食べよう).",
+    "する → しよう / 来る → 来よう.",
+    "의지 전달: 〜(よ)うと 思います."
+   ],
+   "common_mistakes": [
+    "食{た}べろう(X) → 食{た}べよう(O) — 2그룹은 る 를 떼고 よう",
+    "行{い}くう(X) → 行{い}こう(O) — 1그룹은 어미를 お단으로 바꿉니다",
+    "先生{せんせい}、一緒{いっしょ}に 行{い}こう(X: 윗사람에게) → 先生{せんせい}、一緒{いっしょ}に 行{い}きましょう(O)"
+   ],
+   "new_items": [
+    {
+     "kind": "word",
+     "text": "散歩{さんぽ}",
+     "reading_kana": "さんぽ",
+     "reading_romanized": "sanpo",
+     "meaning_ko": "산책",
+     "part_of_speech": "명사・する동사",
+     "id": "w-JP-N4-43-01"
+    },
+    {
+     "kind": "word",
+     "text": "相談{そうだん}",
+     "reading_kana": "そうだん",
+     "reading_romanized": "soudan",
+     "meaning_ko": "상담, 의논",
+     "part_of_speech": "명사・する동사",
+     "id": "w-JP-N4-43-02"
+    },
+    {
+     "kind": "word",
+     "text": "準備{じゅんび}",
+     "reading_kana": "じゅんび",
+     "reading_romanized": "junbi",
+     "meaning_ko": "준비",
+     "part_of_speech": "명사・する동사",
+     "id": "w-JP-N4-43-03"
+    },
+    {
+     "kind": "word",
+     "text": "決{き}める",
+     "reading_kana": "きめる",
+     "reading_romanized": "kimeru",
+     "meaning_ko": "정하다",
+     "part_of_speech": "동사(2그룹)",
+     "id": "w-JP-N4-43-04"
+    },
+    {
+     "kind": "word",
+     "text": "頑張{がんば}る",
+     "reading_kana": "がんばる",
+     "reading_romanized": "ganbaru",
+     "meaning_ko": "힘내다, 열심히 하다",
+     "part_of_speech": "동사(1그룹)",
+     "id": "w-JP-N4-43-05"
+    },
+    {
+     "kind": "word",
+     "text": "誘{さそ}う",
+     "reading_kana": "さそう",
+     "reading_romanized": "sasou",
+     "meaning_ko": "권하다, 불러내다",
+     "part_of_speech": "동사(1그룹)",
+     "id": "w-JP-N4-43-06"
+    }
+   ],
+   "examples": [
+    {
+     "japanese": "一緒{いっしょ}に 散歩{さんぽ}しよう。",
+     "meaning_ko": "같이 산책하자.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "明日{あした}は 早{はや}く 起{お}きよう。",
+     "meaning_ko": "내일은 일찍 일어나야지.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "今度{こんど}の 休{やす}みに、友達{ともだち}を 誘{さそ}おうと 思{おも}います。",
+     "meaning_ko": "이번 휴일에 친구를 불러 보려고 해요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "来年{らいねん}、日本{にほん}へ 行{い}こうと 思{おも}います。",
+     "meaning_ko": "내년에 일본에 가려고 해요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "「昼{ひる}ご飯{はん}、何{なに}を 食{た}べようか。」「ラーメンに しよう。」",
+     "meaning_ko": "“점심 뭐 먹을까?” “라면으로 하자.”",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "もう 少{すこ}し 頑張{がんば}ろう。",
+     "meaning_ko": "조금만 더 힘내자.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "旅行{りょこう}の 場所{ばしょ}を 決{き}めようと 思{おも}います。",
+     "meaning_ko": "여행 장소를 정하려고 해요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "先{さき}に 準備{じゅんび}しよう。",
+     "meaning_ko": "먼저 준비하자.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "公園{こうえん}で ジュースを 飲{の}もうか。",
+     "meaning_ko": "공원에서 주스를 마실까?",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "日曜日{にちようび}に 映画{えいが}を 見{み}に 行{い}こうと 思{おも}います。",
+     "meaning_ko": "일요일에 영화를 보러 가려고 해요.",
+     "explanation_ko": ""
+    }
+   ],
+   "exercises": [
+    {
+     "type": "single_choice",
+     "prompt_ko": "「食べる」의 의향형은?",
+     "options": [
+      "食べよう",
+      "食べろう",
+      "食べおう",
+      "食べるう"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "2그룹 동사는 る 를 떼고 よう 를 붙여 食べよう 가 됩니다.",
+     "id": "JP-N4-43-Q1"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「行く」의 의향형은?",
+     "options": [
+      "行こう",
+      "行おう",
+      "行よう",
+      "行いう"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "1그룹 동사는 어미 く 를 こ 로 바꾸고 う 를 붙여 行こう 가 됩니다.",
+     "id": "JP-N4-43-Q2"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「来年、日本へ（　）と 思います。」 ( )에 알맞은 말은? (가려고)",
+     "options": [
+      "行こう",
+      "行く",
+      "行き",
+      "行った"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "의지를 나타내는 ‘~하려고 생각해요’는 의향형 + と 思います 입니다.",
+     "id": "JP-N4-43-Q3"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「する」의 의향형은?",
+     "options": [
+      "しよう",
+      "せよう",
+      "すろう",
+      "しおう"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "する 의 의향형은 불규칙으로 しよう 입니다.",
+     "id": "JP-N4-43-Q4"
+    },
+    {
+     "type": "typing",
+     "prompt_ko": "「飲もう」를 로마자로 입력하세요.",
+     "answer_text": "nomou",
+     "accepted_answers": [
+      "nomou",
+      "nomoo",
+      "nomo"
+     ],
+     "explanation_ko": "飲もう = のもう(nomou), 飲む 의 의향형입니다.",
+     "id": "JP-N4-43-Q5"
+    },
+    {
+     "type": "typing",
+     "prompt_ko": "「来よう」(来る의 의향형)의 읽기를 로마자로 입력하세요.",
+     "answer_text": "koyou",
+     "accepted_answers": [
+      "koyou",
+      "koyo"
+     ],
+     "explanation_ko": "来よう = こよう(koyou), 来る 의 의향형입니다.",
+     "id": "JP-N4-43-Q6"
+    }
+   ],
+   "review_offsets_days": [
+    1,
+    3,
+    7,
+    14,
+    30
+   ],
+   "source_refs": [
+    "JF_IRODORI",
+    "JLPT_LEVELS"
+   ],
+   "content_status": "draft",
+   "schema_validation": "passed",
+   "editor_note_ko": "AI 초안: 자동 형식 검사만 통과, 언어 교육자 검수 전. 단계 구분은 사이트 자체 기준이며 JLPT 공식 목록이 아님."
   }
  ]
 }

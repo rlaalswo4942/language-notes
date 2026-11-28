@@ -8495,6 +8495,205 @@
     "version": 1,
     "last_revised": "2026-11-28"
    }
+  },
+  {
+   "id": "A1-044",
+   "level": "A1",
+   "track": "foundation",
+   "day": 44,
+   "title_ko": "옷 가게에서: Can I try this on? / What size? / Do you have this in ...?",
+   "objective_ko": "옷을 입어 보고 싶다고 말하고, 사이즈를 묻고 답하며, 더 큰 사이즈가 있는지 물을 수 있다.",
+   "reference_sources": [
+    {
+     "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2",
+     "publisher": "British Council",
+     "supports": "문법 학습 주제",
+     "checked_at": "2026-11-29"
+    }
+   ],
+   "grammar": {
+    "explanation_ko": "옷 가게에서는 자주 쓰는 틀이 있습니다. ① 입어 봐도 되는지 물을 때: Can I try this on? try on 은 ‘입어 보다’라는 한 덩어리 표현이고, 대명사(it, this, them)는 try 와 on 사이에 넣습니다: Can I try it on? ② 사이즈 묻기: What size are you? 대답은 I'm size medium. / I'm a medium. ③ 다른 사이즈 요청: Do you have this in a larger size? (더 큰) / in a smaller size? (더 작은) ④ 잘 맞을 때: It fits me well. (fit 은 주어가 3인칭 단수면 fits) ⑤ 살 때: I'll take it. (그걸로 할게요) 가격은 앞에서 배운 How much is it? 로 묻습니다.",
+    "common_mistake_ko": "Can I try on it?(X) → Can I try it on?(O) — 대명사는 try 와 on 사이. / Do you have this in a large size?(‘더 큰’ 사이즈가 아님) → a larger size. / It fit me well.(X, 현재 이야기일 때) → It fits me well.(O)"
+   },
+   "vocabulary": [
+    {
+     "word": "jacket",
+     "part_of_speech": "명사",
+     "meaning_ko": "재킷",
+     "example_en": "I like this jacket.",
+     "example_ko": "이 재킷이 마음에 들어요."
+    },
+    {
+     "word": "size",
+     "part_of_speech": "명사",
+     "meaning_ko": "사이즈, 치수",
+     "example_en": "What size are you?",
+     "example_ko": "사이즈가 어떻게 되세요?"
+    },
+    {
+     "word": "shoes",
+     "part_of_speech": "명사",
+     "meaning_ko": "신발",
+     "example_en": "Do you have these shoes in a smaller size?",
+     "example_ko": "이 신발 더 작은 사이즈 있어요?"
+    },
+    {
+     "word": "try on",
+     "part_of_speech": "동사구",
+     "meaning_ko": "입어 보다",
+     "example_en": "Can I try this on?",
+     "example_ko": "이거 입어 봐도 될까요?"
+    },
+    {
+     "word": "fit",
+     "part_of_speech": "동사",
+     "meaning_ko": "(크기가) 맞다",
+     "example_en": "It fits me well.",
+     "example_ko": "저한테 잘 맞아요."
+    },
+    {
+     "word": "large",
+     "part_of_speech": "형용사",
+     "meaning_ko": "큰, 라지(사이즈)",
+     "example_en": "I need a large shirt.",
+     "example_ko": "저는 라지 셔츠가 필요해요."
+    }
+   ],
+   "examples": [
+    {
+     "en": "I like this jacket.",
+     "ko": "이 재킷이 마음에 들어요."
+    },
+    {
+     "en": "Can I try it on?",
+     "ko": "그거 입어 봐도 될까요?"
+    },
+    {
+     "en": "Yes, of course. The fitting room is over there.",
+     "ko": "네, 물론이죠. 탈의실은 저쪽이에요."
+    },
+    {
+     "en": "What size are you? — I'm size medium.",
+     "ko": "사이즈가 어떻게 되세요? — 미디엄이에요."
+    },
+    {
+     "en": "Do you have this in a larger size?",
+     "ko": "이거 더 큰 사이즈 있어요?"
+    },
+    {
+     "en": "This shirt is small for me.",
+     "ko": "이 셔츠는 저한테 작아요."
+    },
+    {
+     "en": "Do you have these shoes in a smaller size?",
+     "ko": "이 신발 더 작은 사이즈 있어요?"
+    },
+    {
+     "en": "It fits me well.",
+     "ko": "저한테 잘 맞아요."
+    },
+    {
+     "en": "How much is it? — It's twenty dollars.",
+     "ko": "얼마예요? — 20달러예요."
+    },
+    {
+     "en": "I'll take it.",
+     "ko": "그걸로 할게요."
+    }
+   ],
+   "questions": [
+    {
+     "type": "single_choice",
+     "stem": "Customer: '___ I try this jacket on?'",
+     "choices": [
+      "Can",
+      "Do",
+      "Are",
+      "Is"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "‘~해도 될까요?’라고 허락을 구할 때는 Can I ...? 를 씁니다.",
+     "error_tag": "can-request",
+     "id": "A1-044-Q1"
+    },
+    {
+     "type": "single_choice",
+     "stem": "올바른 문장은?",
+     "choices": [
+      "Can I try it on?",
+      "Can I try on it?",
+      "Can I on try it?",
+      "Can I try it in?"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "대명사 it 은 try 와 on 사이에 넣어 try it on 이 됩니다.",
+     "error_tag": "try-on-order",
+     "id": "A1-044-Q2"
+    },
+    {
+     "type": "single_choice",
+     "stem": "점원이 사이즈를 묻는 문장은?",
+     "choices": [
+      "What size are you?",
+      "How much are you?",
+      "Where is size?",
+      "Who is your size?"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "사이즈를 물을 때는 What size are you? 라고 합니다.",
+     "error_tag": "size-question",
+     "id": "A1-044-Q3"
+    },
+    {
+     "type": "single_choice",
+     "stem": "Do you have this in a ___ size? (더 큰)",
+     "choices": [
+      "larger",
+      "large",
+      "largest",
+      "the large"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "‘더 큰’은 비교급 larger 입니다. large 는 그냥 ‘큰’입니다.",
+     "error_tag": "comparative",
+     "id": "A1-044-Q4"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 알맞은 한 단어를 쓰세요: Can I ___ this jacket on? (입어 보다의 try)",
+     "answer_text": "try",
+     "accepted_answers": [
+      "try"
+     ],
+     "explanation_ko": "try on 은 ‘입어 보다’입니다. Can I 뒤에는 동사원형 try 를 씁니다.",
+     "error_tag": "try-on",
+     "id": "A1-044-Q5"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 알맞은 한 단어를 쓰세요: This jacket is not small. It ___ me well. (잘 맞는다)",
+     "answer_text": "fits",
+     "accepted_answers": [
+      "fits"
+     ],
+     "explanation_ko": "주어 It 은 3인칭 단수이므로 fit 에 -s 를 붙인 fits 입니다.",
+     "error_tag": "fit-s",
+     "id": "A1-044-Q6"
+    }
+   ],
+   "output_task": {
+    "prompt_ko": "가게에서 옷을 입어 보고 싶을 때 점원에게 할 말을 두 문장으로 써 보세요.",
+    "example_answer_en": "Can I try this jacket on? Do you have it in a larger size?",
+    "note_ko": "예시 정답만 가능한 것은 아닙니다."
+   },
+   "publish_date": "2026-11-29",
+   "estimated_minutes": 15,
+   "content_kind": "original_practice",
+   "review_status": "draft",
+   "revision": {
+    "version": 1,
+    "last_revised": "2026-11-29"
+   }
   }
  ]
 }

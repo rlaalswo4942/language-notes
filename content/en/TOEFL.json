@@ -6990,6 +6990,201 @@
     "version": 1,
     "last_revised": "2026-11-28"
    }
+  },
+  {
+   "id": "TOEFL-037",
+   "level": "TOEFL",
+   "track": "toefl",
+   "day": 37,
+   "title_ko": "TOEFL 2026 Listen to an Academic Talk 3: 원인·결과와 대조 찾기",
+   "objective_ko": "학술 강의에서 원인과 결과, 대조되는 내용을 연결 표현으로 구별해 이해한다.",
+   "reference_sources": [
+    {
+     "url": "https://www.ets.org/content/ets-org/language-master/ko/home/toefl/test-takers/ibt/about/content.html",
+     "publisher": "ETS",
+     "supports": "2026 형식 유형명",
+     "checked_at": "2026-11-29"
+    }
+   ],
+   "grammar": {
+    "explanation_ko": "2026-01-21 이후 TOEFL iBT Listening에는 Listen to an Academic Talk 유형이 안내되어 있습니다(공식 안내 유형명). 이 사이트는 소리가 없으므로 아래는 짧은 강의를 글로 읽는 비공식 자체 연습이며 점수를 예측하지 않습니다. 이번에는 원인과 결과, 대조를 찾습니다. ① 원인 표현: because, since, due to ② 결과 표현: As a result, so, therefore — As a result 뒤에 나오는 내용이 결과입니다. ③ 대조 표현: but, however, different, unlike — ‘Red colors are different’처럼 앞 내용과 다른 점이 이어집니다. ④ 질문의 핵심어(why, what causes, how ... different)를 먼저 읽고 강의에서 해당 표현 주변을 찾습니다. ⑤ 예고(Next week, ...)는 이번 강의의 내용이 아니라 다음 주제입니다.",
+    "common_mistake_ko": "원인과 결과를 뒤바꾸는 실수 → As a result 앞이 원인, 뒤가 결과입니다. / 다음 주 주제(Next week ...)를 이번 강의 주제로 착각하는 실수. / 노란색·주황색(원래 잎에 있던 색)과 붉은색(가을에 새로 만들어지는 색)을 섞는 실수 → 대조 표현에 주목합니다."
+   },
+   "vocabulary": [
+    {
+     "word": "chlorophyll",
+     "part_of_speech": "명사",
+     "meaning_ko": "엽록소",
+     "example_en": "Chlorophyll gives leaves their green color.",
+     "example_ko": "엽록소는 잎에 초록색을 줘요."
+    },
+    {
+     "word": "visible",
+     "part_of_speech": "형용사",
+     "meaning_ko": "눈에 보이는",
+     "example_en": "The stars are visible at night.",
+     "example_ko": "별은 밤에 보여요."
+    },
+    {
+     "word": "disappear",
+     "part_of_speech": "동사",
+     "meaning_ko": "사라지다",
+     "example_en": "The green color slowly disappears.",
+     "example_ko": "초록색이 서서히 사라져요."
+    },
+    {
+     "word": "chemical",
+     "part_of_speech": "명사",
+     "meaning_ko": "화학 물질",
+     "example_en": "Leaves contain a red chemical in autumn.",
+     "example_ko": "가을에 잎에는 붉은 화학 물질이 들어 있어요."
+    },
+    {
+     "word": "brightness",
+     "part_of_speech": "명사",
+     "meaning_ko": "밝기, 선명함",
+     "example_en": "The brightness of the colors changes every year.",
+     "example_ko": "색의 선명함은 해마다 달라져요."
+    },
+    {
+     "word": "as a result",
+     "part_of_speech": "연결 표현",
+     "meaning_ko": "그 결과",
+     "example_en": "As a result, the tree stops making chlorophyll.",
+     "example_ko": "그 결과 나무는 엽록소를 만드는 것을 멈춰요."
+    }
+   ],
+   "examples": [
+    {
+     "en": "Leaves are green because they contain a lot of chlorophyll.",
+     "ko": "잎은 엽록소가 많이 들어 있어서 초록색이에요."
+    },
+    {
+     "en": "Chlorophyll helps plants make food from sunlight.",
+     "ko": "엽록소는 식물이 햇빛으로 양분을 만들도록 도와요."
+    },
+    {
+     "en": "In autumn, the days become shorter and the weather becomes cooler.",
+     "ko": "가을에는 낮이 짧아지고 날씨가 시원해져요."
+    },
+    {
+     "en": "As a result, the tree stops making new chlorophyll.",
+     "ko": "그 결과 나무는 새 엽록소를 만드는 것을 멈춰요."
+    },
+    {
+     "en": "The green color slowly disappears.",
+     "ko": "초록색이 서서히 사라져요."
+    },
+    {
+     "en": "Yellow and orange colors become visible.",
+     "ko": "노란색과 주황색이 눈에 보이게 돼요."
+    },
+    {
+     "en": "These colors come from chemicals called carotenoids.",
+     "ko": "이 색들은 카로티노이드라는 화학 물질에서 나와요."
+    },
+    {
+     "en": "Red colors are different: many trees make a new red chemical in autumn.",
+     "ko": "붉은색은 달라요. 많은 나무가 가을에 새로운 붉은 화학 물질을 만들어요."
+    },
+    {
+     "en": "Next week, we will discuss how weather affects the brightness of the colors.",
+     "ko": "다음 주에는 날씨가 색의 선명함에 어떤 영향을 주는지 다룰 거예요."
+    }
+   ],
+   "questions": [
+    {
+     "type": "single_choice",
+     "stem": "강의(글로 읽는 연습): Professor: 'Today I want to talk about why leaves change color in autumn. During spring and summer, leaves are green because they contain a lot of chlorophyll, a chemical that helps plants make food from sunlight. In autumn, the days become shorter and the weather becomes cooler. As a result, the tree stops making new chlorophyll, and the green color slowly disappears. Then yellow and orange colors, which were in the leaf all along, become visible. These colors come from chemicals called carotenoids. Red colors are different: many trees make a new red chemical in autumn, so the red color appears only at that time. Next week, we will discuss how weather affects the brightness of the colors.' — 이 강의의 주제는?",
+     "choices": [
+      "Why leaves change color in autumn",
+      "How plants make seeds",
+      "Why summers are hot",
+      "How trees grow in spring"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "Today I want to talk about why leaves change color in autumn 이 주제입니다.",
+     "error_tag": "lecture-topic",
+     "id": "TOEFL-037-Q1"
+    },
+    {
+     "type": "single_choice",
+     "stem": "강의(글로 읽는 연습): Professor: 'Today I want to talk about why leaves change color in autumn. During spring and summer, leaves are green because they contain a lot of chlorophyll, a chemical that helps plants make food from sunlight. In autumn, the days become shorter and the weather becomes cooler. As a result, the tree stops making new chlorophyll, and the green color slowly disappears. Then yellow and orange colors, which were in the leaf all along, become visible. These colors come from chemicals called carotenoids. Red colors are different: many trees make a new red chemical in autumn, so the red color appears only at that time. Next week, we will discuss how weather affects the brightness of the colors.' — 가을에 초록색이 사라지는 이유는?",
+     "choices": [
+      "The tree stops making new chlorophyll.",
+      "The leaves absorb more sunlight.",
+      "The weather becomes warmer.",
+      "The days become longer."
+     ],
+     "answer_index": 0,
+     "explanation_ko": "As a result 뒤에 결과가 나옵니다. 낮이 짧아지고 시원해지면 나무가 새 엽록소를 만들지 않아 초록색이 사라집니다.",
+     "error_tag": "cause-effect",
+     "id": "TOEFL-037-Q2"
+    },
+    {
+     "type": "single_choice",
+     "stem": "강의(글로 읽는 연습): Professor: 'Today I want to talk about why leaves change color in autumn. During spring and summer, leaves are green because they contain a lot of chlorophyll, a chemical that helps plants make food from sunlight. In autumn, the days become shorter and the weather becomes cooler. As a result, the tree stops making new chlorophyll, and the green color slowly disappears. Then yellow and orange colors, which were in the leaf all along, become visible. These colors come from chemicals called carotenoids. Red colors are different: many trees make a new red chemical in autumn, so the red color appears only at that time. Next week, we will discuss how weather affects the brightness of the colors.' — 노란색과 주황색은 어디에서 오나요?",
+     "choices": [
+      "Chemicals called carotenoids",
+      "A new red chemical",
+      "Chlorophyll",
+      "Rainwater"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "These colors come from chemicals called carotenoids 라고 설명합니다.",
+     "error_tag": "lecture-detail",
+     "id": "TOEFL-037-Q3"
+    },
+    {
+     "type": "single_choice",
+     "stem": "강의(글로 읽는 연습): Professor: 'Today I want to talk about why leaves change color in autumn. During spring and summer, leaves are green because they contain a lot of chlorophyll, a chemical that helps plants make food from sunlight. In autumn, the days become shorter and the weather becomes cooler. As a result, the tree stops making new chlorophyll, and the green color slowly disappears. Then yellow and orange colors, which were in the leaf all along, become visible. These colors come from chemicals called carotenoids. Red colors are different: many trees make a new red chemical in autumn, so the red color appears only at that time. Next week, we will discuss how weather affects the brightness of the colors.' — 붉은색은 노란색·주황색과 어떻게 다른가요?",
+     "choices": [
+      "Many trees make a new red chemical in autumn.",
+      "Red was in the leaf all along.",
+      "Red comes from chlorophyll.",
+      "Red appears only in summer."
+     ],
+     "answer_index": 0,
+     "explanation_ko": "Red colors are different 뒤에 가을에 새로 붉은 화학 물질을 만든다고 설명합니다. 노란색·주황색은 원래 잎에 있었던 색입니다.",
+     "error_tag": "contrast",
+     "id": "TOEFL-037-Q4"
+    },
+    {
+     "type": "typing",
+     "stem": "강의(글로 읽는 연습): Professor: 'Today I want to talk about why leaves change color in autumn. During spring and summer, leaves are green because they contain a lot of chlorophyll, a chemical that helps plants make food from sunlight. In autumn, the days become shorter and the weather becomes cooler. As a result, the tree stops making new chlorophyll, and the green color slowly disappears. Then yellow and orange colors, which were in the leaf all along, become visible. These colors come from chemicals called carotenoids. Red colors are different: many trees make a new red chemical in autumn, so the red color appears only at that time. Next week, we will discuss how weather affects the brightness of the colors.' — 빈칸에 알맞은 한 단어를 쓰세요: Chlorophyll helps plants make ___ from sunlight. (양분)",
+     "answer_text": "food",
+     "accepted_answers": [
+      "food"
+     ],
+     "explanation_ko": "a chemical that helps plants make food from sunlight 에서 확인할 수 있습니다.",
+     "error_tag": "lecture-detail",
+     "id": "TOEFL-037-Q5"
+    },
+    {
+     "type": "typing",
+     "stem": "강의(글로 읽는 연습): Professor: 'Today I want to talk about why leaves change color in autumn. During spring and summer, leaves are green because they contain a lot of chlorophyll, a chemical that helps plants make food from sunlight. In autumn, the days become shorter and the weather becomes cooler. As a result, the tree stops making new chlorophyll, and the green color slowly disappears. Then yellow and orange colors, which were in the leaf all along, become visible. These colors come from chemicals called carotenoids. Red colors are different: many trees make a new red chemical in autumn, so the red color appears only at that time. Next week, we will discuss how weather affects the brightness of the colors.' — 빈칸에 알맞은 한 단어를 쓰세요: Next week, the professor will discuss how ___ affects the brightness of the colors. (날씨)",
+     "answer_text": "weather",
+     "accepted_answers": [
+      "weather"
+     ],
+     "explanation_ko": "Next week, we will discuss how weather affects the brightness 라고 예고합니다.",
+     "error_tag": "next-topic",
+     "id": "TOEFL-037-Q6"
+    }
+   ],
+   "output_task": {
+    "prompt_ko": "오늘 배운 단어 chlorophyll, visible, disappear, chemical, brightness, as a result 중 세 개로 짧은 문장을 써 보세요.",
+    "example_answer_en": "The days become shorter. As a result, the green color disappears. Yellow colors then become visible.",
+    "note_ko": "예시 정답만 가능한 것은 아닙니다."
+   },
+   "publish_date": "2026-11-29",
+   "estimated_minutes": 15,
+   "content_kind": "original_practice",
+   "review_status": "draft",
+   "revision": {
+    "version": 1,
+    "last_revised": "2026-11-29"
+   }
   }
  ]
 }

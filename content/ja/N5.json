@@ -9424,6 +9424,227 @@
    "content_status": "draft",
    "schema_validation": "passed",
    "editor_note_ko": "AI 초안: 자동 형식 검사만 통과, 언어 교육자 검수 전. 단계 구분은 사이트 자체 기준이며 JLPT 공식 목록이 아님."
+  },
+  {
+   "id": "JP-N5-44",
+   "day_index": 44,
+   "week_index": 7,
+   "level": "N5",
+   "unit_id": "N5-W07",
+   "lesson_type": "new",
+   "title_ko": "天気と 季節: 雨が 降ります・暑い・寒い",
+   "objective_ko": "天気を 묻고 말하며, 雨・雪가 내린다는 표현과 暑い・寒い로 계절의 느낌을 말한다.",
+   "estimated_minutes": 15,
+   "prerequisite_lesson_ids": [
+    "JP-N5-43"
+   ],
+   "explanation_ko": "天気{てんき}는 ‘날씨’입니다. 날씨가 좋다고 할 때는 いい 天気{てんき}ですね 라고 합니다. 비·눈이 내린다고 할 때는 雨{あめ}が 降{ふ}ります, 雪{ゆき}が 降{ふ}ります 처럼 조사 が 를 쓰고, 부정은 降{ふ}りません, 과거는 降{ふ}りました 입니다. 더위·추위는 い형용사 暑{あつ}い・寒{さむ}い 로 말하며, 日本{にほん}の 夏{なつ}は 暑{あつ}いです 처럼 〜は 〜です 문장으로 씁니다. 날씨를 물을 때는 今日{きょう}は 寒{さむ}いですか 처럼 か 를 붙입니다.",
+   "usage_notes": [
+    "雨{あめ}・雪{ゆき}가 내릴 때는 조사 が: 雨{あめ}が 降{ふ}ります.",
+    "부정은 降{ふ}りません, 과거는 降{ふ}りました.",
+    "暑{あつ}い・寒{さむ}い 는 い형용사: とても 暑{あつ}いです."
+   ],
+   "common_mistakes": [
+    "雨{あめ}を 降{ふ}ります(X) → 雨{あめ}が 降{ふ}ります(O) — 비·눈은 が 와 함께",
+    "暑{あつ}いだです(X) → 暑{あつ}いです(O) — い형용사에는 だ를 붙이지 않습니다",
+    "雪{ゆき}が 降{ふ}るません(X) → 雪{ゆき}が 降{ふ}りません(O) — ます형의 부정"
+   ],
+   "new_items": [
+    {
+     "kind": "word",
+     "text": "天気{てんき}",
+     "reading_kana": "てんき",
+     "reading_romanized": "tenki",
+     "meaning_ko": "날씨",
+     "part_of_speech": "명사",
+     "id": "w-JP-N5-44-01"
+    },
+    {
+     "kind": "word",
+     "text": "雨{あめ}",
+     "reading_kana": "あめ",
+     "reading_romanized": "ame",
+     "meaning_ko": "비",
+     "part_of_speech": "명사",
+     "id": "w-JP-N5-44-02"
+    },
+    {
+     "kind": "word",
+     "text": "雪{ゆき}",
+     "reading_kana": "ゆき",
+     "reading_romanized": "yuki",
+     "meaning_ko": "눈",
+     "part_of_speech": "명사",
+     "id": "w-JP-N5-44-03"
+    },
+    {
+     "kind": "word",
+     "text": "降{ふ}る",
+     "reading_kana": "ふる",
+     "reading_romanized": "furu",
+     "meaning_ko": "(비·눈이) 내리다",
+     "part_of_speech": "동사(1그룹)",
+     "id": "w-JP-N5-44-04"
+    },
+    {
+     "kind": "word",
+     "text": "暑{あつ}い",
+     "reading_kana": "あつい",
+     "reading_romanized": "atsui",
+     "meaning_ko": "덥다",
+     "part_of_speech": "い형용사",
+     "id": "w-JP-N5-44-05"
+    },
+    {
+     "kind": "word",
+     "text": "寒{さむ}い",
+     "reading_kana": "さむい",
+     "reading_romanized": "samui",
+     "meaning_ko": "춥다",
+     "part_of_speech": "い형용사",
+     "id": "w-JP-N5-44-06"
+    }
+   ],
+   "examples": [
+    {
+     "japanese": "今日{きょう}は いい 天気{てんき}ですね。",
+     "meaning_ko": "오늘은 날씨가 좋네요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "「今日{きょう}は 暑{あつ}いですね。」「ええ、とても 暑{あつ}いです。」",
+     "meaning_ko": "“오늘은 덥네요.” “네, 아주 더워요.”",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "明日{あした}は 雨{あめ}が 降{ふ}ります。",
+     "meaning_ko": "내일은 비가 와요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "日本{にほん}の 夏{なつ}は とても 暑{あつ}いです。",
+     "meaning_ko": "일본의 여름은 아주 더워요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "北海道{ほっかいどう}の 冬{ふゆ}は 寒{さむ}いです。",
+     "meaning_ko": "홋카이도의 겨울은 추워요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "今日{きょう}は 雨{あめ}が 降{ふ}りません。",
+     "meaning_ko": "오늘은 비가 오지 않아요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "「あした 雪{ゆき}が 降{ふ}りますか。」「いいえ、降{ふ}りません。」",
+     "meaning_ko": "“내일 눈이 와요?” “아니요, 안 와요.”",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "「今日{きょう}は 寒{さむ}いですか。」「はい、とても 寒{さむ}いです。」",
+     "meaning_ko": "“오늘은 추워요?” “네, 아주 추워요.”",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "雨{あめ}の 日{ひ}は 本{ほん}を 読{よ}みます。",
+     "meaning_ko": "비 오는 날에는 책을 읽어요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "昨日{きのう}は 雪{ゆき}が 降{ふ}りました。",
+     "meaning_ko": "어제는 눈이 왔어요.",
+     "explanation_ko": ""
+    }
+   ],
+   "exercises": [
+    {
+     "type": "single_choice",
+     "prompt_ko": "「雪が 降ります」의 뜻으로 알맞은 것은?",
+     "options": [
+      "눈이 와요",
+      "비가 와요",
+      "바람이 불어요",
+      "날씨가 좋아요"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "雪는 ‘눈’, 降ります는 ‘내려요’입니다.",
+     "id": "JP-N5-44-Q1"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「雨（　）降ります。」 ( )에 알맞은 조사는? (비가 와요)",
+     "options": [
+      "が",
+      "を",
+      "に",
+      "で"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "비·눈이 내린다고 할 때는 조사 が 를 씁니다.",
+     "id": "JP-N5-44-Q2"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「夏は とても（　）です。」 ( )에 알맞은 말은? (더워요)",
+     "options": [
+      "暑い",
+      "寒い",
+      "雪",
+      "降ります"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "‘덥다’는 暑い 이고 い형용사이므로 そのまま です 가 붙습니다.",
+     "id": "JP-N5-44-Q3"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「今日は いい 天気ですね」의 뜻은?",
+     "options": [
+      "오늘은 날씨가 좋네요",
+      "오늘은 비가 와요",
+      "오늘은 추워요",
+      "오늘은 눈이 와요"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "いい 天気는 ‘좋은 날씨’입니다.",
+     "id": "JP-N5-44-Q4"
+    },
+    {
+     "type": "typing",
+     "prompt_ko": "「天気」의 읽기를 로마자로 입력하세요.",
+     "answer_text": "tenki",
+     "accepted_answers": [
+      "tenki"
+     ],
+     "explanation_ko": "天気 = てんき(tenki), ‘날씨’입니다.",
+     "id": "JP-N5-44-Q5"
+    },
+    {
+     "type": "typing",
+     "prompt_ko": "「寒い」의 읽기를 로마자로 입력하세요.",
+     "answer_text": "samui",
+     "accepted_answers": [
+      "samui"
+     ],
+     "explanation_ko": "寒い = さむい(samui), ‘춥다’입니다.",
+     "id": "JP-N5-44-Q6"
+    }
+   ],
+   "review_offsets_days": [
+    1,
+    3,
+    7,
+    14,
+    30
+   ],
+   "source_refs": [
+    "JF_IRODORI",
+    "JLPT_LEVELS"
+   ],
+   "content_status": "draft",
+   "schema_validation": "passed",
+   "editor_note_ko": "AI 초안: 자동 형식 검사만 통과, 언어 교육자 검수 전. 단계 구분은 사이트 자체 기준이며 JLPT 공식 목록이 아님."
   }
  ]
 }

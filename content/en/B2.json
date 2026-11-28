@@ -8271,6 +8271,205 @@
     "version": 1,
     "last_revised": "2026-11-28"
    }
+  },
+  {
+   "id": "B2-043",
+   "level": "B2",
+   "track": "foundation",
+   "day": 43,
+   "title_ko": "비교 강조·완화와 배수 표현: much / far / slightly + 비교급, by far + 최상급, twice as ... as",
+   "objective_ko": "비교급·최상급의 차이를 강조하거나 줄이는 부사와 배수 표현을 정확하게 써서 비교한다.",
+   "reference_sources": [
+    {
+     "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2",
+     "publisher": "British Council",
+     "supports": "문법 학습 주제",
+     "checked_at": "2026-11-29"
+    }
+   ],
+   "grammar": {
+    "explanation_ko": "비교의 차이를 얼마나 크게 말하느냐는 수식어로 조절합니다. ① 큰 차이: much / far / a lot / considerably / significantly / substantially + 비교급 (far higher, considerably faster). very 는 비교급을 꾸미지 못합니다(very faster X). ② 작은 차이: slightly / a little / a bit / marginally / somewhat + 비교급. ③ 최상급 강조: by far the + 최상급 (She is by far the most experienced member.) ④ 배수: twice as + 원급 + as / three times as + 원급 + as / half as ... as. 명사가 올 때는 twice as much / many as 입니다. ⑤ 큰 차이를 부정으로: not nearly as ... as (~에 훨씬 못 미친다). than 은 비교급과, as ... as 는 원급과 짝을 이룹니다.",
+    "common_mistake_ko": "very faster than(X) → much / far faster than(O) / twice as heavy than(X) → twice as heavy as(O) / three times more as(X) → three times as much as(O)"
+   },
+   "vocabulary": [
+    {
+     "word": "considerably",
+     "part_of_speech": "부사",
+     "meaning_ko": "상당히",
+     "example_en": "The new model is considerably faster.",
+     "example_ko": "새 모델은 상당히 더 빨라요."
+    },
+    {
+     "word": "slightly",
+     "part_of_speech": "부사",
+     "meaning_ko": "약간",
+     "example_en": "The second route is slightly longer.",
+     "example_ko": "두 번째 길은 약간 더 길어요."
+    },
+    {
+     "word": "noticeably",
+     "part_of_speech": "부사",
+     "meaning_ko": "눈에 띄게",
+     "example_en": "Prices have risen noticeably.",
+     "example_ko": "물가가 눈에 띄게 올랐어요."
+    },
+    {
+     "word": "by far",
+     "part_of_speech": "부사구",
+     "meaning_ko": "단연코, 훨씬",
+     "example_en": "She is by far the best candidate.",
+     "example_ko": "그녀가 단연 가장 좋은 후보예요."
+    },
+    {
+     "word": "marginally",
+     "part_of_speech": "부사",
+     "meaning_ko": "근소하게",
+     "example_en": "The results were marginally better this year.",
+     "example_ko": "올해 결과가 근소하게 더 좋았어요."
+    },
+    {
+     "word": "substantially",
+     "part_of_speech": "부사",
+     "meaning_ko": "상당히, 대폭",
+     "example_en": "Costs fell substantially last year.",
+     "example_ko": "작년에 비용이 대폭 줄었어요."
+    }
+   ],
+   "examples": [
+    {
+     "en": "The new model is considerably faster than the old one.",
+     "ko": "새 모델은 옛 모델보다 상당히 더 빨라요."
+    },
+    {
+     "en": "This route is slightly longer, but it is much quieter.",
+     "ko": "이 길은 약간 더 길지만 훨씬 더 조용해요."
+    },
+    {
+     "en": "Rents in the city center are far higher than they were ten years ago.",
+     "ko": "도심의 임대료는 10년 전보다 훨씬 더 높아요."
+    },
+    {
+     "en": "She is by far the most experienced member of the team.",
+     "ko": "그녀는 팀에서 단연 가장 경험이 많은 사람이에요."
+    },
+    {
+     "en": "The second option is not nearly as expensive as the first.",
+     "ko": "두 번째 선택지는 첫 번째만큼 비싸지 않아요(훨씬 싸요)."
+    },
+    {
+     "en": "Our new office is twice as large as the old one.",
+     "ko": "새 사무실은 옛 사무실보다 두 배 커요."
+    },
+    {
+     "en": "Prices have risen noticeably since last spring.",
+     "ko": "작년 봄 이후 물가가 눈에 띄게 올랐어요."
+    },
+    {
+     "en": "The test was a little easier than I had expected.",
+     "ko": "시험은 내가 예상했던 것보다 조금 더 쉬웠어요."
+    },
+    {
+     "en": "The results were marginally better this year.",
+     "ko": "올해 결과는 근소하게 더 좋았어요."
+    },
+    {
+     "en": "The new plan will cost three times as much as the original.",
+     "ko": "새 계획은 원래 계획의 세 배 비용이 들 거예요."
+    }
+   ],
+   "questions": [
+    {
+     "type": "single_choice",
+     "stem": "The new software is ___ faster than the old one. It takes only half the time.",
+     "choices": [
+      "far",
+      "very",
+      "more",
+      "most"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "비교급 faster 를 강조할 때는 far / much 를 씁니다. very 는 비교급을 꾸미지 못합니다.",
+     "error_tag": "comparative-modifier",
+     "id": "B2-043-Q1"
+    },
+    {
+     "type": "single_choice",
+     "stem": "Of all the candidates, Ms Kim is ___ the most qualified.",
+     "choices": [
+      "by far",
+      "very much",
+      "more far",
+      "so far"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "최상급을 강조할 때는 by far the most ... 의 어순입니다.",
+     "error_tag": "by-far",
+     "id": "B2-043-Q2"
+    },
+    {
+     "type": "single_choice",
+     "stem": "The old laptop was twice as heavy ___ the new one.",
+     "choices": [
+      "as",
+      "than",
+      "that",
+      "of"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "배수 표현은 twice as + 원급 + as 입니다.",
+     "error_tag": "multiple-as",
+     "id": "B2-043-Q3"
+    },
+    {
+     "type": "single_choice",
+     "stem": "다음 중 ‘조금’ 차이가 난다는 뜻의 문장은?",
+     "choices": [
+      "The second route is slightly longer than the first.",
+      "The second route is far longer than the first.",
+      "The second route is considerably longer than the first.",
+      "The second route is twice as long as the first."
+     ],
+     "answer_index": 0,
+     "explanation_ko": "slightly 는 작은 차이이고 far / considerably 는 큰 차이, twice as 는 두 배입니다.",
+     "error_tag": "small-difference",
+     "id": "B2-043-Q4"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 알맞은 한 단어를 쓰세요: This phone is not nearly ___ good as that one.",
+     "answer_text": "as",
+     "accepted_answers": [
+      "as"
+     ],
+     "explanation_ko": "not nearly as + 원급 + as 는 ‘~에 훨씬 못 미친다’입니다.",
+     "error_tag": "not-nearly-as",
+     "id": "B2-043-Q5"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 알맞은 한 단어를 쓰세요: The tickets cost three ___ as much as last year. (배)",
+     "answer_text": "times",
+     "accepted_answers": [
+      "times"
+     ],
+     "explanation_ko": "three times as much as 는 ‘세 배’입니다.",
+     "error_tag": "multiple-times",
+     "id": "B2-043-Q6"
+    }
+   ],
+   "output_task": {
+    "prompt_ko": "두 도시나 두 물건을 비교하는 문장 세 개를 써 보세요. far, slightly, twice as ... as 를 각각 한 번씩 쓰세요.",
+    "example_answer_en": "Seoul is far bigger than my hometown. The bus is slightly cheaper than the train. My room is half as big as hers.",
+    "note_ko": "예시 정답만 가능한 것은 아닙니다."
+   },
+   "publish_date": "2026-11-29",
+   "estimated_minutes": 15,
+   "content_kind": "original_practice",
+   "review_status": "draft",
+   "revision": {
+    "version": 1,
+    "last_revised": "2026-11-29"
+   }
   }
  ]
 }

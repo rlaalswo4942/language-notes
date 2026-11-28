@@ -7006,6 +7006,204 @@
     "version": 1,
     "last_revised": "2026-11-28"
    }
+  },
+  {
+   "id": "TOEIC-037",
+   "level": "TOEIC",
+   "track": "toeic",
+   "day": 37,
+   "title_ko": "TOEIC Part 7: 회의 일정 변경 이메일에서 변경 전·후 정보 구별하기",
+   "objective_ko": "일정 변경 이메일에서 바뀌기 전 정보와 바뀐 뒤 정보, 변경 이유, 요청 사항을 구별해 찾는다.",
+   "reference_sources": [
+    {
+     "url": "https://www.ets.org/toeic/about/listening-reading.html",
+     "publisher": "ETS",
+     "supports": "공식 시험 형식",
+     "checked_at": "2026-11-29"
+    }
+   ],
+   "grammar": {
+    "explanation_ko": "TOEIC L&R Part 7에는 일정 변경을 알리는 이메일이 자주 나옵니다(비공식 자체 연습이며 ETS 문항이 아닙니다). 읽는 순서는 ① 제목(Subject)으로 무엇이 바뀌었는지 파악 ② 변경 전 정보(was scheduled for, originally)와 변경 후 정보(will now be held, has been rescheduled to)를 구별 ③ 이유(Because / due to) ④ 바뀌지 않은 것(has not changed, remains)과 바뀐 것을 구별 ⑤ 요청 사항(Please reply by ..., Please bring ...)과 기한 순으로 합니다. NOT 유형은 보기를 하나씩 지문과 대조합니다. 날짜가 여러 개 나오므로 ‘무엇의 날짜인가’(회의 날짜인지 회신 기한인지)를 구별하는 것이 핵심입니다. 점수 예측과는 무관합니다.",
+    "common_mistake_ko": "변경 전 날짜(June 6)를 새 날짜로 착각한다 → 새 날짜는 will now be held 뒤에 있습니다. / 회신 기한(June 5)을 회의 날짜로 착각한다. / NOT 유형에서 지문에 있는 내용을 정답으로 고른다 → 지문에 없는 보기를 고릅니다."
+   },
+   "vocabulary": [
+    {
+     "word": "attendee",
+     "part_of_speech": "명사",
+     "meaning_ko": "참석자",
+     "example_en": "All attendees should bring a report.",
+     "example_ko": "참석자는 모두 보고서를 가져와야 해요."
+    },
+    {
+     "word": "venue",
+     "part_of_speech": "명사",
+     "meaning_ko": "장소, 개최지",
+     "example_en": "The venue has changed to Room B.",
+     "example_ko": "장소가 B실로 바뀌었어요."
+    },
+    {
+     "word": "revised",
+     "part_of_speech": "형용사",
+     "meaning_ko": "수정된",
+     "example_en": "Please check the revised schedule.",
+     "example_ko": "수정된 일정을 확인해 주세요."
+    },
+    {
+     "word": "inconvenience",
+     "part_of_speech": "명사",
+     "meaning_ko": "불편",
+     "example_en": "We apologize for the inconvenience.",
+     "example_ko": "불편을 드려 죄송합니다."
+    },
+    {
+     "word": "in advance",
+     "part_of_speech": "부사구",
+     "meaning_ko": "미리",
+     "example_en": "Please tell me in advance if you cannot come.",
+     "example_ko": "못 오시면 미리 알려 주세요."
+    },
+    {
+     "word": "summary",
+     "part_of_speech": "명사",
+     "meaning_ko": "요약",
+     "example_en": "I will send you a summary afterward.",
+     "example_ko": "나중에 요약본을 보내 드릴게요."
+    }
+   ],
+   "examples": [
+    {
+     "en": "The meeting has been rescheduled.",
+     "ko": "회의 일정이 변경되었어요."
+    },
+    {
+     "en": "The meeting will now be held on Monday at 2:00 P.M.",
+     "ko": "회의는 이제 월요일 오후 2시에 열려요."
+    },
+    {
+     "en": "The projector in Room A is being repaired.",
+     "ko": "A실의 프로젝터를 수리하고 있어요."
+    },
+    {
+     "en": "The agenda has not changed.",
+     "ko": "안건은 바뀌지 않았어요."
+    },
+    {
+     "en": "Please bring your monthly sales reports.",
+     "ko": "월간 영업 보고서를 가져와 주세요."
+    },
+    {
+     "en": "Please reply to me by Thursday, June 5.",
+     "ko": "6월 5일 목요일까지 저에게 회신해 주세요."
+    },
+    {
+     "en": "I will send you a summary afterward.",
+     "ko": "나중에 요약본을 보내 드릴게요."
+    },
+    {
+     "en": "The event was postponed until next week.",
+     "ko": "행사가 다음 주로 연기되었어요."
+    },
+    {
+     "en": "Please notify me if you cannot attend.",
+     "ko": "참석하지 못하면 저에게 알려 주세요."
+    }
+   ],
+   "questions": [
+    {
+     "type": "single_choice",
+     "stem": "From: Daniel Cho, Operations Manager\nTo: All Sales Staff\nDate: June 3\nSubject: Change to Friday's Sales Meeting\n\nHello everyone,\n\nThe sales meeting scheduled for Friday, June 6, at 10:00 A.M. in Conference Room A has been rescheduled. Because the projector in Room A is being repaired, the meeting will now be held on Monday, June 9, at 2:00 P.M. in Conference Room B.\n\nPlease bring your monthly sales reports. The agenda has not changed: we will review last month's results and discuss the new customer survey.\n\nIf you cannot attend on Monday, please reply to me by this Thursday, June 5, so that I can send you a summary afterward.\n\nThank you for your understanding.\nDaniel Cho\n\nWhy did Mr. Cho write the e-mail?",
+     "choices": [
+      "To announce a change to a meeting",
+      "To cancel the sales meeting completely",
+      "To ask staff to repair the projector",
+      "To introduce a new customer survey"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "제목과 첫 문단에서 금요일 회의가 월요일로 변경되었음을 알리는 이메일임을 알 수 있습니다. 회의는 취소되지 않았습니다.",
+     "error_tag": "purpose",
+     "id": "TOEIC-037-Q1"
+    },
+    {
+     "type": "single_choice",
+     "stem": "From: Daniel Cho, Operations Manager\nTo: All Sales Staff\nDate: June 3\nSubject: Change to Friday's Sales Meeting\n\nHello everyone,\n\nThe sales meeting scheduled for Friday, June 6, at 10:00 A.M. in Conference Room A has been rescheduled. Because the projector in Room A is being repaired, the meeting will now be held on Monday, June 9, at 2:00 P.M. in Conference Room B.\n\nPlease bring your monthly sales reports. The agenda has not changed: we will review last month's results and discuss the new customer survey.\n\nIf you cannot attend on Monday, please reply to me by this Thursday, June 5, so that I can send you a summary afterward.\n\nThank you for your understanding.\nDaniel Cho\n\nWhy was the meeting changed?",
+     "choices": [
+      "A projector is being repaired.",
+      "The manager is on vacation.",
+      "The reports are not ready.",
+      "The survey is not finished."
+     ],
+     "answer_index": 0,
+     "explanation_ko": "Because the projector in Room A is being repaired 에 이유가 나옵니다.",
+     "error_tag": "reason",
+     "id": "TOEIC-037-Q2"
+    },
+    {
+     "type": "single_choice",
+     "stem": "From: Daniel Cho, Operations Manager\nTo: All Sales Staff\nDate: June 3\nSubject: Change to Friday's Sales Meeting\n\nHello everyone,\n\nThe sales meeting scheduled for Friday, June 6, at 10:00 A.M. in Conference Room A has been rescheduled. Because the projector in Room A is being repaired, the meeting will now be held on Monday, June 9, at 2:00 P.M. in Conference Room B.\n\nPlease bring your monthly sales reports. The agenda has not changed: we will review last month's results and discuss the new customer survey.\n\nIf you cannot attend on Monday, please reply to me by this Thursday, June 5, so that I can send you a summary afterward.\n\nThank you for your understanding.\nDaniel Cho\n\nWhen will the meeting now be held?",
+     "choices": [
+      "Monday, June 9, at 2:00 P.M.",
+      "Friday, June 6, at 10:00 A.M.",
+      "Thursday, June 5, at 2:00 P.M.",
+      "Monday, June 9, at 10:00 A.M."
+     ],
+     "answer_index": 0,
+     "explanation_ko": "will now be held on Monday, June 9, at 2:00 P.M. 이 새 일정입니다. June 6 은 변경 전, June 5 는 회신 기한입니다.",
+     "error_tag": "new-date",
+     "id": "TOEIC-037-Q3"
+    },
+    {
+     "type": "single_choice",
+     "stem": "From: Daniel Cho, Operations Manager\nTo: All Sales Staff\nDate: June 3\nSubject: Change to Friday's Sales Meeting\n\nHello everyone,\n\nThe sales meeting scheduled for Friday, June 6, at 10:00 A.M. in Conference Room A has been rescheduled. Because the projector in Room A is being repaired, the meeting will now be held on Monday, June 9, at 2:00 P.M. in Conference Room B.\n\nPlease bring your monthly sales reports. The agenda has not changed: we will review last month's results and discuss the new customer survey.\n\nIf you cannot attend on Monday, please reply to me by this Thursday, June 5, so that I can send you a summary afterward.\n\nThank you for your understanding.\nDaniel Cho\n\nWhich of the following is NOT mentioned in the e-mail?",
+     "choices": [
+      "Lunch will be provided.",
+      "Staff should bring monthly sales reports.",
+      "The agenda stays the same.",
+      "Staff who cannot attend should reply by Thursday."
+     ],
+     "answer_index": 0,
+     "explanation_ko": "점심 제공에 관한 내용은 없습니다. 나머지 세 가지는 모두 지문에 있습니다.",
+     "error_tag": "not-question",
+     "id": "TOEIC-037-Q4"
+    },
+    {
+     "type": "typing",
+     "stem": "From: Daniel Cho, Operations Manager\nTo: All Sales Staff\nDate: June 3\nSubject: Change to Friday's Sales Meeting\n\nHello everyone,\n\nThe sales meeting scheduled for Friday, June 6, at 10:00 A.M. in Conference Room A has been rescheduled. Because the projector in Room A is being repaired, the meeting will now be held on Monday, June 9, at 2:00 P.M. in Conference Room B.\n\nPlease bring your monthly sales reports. The agenda has not changed: we will review last month's results and discuss the new customer survey.\n\nIf you cannot attend on Monday, please reply to me by this Thursday, June 5, so that I can send you a summary afterward.\n\nThank you for your understanding.\nDaniel Cho\n\nIn which conference room will the meeting be held? 방 이름의 알파벳 한 글자를 쓰세요.",
+     "answer_text": "B",
+     "accepted_answers": [
+      "B",
+      "Room B",
+      "Conference Room B"
+     ],
+     "explanation_ko": "새 장소는 Conference Room B 입니다. Room A 는 변경 전 장소입니다.",
+     "error_tag": "new-place",
+     "id": "TOEIC-037-Q5"
+    },
+    {
+     "type": "typing",
+     "stem": "From: Daniel Cho, Operations Manager\nTo: All Sales Staff\nDate: June 3\nSubject: Change to Friday's Sales Meeting\n\nHello everyone,\n\nThe sales meeting scheduled for Friday, June 6, at 10:00 A.M. in Conference Room A has been rescheduled. Because the projector in Room A is being repaired, the meeting will now be held on Monday, June 9, at 2:00 P.M. in Conference Room B.\n\nPlease bring your monthly sales reports. The agenda has not changed: we will review last month's results and discuss the new customer survey.\n\nIf you cannot attend on Monday, please reply to me by this Thursday, June 5, so that I can send you a summary afterward.\n\nThank you for your understanding.\nDaniel Cho\n\nBy what day should employees reply if they cannot attend? 영어 요일 한 단어를 쓰세요.",
+     "answer_text": "Thursday",
+     "accepted_answers": [
+      "Thursday",
+      "thursday"
+     ],
+     "explanation_ko": "please reply to me by this Thursday, June 5 라고 되어 있습니다.",
+     "error_tag": "deadline",
+     "id": "TOEIC-037-Q6"
+    }
+   ],
+   "output_task": {
+    "prompt_ko": "일정 변경 이메일의 핵심을 영어 한 문장으로 요약해 보세요(변경 후 날짜와 이유 포함).",
+    "example_answer_en": "The sales meeting has been moved to Monday, June 9, because the projector in Room A is being repaired.",
+    "note_ko": "예시 정답만 가능한 것은 아닙니다."
+   },
+   "publish_date": "2026-11-29",
+   "estimated_minutes": 15,
+   "content_kind": "original_practice",
+   "review_status": "draft",
+   "revision": {
+    "version": 1,
+    "last_revised": "2026-11-29"
+   }
   }
  ]
 }
