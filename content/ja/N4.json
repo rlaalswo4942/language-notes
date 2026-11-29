@@ -9415,6 +9415,228 @@
    "content_status": "draft",
    "schema_validation": "passed",
    "editor_note_ko": "AI 초안: 자동 형식 검사만 통과, 언어 교육자 검수 전. 단계 구분은 사이트 자체 기준이며 JLPT 공식 목록이 아님."
+  },
+  {
+   "id": "JP-N4-44",
+   "day_index": 44,
+   "week_index": 7,
+   "level": "N4",
+   "unit_id": "N4-W07",
+   "lesson_type": "new",
+   "title_ko": "〜(よ)うと 思います: 의지와 계획 말하기",
+   "objective_ko": "意向形(〜(よ)う)에 と 思います・と 思って います 를 붙여 자신의 의지와 계획을 말한다.",
+   "estimated_minutes": 15,
+   "prerequisite_lesson_ids": [
+    "JP-N4-43"
+   ],
+   "explanation_ko": "意向形{いこうけい}에 と 思{おも}います 를 붙이면 ‘~하려고 생각해요’라는 말하는 사람의 의지·계획을 나타냅니다: 来年{らいねん}、留学{りゅうがく}しようと 思{おも}います. 〜(よ)うと 思{おも}って います 는 전부터 계속 그렇게 생각해 왔다는 느낌으로, 이미 마음에 품고 있는 계획을 말할 때 씁니다: 来月{らいげつ}、引{ひ}っ越{こ}そうと 思{おも}って います. 의지를 말하는 표현이므로 기본적으로 말하는 사람(나) 자신의 일에 씁니다. 다른 사람의 계획은 田中{たなか}さんは 〜(よ)うと 思{おも}って います 처럼 思って います 로 말합니다. 의향형 만드는 법은 앞 과에서 배운 대로입니다(行{い}く→行{い}こう, 食{た}べる→食{た}べよう, する→しよう).",
+   "usage_notes": [
+    "〜(よ)うと 思います: 말하는 사람의 의지·계획 (지금 정한 것도 포함).",
+    "〜(よ)うと 思って います: 전부터 생각해 온 계획.",
+    "다른 사람의 계획은 〜(よ)うと 思って います 로 말한다.",
+    "〜(よ)う 만으로는 권유·의지, と 思います 가 붙으면 부드럽게 말하는 의지 표현이 된다."
+   ],
+   "common_mistakes": [
+    "留学{りゅうがく}すると 思{おも}います(X: ‘~할 것이라고 생각해요’라는 추측) → 留学{りゅうがく}しようと 思{おも}います(O: ‘~하려고 해요’라는 의지)",
+    "行{い}くよと 思{おも}います(X) → 行{い}こうと 思{おも}います(O) — 意向形{いこうけい}를 써야 합니다",
+    "寝{ね}ろうと 思{おも}います(X) → 寝{ね}ようと 思{おも}います(O) — 2그룹은 る를 よう로 바꿉니다"
+   ],
+   "new_items": [
+    {
+     "kind": "word",
+     "text": "引{ひ}っ越{こ}す",
+     "reading_kana": "ひっこす",
+     "reading_romanized": "hikkosu",
+     "meaning_ko": "이사하다",
+     "part_of_speech": "동사(1그룹)",
+     "id": "w-JP-N4-44-01"
+    },
+    {
+     "kind": "word",
+     "text": "貯金{ちょきん}",
+     "reading_kana": "ちょきん",
+     "reading_romanized": "chokin",
+     "meaning_ko": "저금, 저축",
+     "part_of_speech": "명사・する동사",
+     "id": "w-JP-N4-44-02"
+    },
+    {
+     "kind": "word",
+     "text": "留学{りゅうがく}",
+     "reading_kana": "りゅうがく",
+     "reading_romanized": "ryuugaku",
+     "meaning_ko": "유학",
+     "part_of_speech": "명사・する동사",
+     "id": "w-JP-N4-44-03"
+    },
+    {
+     "kind": "word",
+     "text": "資格{しかく}",
+     "reading_kana": "しかく",
+     "reading_romanized": "shikaku",
+     "meaning_ko": "자격(증)",
+     "part_of_speech": "명사",
+     "id": "w-JP-N4-44-04"
+    },
+    {
+     "kind": "word",
+     "text": "運動{うんどう}",
+     "reading_kana": "うんどう",
+     "reading_romanized": "undou",
+     "meaning_ko": "운동",
+     "part_of_speech": "명사・する동사",
+     "id": "w-JP-N4-44-05"
+    },
+    {
+     "kind": "word",
+     "text": "決{き}める",
+     "reading_kana": "きめる",
+     "reading_romanized": "kimeru",
+     "meaning_ko": "정하다",
+     "part_of_speech": "동사(2그룹)",
+     "id": "w-JP-N4-44-06"
+    }
+   ],
+   "examples": [
+    {
+     "japanese": "来年{らいねん}、日本{にほん}へ 留学{りゅうがく}しようと 思{おも}います。",
+     "meaning_ko": "내년에 일본으로 유학 가려고 해요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "来月{らいげつ}、新{あたら}しい アパートに 引{ひ}っ越{こ}そうと 思{おも}って います。",
+     "meaning_ko": "다음 달에 새 아파트로 이사하려고 생각하고 있어요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "今年{ことし}は 毎月{まいつき} 貯金{ちょきん}しようと 思{おも}います。",
+     "meaning_ko": "올해는 매달 저축하려고 해요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "毎朝{まいあさ} 公園{こうえん}を 走{はし}ろうと 思{おも}って います。",
+     "meaning_ko": "매일 아침 공원을 달리려고 생각하고 있어요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "「週末{しゅうまつ}は 何{なに}を しますか。」「友達{ともだち}と 映画{えいが}を 見{み}に 行{い}こうと 思{おも}います。」",
+     "meaning_ko": "“주말에는 뭐 해요?” “친구와 영화를 보러 가려고 해요.”",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "日本語{にほんご}の 資格{しかく}を 取{と}ろうと 思{おも}って います。",
+     "meaning_ko": "일본어 자격증을 따려고 생각하고 있어요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "「もう 決{き}めましたか。」「いいえ、まだです。でも、赤{あか}い かばんを 買{か}おうと 思{おも}って います。」",
+     "meaning_ko": "“벌써 정했어요?” “아니요, 아직이에요. 그래도 빨간 가방을 사려고 생각하고 있어요.”",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "今日{きょう}は 早{はや}く 寝{ね}ようと 思{おも}います。",
+     "meaning_ko": "오늘은 일찍 자려고 해요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "田中{たなか}さんは 来年{らいねん} 国{くに}へ 帰{かえ}ろうと 思{おも}って います。",
+     "meaning_ko": "다나카 씨는 내년에 고향으로 돌아가려고 생각하고 있어요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "「夏休{なつやす}みは どう しますか。」「北海道{ほっかいどう}を 旅行{りょこう}しようと 思{おも}って います。」",
+     "meaning_ko": "“여름휴가는 어떻게 해요?” “홋카이도를 여행하려고 생각하고 있어요.”",
+     "explanation_ko": ""
+    }
+   ],
+   "exercises": [
+    {
+     "type": "single_choice",
+     "prompt_ko": "「来年、留学（　）と 思います。」 ( )에 알맞은 말은?",
+     "options": [
+      "しよう",
+      "する",
+      "して",
+      "した"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "する 의 意向形은 しよう 이므로 しようと 思います 입니다.",
+     "id": "JP-N4-44-Q1"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「週末は 友達と 映画を 見に（　）と 思います。」 ( )에 알맞은 말은?",
+     "options": [
+      "行こう",
+      "行く",
+      "行き",
+      "行って"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "行く 의 意向形은 行こう 입니다.",
+     "id": "JP-N4-44-Q2"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「新しい 車を 買おうと 思います」의 뜻으로 알맞은 것은?",
+     "options": [
+      "새 차를 사려고 해요",
+      "새 차를 샀어요",
+      "새 차를 살 수 없어요",
+      "새 차를 사 주세요"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "意向形 + と 思います 는 ‘~하려고 생각해요’라는 의지를 나타냅니다.",
+     "id": "JP-N4-44-Q3"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「今日は 早く（　）と 思います。」 ( )에 알맞은 말은? (자려고)",
+     "options": [
+      "寝よう",
+      "寝ろう",
+      "寝おう",
+      "寝たよう"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "寝る 는 2그룹 동사이므로 る 를 よう 로 바꿔 寝よう 가 됩니다.",
+     "id": "JP-N4-44-Q4"
+    },
+    {
+     "type": "typing",
+     "prompt_ko": "「貯金」의 읽기를 로마자로 입력하세요.",
+     "answer_text": "chokin",
+     "accepted_answers": [
+      "chokin"
+     ],
+     "explanation_ko": "貯金 = ちょきん(chokin), ‘저금’입니다.",
+     "id": "JP-N4-44-Q5"
+    },
+    {
+     "type": "typing",
+     "prompt_ko": "「資格」의 읽기를 로마자로 입력하세요.",
+     "answer_text": "shikaku",
+     "accepted_answers": [
+      "shikaku"
+     ],
+     "explanation_ko": "資格 = しかく(shikaku), ‘자격’입니다.",
+     "id": "JP-N4-44-Q6"
+    }
+   ],
+   "review_offsets_days": [
+    1,
+    3,
+    7,
+    14,
+    30
+   ],
+   "source_refs": [
+    "JF_IRODORI",
+    "JLPT_LEVELS"
+   ],
+   "content_status": "draft",
+   "schema_validation": "passed",
+   "editor_note_ko": "AI 초안: 자동 형식 검사만 통과, 언어 교육자 검수 전. 단계 구분은 사이트 자체 기준이며 JLPT 공식 목록이 아님."
   }
  ]
 }

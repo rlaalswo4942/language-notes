@@ -9354,6 +9354,228 @@
    "content_status": "draft",
    "schema_validation": "passed",
    "editor_note_ko": "AI 초안: 자동 형식 검사만 통과, 언어 교육자 검수 전. 단계 구분은 사이트 자체 기준이며 JLPT 공식 목록이 아님."
+  },
+  {
+   "id": "JP-N2-44",
+   "day_index": 44,
+   "week_index": 7,
+   "level": "N2",
+   "unit_id": "N2-W07",
+   "lesson_type": "new",
+   "title_ko": "〜あげく(に): ~한 끝에 (좋지 않은 결과)",
+   "objective_ko": "〜あげく(に)로 오랜 시간 고민·노력·다툼을 한 끝에 좋지 않은 결과에 이른 것을 말한다.",
+   "estimated_minutes": 15,
+   "prerequisite_lesson_ids": [
+    "JP-N2-43"
+   ],
+   "explanation_ko": "〜あげく(に)(挙{あ}げ句{く})는 ‘~한 끝에’라는 뜻으로, 길게 이어진 고민·노력·다툼 뒤에 결국 좋지 않은 결과가 나왔을 때 씁니다. 접속은 동사 た형 + あげく, 명사 + の + あげく 입니다: さんざん悩{なや}んだあげく、会社{かいしゃ}を辞{や}めることにした. 長{なが}い言{い}い争{あらそ}いのあげく、二人{ふたり}は別{わか}れてしまった. 앞에는 ‘오랫동안, 여러 번, 몹시’라는 느낌의 동작이 오고, 뒤에는 결과를 나타내는 과거의 문장이 옵니다. 〜末{すえ}に 가 좋은 결과에도 쓰이는 것과 달리 〜あげく 는 보통 나쁜 결과나 바람직하지 않은 결말에 씁니다.",
+   "usage_notes": [
+    "동사 た형 + あげく / 명사 + の + あげく.",
+    "길게 이어진 일의 끝에 나쁜 결과가 나온 것을 나타낸다.",
+    "뒤에는 결과를 나타내는 문장이 오며, 의지·명령·권유는 오지 않는다.",
+    "좋은 결과에는 〜末に 를 쓴다."
+   ],
+   "common_mistakes": [
+    "悩{なや}むあげく、辞{や}めた(X) → 悩{なや}んだあげく、辞{や}めた(O) — 동사는 た형",
+    "悩{なや}んだあげく、いい結果{けっか}になった(X: 좋은 결과) → 悩{なや}んだ末{すえ}に、いい結果{けっか}になった(O)",
+    "迷{まよ}ったあげく、これを買{か}おう(X) — 뒤에 의지 표현은 오지 않습니다 → 迷{まよ}ったあげく、これを買{か}ってしまった(O)"
+   ],
+   "new_items": [
+    {
+     "kind": "word",
+     "text": "挙{あ}げ句{く}",
+     "reading_kana": "あげく",
+     "reading_romanized": "ageku",
+     "meaning_ko": "끝에, 결국",
+     "part_of_speech": "명사",
+     "id": "w-JP-N2-44-01"
+    },
+    {
+     "kind": "word",
+     "text": "悩{なや}む",
+     "reading_kana": "なやむ",
+     "reading_romanized": "nayamu",
+     "meaning_ko": "고민하다",
+     "part_of_speech": "동사(1그룹)",
+     "id": "w-JP-N2-44-02"
+    },
+    {
+     "kind": "word",
+     "text": "議論{ぎろん}",
+     "reading_kana": "ぎろん",
+     "reading_romanized": "giron",
+     "meaning_ko": "논의, 토론",
+     "part_of_speech": "명사・する동사",
+     "id": "w-JP-N2-44-03"
+    },
+    {
+     "kind": "word",
+     "text": "言{い}い争{あらそ}う",
+     "reading_kana": "いいあらそう",
+     "reading_romanized": "iiarasou",
+     "meaning_ko": "말다툼하다",
+     "part_of_speech": "동사(1그룹)",
+     "id": "w-JP-N2-44-04"
+    },
+    {
+     "kind": "word",
+     "text": "結局{けっきょく}",
+     "reading_kana": "けっきょく",
+     "reading_romanized": "kekkyoku",
+     "meaning_ko": "결국",
+     "part_of_speech": "부사",
+     "id": "w-JP-N2-44-05"
+    },
+    {
+     "kind": "word",
+     "text": "諦{あきら}める",
+     "reading_kana": "あきらめる",
+     "reading_romanized": "akirameru",
+     "meaning_ko": "포기하다",
+     "part_of_speech": "동사(2그룹)",
+     "id": "w-JP-N2-44-06"
+    }
+   ],
+   "examples": [
+    {
+     "japanese": "三時間{さんじかん}も議論{ぎろん}したあげく、結局{けっきょく}何{なに}も決{き}まらなかった。",
+     "meaning_ko": "세 시간이나 논의한 끝에 결국 아무것도 정해지지 않았다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "さんざん悩{なや}んだあげく、会社{かいしゃ}を辞{や}めることにした。",
+     "meaning_ko": "실컷 고민한 끝에 회사를 그만두기로 했다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "長{なが}い言{い}い争{あらそ}いのあげく、二人{ふたり}は別{わか}れてしまった。",
+     "meaning_ko": "긴 말다툼 끝에 두 사람은 헤어지고 말았다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "迷{まよ}ったあげく、一番{いちばん}高{たか}い方{ほう}を買{か}ってしまった。",
+     "meaning_ko": "망설인 끝에 가장 비싼 쪽을 사 버렸다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "あちこち探{さが}し回{まわ}ったあげく、財布{さいふ}は自分{じぶん}のかばんの中{なか}にあった。",
+     "meaning_ko": "여기저기 찾아다닌 끝에 지갑은 자기 가방 안에 있었다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "何度{なんど}も失敗{しっぱい}したあげく、彼{かれ}は夢{ゆめ}を諦{あきら}めた。",
+     "meaning_ko": "여러 번 실패한 끝에 그는 꿈을 포기했다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "無理{むり}をして働{はたら}いたあげく、病気{びょうき}で倒{たお}れてしまった。",
+     "meaning_ko": "무리해서 일한 끝에 병으로 쓰러지고 말았다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "長時間{ちょうじかん}の会議{かいぎ}のあげく、結論{けつろん}は先送{さきおく}りになった。",
+     "meaning_ko": "장시간 회의 끝에 결론은 미뤄졌다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "兄{あに}は考{かんが}えたあげく、留学{りゅうがく}を諦{あきら}めた。",
+     "meaning_ko": "형은 생각한 끝에 유학을 포기했다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "さんざん文句{もんく}を言{い}ったあげくに、彼{かれ}は何{なに}も買{か}わずに出{で}て行{い}った。",
+     "meaning_ko": "실컷 불평한 끝에 그는 아무것도 사지 않고 나가 버렸다.",
+     "explanation_ko": ""
+    }
+   ],
+   "exercises": [
+    {
+     "type": "single_choice",
+     "prompt_ko": "「三時間も議論した（　）、何も決まらなかった。」 ( )에 알맞은 말은?",
+     "options": [
+      "あげく",
+      "うちに",
+      "ついでに",
+      "かわりに"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "오랜 논의 끝에 나쁜 결과가 나왔으므로 あげく 입니다.",
+     "id": "JP-N2-44-Q1"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "〜あげく 의 쓰임이 알맞은 문장은?",
+     "options": [
+      "悩んだあげく、会社を辞めることにした。",
+      "悩むあげく、会社を辞めることにした。",
+      "悩んでいるあげく、会社を辞めることにした。",
+      "悩みあげく、会社を辞めることにした。"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "동사는 た형 + あげく 로 이어집니다.",
+     "id": "JP-N2-44-Q2"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「さんざん迷ったあげく、（　）。」 ( )에 알맞은 것은?",
+     "options": [
+      "結局何も買わずに帰った",
+      "とても満足のいく買い物ができた",
+      "いい結果が出てうれしかった",
+      "すぐに決めた"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "〜あげく 뒤에는 보통 좋지 않은 결과가 옵니다. 또 ‘실컷 망설인’ 뒤에 ‘바로 정했다’는 앞뒤가 맞지 않습니다.",
+     "id": "JP-N2-44-Q3"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「長い言い争い（　）、二人は別れてしまった。」 ( )에 알맞은 말은?",
+     "options": [
+      "のあげく",
+      "あげく",
+      "のうえ",
+      "のに"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "명사에 이어질 때는 の + あげく 입니다.",
+     "id": "JP-N2-44-Q4"
+    },
+    {
+     "type": "typing",
+     "prompt_ko": "「議論」의 읽기를 로마자로 입력하세요.",
+     "answer_text": "giron",
+     "accepted_answers": [
+      "giron"
+     ],
+     "explanation_ko": "議論 = ぎろん(giron), ‘논의’입니다.",
+     "id": "JP-N2-44-Q5"
+    },
+    {
+     "type": "typing",
+     "prompt_ko": "「諦める」의 읽기를 로마자로 입력하세요.",
+     "answer_text": "akirameru",
+     "accepted_answers": [
+      "akirameru"
+     ],
+     "explanation_ko": "諦める = あきらめる(akirameru), ‘포기하다’입니다.",
+     "id": "JP-N2-44-Q6"
+    }
+   ],
+   "review_offsets_days": [
+    1,
+    3,
+    7,
+    14,
+    30
+   ],
+   "source_refs": [
+    "JF_IRODORI",
+    "JLPT_LEVELS"
+   ],
+   "content_status": "draft",
+   "schema_validation": "passed",
+   "editor_note_ko": "AI 초안: 자동 형식 검사만 통과, 언어 교육자 검수 전. 단계 구분은 사이트 자체 기준이며 JLPT 공식 목록이 아님."
   }
  ]
 }

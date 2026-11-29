@@ -7350,6 +7350,205 @@
     "version": 1,
     "last_revised": "2026-11-29"
    }
+  },
+  {
+   "id": "B1-039",
+   "level": "B1",
+   "track": "foundation",
+   "day": 39,
+   "title_ko": "get + 형용사: 변화 말하기 (get tired / It's getting dark)",
+   "objective_ko": "get 뒤에 형용사를 붙여 ‘~해지다’라는 변화를 말하고 get lost, get married 같은 고정 표현을 쓴다.",
+   "reference_sources": [
+    {
+     "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2",
+     "publisher": "British Council",
+     "supports": "문법 학습 주제",
+     "checked_at": "2026-11-30"
+    }
+   ],
+   "grammar": {
+    "explanation_ko": "get 은 ‘얻다’ 말고도 get + 형용사로 ‘~해지다’라는 변화를 나타냅니다: I get nervous before an exam.(시험 전에는 긴장돼요.) ① 형용사를 그대로 씁니다. 부사를 쓰지 않습니다: It gets dark early in winter. ② 진행형은 ‘점점 ~해지고 있다’: It's getting dark. / It's getting colder. 비교급과 함께 쓰면 변화가 더 뚜렷합니다. ③ 굳어진 표현: get lost(길을 잃다), get married(결혼하다), get ready for(~할 준비를 하다), get better(나아지다). ④ become 보다 말할 때 더 자주 쓰는 편입니다. 이 표현은 계속 이어지는 상태가 아니라 ‘변화가 일어나는 것’에 초점을 둡니다.",
+    "common_mistake_ko": "It gets darkly early in winter.(X) → dark (get 뒤에는 부사가 아니라 형용사). / I'm get tired.(X) → I get tired. / I'm getting tired.(O) / We got lost in the forest.(O) — lost 는 ‘길을 잃은’이라는 형용사처럼 쓰입니다."
+   },
+   "vocabulary": [
+    {
+     "word": "dark",
+     "part_of_speech": "형용사",
+     "meaning_ko": "어두운",
+     "example_en": "It gets dark early in winter.",
+     "example_ko": "겨울에는 일찍 어두워져요."
+    },
+    {
+     "word": "nervous",
+     "part_of_speech": "형용사",
+     "meaning_ko": "긴장한, 불안한",
+     "example_en": "I always get nervous before a test.",
+     "example_ko": "저는 시험 전에는 늘 긴장돼요."
+    },
+    {
+     "word": "better",
+     "part_of_speech": "형용사",
+     "meaning_ko": "더 나은, (몸이) 나아진",
+     "example_en": "My cold is getting better.",
+     "example_ko": "감기가 나아지고 있어요."
+    },
+    {
+     "word": "lost",
+     "part_of_speech": "형용사",
+     "meaning_ko": "길을 잃은",
+     "example_en": "We got lost in the forest.",
+     "example_ko": "우리는 숲에서 길을 잃었어요."
+    },
+    {
+     "word": "married",
+     "part_of_speech": "형용사",
+     "meaning_ko": "결혼한",
+     "example_en": "My sister got married last year.",
+     "example_ko": "언니는 작년에 결혼했어요."
+    },
+    {
+     "word": "ready",
+     "part_of_speech": "형용사",
+     "meaning_ko": "준비된",
+     "example_en": "Let's get ready for the trip.",
+     "example_ko": "여행 준비를 합시다."
+    }
+   ],
+   "examples": [
+    {
+     "en": "It's getting dark outside.",
+     "ko": "밖이 점점 어두워지고 있어요."
+    },
+    {
+     "en": "I get nervous before a test.",
+     "ko": "저는 시험 전에는 긴장돼요."
+    },
+    {
+     "en": "It's getting colder every day.",
+     "ko": "날이 매일 더 추워지고 있어요."
+    },
+    {
+     "en": "My cold is getting better.",
+     "ko": "감기가 나아지고 있어요."
+    },
+    {
+     "en": "We got lost in the forest.",
+     "ko": "우리는 숲에서 길을 잃었어요."
+    },
+    {
+     "en": "My sister got married last year.",
+     "ko": "언니는 작년에 결혼했어요."
+    },
+    {
+     "en": "Please get ready for the meeting.",
+     "ko": "회의 준비를 해 주세요."
+    },
+    {
+     "en": "The soup will get cold if you wait.",
+     "ko": "기다리면 수프가 식을 거예요."
+    },
+    {
+     "en": "He got tired after the long walk.",
+     "ko": "그는 오래 걸은 뒤 피곤해졌어요."
+    },
+    {
+     "en": "Don't get angry. It was only a mistake.",
+     "ko": "화내지 마세요. 그냥 실수였어요."
+    }
+   ],
+   "questions": [
+    {
+     "type": "single_choice",
+     "stem": "It's getting ___ outside. Let's go home.",
+     "choices": [
+      "dark",
+      "darkly",
+      "darkness",
+      "darken"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "get 뒤에는 상태를 나타내는 형용사 dark 를 씁니다.",
+     "error_tag": "get-adjective",
+     "id": "B1-039-Q1"
+    },
+    {
+     "type": "single_choice",
+     "stem": "I always ___ nervous before an exam.",
+     "choices": [
+      "get",
+      "gets",
+      "getting",
+      "am get"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "주어 I 의 현재 습관이므로 동사원형 get 입니다.",
+     "error_tag": "get-form",
+     "id": "B1-039-Q2"
+    },
+    {
+     "type": "single_choice",
+     "stem": "올바른 문장은?",
+     "choices": [
+      "She got angry when she heard the news.",
+      "She got angrily when she heard the news.",
+      "She got anger when she heard the news.",
+      "She gotten angry when she heard the news."
+     ],
+     "answer_index": 0,
+     "explanation_ko": "get + 형용사(angry) 이고 과거형은 got 입니다.",
+     "error_tag": "get-angry",
+     "id": "B1-039-Q3"
+    },
+    {
+     "type": "single_choice",
+     "stem": "'It's getting colder.'의 뜻으로 알맞은 것은?",
+     "choices": [
+      "날이 점점 추워지고 있다.",
+      "날이 매우 춥다.",
+      "날이 따뜻해졌다.",
+      "날이 춥지 않았다."
+     ],
+     "answer_index": 0,
+     "explanation_ko": "진행형 + 비교급은 ‘점점 더 ~해지고 있다’는 변화를 나타냅니다.",
+     "error_tag": "getting-comparative",
+     "id": "B1-039-Q4"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 알맞은 한 단어를 쓰세요: We got ___ in the forest. (길을 잃은)",
+     "answer_text": "lost",
+     "accepted_answers": [
+      "lost"
+     ],
+     "explanation_ko": "get lost 는 ‘길을 잃다’입니다.",
+     "error_tag": "get-lost",
+     "id": "B1-039-Q5"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 알맞은 한 단어를 쓰세요: My cold is getting ___. (나아지고 있다)",
+     "answer_text": "better",
+     "accepted_answers": [
+      "better"
+     ],
+     "explanation_ko": "get better 는 ‘나아지다’입니다.",
+     "error_tag": "get-better",
+     "id": "B1-039-Q6"
+    }
+   ],
+   "output_task": {
+    "prompt_ko": "요즘 점점 변하고 있는 것(날씨, 몸 상태, 기분 등)을 get 을 써서 두 문장으로 써 보세요.",
+    "example_answer_en": "It's getting colder every day. I get tired easily these days.",
+    "note_ko": "예시 정답만 가능한 것은 아닙니다."
+   },
+   "publish_date": "2026-11-30",
+   "estimated_minutes": 15,
+   "content_kind": "original_practice",
+   "review_status": "draft",
+   "revision": {
+    "version": 1,
+    "last_revised": "2026-11-30"
+   }
   }
  ]
 }

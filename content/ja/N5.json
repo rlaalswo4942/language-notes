@@ -9645,6 +9645,222 @@
    "content_status": "draft",
    "schema_validation": "passed",
    "editor_note_ko": "AI 초안: 자동 형식 검사만 통과, 언어 교육자 검수 전. 단계 구분은 사이트 자체 기준이며 JLPT 공식 목록이 아님."
+  },
+  {
+   "id": "JP-N5-45",
+   "day_index": 45,
+   "week_index": 7,
+   "level": "N5",
+   "unit_id": "N5-W07",
+   "lesson_type": "new",
+   "title_ko": "もう・まだ: 벌써 했는지 묻고 답하기",
+   "objective_ko": "もう 〜ましたか 로 이미 했는지 묻고, はい、もう 〜ました / いいえ、まだです 로 답한다.",
+   "estimated_minutes": 15,
+   "prerequisite_lesson_ids": [
+    "JP-N5-44"
+   ],
+   "explanation_ko": "もう 는 ‘이미, 벌써’, まだ 는 ‘아직’입니다. ‘벌써 ~했어요?’는 もう 〜ましたか 로 묻습니다: もう 昼{ひる}ご飯{はん}を 食{た}べましたか。 이미 했으면 はい、もう 食{た}べました 라고 하고, 아직 안 했으면 いいえ、まだです 라고 합니다. 이때 ‘아직이에요’는 まだです 한 마디로 말하는 것이 기본이며, いいえ、もう 〜ません 이라고 하지 않습니다. 묻는 말과 답에서 같은 동사를 반복하지 않고 짧게 답할 수 있습니다.",
+   "usage_notes": [
+    "もう 〜ましたか: 이미 했는지 묻는다. 대답은 はい、もう 〜ました.",
+    "아직 안 했을 때는 いいえ、まだです 라고 답한다.",
+    "まだです 뒤에 今{いま}から 〜ます 를 붙여 ‘지금부터 할게요’라고 말할 수 있다."
+   ],
+   "common_mistakes": [
+    "いいえ、もう 食{た}べませんでした(X) → いいえ、まだです(O) — ‘아직’은 まだ",
+    "はい、まだ 食{た}べました(X) → はい、もう 食{た}べました(O) — 이미 했을 때는 もう",
+    "もう 食{た}べますか(X: 벌써 먹었는지 물을 때) → もう 食{た}べましたか(O)"
+   ],
+   "new_items": [
+    {
+     "kind": "word",
+     "text": "もう",
+     "reading_kana": "もう",
+     "reading_romanized": "mou",
+     "meaning_ko": "이미, 벌써",
+     "part_of_speech": "부사",
+     "id": "w-JP-N5-45-01"
+    },
+    {
+     "kind": "word",
+     "text": "まだ",
+     "reading_kana": "まだ",
+     "reading_romanized": "mada",
+     "meaning_ko": "아직",
+     "part_of_speech": "부사",
+     "id": "w-JP-N5-45-02"
+    },
+    {
+     "kind": "word",
+     "text": "昼{ひる}ご飯{はん}",
+     "reading_kana": "ひるごはん",
+     "reading_romanized": "hirugohan",
+     "meaning_ko": "점심밥",
+     "part_of_speech": "명사",
+     "id": "w-JP-N5-45-03"
+    },
+    {
+     "kind": "word",
+     "text": "宿題{しゅくだい}",
+     "reading_kana": "しゅくだい",
+     "reading_romanized": "shukudai",
+     "meaning_ko": "숙제",
+     "part_of_speech": "명사",
+     "id": "w-JP-N5-45-04"
+    },
+    {
+     "kind": "word",
+     "text": "手紙{てがみ}",
+     "reading_kana": "てがみ",
+     "reading_romanized": "tegami",
+     "meaning_ko": "편지",
+     "part_of_speech": "명사",
+     "id": "w-JP-N5-45-05"
+    },
+    {
+     "kind": "word",
+     "text": "薬{くすり}",
+     "reading_kana": "くすり",
+     "reading_romanized": "kusuri",
+     "meaning_ko": "약",
+     "part_of_speech": "명사",
+     "id": "w-JP-N5-45-06"
+    }
+   ],
+   "examples": [
+    {
+     "japanese": "「もう 昼{ひる}ご飯{はん}を 食{た}べましたか。」「はい、もう 食{た}べました。」",
+     "meaning_ko": "“벌써 점심 먹었어요?” “네, 벌써 먹었어요.”",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "「もう 昼{ひる}ご飯{はん}を 食{た}べましたか。」「いいえ、まだです。」",
+     "meaning_ko": "“벌써 점심 먹었어요?” “아니요, 아직이에요.”",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "「もう 宿題{しゅくだい}を しましたか。」「いいえ、まだです。今{いま}から します。」",
+     "meaning_ko": "“벌써 숙제 했어요?” “아니요, 아직이에요. 지금부터 할게요.”",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "「もう 手紙{てがみ}を 書{か}きましたか。」「はい、もう 書{か}きました。」",
+     "meaning_ko": "“벌써 편지 썼어요?” “네, 벌써 썼어요.”",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "私{わたし}は もう 朝{あさ}ご飯{はん}を 食{た}べました。",
+     "meaning_ko": "저는 벌써 아침을 먹었어요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "「田中{たなか}さんは もう 来{き}ましたか。」「いいえ、まだです。」",
+     "meaning_ko": "“다나카 씨는 벌써 왔어요?” “아니요, 아직이에요.”",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "「もう 薬{くすり}を 飲{の}みましたか。」「いいえ、まだです。今{いま}から 飲{の}みます。」",
+     "meaning_ko": "“벌써 약 먹었어요?” “아니요, 아직이에요. 지금부터 먹을게요.”",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "「もう 本{ほん}を 読{よ}みましたか。」「はい、もう 読{よ}みました。」",
+     "meaning_ko": "“벌써 책 읽었어요?” “네, 벌써 읽었어요.”",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "「もう 買{か}い物{もの}に 行{い}きましたか。」「いいえ、まだです。」",
+     "meaning_ko": "“벌써 장 보러 갔어요?” “아니요, 아직이에요.”",
+     "explanation_ko": ""
+    }
+   ],
+   "exercises": [
+    {
+     "type": "single_choice",
+     "prompt_ko": "「もう 宿題を しましたか。」「いいえ、（　）です。」 ( )에 알맞은 말은?",
+     "options": [
+      "まだ",
+      "もう",
+      "よく",
+      "ぜんぜん"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "‘아직 안 했다’는 まだです 라고 답합니다.",
+     "id": "JP-N5-45-Q1"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「（　）昼ご飯を 食べましたか。」 ‘벌써 점심 먹었어요?’라고 묻는 문장입니다. ( )에 알맞은 말은?",
+     "options": [
+      "もう",
+      "あまり",
+      "ぜんぜん",
+      "とても"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "이미 했는지 물을 때는 もう 〜ましたか 입니다.",
+     "id": "JP-N5-45-Q2"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「はい、もう 食べました」의 뜻으로 알맞은 것은?",
+     "options": [
+      "네, 벌써 먹었어요",
+      "네, 아직 안 먹었어요",
+      "아니요, 아직이에요",
+      "네, 먹고 싶어요"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "もう 〜ました 는 ‘이미 ~했다’입니다.",
+     "id": "JP-N5-45-Q3"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「まだです」의 뜻으로 알맞은 것은?",
+     "options": [
+      "아직이에요",
+      "벌써 했어요",
+      "하지 않을 거예요",
+      "하고 싶어요"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "まだ 는 ‘아직’입니다.",
+     "id": "JP-N5-45-Q4"
+    },
+    {
+     "type": "typing",
+     "prompt_ko": "「薬」의 읽기를 로마자로 입력하세요.",
+     "answer_text": "kusuri",
+     "accepted_answers": [
+      "kusuri"
+     ],
+     "explanation_ko": "薬 = くすり(kusuri), ‘약’입니다.",
+     "id": "JP-N5-45-Q5"
+    },
+    {
+     "type": "typing",
+     "prompt_ko": "「手紙」의 읽기를 로마자로 입력하세요.",
+     "answer_text": "tegami",
+     "accepted_answers": [
+      "tegami"
+     ],
+     "explanation_ko": "手紙 = てがみ(tegami), ‘편지’입니다.",
+     "id": "JP-N5-45-Q6"
+    }
+   ],
+   "review_offsets_days": [
+    1,
+    3,
+    7,
+    14,
+    30
+   ],
+   "source_refs": [
+    "JF_IRODORI",
+    "JLPT_LEVELS"
+   ],
+   "content_status": "draft",
+   "schema_validation": "passed",
+   "editor_note_ko": "AI 초안: 자동 형식 검사만 통과, 언어 교육자 검수 전. 단계 구분은 사이트 자체 기준이며 JLPT 공식 목록이 아님."
   }
  ]
 }

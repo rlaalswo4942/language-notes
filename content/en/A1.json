@@ -8694,6 +8694,205 @@
     "version": 1,
     "last_revised": "2026-11-29"
    }
+  },
+  {
+   "id": "A1-045",
+   "level": "A1",
+   "track": "foundation",
+   "day": 45,
+   "title_ko": "빈도 표현: once a week / twice a month / How often ...?",
+   "objective_ko": "일이 얼마나 자주 일어나는지 once, twice, three times 와 a week / a month 로 말하고 How often 으로 묻는다.",
+   "reference_sources": [
+    {
+     "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2",
+     "publisher": "British Council",
+     "supports": "문법 학습 주제",
+     "checked_at": "2026-11-30"
+    }
+   ],
+   "grammar": {
+    "explanation_ko": "‘얼마나 자주’를 물을 때는 How often do you ...? 라고 합니다. 대답은 횟수 + 기간입니다. ① 한 번 = once, 두 번 = twice, 세 번 이상 = three times, four times ...: I go to the gym twice a week. ② a week 의 a 는 ‘~마다, ~당’의 뜻입니다: once a week(일주일에 한 번), twice a month(한 달에 두 번), three times a year(1년에 세 번). ③ 매일·매주·매달은 every day / every week / every month 로 말합니다. ④ 보통 문장 끝에 두지만 문장 맨 앞에 와도 됩니다: Twice a week, I go to the gym. 앞에서 배운 always / usually 같은 빈도부사는 동사 앞에, 횟수 표현은 문장 끝에 오는 것이 기본입니다.",
+    "common_mistake_ko": "I go to the gym three time a week.(X) → three times (3번 이상은 times 에 복수 -s). / How often you go swimming?(X) → How often do you go swimming?(O) / I read every days.(X) → every day (every 뒤는 단수)."
+   },
+   "vocabulary": [
+    {
+     "word": "once",
+     "part_of_speech": "부사",
+     "meaning_ko": "한 번",
+     "example_en": "I visit my grandmother once a month.",
+     "example_ko": "저는 한 달에 한 번 할머니를 뵈러 가요."
+    },
+    {
+     "word": "twice",
+     "part_of_speech": "부사",
+     "meaning_ko": "두 번",
+     "example_en": "We have English class twice a week.",
+     "example_ko": "우리는 일주일에 두 번 영어 수업이 있어요."
+    },
+    {
+     "word": "every",
+     "part_of_speech": "한정사",
+     "meaning_ko": "~마다, 매 ~",
+     "example_en": "I check my e-mail every day.",
+     "example_ko": "저는 매일 이메일을 확인해요."
+    },
+    {
+     "word": "week",
+     "part_of_speech": "명사",
+     "meaning_ko": "주, 일주일",
+     "example_en": "I clean my room once a week.",
+     "example_ko": "저는 일주일에 한 번 방을 청소해요."
+    },
+    {
+     "word": "month",
+     "part_of_speech": "명사",
+     "meaning_ko": "달, 한 달",
+     "example_en": "My brother calls me twice a month.",
+     "example_ko": "형은 한 달에 두 번 저에게 전화해요."
+    },
+    {
+     "word": "gym",
+     "part_of_speech": "명사",
+     "meaning_ko": "체육관, 헬스장",
+     "example_en": "I go to the gym on Saturdays.",
+     "example_ko": "저는 토요일마다 헬스장에 가요."
+    }
+   ],
+   "examples": [
+    {
+     "en": "How often do you cook?",
+     "ko": "얼마나 자주 요리해요?"
+    },
+    {
+     "en": "I cook once a week.",
+     "ko": "저는 일주일에 한 번 요리해요."
+    },
+    {
+     "en": "She goes to the gym twice a week.",
+     "ko": "그녀는 일주일에 두 번 헬스장에 가요."
+    },
+    {
+     "en": "We eat out three times a month.",
+     "ko": "우리는 한 달에 세 번 외식해요."
+    },
+    {
+     "en": "He plays soccer every weekend.",
+     "ko": "그는 주말마다 축구를 해요."
+    },
+    {
+     "en": "I call my mother every day.",
+     "ko": "저는 매일 어머니께 전화해요."
+    },
+    {
+     "en": "They travel abroad once a year.",
+     "ko": "그들은 1년에 한 번 해외여행을 가요."
+    },
+    {
+     "en": "How often does your sister swim?",
+     "ko": "여동생은 얼마나 자주 수영해요?"
+    },
+    {
+     "en": "Twice a week, I go to the gym.",
+     "ko": "일주일에 두 번, 저는 헬스장에 가요."
+    },
+    {
+     "en": "I never go to the gym on Sundays.",
+     "ko": "저는 일요일에는 절대 헬스장에 가지 않아요."
+    }
+   ],
+   "questions": [
+    {
+     "type": "single_choice",
+     "stem": "'한 달에 한 번'을 영어로 바르게 말한 것은?",
+     "choices": [
+      "once a month",
+      "one a month",
+      "once month",
+      "once a months"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "‘한 번’은 once, ‘한 달에’는 a month 이므로 once a month 입니다.",
+     "error_tag": "once-a-month",
+     "id": "A1-045-Q1"
+    },
+    {
+     "type": "single_choice",
+     "stem": "A: ___ do you go swimming? B: Twice a week.",
+     "choices": [
+      "How often",
+      "How many",
+      "How much",
+      "How long"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "횟수·빈도를 물을 때는 How often 을 씁니다.",
+     "error_tag": "how-often",
+     "id": "A1-045-Q2"
+    },
+    {
+     "type": "single_choice",
+     "stem": "올바른 문장은?",
+     "choices": [
+      "I swim three times a week.",
+      "I swim three time a week.",
+      "I swim a three times week.",
+      "I swim three times week."
+     ],
+     "answer_index": 0,
+     "explanation_ko": "3번 이상은 times 를 쓰고, ‘일주일에’는 a week 입니다.",
+     "error_tag": "times-plural",
+     "id": "A1-045-Q3"
+    },
+    {
+     "type": "single_choice",
+     "stem": "'매일'을 뜻하는 표현은?",
+     "choices": [
+      "every day",
+      "every days",
+      "one day",
+      "all day"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "every 뒤에는 단수 명사가 옵니다. all day 는 ‘하루 종일’입니다.",
+     "error_tag": "every-day",
+     "id": "A1-045-Q4"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 알맞은 한 단어를 쓰세요: I read English books ___ day. (매일)",
+     "answer_text": "every",
+     "accepted_answers": [
+      "every"
+     ],
+     "explanation_ko": "‘매일’은 every day 입니다.",
+     "error_tag": "every",
+     "id": "A1-045-Q5"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 알맞은 한 단어를 쓰세요: I go to the gym ___ a week. (두 번)",
+     "answer_text": "twice",
+     "accepted_answers": [
+      "twice"
+     ],
+     "explanation_ko": "‘두 번’은 twice 입니다. 세 번부터는 three times 처럼 times 를 씁니다.",
+     "error_tag": "twice",
+     "id": "A1-045-Q6"
+    }
+   ],
+   "output_task": {
+    "prompt_ko": "내가 자주 하는 일 두 가지를 How often 에 답하는 모양(횟수 + a week / a month)으로 써 보세요.",
+    "example_answer_en": "I go to the gym twice a week. I call my mother every day.",
+    "note_ko": "예시 정답만 가능한 것은 아닙니다."
+   },
+   "publish_date": "2026-11-30",
+   "estimated_minutes": 15,
+   "content_kind": "original_practice",
+   "review_status": "draft",
+   "revision": {
+    "version": 1,
+    "last_revised": "2026-11-30"
+   }
   }
  ]
 }

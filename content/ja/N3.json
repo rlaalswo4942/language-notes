@@ -9393,6 +9393,228 @@
    "content_status": "draft",
    "schema_validation": "passed",
    "editor_note_ko": "AI 초안: 자동 형식 검사만 통과, 언어 교육자 검수 전. 단계 구분은 사이트 자체 기준이며 JLPT 공식 목록이 아님."
+  },
+  {
+   "id": "JP-N3-44",
+   "day_index": 44,
+   "week_index": 7,
+   "level": "N3",
+   "unit_id": "N3-W07",
+   "lesson_type": "new",
+   "title_ko": "〜くせに: ~인 주제에 (불만·비난)",
+   "objective_ko": "〜くせに로 앞뒤가 어긋나는 사람의 행동에 대한 불만·비난을 말한다.",
+   "estimated_minutes": 15,
+   "prerequisite_lesson_ids": [
+    "JP-N3-43"
+   ],
+   "explanation_ko": "〜くせに 는 ‘~인 주제에, ~이면서도’라는 뜻으로, 앞의 사실에서 기대되는 것과 다른 행동을 하는 사람에 대한 불만·비난·경멸을 나타냅니다. 접속은 보통형 + くせに 이며, な형용사는 な, 명사는 の 를 붙입니다: 知{し}っているくせに、教{おし}えてくれない. 静{しず}かなくせに、よく怒{おこ}る. 子供{こども}のくせに、大人{おとな}のような口{くち}をきく. 〜のに 와 비슷하지만 〜のに 는 놀람·아쉬움 같은 중립적인 감정에도 쓰는 반면, 〜くせに 는 비난하는 기분이 강합니다. 앞뒤의 주어는 같은 사람이어야 합니다.",
+   "usage_notes": [
+    "보통형 + くせに (な형용사: 〜なくせに, 명사: 〜のくせに).",
+    "불만·비난·경멸의 감정이 들어가며, 좋은 평가에는 쓰지 않는다.",
+    "앞뒤 문장의 주어가 같아야 한다.",
+    "윗사람에게 쓰면 실례가 되는 말이다."
+   ],
+   "common_mistakes": [
+    "静{しず}かなのくせに、よく怒{おこ}る(X) → 静{しず}かなくせに、よく怒{おこ}る(O) — な형용사는 な 를 붙입니다",
+    "彼{かれ}は親切{しんせつ}なくせに、みんなに好{す}かれている(X: 좋은 평가에는 부적절) → 彼{かれ}は親切{しんせつ}なので、みんなに好{す}かれている(O)",
+    "医者{いしゃ}なのくせに(X) → 医者{いしゃ}のくせに(O) — 명사는 の + くせに"
+   ],
+   "new_items": [
+    {
+     "kind": "word",
+     "text": "生意気{なまいき}",
+     "reading_kana": "なまいき",
+     "reading_romanized": "namaiki",
+     "meaning_ko": "건방짐",
+     "part_of_speech": "な형용사",
+     "id": "w-JP-N3-44-01"
+    },
+    {
+     "kind": "word",
+     "text": "文句{もんく}",
+     "reading_kana": "もんく",
+     "reading_romanized": "monku",
+     "meaning_ko": "불평, 불만",
+     "part_of_speech": "명사",
+     "id": "w-JP-N3-44-02"
+    },
+    {
+     "kind": "word",
+     "text": "下手{へた}",
+     "reading_kana": "へた",
+     "reading_romanized": "heta",
+     "meaning_ko": "서투름",
+     "part_of_speech": "な형용사",
+     "id": "w-JP-N3-44-03"
+    },
+    {
+     "kind": "word",
+     "text": "自慢{じまん}",
+     "reading_kana": "じまん",
+     "reading_romanized": "jiman",
+     "meaning_ko": "자랑",
+     "part_of_speech": "명사・する동사",
+     "id": "w-JP-N3-44-04"
+    },
+    {
+     "kind": "word",
+     "text": "偉{えら}そう",
+     "reading_kana": "えらそう",
+     "reading_romanized": "erasou",
+     "meaning_ko": "잘난 척하는 모양",
+     "part_of_speech": "な형용사",
+     "id": "w-JP-N3-44-05"
+    },
+    {
+     "kind": "word",
+     "text": "知{し}ったかぶり",
+     "reading_kana": "しったかぶり",
+     "reading_romanized": "shittakaburi",
+     "meaning_ko": "아는 체함",
+     "part_of_speech": "명사・する동사",
+     "id": "w-JP-N3-44-06"
+    }
+   ],
+   "examples": [
+    {
+     "japanese": "子供{こども}のくせに、大人{おとな}のような口{くち}をきく。",
+     "meaning_ko": "어린애인 주제에 어른처럼 말한다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "知{し}っているくせに、教{おし}えてくれない。",
+     "meaning_ko": "알고 있으면서 가르쳐 주지 않는다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "自分{じぶん}は何{なに}もしないくせに、文句{もんく}ばかり言{い}う。",
+     "meaning_ko": "자기는 아무것도 하지 않으면서 불평만 한다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "料理{りょうり}が下手{へた}なくせに、毎日{まいにち}自分{じぶん}で作{つく}りたがる。",
+     "meaning_ko": "요리를 못하면서 매일 직접 만들고 싶어 한다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "彼{かれ}は新入社員{しんにゅうしゃいん}のくせに、偉{えら}そうな態度{たいど}をとる。",
+     "meaning_ko": "그는 신입사원인 주제에 잘난 척하는 태도를 보인다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "お金{かね}がないくせに、高{たか}いかばんを買{か}おうとしている。",
+     "meaning_ko": "돈도 없으면서 비싼 가방을 사려고 한다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "弟{おとうと}は泳{およ}げないくせに、海{うみ}に行{い}きたがる。",
+     "meaning_ko": "동생은 수영도 못하면서 바다에 가고 싶어 한다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "彼女{かのじょ}は何{なに}も知{し}らないくせに、知{し}ったかぶりをして話{はな}す。",
+     "meaning_ko": "그녀는 아무것도 모르면서 아는 체하며 말한다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "自慢{じまん}ばかりするくせに、本当{ほんとう}は何{なに}もできない。",
+     "meaning_ko": "자랑만 하면서 사실은 아무것도 하지 못한다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "彼{かれ}は成績{せいせき}がいいくせに、いつも「自信{じしん}がない」と言{い}う。",
+     "meaning_ko": "그는 성적이 좋으면서 늘 “자신이 없다”고 말한다.",
+     "explanation_ko": ""
+    }
+   ],
+   "exercises": [
+    {
+     "type": "single_choice",
+     "prompt_ko": "「子供（　）、大人のような口をきく。」 ( )에 알맞은 말은?",
+     "options": [
+      "のくせに",
+      "なくせに",
+      "くせに",
+      "のために"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "명사에 이어질 때는 の + くせに 입니다.",
+     "id": "JP-N3-44-Q1"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「知っている（　）、教えてくれない。」 ( )에 알맞은 말은? (알면서도 안 가르쳐 줘서 불만)",
+     "options": [
+      "くせに",
+      "ので",
+      "ように",
+      "ほど"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "앞뒤가 어긋나는 행동에 대한 불만을 나타내므로 くせに 입니다.",
+     "id": "JP-N3-44-Q2"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "〜くせに 의 쓰임이 알맞은 문장은?",
+     "options": [
+      "料理が下手なくせに、毎日自分で作りたがる。",
+      "彼は親切なくせに、みんなに好かれている。",
+      "雨が降っているくせに、傘を持って出かけた。",
+      "先生のくせに、ありがとうございました。"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "〜くせに 는 같은 사람의 어긋난 행동을 비난할 때 씁니다. 나머지는 좋은 평가이거나, 비난할 대상이 없거나, 윗사람에게 쓴 문장이라 맞지 않습니다.",
+     "id": "JP-N3-44-Q3"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「静か（　）くせに、よく怒る。」 ( )에 알맞은 말은?",
+     "options": [
+      "な",
+      "の",
+      "だ",
+      "に"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "な형용사 + な + くせに 입니다.",
+     "id": "JP-N3-44-Q4"
+    },
+    {
+     "type": "typing",
+     "prompt_ko": "「生意気」의 읽기를 로마자로 입력하세요.",
+     "answer_text": "namaiki",
+     "accepted_answers": [
+      "namaiki"
+     ],
+     "explanation_ko": "生意気 = なまいき(namaiki), ‘건방짐’입니다.",
+     "id": "JP-N3-44-Q5"
+    },
+    {
+     "type": "typing",
+     "prompt_ko": "「文句」의 읽기를 로마자로 입력하세요.",
+     "answer_text": "monku",
+     "accepted_answers": [
+      "monku"
+     ],
+     "explanation_ko": "文句 = もんく(monku), ‘불평’입니다.",
+     "id": "JP-N3-44-Q6"
+    }
+   ],
+   "review_offsets_days": [
+    1,
+    3,
+    7,
+    14,
+    30
+   ],
+   "source_refs": [
+    "JF_IRODORI",
+    "JLPT_LEVELS"
+   ],
+   "content_status": "draft",
+   "schema_validation": "passed",
+   "editor_note_ko": "AI 초안: 자동 형식 검사만 통과, 언어 교육자 검수 전. 단계 구분은 사이트 자체 기준이며 JLPT 공식 목록이 아님."
   }
  ]
 }

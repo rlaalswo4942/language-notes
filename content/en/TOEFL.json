@@ -7185,6 +7185,206 @@
     "version": 1,
     "last_revised": "2026-11-29"
    }
+  },
+  {
+   "id": "TOEFL-038",
+   "level": "TOEFL",
+   "track": "toefl",
+   "day": 38,
+   "title_ko": "TOEFL 2026 Read an Academic Passage 3: 예시의 목적·추론·NOT 문제",
+   "objective_ko": "학술 지문에서 저자가 예를 드는 이유, 지문에서 추론할 수 있는 내용, 언급되지 않은 내용을 구별해 고른다.",
+   "reference_sources": [
+    {
+     "url": "https://www.ets.org/content/ets-org/language-master/ko/home/toefl/test-takers/ibt/about/content.html",
+     "publisher": "ETS",
+     "supports": "2026 형식 유형명",
+     "checked_at": "2026-11-30"
+    }
+   ],
+   "grammar": {
+    "explanation_ko": "2026-01-21 이후 TOEFL iBT Reading에는 Read an Academic Passage 유형이 안내되어 있습니다(공식 안내 유형명). 아래 지문은 이 사이트가 만든 비공식 연습입니다. ① 예시의 목적: For example 뒤의 내용은 바로 앞의 주장을 뒷받침합니다. ‘왜 예를 들었나’는 앞 문장의 주장이 무엇인지 찾아 ‘~을 보여 주려고’로 답합니다. ② 추론 문제: 지문에 직접 적혀 있지 않아도 지문 내용에서 자연스럽게 따라 나오는 것을 고릅니다. 지문에 없는 극단적인 내용(always, never)은 피합니다. ③ NOT 문제: 보기를 하나씩 지문과 대조해 지문에서 언급되지 않았거나 반대로 말한 것을 고릅니다. ④ 어휘 문제: 단어의 앞뒤 문맥으로 뜻을 추론합니다. 점수를 예측하는 자료가 아닙니다.",
+    "common_mistake_ko": "지문에 나온 단어가 그대로 들어간 보기를 곧바로 고르는 실수 → 질문이 묻는 것(예시의 목적/추론/NOT)과 맞는지 먼저 확인합니다. / NOT 문제에서 지문에 있는 내용을 정답으로 고르는 실수."
+   },
+   "vocabulary": [
+    {
+     "word": "absorb",
+     "part_of_speech": "동사",
+     "meaning_ko": "흡수하다",
+     "example_en": "Dark roads absorb heat from the sun.",
+     "example_ko": "어두운 도로는 햇빛의 열을 흡수해요."
+    },
+    {
+     "word": "shade",
+     "part_of_speech": "명사",
+     "meaning_ko": "그늘",
+     "example_en": "The tree gives shade in summer.",
+     "example_ko": "그 나무는 여름에 그늘을 줘요."
+    },
+    {
+     "word": "surface",
+     "part_of_speech": "명사",
+     "meaning_ko": "표면",
+     "example_en": "The surface of the road can be very hot.",
+     "example_ko": "도로 표면은 매우 뜨거울 수 있어요."
+    },
+    {
+     "word": "effect",
+     "part_of_speech": "명사",
+     "meaning_ko": "효과, 영향",
+     "example_en": "Trees have a cooling effect on a city.",
+     "example_ko": "나무는 도시를 시원하게 하는 효과가 있어요."
+    },
+    {
+     "word": "planner",
+     "part_of_speech": "명사",
+     "meaning_ko": "계획자, 기획자",
+     "example_en": "City planners decide where to plant trees.",
+     "example_ko": "도시 계획자들이 나무를 심을 곳을 정해요."
+    },
+    {
+     "word": "noticeably",
+     "part_of_speech": "부사",
+     "meaning_ko": "눈에 띄게",
+     "example_en": "The street feels noticeably cooler.",
+     "example_ko": "그 거리는 눈에 띄게 시원하게 느껴져요."
+    }
+   ],
+   "examples": [
+    {
+     "en": "Cities are often warmer than the countryside nearby.",
+     "ko": "도시는 근처 시골보다 따뜻한 경우가 많아요."
+    },
+    {
+     "en": "Buildings and roads absorb heat during the day.",
+     "ko": "건물과 도로는 낮 동안 열을 흡수해요."
+    },
+    {
+     "en": "Planting trees is one way to reduce this effect.",
+     "ko": "나무를 심는 것은 이 영향을 줄이는 한 방법이에요."
+    },
+    {
+     "en": "Trees provide shade, which keeps surfaces cooler.",
+     "ko": "나무는 그늘을 만들어 표면을 더 시원하게 해 줘요."
+    },
+    {
+     "en": "They also release water vapor through their leaves.",
+     "ko": "나무는 잎을 통해 수증기도 내보내요."
+    },
+    {
+     "en": "For example, a street lined with trees can feel cooler.",
+     "ko": "예를 들어 나무가 늘어선 거리는 더 시원하게 느껴질 수 있어요."
+    },
+    {
+     "en": "The writer gives an example to support the main claim.",
+     "ko": "글쓴이는 주요 주장을 뒷받침하려고 예를 들어요."
+    },
+    {
+     "en": "Trees need space and regular care.",
+     "ko": "나무는 공간과 꾸준한 관리가 필요해요."
+    },
+    {
+     "en": "An inference is an idea that follows from the information in the text.",
+     "ko": "추론은 글의 정보에서 자연스럽게 따라 나오는 생각이에요."
+    },
+    {
+     "en": "In a NOT question, three choices are in the passage and one is not.",
+     "ko": "NOT 문제에서는 보기 셋은 지문에 있고 하나는 없어요."
+    }
+   ],
+   "questions": [
+    {
+     "type": "single_choice",
+     "stem": "지문(자체 제작 연습): 'Cities are often several degrees warmer than the countryside nearby because buildings and roads absorb heat during the day. Planting trees is one way to reduce this effect. Trees provide shade, which keeps surfaces cooler, and they also release water vapor through their leaves, a process that cools the surrounding air. For example, a street lined with large trees can feel noticeably cooler than a street with none. However, trees need space and regular care, so planners must decide carefully where to plant them.' — Why does the author mention 'a street lined with large trees'?",
+     "choices": [
+      "To give an example of how trees can cool a city",
+      "To show that planting trees is expensive",
+      "To argue that streets should be wider",
+      "To explain why buildings absorb heat"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "For example 뒤에서 나무가 늘어선 거리가 더 시원하게 느껴진다고 하여, 나무가 도시를 식힌다는 앞 주장을 뒷받침합니다.",
+     "error_tag": "rhetorical-purpose",
+     "id": "TOEFL-038-Q1"
+    },
+    {
+     "type": "single_choice",
+     "stem": "지문(자체 제작 연습): 'Cities are often several degrees warmer than the countryside nearby because buildings and roads absorb heat during the day. Planting trees is one way to reduce this effect. Trees provide shade, which keeps surfaces cooler, and they also release water vapor through their leaves, a process that cools the surrounding air. For example, a street lined with large trees can feel noticeably cooler than a street with none. However, trees need space and regular care, so planners must decide carefully where to plant them.' — What can be inferred about planting trees in cities?",
+     "choices": [
+      "It requires careful planning.",
+      "It is unnecessary in cities.",
+      "It makes the city hotter.",
+      "It can only be done in the countryside."
+     ],
+     "answer_index": 0,
+     "explanation_ko": "마지막 문장에서 나무는 공간과 관리가 필요해 계획자가 어디에 심을지 신중히 정해야 한다고 했으므로 신중한 계획이 필요하다고 추론할 수 있습니다.",
+     "error_tag": "inference",
+     "id": "TOEFL-038-Q2"
+    },
+    {
+     "type": "single_choice",
+     "stem": "지문(자체 제작 연습): 'Cities are often several degrees warmer than the countryside nearby because buildings and roads absorb heat during the day. Planting trees is one way to reduce this effect. Trees provide shade, which keeps surfaces cooler, and they also release water vapor through their leaves, a process that cools the surrounding air. For example, a street lined with large trees can feel noticeably cooler than a street with none. However, trees need space and regular care, so planners must decide carefully where to plant them.' — The word 'noticeably' in the passage is closest in meaning to",
+     "choices": [
+      "in a way that is easy to see or feel",
+      "only a very little",
+      "very slowly",
+      "by accident"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "noticeably cooler 는 ‘눈에 띄게, 쉽게 느낄 수 있을 만큼’ 시원하다는 뜻입니다.",
+     "error_tag": "vocabulary-in-context",
+     "id": "TOEFL-038-Q3"
+    },
+    {
+     "type": "single_choice",
+     "stem": "지문(자체 제작 연습): 'Cities are often several degrees warmer than the countryside nearby because buildings and roads absorb heat during the day. Planting trees is one way to reduce this effect. Trees provide shade, which keeps surfaces cooler, and they also release water vapor through their leaves, a process that cools the surrounding air. For example, a street lined with large trees can feel noticeably cooler than a street with none. However, trees need space and regular care, so planners must decide carefully where to plant them.' — According to the passage, which of the following is NOT a way trees cool a city?",
+     "choices": [
+      "They produce heat from their leaves.",
+      "They provide shade.",
+      "They release water vapor.",
+      "They keep surfaces cooler."
+     ],
+     "answer_index": 0,
+     "explanation_ko": "지문은 그늘, 수증기 방출, 표면을 시원하게 하는 것을 말합니다. 잎에서 열을 낸다는 내용은 없습니다.",
+     "error_tag": "not-question",
+     "id": "TOEFL-038-Q4"
+    },
+    {
+     "type": "typing",
+     "stem": "지문(자체 제작 연습): 'Cities are often several degrees warmer than the countryside nearby because buildings and roads absorb heat during the day. Planting trees is one way to reduce this effect. Trees provide shade, which keeps surfaces cooler, and they also release water vapor through their leaves, a process that cools the surrounding air. For example, a street lined with large trees can feel noticeably cooler than a street with none. However, trees need space and regular care, so planners must decide carefully where to plant them.' — 빈칸에 알맞은 한 단어를 쓰세요: Trees release water ___ through their leaves. (수증기)",
+     "answer_text": "vapor",
+     "accepted_answers": [
+      "vapor",
+      "vapour"
+     ],
+     "explanation_ko": "지문에 water vapor 가 나옵니다.",
+     "error_tag": "detail",
+     "id": "TOEFL-038-Q5"
+    },
+    {
+     "type": "typing",
+     "stem": "지문(자체 제작 연습): 'Cities are often several degrees warmer than the countryside nearby because buildings and roads absorb heat during the day. Planting trees is one way to reduce this effect. Trees provide shade, which keeps surfaces cooler, and they also release water vapor through their leaves, a process that cools the surrounding air. For example, a street lined with large trees can feel noticeably cooler than a street with none. However, trees need space and regular care, so planners must decide carefully where to plant them.' — 빈칸에 알맞은 한 단어를 쓰세요: Buildings and roads ___ heat during the day. (흡수하다)",
+     "answer_text": "absorb",
+     "accepted_answers": [
+      "absorb"
+     ],
+     "explanation_ko": "buildings and roads absorb heat during the day 라고 나옵니다.",
+     "error_tag": "detail",
+     "id": "TOEFL-038-Q6"
+    }
+   ],
+   "output_task": {
+    "prompt_ko": "나무나 식물이 사람에게 주는 도움을 한 가지 예를 들어 두 문장으로 써 보세요.",
+    "example_answer_en": "Trees give shade in summer. For example, people can rest under a tree in a park.",
+    "note_ko": "예시 정답만 가능한 것은 아닙니다."
+   },
+   "publish_date": "2026-11-30",
+   "estimated_minutes": 15,
+   "content_kind": "original_practice",
+   "review_status": "draft",
+   "revision": {
+    "version": 1,
+    "last_revised": "2026-11-30"
+   }
   }
  ]
 }
