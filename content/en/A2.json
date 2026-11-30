@@ -8667,6 +8667,205 @@
     "version": 1,
     "last_revised": "2026-11-30"
    }
+  },
+  {
+   "id": "A2-045",
+   "level": "A2",
+   "track": "foundation",
+   "day": 45,
+   "title_ko": "one / ones: 앞에 나온 명사 대신 쓰기 (the red one / the small ones)",
+   "objective_ko": "앞에서 말한 명사를 반복하지 않고 one / ones 로 바꿔 말한다.",
+   "reference_sources": [
+    {
+     "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2",
+     "publisher": "British Council",
+     "supports": "문법 학습 주제",
+     "checked_at": "2026-12-01"
+    }
+   ],
+   "grammar": {
+    "explanation_ko": "같은 명사를 되풀이하지 않으려고 one 과 ones 를 씁니다. ① 단수 가산명사 대신 one: I don't like this bag. Do you have a bigger one? ② 복수 명사 대신 ones: These shoes are old. I need new ones. ③ 앞에 the + 형용사: Which pen is yours? The red one. ④ 질문: Which one do you want? ⑤ this / that 뒤에도 쓸 수 있습니다: Do you like this one? 물이나 설탕 같은 불가산명사 대신에는 one 을 쓰지 않습니다. 형용사 없이 ‘a one’ 이라고 쓰지 않고, 형용사가 있으면 a new one 처럼 말합니다.",
+    "common_mistake_ko": "I like the blue one shoes.(X) → I like the blue ones. (one 뒤에 명사를 또 쓰지 않음) / These shoes are old. I need new one.(X) → new ones (복수는 ones). / I want a red.(X) → I want a red one."
+   },
+   "vocabulary": [
+    {
+     "word": "pair",
+     "part_of_speech": "명사",
+     "meaning_ko": "한 쌍, 켤레",
+     "example_en": "I need a new pair of shoes.",
+     "example_ko": "저는 새 신발 한 켤레가 필요해요."
+    },
+    {
+     "word": "bright",
+     "part_of_speech": "형용사",
+     "meaning_ko": "밝은, 선명한",
+     "example_en": "I like bright colors.",
+     "example_ko": "저는 선명한 색을 좋아해요."
+    },
+    {
+     "word": "plain",
+     "part_of_speech": "형용사",
+     "meaning_ko": "무늬 없는, 평범한",
+     "example_en": "I prefer a plain shirt.",
+     "example_ko": "저는 무늬 없는 셔츠가 더 좋아요."
+    },
+    {
+     "word": "striped",
+     "part_of_speech": "형용사",
+     "meaning_ko": "줄무늬의",
+     "example_en": "She wore a striped scarf.",
+     "example_ko": "그녀는 줄무늬 스카프를 둘렀어요."
+    },
+    {
+     "word": "pick",
+     "part_of_speech": "동사",
+     "meaning_ko": "고르다",
+     "example_en": "Please pick one.",
+     "example_ko": "하나 골라 주세요."
+    },
+    {
+     "word": "favorite",
+     "part_of_speech": "형용사",
+     "meaning_ko": "가장 좋아하는",
+     "example_en": "Blue is my favorite color.",
+     "example_ko": "파란색은 제가 가장 좋아하는 색이에요."
+    }
+   ],
+   "examples": [
+    {
+     "en": "Which bag is yours? The black one.",
+     "ko": "어느 가방이 네 거야? 검은 거야."
+    },
+    {
+     "en": "I don't like this shirt. Do you have a bigger one?",
+     "ko": "이 셔츠가 마음에 안 들어요. 더 큰 것 있어요?"
+    },
+    {
+     "en": "These shoes are too small. Can I try the larger ones?",
+     "ko": "이 신발은 너무 작아요. 더 큰 걸 신어 봐도 될까요?"
+    },
+    {
+     "en": "I lost my pen, so I need a new one.",
+     "ko": "펜을 잃어버려서 새것이 필요해요."
+    },
+    {
+     "en": "Which pair do you want? The plain ones.",
+     "ko": "어느 걸로 할래요? 무늬 없는 걸로요."
+    },
+    {
+     "en": "Do you like the red apples or the green ones?",
+     "ko": "빨간 사과가 좋아요, 초록 사과가 좋아요?"
+    },
+    {
+     "en": "This cake is great. Would you like another one?",
+     "ko": "이 케이크 정말 맛있어요. 하나 더 드실래요?"
+    },
+    {
+     "en": "My phone is old. I want to buy a better one.",
+     "ko": "제 휴대폰은 낡았어요. 더 좋은 걸 사고 싶어요."
+    },
+    {
+     "en": "These cups are dirty. Please bring clean ones.",
+     "ko": "이 컵들은 더러워요. 깨끗한 걸 가져다주세요."
+    },
+    {
+     "en": "Which one is your favorite?",
+     "ko": "어느 게 제일 좋아요?"
+    }
+   ],
+   "questions": [
+    {
+     "type": "single_choice",
+     "stem": "I don't like the white shirt. I like the blue ___.",
+     "choices": [
+      "one",
+      "ones",
+      "ons",
+      "its"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "shirt 는 단수이므로 one 으로 바꿉니다.",
+     "error_tag": "one",
+     "id": "A2-045-Q1"
+    },
+    {
+     "type": "single_choice",
+     "stem": "These shoes are old. I need new ___.",
+     "choices": [
+      "ones",
+      "one",
+      "its",
+      "a"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "shoes 는 복수이므로 ones 로 바꿉니다.",
+     "error_tag": "ones",
+     "id": "A2-045-Q2"
+    },
+    {
+     "type": "single_choice",
+     "stem": "A: Which pen is yours? B: ___",
+     "choices": [
+      "The red one.",
+      "The one red.",
+      "Red one the.",
+      "One the red."
+     ],
+     "answer_index": 0,
+     "explanation_ko": "the + 형용사 + one 의 순서입니다.",
+     "error_tag": "the-red-one",
+     "id": "A2-045-Q3"
+    },
+    {
+     "type": "single_choice",
+     "stem": "올바른 문장은?",
+     "choices": [
+      "I have two bags. The big one is mine.",
+      "I have two bags. The big ones is mine.",
+      "I have two bags. The big one are mine.",
+      "I have two bags. The bigs one is mine."
+     ],
+     "answer_index": 0,
+     "explanation_ko": "단수 one 에는 is 가 맞고, 형용사에는 -s 를 붙이지 않습니다.",
+     "error_tag": "agreement",
+     "id": "A2-045-Q4"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 알맞은 한 단어를 쓰세요: My bike is broken. I need a new ___. (하나)",
+     "answer_text": "one",
+     "accepted_answers": [
+      "one"
+     ],
+     "explanation_ko": "단수 bike 를 대신하므로 one 입니다.",
+     "error_tag": "one-typing",
+     "id": "A2-045-Q5"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 알맞은 한 단어를 쓰세요: I like these socks, but I don't like the plain ___. (무늬 없는 것들)",
+     "answer_text": "ones",
+     "accepted_answers": [
+      "ones"
+     ],
+     "explanation_ko": "socks 는 복수이므로 ones 입니다.",
+     "error_tag": "ones-typing",
+     "id": "A2-045-Q6"
+    }
+   ],
+   "output_task": {
+    "prompt_ko": "one 또는 ones 를 넣어 내가 사고 싶은 물건에 대해 두 문장을 써 보세요.",
+    "example_answer_en": "I want a new phone. I don't like the old one.",
+    "note_ko": "예시 정답만 가능한 것은 아닙니다."
+   },
+   "publish_date": "2026-12-01",
+   "estimated_minutes": 15,
+   "content_kind": "original_practice",
+   "review_status": "draft",
+   "revision": {
+    "version": 1,
+    "last_revised": "2026-12-01"
+   }
   }
  ]
 }

@@ -8669,6 +8669,205 @@
     "version": 1,
     "last_revised": "2026-11-30"
    }
+  },
+  {
+   "id": "B2-045",
+   "level": "B2",
+   "track": "foundation",
+   "day": 45,
+   "title_ko": "동격 that 절: the fact that / the news that / the possibility that",
+   "objective_ko": "fact, news, rumor, possibility 같은 명사 뒤에 that 절을 붙여 그 명사의 내용을 설명한다.",
+   "reference_sources": [
+    {
+     "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2",
+     "publisher": "British Council",
+     "supports": "문법 학습 주제",
+     "checked_at": "2026-12-01"
+    }
+   ],
+   "grammar": {
+    "explanation_ko": "명사 뒤에 that + 완전한 절(주어 + 동사)을 붙여 그 명사의 내용을 풀어 주는 것을 동격 that 절이라고 합니다: the fact that she lied(그녀가 거짓말했다는 사실), the rumor that the company will close(회사가 문을 닫는다는 소문). 자주 함께 쓰는 명사: fact, news, idea, belief, rumor, possibility, evidence, claim, assumption, hope. 관계대명사 that 과 구별하는 법: 관계절은 that 뒤의 문장에서 하나가 빠져 있지만(The news that he told me was good → told 의 목적어가 없음), 동격절은 that 뒤의 문장이 완전합니다(the news that he had resigned). 동격 that 은 which 로 바꿔 쓸 수 없고 보통 생략하지 않습니다.",
+    "common_mistake_ko": "There is a possibility which it will rain.(X) → a possibility that it will rain. (동격절에는 which 를 쓰지 않음) / the fact what he left early(X) → the fact that he left early. / The news that he told me it was shocking.(X) → The news that he told me was shocking. (관계절에는 목적어를 또 쓰지 않음)"
+   },
+   "vocabulary": [
+    {
+     "word": "rumor",
+     "part_of_speech": "명사",
+     "meaning_ko": "소문",
+     "example_en": "There is a rumor that the shop will close.",
+     "example_ko": "그 가게가 문을 닫는다는 소문이 있어요."
+    },
+    {
+     "word": "evidence",
+     "part_of_speech": "명사",
+     "meaning_ko": "증거",
+     "example_en": "The police found evidence that he was there.",
+     "example_ko": "경찰은 그가 거기 있었다는 증거를 찾았어요."
+    },
+    {
+     "word": "belief",
+     "part_of_speech": "명사",
+     "meaning_ko": "믿음, 신념",
+     "example_en": "Her belief that hard work pays off never changed.",
+     "example_ko": "노력은 보상받는다는 그녀의 믿음은 변하지 않았어요."
+    },
+    {
+     "word": "possibility",
+     "part_of_speech": "명사",
+     "meaning_ko": "가능성",
+     "example_en": "We can't ignore the possibility that it may rain.",
+     "example_ko": "비가 올 가능성을 무시할 수 없어요."
+    },
+    {
+     "word": "claim",
+     "part_of_speech": "명사",
+     "meaning_ko": "주장",
+     "example_en": "He rejected the claim that he had cheated.",
+     "example_ko": "그는 부정행위를 했다는 주장을 부인했어요."
+    },
+    {
+     "word": "assumption",
+     "part_of_speech": "명사",
+     "meaning_ko": "가정, 추정",
+     "example_en": "The assumption that prices will keep falling is risky.",
+     "example_ko": "물가가 계속 내릴 거라는 가정은 위험해요."
+    }
+   ],
+   "examples": [
+    {
+     "en": "The fact that she lied surprised everyone.",
+     "ko": "그녀가 거짓말했다는 사실이 모두를 놀라게 했어요."
+    },
+    {
+     "en": "There is a rumor that the company will close its Busan office.",
+     "ko": "회사가 부산 사무실을 닫는다는 소문이 있어요."
+    },
+    {
+     "en": "Scientists found evidence that the climate has changed rapidly.",
+     "ko": "과학자들은 기후가 빠르게 변했다는 증거를 찾았어요."
+    },
+    {
+     "en": "Her belief that hard work pays off never changed.",
+     "ko": "노력은 보상받는다는 그녀의 믿음은 변하지 않았어요."
+    },
+    {
+     "en": "We can't ignore the possibility that the flight may be delayed.",
+     "ko": "항공편이 지연될 가능성을 무시할 수 없어요."
+    },
+    {
+     "en": "He rejected the claim that he had broken the rule.",
+     "ko": "그는 규칙을 어겼다는 주장을 부인했어요."
+    },
+    {
+     "en": "The assumption that prices will keep falling is risky.",
+     "ko": "물가가 계속 내릴 거라는 가정은 위험해요."
+    },
+    {
+     "en": "I was shocked by the news that he had resigned.",
+     "ko": "그가 사임했다는 소식에 충격을 받았어요."
+    },
+    {
+     "en": "The idea that money brings happiness is debatable.",
+     "ko": "돈이 행복을 가져다준다는 생각은 논쟁의 여지가 있어요."
+    },
+    {
+     "en": "The news that she brought was good.",
+     "ko": "그녀가 가져온 소식은 좋은 것이었어요."
+    }
+   ],
+   "questions": [
+    {
+     "type": "single_choice",
+     "stem": "The ___ that he had passed the exam made his family proud.",
+     "choices": [
+      "news",
+      "book",
+      "man",
+      "table"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "that 뒤가 완전한 절이므로 내용을 설명할 수 있는 명사 news 가 알맞습니다.",
+     "error_tag": "appositive-noun",
+     "id": "B2-045-Q1"
+    },
+    {
+     "type": "single_choice",
+     "stem": "다음 중 that 절이 앞 명사의 내용을 설명하는(동격) 문장은?",
+     "choices": [
+      "I heard the rumor that he will move.",
+      "The book that I bought is old.",
+      "The man that I met is kind.",
+      "The car that he drives is new."
+     ],
+     "answer_index": 0,
+     "explanation_ko": "rumor 의 내용이 that 절(he will move)로 이어지며 that 뒤가 완전한 절입니다. 나머지는 bought, met, drives 의 목적어가 빠진 관계절입니다.",
+     "error_tag": "appositive-vs-relative",
+     "id": "B2-045-Q2"
+    },
+    {
+     "type": "single_choice",
+     "stem": "올바른 문장은?",
+     "choices": [
+      "There is a possibility that it will rain.",
+      "There is a possibility which it will rain.",
+      "There is a possibility what it will rain.",
+      "There is a possibility it will to rain."
+     ],
+     "answer_index": 0,
+     "explanation_ko": "동격절은 that 으로 이끌고 which 나 what 을 쓰지 않습니다. will 뒤에는 동사원형이 옵니다.",
+     "error_tag": "that-not-which",
+     "id": "B2-045-Q3"
+    },
+    {
+     "type": "single_choice",
+     "stem": "She rejected the claim ___ she had cheated.",
+     "choices": [
+      "that",
+      "which",
+      "what",
+      "whose"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "claim 의 내용을 설명하는 동격 that 절입니다.",
+     "error_tag": "claim-that",
+     "id": "B2-045-Q4"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 알맞은 한 단어를 쓰세요: We were surprised by the fact ___ he had left early.",
+     "answer_text": "that",
+     "accepted_answers": [
+      "that"
+     ],
+     "explanation_ko": "fact 의 내용을 설명하는 동격 that 입니다.",
+     "error_tag": "fact-that",
+     "id": "B2-045-Q5"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 알맞은 한 단어를 쓰세요: There is evidence ___ regular exercise improves memory.",
+     "answer_text": "that",
+     "accepted_answers": [
+      "that"
+     ],
+     "explanation_ko": "evidence 의 내용을 설명하는 동격 that 절입니다.",
+     "error_tag": "evidence-that",
+     "id": "B2-045-Q6"
+    }
+   ],
+   "output_task": {
+    "prompt_ko": "fact, rumor, possibility 중 하나를 써서 that 절이 있는 문장을 두 개 써 보세요.",
+    "example_answer_en": "The fact that I woke up late surprised me. There is a possibility that it will snow tomorrow.",
+    "note_ko": "예시 정답만 가능한 것은 아닙니다."
+   },
+   "publish_date": "2026-12-01",
+   "estimated_minutes": 15,
+   "content_kind": "original_practice",
+   "review_status": "draft",
+   "revision": {
+    "version": 1,
+    "last_revised": "2026-12-01"
+   }
   }
  ]
 }

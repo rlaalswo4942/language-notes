@@ -8893,6 +8893,205 @@
     "version": 1,
     "last_revised": "2026-11-30"
    }
+  },
+  {
+   "id": "A1-046",
+   "level": "A1",
+   "track": "foundation",
+   "day": 46,
+   "title_ko": "초대하기: Do you want to ...? / Sure / Sorry, I can't",
+   "objective_ko": "Do you want to ...? 와 Are you free ...? 로 초대하고, 수락과 정중한 거절을 말한다.",
+   "reference_sources": [
+    {
+     "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2",
+     "publisher": "British Council",
+     "supports": "문법 학습 주제",
+     "checked_at": "2026-12-01"
+    }
+   ],
+   "grammar": {
+    "explanation_ko": "친구를 초대할 때는 Do you want to + 동사원형 ...? 라고 묻습니다: Do you want to come to my party? 시간이 되는지는 Are you free on Saturday? 처럼 묻습니다(요일 앞에는 on). 수락: Sure! / Yes, I'd love to. / Sounds good. 거절: Sorry, I can't. I'm busy. / I'd love to, but I can't. 거절할 때는 짧은 이유(I'm busy / I have homework)를 덧붙이면 더 정중합니다. 초대받은 뒤에는 Thanks for inviting me. 라고 말할 수 있습니다.",
+    "common_mistake_ko": "Do you want come to my party?(X) → Do you want to come ...? (want 뒤에는 to). / Sorry, I can't to go.(X) → Sorry, I can't go. (can't 뒤에는 동사원형). / Are you free in Saturday?(X) → on Saturday."
+   },
+   "vocabulary": [
+    {
+     "word": "invite",
+     "part_of_speech": "동사",
+     "meaning_ko": "초대하다",
+     "example_en": "I want to invite you to my birthday party.",
+     "example_ko": "저는 당신을 제 생일 파티에 초대하고 싶어요."
+    },
+    {
+     "word": "party",
+     "part_of_speech": "명사",
+     "meaning_ko": "파티",
+     "example_en": "The party starts at seven.",
+     "example_ko": "파티는 7시에 시작해요."
+    },
+    {
+     "word": "free",
+     "part_of_speech": "형용사",
+     "meaning_ko": "한가한, 시간이 있는",
+     "example_en": "Are you free this weekend?",
+     "example_ko": "이번 주말에 시간 있어요?"
+    },
+    {
+     "word": "busy",
+     "part_of_speech": "형용사",
+     "meaning_ko": "바쁜",
+     "example_en": "I'm busy on Monday.",
+     "example_ko": "저는 월요일에 바빠요."
+    },
+    {
+     "word": "join",
+     "part_of_speech": "동사",
+     "meaning_ko": "함께하다, 합류하다",
+     "example_en": "Do you want to join us for lunch?",
+     "example_ko": "우리랑 점심 같이 먹을래요?"
+    },
+    {
+     "word": "tonight",
+     "part_of_speech": "부사",
+     "meaning_ko": "오늘 밤에",
+     "example_en": "Are you free tonight?",
+     "example_ko": "오늘 밤에 시간 있어요?"
+    }
+   ],
+   "examples": [
+    {
+     "en": "Do you want to come to my party?",
+     "ko": "제 파티에 올래요?"
+    },
+    {
+     "en": "Sure! Sounds good.",
+     "ko": "좋아요! 좋은 생각이에요."
+    },
+    {
+     "en": "Yes, I'd love to.",
+     "ko": "네, 가고 싶어요."
+    },
+    {
+     "en": "Are you free on Saturday?",
+     "ko": "토요일에 시간 있어요?"
+    },
+    {
+     "en": "Sorry, I can't. I'm busy tonight.",
+     "ko": "미안해요, 못 가요. 오늘 밤에 바빠요."
+    },
+    {
+     "en": "I'd love to, but I have homework.",
+     "ko": "가고 싶지만 숙제가 있어요."
+    },
+    {
+     "en": "Do you want to see a movie with me?",
+     "ko": "저랑 영화 볼래요?"
+    },
+    {
+     "en": "Thanks for inviting me.",
+     "ko": "초대해 줘서 고마워요."
+    },
+    {
+     "en": "Do you want to join us for dinner?",
+     "ko": "우리랑 저녁 먹을래요?"
+    },
+    {
+     "en": "Are you free tomorrow afternoon?",
+     "ko": "내일 오후에 시간 있어요?"
+    }
+   ],
+   "questions": [
+    {
+     "type": "single_choice",
+     "stem": "Do you want ___ come to my party?",
+     "choices": [
+      "to",
+      "for",
+      "at",
+      "in"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "want 뒤에는 to + 동사원형이 옵니다.",
+     "error_tag": "want-to",
+     "id": "A1-046-Q1"
+    },
+    {
+     "type": "single_choice",
+     "stem": "A: Do you want to see a movie tonight? B: ___",
+     "choices": [
+      "Sure. Sounds good.",
+      "Sorry, I'm not.",
+      "Yes, I don't.",
+      "No, I want."
+     ],
+     "answer_index": 0,
+     "explanation_ko": "수락할 때는 Sure. / Sounds good. 처럼 말합니다.",
+     "error_tag": "accept",
+     "id": "A1-046-Q2"
+    },
+    {
+     "type": "single_choice",
+     "stem": "정중하게 거절하는 문장은?",
+     "choices": [
+      "Sorry, I can't. I'm busy tonight.",
+      "Sorry, I can't to.",
+      "No, I'm not want.",
+      "Sorry, I don't can."
+     ],
+     "answer_index": 0,
+     "explanation_ko": "Sorry, I can't + 이유 의 모양이 자연스럽습니다.",
+     "error_tag": "decline",
+     "id": "A1-046-Q3"
+    },
+    {
+     "type": "single_choice",
+     "stem": "올바른 문장은?",
+     "choices": [
+      "Are you free on Saturday?",
+      "Are you free in Saturday?",
+      "Are you free at Saturday?",
+      "Do you free on Saturday?"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "요일 앞에는 on 을 쓰고, 시간이 있는지는 Are you free ...? 로 묻습니다.",
+     "error_tag": "free-on",
+     "id": "A1-046-Q4"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 알맞은 한 단어를 쓰세요: Do you want ___ join us? (to)",
+     "answer_text": "to",
+     "accepted_answers": [
+      "to"
+     ],
+     "explanation_ko": "Do you want to + 동사원형 ...? 입니다.",
+     "error_tag": "want-to-typing",
+     "id": "A1-046-Q5"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 알맞은 한 단어를 쓰세요: A: Are you free tonight? B: Sorry, I'm ___. I have homework. (바쁜)",
+     "answer_text": "busy",
+     "accepted_answers": [
+      "busy"
+     ],
+     "explanation_ko": "숙제가 있어서 바쁘다는 뜻이므로 busy 입니다.",
+     "error_tag": "busy",
+     "id": "A1-046-Q6"
+    }
+   ],
+   "output_task": {
+    "prompt_ko": "친구를 초대하는 문장 하나와, 거절하는 문장 하나를 써 보세요.",
+    "example_answer_en": "Do you want to come to my house on Saturday? Sorry, I can't. I'm busy.",
+    "note_ko": "예시 정답만 가능한 것은 아닙니다."
+   },
+   "publish_date": "2026-12-01",
+   "estimated_minutes": 15,
+   "content_kind": "original_practice",
+   "review_status": "draft",
+   "revision": {
+    "version": 1,
+    "last_revised": "2026-12-01"
+   }
   }
  ]
 }

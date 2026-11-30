@@ -9576,6 +9576,223 @@
    "content_status": "draft",
    "schema_validation": "passed",
    "editor_note_ko": "AI 초안: 자동 형식 검사만 통과, 언어 교육자 검수 전. 단계 구분은 사이트 자체 기준이며 JLPT 공식 목록이 아님."
+  },
+  {
+   "id": "JP-N2-45",
+   "day_index": 45,
+   "week_index": 7,
+   "level": "N2",
+   "unit_id": "N2-W07",
+   "lesson_type": "new",
+   "title_ko": "〜にしても・〜にしろ: ~라고 해도, ~든 ~든",
+   "objective_ko": "〜にしても・〜にしろ 로 ‘~라 해도’라는 양보와 ‘~든 ~든’이라는 나열을 말한다.",
+   "estimated_minutes": 15,
+   "prerequisite_lesson_ids": [
+    "JP-N2-44"
+   ],
+   "explanation_ko": "〜にしても(〜にしろ・〜にせよ)는 ‘~라고 해도, 설령 ~라 하더라도’라는 뜻으로, 앞의 내용을 일단 인정하면서 뒤에 그것과 어울리지 않거나 기대와 다른 판단을 말합니다: 忙{いそが}しいにしても、連絡{れんらく}くらいはできたはずだ。 보통형(い형용사·동사)과 명사 + にしても 로 접속하며 명사에는 だ 를 붙이지 않습니다. 〜にしても〜にしても 는 ‘~든 ~든’이라는 뜻으로 대립하거나 비슷한 두 가지를 나열합니다: 賛成{さんせい}にしても反対{はんたい}にしても。 〜にしろ・〜にせよ 도 같은 뜻이며 〜にせよ 가 더 격식 차린 말입니다.",
+   "usage_notes": [
+    "보통형 · 명사 + にしても: 설령 ~라 해도.",
+    "〜にしても〜にしても: ~든 ~든 (두 가지 나열).",
+    "〜にしろ・〜にせよ 는 같은 뜻이며 にせよ 가 더 문어적이다.",
+    "뒤에는 앞의 내용과 어울리지 않는 판단·요구가 온다."
+   ],
+   "common_mistakes": [
+    "安{やす}くにしても(X) → 安{やす}いにしても(O) — い형용사는 보통형에 접속",
+    "冗談{じょうだん}だにしても(X) → 冗談{じょうだん}にしても(O) — 명사에 だ 를 붙이지 않는다",
+    "忙{いそが}しいにしても、連絡{れんらく}できなかった(X: 앞뒤가 단순한 사실이면 어색함) → 〜にしても 뒤에는 ‘~했어야 했다·~할 수 있었을 텐데’처럼 앞과 어울리지 않는 판단이 온다"
+   ],
+   "new_items": [
+    {
+     "kind": "word",
+     "text": "連絡{れんらく}",
+     "reading_kana": "れんらく",
+     "reading_romanized": "renraku",
+     "meaning_ko": "연락",
+     "part_of_speech": "명사・する동사",
+     "id": "w-JP-N2-45-01"
+    },
+    {
+     "kind": "word",
+     "text": "品質{ひんしつ}",
+     "reading_kana": "ひんしつ",
+     "reading_romanized": "hinshitsu",
+     "meaning_ko": "품질",
+     "part_of_speech": "명사",
+     "id": "w-JP-N2-45-02"
+    },
+    {
+     "kind": "word",
+     "text": "結論{けつろん}",
+     "reading_kana": "けつろん",
+     "reading_romanized": "ketsuron",
+     "meaning_ko": "결론",
+     "part_of_speech": "명사",
+     "id": "w-JP-N2-45-03"
+    },
+    {
+     "kind": "word",
+     "text": "資料{しりょう}",
+     "reading_kana": "しりょう",
+     "reading_romanized": "shiryou",
+     "meaning_ko": "자료",
+     "part_of_speech": "명사",
+     "id": "w-JP-N2-45-04"
+    },
+    {
+     "kind": "word",
+     "text": "冗談{じょうだん}",
+     "reading_kana": "じょうだん",
+     "reading_romanized": "joudan",
+     "meaning_ko": "농담",
+     "part_of_speech": "명사",
+     "id": "w-JP-N2-45-05"
+    },
+    {
+     "kind": "word",
+     "text": "悪気{わるぎ}",
+     "reading_kana": "わるぎ",
+     "reading_romanized": "warugi",
+     "meaning_ko": "악의",
+     "part_of_speech": "명사",
+     "id": "w-JP-N2-45-06"
+    }
+   ],
+   "examples": [
+    {
+     "japanese": "忙{いそが}しいにしても、連絡{れんらく}くらいはできたはずだ。",
+     "meaning_ko": "바쁘다 해도 연락 정도는 할 수 있었을 것이다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "行{い}くにしろ行{い}かないにしろ、早{はや}めに返事{へんじ}をください。",
+     "meaning_ko": "가든 가지 않든 일찍 답을 주세요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "理由{りゆう}がどうあるにしても、約束{やくそく}を破{やぶ}っていいわけではない。",
+     "meaning_ko": "이유가 어떻든 약속을 어겨도 되는 것은 아니다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "冗談{じょうだん}にしても、言{い}っていいことと悪{わる}いことがある。",
+     "meaning_ko": "농담이라 해도 해도 되는 말과 안 되는 말이 있다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "賛成{さんせい}にしても反対{はんたい}にしても、まず資料{しりょう}を読{よ}む必要{ひつよう}がある。",
+     "meaning_ko": "찬성이든 반대든 먼저 자료를 읽을 필요가 있다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "台風{たいふう}が来{く}るにしても、午前中{ごぜんちゅう}は天気{てんき}がもつだろう。",
+     "meaning_ko": "태풍이 온다 해도 오전 중에는 날씨가 버틸 것이다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "いくら安{やす}いにしても、品質{ひんしつ}が悪{わる}ければ買{か}わない。",
+     "meaning_ko": "아무리 싸다 해도 품질이 나쁘면 사지 않는다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "やるにせよやらないにせよ、結論{けつろん}は今週中{こんしゅうちゅう}に出{だ}したい。",
+     "meaning_ko": "하든 안 하든 결론은 이번 주 안에 내고 싶다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "悪気{わるぎ}はなかったにしても、相手{あいて}を傷{きず}つけたことに変{か}わりはない。",
+     "meaning_ko": "악의는 없었다 해도 상대를 상처 입힌 것에는 변함이 없다.",
+     "explanation_ko": ""
+    }
+   ],
+   "exercises": [
+    {
+     "type": "single_choice",
+     "prompt_ko": "「忙しい（　）、連絡くらいはできたはずだ。」 ( )에 알맞은 말은?",
+     "options": [
+      "にしても",
+      "に対して",
+      "に伴って",
+      "にあたって"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "‘바쁘다 해도’라는 양보는 〜にしても 입니다.",
+     "id": "JP-N2-45-Q1"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「賛成にしても反対にしても」의 뜻으로 알맞은 것은?",
+     "options": [
+      "찬성이든 반대든",
+      "찬성하므로 반대하지 않고",
+      "찬성에 대해 반대로",
+      "찬성은커녕 반대"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "〜にしても〜にしても 는 ‘~든 ~든’입니다.",
+     "id": "JP-N2-45-Q2"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「いくら安いにしても、品質が悪ければ買わない」의 뜻으로 알맞은 것은?",
+     "options": [
+      "아무리 싸다 해도 품질이 나쁘면 사지 않는다",
+      "싸기 때문에 품질이 나빠도 산다",
+      "싸지 않지만 품질이 좋아서 산다",
+      "품질이 나빠서 가격이 싸졌다"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "いくら 〜にしても 는 ‘아무리 ~라 해도’입니다.",
+     "id": "JP-N2-45-Q3"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "올바른 문장은?",
+     "options": [
+      "安いにしても、買わない。",
+      "安くにしても、買わない。",
+      "安いにしたら、買わない。",
+      "安いにしるも、買わない。"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "い형용사 보통형 + にしても 의 모양입니다.",
+     "id": "JP-N2-45-Q4"
+    },
+    {
+     "type": "typing",
+     "prompt_ko": "「品質」의 읽기를 로마자로 입력하세요.",
+     "answer_text": "hinshitsu",
+     "accepted_answers": [
+      "hinshitsu"
+     ],
+     "explanation_ko": "品質 = ひんしつ(hinshitsu), ‘품질’입니다.",
+     "id": "JP-N2-45-Q5"
+    },
+    {
+     "type": "typing",
+     "prompt_ko": "「結論」의 읽기를 로마자로 입력하세요.",
+     "answer_text": "ketsuron",
+     "accepted_answers": [
+      "ketsuron"
+     ],
+     "explanation_ko": "結論 = けつろん(ketsuron), ‘결론’입니다.",
+     "id": "JP-N2-45-Q6"
+    }
+   ],
+   "review_offsets_days": [
+    1,
+    3,
+    7,
+    14,
+    30
+   ],
+   "source_refs": [
+    "JF_IRODORI",
+    "JLPT_LEVELS"
+   ],
+   "content_status": "draft",
+   "schema_validation": "passed",
+   "editor_note_ko": "AI 초안: 자동 형식 검사만 통과, 언어 교육자 검수 전. 단계 구분은 사이트 자체 기준이며 JLPT 공식 목록이 아님."
   }
  ]
 }

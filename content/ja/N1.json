@@ -9545,6 +9545,224 @@
    "content_status": "draft",
    "schema_validation": "passed",
    "editor_note_ko": "AI 초안: 자동 형식 검사만 통과, 언어 교육자 검수 전. 단계 구분은 사이트 자체 기준이며 JLPT 공식 목록이 아님."
+  },
+  {
+   "id": "JP-N1-45",
+   "day_index": 45,
+   "week_index": 7,
+   "level": "N1",
+   "unit_id": "N1-W07",
+   "lesson_type": "new",
+   "title_ko": "〜ずくめ: ~일색, ~투성이 (좋은 일·색·물건이 가득)",
+   "objective_ko": "명사 + ずくめ 로 한 가지 것이 온통 이어지는 상태를 말하고, 〜だらけ 와 구별한다.",
+   "estimated_minutes": 15,
+   "prerequisite_lesson_ids": [
+    "JP-N1-44"
+   ],
+   "explanation_ko": "〜ずくめ 는 명사에 붙어 ‘그것 일색, 그것뿐’이라는 뜻을 나타냅니다. 색깔이나 복장에는 黒{くろ}ずくめ(온통 검은 차림), 좋은 일이 이어질 때는 いいことずくめ, 규칙이 많을 때는 規則{きそく}ずくめ, 음식이 가득할 때는 御馳走{ごちそう}ずくめ 처럼 씁니다. 悪{わる}いことずくめ(나쁜 일뿐)처럼 나쁜 일에도 쓰지만, 더러운 것이 묻거나 흩어진 상태에는 〜だらけ 를 씁니다: 泥{どろ}だらけ. 동사에는 붙지 않고 정해진 명사와 자주 짝을 이룹니다.",
+   "usage_notes": [
+    "명사 + ずくめ: 그것 일색, 그것뿐인 상태.",
+    "黒ずくめ・いいことずくめ・規則ずくめ・御馳走ずくめ 가 자주 쓰인다.",
+    "悪いことずくめ 처럼 좋지 않은 일에도 쓰인다.",
+    "더러움·상처 같은 것이 가득할 때는 〜だらけ 를 쓴다."
+   ],
+   "common_mistakes": [
+    "泥{どろ}ずくめになった(X) → 泥{どろ}だらけになった(O) — 더러운 것이 묻은 상태는 〜だらけ",
+    "食{た}べるずくめ(X) → 御馳走{ごちそう}ずくめ(O) — 동사에는 붙지 않고 명사에 접속",
+    "黒{くろ}い 마스크만 쓴 사람에게 黒{くろ}ずくめ 라고 하지 않는다 — 온통 그것뿐일 때 쓴다"
+   ],
+   "new_items": [
+    {
+     "kind": "word",
+     "text": "全身{ぜんしん}",
+     "reading_kana": "ぜんしん",
+     "reading_romanized": "zenshin",
+     "meaning_ko": "전신",
+     "part_of_speech": "명사",
+     "id": "w-JP-N1-45-01"
+    },
+    {
+     "kind": "word",
+     "text": "規則{きそく}",
+     "reading_kana": "きそく",
+     "reading_romanized": "kisoku",
+     "meaning_ko": "규칙",
+     "part_of_speech": "명사",
+     "id": "w-JP-N1-45-02"
+    },
+    {
+     "kind": "word",
+     "text": "御馳走{ごちそう}",
+     "reading_kana": "ごちそう",
+     "reading_romanized": "gochisou",
+     "meaning_ko": "진수성찬, 대접",
+     "part_of_speech": "명사",
+     "id": "w-JP-N1-45-03"
+    },
+    {
+     "kind": "word",
+     "text": "待遇{たいぐう}",
+     "reading_kana": "たいぐう",
+     "reading_romanized": "taiguu",
+     "meaning_ko": "대우",
+     "part_of_speech": "명사",
+     "id": "w-JP-N1-45-04"
+    },
+    {
+     "kind": "word",
+     "text": "会場{かいじょう}",
+     "reading_kana": "かいじょう",
+     "reading_romanized": "kaijou",
+     "meaning_ko": "행사장",
+     "part_of_speech": "명사",
+     "id": "w-JP-N1-45-05"
+    },
+    {
+     "kind": "word",
+     "text": "職場{しょくば}",
+     "reading_kana": "しょくば",
+     "reading_romanized": "shokuba",
+     "meaning_ko": "직장",
+     "part_of_speech": "명사",
+     "id": "w-JP-N1-45-06"
+    }
+   ],
+   "examples": [
+    {
+     "japanese": "男{おとこ}は黒{くろ}ずくめの服装{ふくそう}で現{あらわ}れた。",
+     "meaning_ko": "남자는 온통 검은 차림으로 나타났다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "新{あたら}しい職場{しょくば}は待遇{たいぐう}がよく、いいことずくめだ。",
+     "meaning_ko": "새 직장은 대우가 좋고 좋은 일투성이다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "この寮{りょう}は規則{きそく}ずくめで、息{いき}が詰{つ}まりそうだ。",
+     "meaning_ko": "이 기숙사는 규칙투성이라 숨이 막힐 것 같다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "祝{いわ}いの席{せき}には、御馳走{ごちそう}ずくめの料理{りょうり}が並{なら}んだ。",
+     "meaning_ko": "축하 자리에는 진수성찬만 가득한 요리가 차려졌다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "今週{こんしゅう}は悪{わる}いことずくめで、財布{さいふ}をなくした上{うえ}に風邪{かぜ}まで引{ひ}いた。",
+     "meaning_ko": "이번 주는 나쁜 일투성이라 지갑을 잃어버린 데다 감기까지 걸렸다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "全身{ぜんしん}黒{くろ}ずくめの警備員{けいびいん}が会場{かいじょう}の入{い}り口{ぐち}に立{た}っていた。",
+     "meaning_ko": "온몸이 검은 차림의 경비원이 행사장 입구에 서 있었다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "旅行{りょこう}は天気{てんき}にも恵{めぐ}まれ、楽{たの}しいことずくめだった。",
+     "meaning_ko": "여행은 날씨도 좋아서 즐거운 일뿐이었다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "あの会社{かいしゃ}の求人{きゅうじん}は、高給{こうきゅう}・休日{きゅうじつ}・手当{てあて}と、いいことずくめの条件{じょうけん}だった。",
+     "meaning_ko": "그 회사의 구인은 높은 급여·휴일·수당 등 좋은 조건뿐이었다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "山道{やまみち}で転{ころ}んだ彼{かれ}は、泥{どろ}だらけになった。",
+     "meaning_ko": "산길에서 넘어진 그는 진흙투성이가 되었다.",
+     "explanation_ko": ""
+    }
+   ],
+   "exercises": [
+    {
+     "type": "single_choice",
+     "prompt_ko": "「全身（　）の男が現れた。」 ‘온통 검은 차림’이라는 뜻이 되도록 ( )에 알맞은 말은?",
+     "options": [
+      "黒ずくめ",
+      "黒だらけ",
+      "黒ごと",
+      "黒ぎみ"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "온통 한 색으로 통일된 차림은 黒ずくめ 입니다.",
+     "id": "JP-N1-45-Q1"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「規則ずくめ」의 뜻으로 알맞은 것은?",
+     "options": [
+      "규칙투성이",
+      "규칙을 어기는",
+      "규칙이 하나도 없는",
+      "규칙을 만든"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "〜ずくめ 는 ‘~일색, ~투성이’입니다.",
+     "id": "JP-N1-45-Q2"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「転んで、服が泥（　）になった。」 ( )에 알맞은 말은?",
+     "options": [
+      "だらけ",
+      "ずくめ",
+      "ごと",
+      "ぎみ"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "더러운 것이 묻은 상태는 〜だらけ 이며 〜ずくめ 는 쓰지 않습니다.",
+     "id": "JP-N1-45-Q3"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「いいことずくめだ」의 뜻으로 알맞은 것은?",
+     "options": [
+      "좋은 일뿐이다",
+      "좋은 일이 전혀 없다",
+      "좋은 일이 한 번뿐이다",
+      "좋은 일을 하고 싶다"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "いいことずくめ 는 ‘좋은 일뿐’입니다.",
+     "id": "JP-N1-45-Q4"
+    },
+    {
+     "type": "typing",
+     "prompt_ko": "「規則」의 읽기를 로마자로 입력하세요.",
+     "answer_text": "kisoku",
+     "accepted_answers": [
+      "kisoku"
+     ],
+     "explanation_ko": "規則 = きそく(kisoku), ‘규칙’입니다.",
+     "id": "JP-N1-45-Q5"
+    },
+    {
+     "type": "typing",
+     "prompt_ko": "「待遇」의 읽기를 로마자로 입력하세요.",
+     "answer_text": "taiguu",
+     "accepted_answers": [
+      "taiguu",
+      "taigu"
+     ],
+     "explanation_ko": "待遇 = たいぐう(taiguu), ‘대우’입니다.",
+     "id": "JP-N1-45-Q6"
+    }
+   ],
+   "review_offsets_days": [
+    1,
+    3,
+    7,
+    14,
+    30
+   ],
+   "source_refs": [
+    "JF_IRODORI",
+    "JLPT_LEVELS"
+   ],
+   "content_status": "draft",
+   "schema_validation": "passed",
+   "editor_note_ko": "AI 초안: 자동 형식 검사만 통과, 언어 교육자 검수 전. 단계 구분은 사이트 자체 기준이며 JLPT 공식 목록이 아님."
   }
  ]
 }

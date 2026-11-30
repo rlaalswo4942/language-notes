@@ -7403,6 +7403,206 @@
     "version": 1,
     "last_revised": "2026-11-30"
    }
+  },
+  {
+   "id": "TOEIC-039",
+   "level": "TOEIC",
+   "track": "toeic",
+   "day": 39,
+   "title_ko": "TOEIC Part 5: 양보 although / even though / despite / in spite of / whereas",
+   "objective_ko": "양보·대조를 나타내는 접속사와 전치사를 빈칸 뒤의 모양(절인지 명사구인지)으로 구별한다.",
+   "reference_sources": [
+    {
+     "url": "https://www.ets.org/toeic/about/listening-reading.html",
+     "publisher": "ETS",
+     "supports": "공식 시험 형식",
+     "checked_at": "2026-12-01"
+    }
+   ],
+   "grammar": {
+    "explanation_ko": "TOEIC L&R Part 5(비공식 자체 연습이며 ETS 문항이 아닙니다)에서는 양보·대조 표현을 뒤에 오는 모양으로 고르는 문제가 나옵니다. ① 접속사 although / even though / though 는 뒤에 절(주어 + 동사)이 옵니다: Although the manager was absent, the meeting continued. ② 전치사 despite / in spite of 는 뒤에 명사(구)나 동명사가 옵니다: Despite the heavy rain, the event started on time. ③ whereas / while 은 두 절을 대조합니다: Sales rose in Seoul, whereas they fell in Busan. 순서는 먼저 빈칸 뒤가 절인지 명사구인지 보고, 그다음 뜻이 양보·대조인지 확인합니다. 점수 예측과는 무관합니다.",
+    "common_mistake_ko": "Despite of the delay, ...(X) → Despite the delay (despite 뒤에 of 를 쓰지 않음) / In spite the delay(X) → In spite of the delay. / Despite the manager was absent, ...(X) → Although the manager was absent (뒤가 절이면 접속사)."
+   },
+   "vocabulary": [
+    {
+     "word": "although",
+     "part_of_speech": "접속사",
+     "meaning_ko": "~이지만, ~이긴 해도",
+     "example_en": "Although it was late, we kept working.",
+     "example_ko": "늦었지만 우리는 계속 일했어요."
+    },
+    {
+     "word": "even though",
+     "part_of_speech": "접속사",
+     "meaning_ko": "~인데도, ~임에도",
+     "example_en": "Even though the price was high, many people bought it.",
+     "example_ko": "가격이 높은데도 많은 사람이 샀어요."
+    },
+    {
+     "word": "despite",
+     "part_of_speech": "전치사",
+     "meaning_ko": "~에도 불구하고",
+     "example_en": "Despite the rain, the match continued.",
+     "example_ko": "비에도 불구하고 경기는 계속되었어요."
+    },
+    {
+     "word": "in spite of",
+     "part_of_speech": "전치사구",
+     "meaning_ko": "~에도 불구하고",
+     "example_en": "In spite of the delay, the guests were patient.",
+     "example_ko": "지연에도 불구하고 손님들은 인내심 있게 기다렸어요."
+    },
+    {
+     "word": "whereas",
+     "part_of_speech": "접속사",
+     "meaning_ko": "~인 반면에",
+     "example_en": "Sales rose in Seoul, whereas they fell in Busan.",
+     "example_ko": "서울에서는 매출이 올랐지만 부산에서는 떨어졌어요."
+    },
+    {
+     "word": "delay",
+     "part_of_speech": "명사",
+     "meaning_ko": "지연",
+     "example_en": "The delay was caused by bad weather.",
+     "example_ko": "지연은 악천후 때문이었어요."
+    }
+   ],
+   "examples": [
+    {
+     "en": "Despite the heavy rain, the outdoor event started on time.",
+     "ko": "폭우에도 불구하고 야외 행사는 제시간에 시작했어요."
+    },
+    {
+     "en": "Although the manager was absent, the meeting continued as planned.",
+     "ko": "부장이 없었지만 회의는 예정대로 진행되었어요."
+    },
+    {
+     "en": "Sales rose in Seoul, whereas they fell in Busan.",
+     "ko": "서울에서는 매출이 올랐지만 부산에서는 떨어졌어요."
+    },
+    {
+     "en": "In spite of the delay, the shipment arrived on Friday.",
+     "ko": "지연에도 불구하고 화물은 금요일에 도착했어요."
+    },
+    {
+     "en": "Even though the product was expensive, many customers bought it.",
+     "ko": "제품이 비쌌는데도 많은 고객이 샀어요."
+    },
+    {
+     "en": "Despite the low price, the product sold poorly.",
+     "ko": "낮은 가격에도 불구하고 제품은 잘 팔리지 않았어요."
+    },
+    {
+     "en": "Although she is new, she handles the account well.",
+     "ko": "그녀는 신입이지만 그 거래처를 잘 다뤄요."
+    },
+    {
+     "en": "Despite working overtime, he did not finish the report.",
+     "ko": "그는 야근했지만 보고서를 끝내지 못했어요."
+    },
+    {
+     "en": "The first plan is cheap, whereas the second plan is fast.",
+     "ko": "첫 번째 계획은 저렴한 반면 두 번째 계획은 빨라요."
+    },
+    {
+     "en": "In spite of the budget cuts, the team met its goal.",
+     "ko": "예산 삭감에도 불구하고 팀은 목표를 달성했어요."
+    }
+   ],
+   "questions": [
+    {
+     "type": "single_choice",
+     "stem": "___ the heavy rain, the outdoor event started on time.",
+     "choices": [
+      "Despite",
+      "Although",
+      "Whereas",
+      "Even though"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "뒤가 명사구(the heavy rain)이므로 전치사 Despite 입니다. 나머지는 뒤에 절이 필요합니다.",
+     "error_tag": "despite-noun",
+     "id": "TOEIC-039-Q1"
+    },
+    {
+     "type": "single_choice",
+     "stem": "___ the manager was absent, the meeting continued as planned.",
+     "choices": [
+      "Although",
+      "Despite",
+      "In spite of",
+      "Because of"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "뒤가 절(the manager was absent)이므로 접속사 Although 입니다.",
+     "error_tag": "although-clause",
+     "id": "TOEIC-039-Q2"
+    },
+    {
+     "type": "single_choice",
+     "stem": "Sales rose in Seoul, ___ they fell in Busan.",
+     "choices": [
+      "whereas",
+      "despite",
+      "because of",
+      "in spite of"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "두 절을 대조하는 접속사는 whereas 입니다.",
+     "error_tag": "whereas",
+     "id": "TOEIC-039-Q3"
+    },
+    {
+     "type": "single_choice",
+     "stem": "올바른 표현은?",
+     "choices": [
+      "in spite of the delay",
+      "in spite the delay",
+      "despite of the delay",
+      "in despite of the delay"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "in spite of 와 despite 는 of 의 유무가 다릅니다. despite 뒤에는 of 가 없습니다.",
+     "error_tag": "spite-of",
+     "id": "TOEIC-039-Q4"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 알맞은 한 단어를 쓰세요: ___ the low price, the product sold poorly. (전치사, ~에도 불구하고)",
+     "answer_text": "despite",
+     "accepted_answers": [
+      "despite"
+     ],
+     "explanation_ko": "뒤가 명사구이므로 despite 입니다.",
+     "error_tag": "despite-typing",
+     "id": "TOEIC-039-Q5"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 알맞은 한 단어를 쓰세요: ___ it was expensive, many customers bought it. (접속사, ~인데도)",
+     "answer_text": "although",
+     "accepted_answers": [
+      "although",
+      "though"
+     ],
+     "explanation_ko": "뒤가 절(it was expensive)이므로 접속사입니다. although 와 though 모두 가능하며 even though 는 두 단어입니다.",
+     "error_tag": "although-typing",
+     "id": "TOEIC-039-Q6"
+    }
+   ],
+   "output_task": {
+    "prompt_ko": "although 와 despite 를 하나씩 써서 업무와 관련된 문장 두 개를 써 보세요.",
+    "example_answer_en": "Although I was tired, I finished the report. Despite the rain, we had the meeting.",
+    "note_ko": "예시 정답만 가능한 것은 아닙니다."
+   },
+   "publish_date": "2026-12-01",
+   "estimated_minutes": 15,
+   "content_kind": "original_practice",
+   "review_status": "draft",
+   "revision": {
+    "version": 1,
+    "last_revised": "2026-12-01"
+   }
   }
  ]
 }

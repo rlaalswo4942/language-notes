@@ -9615,6 +9615,225 @@
    "content_status": "draft",
    "schema_validation": "passed",
    "editor_note_ko": "AI 초안: 자동 형식 검사만 통과, 언어 교육자 검수 전. 단계 구분은 사이트 자체 기준이며 JLPT 공식 목록이 아님."
+  },
+  {
+   "id": "JP-N3-45",
+   "day_index": 45,
+   "week_index": 7,
+   "level": "N3",
+   "unit_id": "N3-W07",
+   "lesson_type": "new",
+   "title_ko": "〜かけ: ~하다 만, ~하려다 (중단·미완)",
+   "objective_ko": "동사 ます형 + かけ(の) 로 하다 만 상태를, 〜かける 로 하려다 멈춘 동작을 말한다.",
+   "estimated_minutes": 15,
+   "prerequisite_lesson_ids": [
+    "JP-N3-44"
+   ],
+   "explanation_ko": "〜かけ 는 동사 ます형(어간)에 붙어 ‘~하다가 만 상태, 중간까지 한 상태’를 나타냅니다. ① 〜かけだ / 〜かけの + 명사: 読{よ}みかけの本{ほん}(읽다 만 책), 食{た}べかけのケーキ(먹다 만 케이크). ② 〜かける: 동작을 시작했지만 끝내지 않거나 하려다 멈춘 것을 나타냅니다: 彼{かれ}は何{なに}か言{い}いかけて、黙{だま}った(무언가 말하려다 입을 다물었다). 끝까지 다 한 상태는 〜終{お}わる 를 씁니다: 読{よ}み終{お}わった本{ほん}(다 읽은 책). 도중에 멈춘 이유가 방치·중단이라는 느낌이 있어, 이어서 할 일이나 남은 일을 말할 때 자주 씁니다.",
+   "usage_notes": [
+    "동사 ます형 + かけ(だ・の): ~하다 만 상태.",
+    "동사 ます형 + かける: ~하기 시작하다·~하려다 멈추다.",
+    "끝까지 다 한 것은 〜終わる 로 말한다.",
+    "앞에는 ます형만 붙고 사전형(読む)에는 붙지 않는다."
+   ],
+   "common_mistakes": [
+    "読{よ}むかけの本{ほん}(X) → 読{よ}みかけの本{ほん}(O) — ます형에 접속",
+    "読{よ}みかけの本{ほん}を全部{ぜんぶ}読{よ}んだ(X: 뜻이 맞지 않음) → 読{よ}み終{お}わった本{ほん}(O) — 다 읽은 것은 〜終わる",
+    "食{た}べかけの ケーキ 를 ‘먹고 싶은 케이크’로 해석하지 않는다 — 이미 먹다가 만 케이크(O)"
+   ],
+   "new_items": [
+    {
+     "kind": "word",
+     "text": "途中{とちゅう}",
+     "reading_kana": "とちゅう",
+     "reading_romanized": "tochuu",
+     "meaning_ko": "도중",
+     "part_of_speech": "명사",
+     "id": "w-JP-N3-45-01"
+    },
+    {
+     "kind": "word",
+     "text": "書類{しょるい}",
+     "reading_kana": "しょるい",
+     "reading_romanized": "shorui",
+     "meaning_ko": "서류",
+     "part_of_speech": "명사",
+     "id": "w-JP-N3-45-02"
+    },
+    {
+     "kind": "word",
+     "text": "中断{ちゅうだん}",
+     "reading_kana": "ちゅうだん",
+     "reading_romanized": "chuudan",
+     "meaning_ko": "중단",
+     "part_of_speech": "명사・する동사",
+     "id": "w-JP-N3-45-03"
+    },
+    {
+     "kind": "word",
+     "text": "放置{ほうち}",
+     "reading_kana": "ほうち",
+     "reading_romanized": "houchi",
+     "meaning_ko": "방치",
+     "part_of_speech": "명사・する동사",
+     "id": "w-JP-N3-45-04"
+    },
+    {
+     "kind": "word",
+     "text": "机{つくえ}",
+     "reading_kana": "つくえ",
+     "reading_romanized": "tsukue",
+     "meaning_ko": "책상",
+     "part_of_speech": "명사",
+     "id": "w-JP-N3-45-05"
+    },
+    {
+     "kind": "word",
+     "text": "片付{かたづ}ける",
+     "reading_kana": "かたづける",
+     "reading_romanized": "katazukeru",
+     "meaning_ko": "정리하다, 치우다",
+     "part_of_speech": "동사",
+     "id": "w-JP-N3-45-06"
+    }
+   ],
+   "examples": [
+    {
+     "japanese": "机{つくえ}の上{うえ}に、読{よ}みかけの本{ほん}が置{お}いてある。",
+     "meaning_ko": "책상 위에 읽다 만 책이 놓여 있다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "食{た}べかけのケーキを冷蔵庫{れいぞうこ}に入{い}れた。",
+     "meaning_ko": "먹다 만 케이크를 냉장고에 넣었다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "書{か}きかけの手紙{てがみ}を途中{とちゅう}でやめて、電話{でんわ}に出{で}た。",
+     "meaning_ko": "쓰다 만 편지를 도중에 그만두고 전화를 받았다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "彼{かれ}は何{なに}か言{い}いかけて、急{きゅう}に黙{だま}ってしまった。",
+     "meaning_ko": "그는 무언가 말하려다 갑자기 입을 다물어 버렸다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "洗{あら}いかけの食器{しょっき}をそのままにして出{で}かけた。",
+     "meaning_ko": "씻다 만 식기를 그대로 두고 외출했다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "作業{さぎょう}が中断{ちゅうだん}したので、書類{しょるい}は作成{さくせい}しかけのままだ。",
+     "meaning_ko": "작업이 중단되어서 서류는 작성하다 만 채로이다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "やりかけの仕事{しごと}を片付{かたづ}けてから帰{かえ}ります。",
+     "meaning_ko": "하다 만 일을 정리하고 나서 돌아가겠습니다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "読{よ}みかけの小説{しょうせつ}を放置{ほうち}したまま、もう一年{いちねん}がたった。",
+     "meaning_ko": "읽다 만 소설을 방치한 채 벌써 일 년이 지났다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "道{みち}を渡{わた}りかけたとき、車{くるま}が来{き}た。",
+     "meaning_ko": "길을 건너려던 참에 차가 왔다.",
+     "explanation_ko": ""
+    }
+   ],
+   "exercises": [
+    {
+     "type": "single_choice",
+     "prompt_ko": "「机の上に（　）本が置いてある。」 ‘읽다 만’이라는 뜻이 되도록 ( )에 알맞은 말은?",
+     "options": [
+      "読みかけの",
+      "読むかけの",
+      "読んだかけの",
+      "読めかけの"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "‘~하다 만’은 ます형 + かけの 입니다.",
+     "id": "JP-N3-45-Q1"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「食べかけのケーキ」의 뜻으로 알맞은 것은?",
+     "options": [
+      "먹다 만 케이크",
+      "다 먹은 케이크",
+      "먹고 싶은 케이크",
+      "먹을 케이크"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "〜かけの 는 ‘~하다 만’입니다.",
+     "id": "JP-N3-45-Q2"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「彼は何か言いかけて、黙った」의 뜻으로 알맞은 것은?",
+     "options": [
+      "무언가 말하려다 입을 다물었다",
+      "무언가 말을 다 하고 입을 다물었다",
+      "무언가 말하고 싶어서 입을 다물었다",
+      "아무 말도 하지 않고 입을 다물었다"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "言いかける 는 말하려다 멈추는 것입니다.",
+     "id": "JP-N3-45-Q3"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "‘쓰다 만’을 알맞게 나타낸 것은?",
+     "options": [
+      "書きかけ",
+      "書くかけ",
+      "書いかけ",
+      "書けかけ"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "ます형(書き) + かけ 의 모양입니다.",
+     "id": "JP-N3-45-Q4"
+    },
+    {
+     "type": "typing",
+     "prompt_ko": "「途中」의 읽기를 로마자로 입력하세요.",
+     "answer_text": "tochuu",
+     "accepted_answers": [
+      "tochuu",
+      "tochu"
+     ],
+     "explanation_ko": "途中 = とちゅう(tochuu), ‘도중’입니다.",
+     "id": "JP-N3-45-Q5"
+    },
+    {
+     "type": "typing",
+     "prompt_ko": "「書類」의 읽기를 로마자로 입력하세요.",
+     "answer_text": "shorui",
+     "accepted_answers": [
+      "shorui",
+      "syorui"
+     ],
+     "explanation_ko": "書類 = しょるい(shorui), ‘서류’입니다.",
+     "id": "JP-N3-45-Q6"
+    }
+   ],
+   "review_offsets_days": [
+    1,
+    3,
+    7,
+    14,
+    30
+   ],
+   "source_refs": [
+    "JF_IRODORI",
+    "JLPT_LEVELS"
+   ],
+   "content_status": "draft",
+   "schema_validation": "passed",
+   "editor_note_ko": "AI 초안: 자동 형식 검사만 통과, 언어 교육자 검수 전. 단계 구분은 사이트 자체 기준이며 JLPT 공식 목록이 아님."
   }
  ]
 }

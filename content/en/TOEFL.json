@@ -7385,6 +7385,211 @@
     "version": 1,
     "last_revised": "2026-11-30"
    }
+  },
+  {
+   "id": "TOEFL-039",
+   "level": "TOEFL",
+   "track": "toefl",
+   "day": 39,
+   "title_ko": "TOEFL 2026 Listen to a Conversation 3: 직원과의 대화에서 문제·비용·시간·준비물 찾기",
+   "objective_ko": "캠퍼스 직원과 학생의 대화에서 문제, 처리 순서, 비용, 시간, 준비물을 구별해 이해한다.",
+   "reference_sources": [
+    {
+     "url": "https://www.ets.org/content/ets-org/language-master/ko/home/toefl/test-takers/ibt/about/content.html",
+     "publisher": "ETS",
+     "supports": "2026 형식 유형명",
+     "checked_at": "2026-12-01"
+    }
+   ],
+   "grammar": {
+    "explanation_ko": "2026-01-21 이후 TOEFL iBT Listening에는 Listen to a Conversation 유형이 안내되어 있습니다(공식 안내 유형명). 이 사이트는 소리가 없으므로 아래는 대화문을 글로 읽는 비공식 자체 연습이며 점수를 예측하지 않습니다. 이번에는 교수가 아닌 캠퍼스 직원과의 대화입니다. ① 문제: 학생이 왜 왔는가(lost my key card). ② 순서: First, ... Then ... 로 처리 순서를 잡는다. ③ 숫자 정보: 비용(fifteen dollars)과 시각(after two o'clock)을 정확히 듣는다. ④ 거절과 대안: Not today, I am afraid 뒤에 이유와 임시 해결책(temporary card)이 이어진다. ⑤ 준비물과 다음 행동: you must bring ..., Please return ... 질문이 문제·순서·숫자·이유·준비물 중 무엇을 묻는지 먼저 구별하세요.",
+    "common_mistake_ko": "학생이 원한 것(Can I get the new card today?)을 직원이 허락한 것으로 착각하는 실수 → Not today 를 확인합니다. / 임시 카드(temporary card)와 새 카드(new card)를 섞는 실수. / 비용(fifteen dollars)과 시각(two o'clock)의 숫자를 바꿔 고르는 실수."
+   },
+   "vocabulary": [
+    {
+     "word": "dormitory",
+     "part_of_speech": "명사",
+     "meaning_ko": "기숙사",
+     "example_en": "The dormitory closes at midnight.",
+     "example_ko": "기숙사는 자정에 문을 닫아요."
+    },
+    {
+     "word": "temporary",
+     "part_of_speech": "형용사",
+     "meaning_ko": "임시의",
+     "example_en": "She got a temporary card for one night.",
+     "example_ko": "그녀는 하룻밤 동안 쓸 임시 카드를 받았어요."
+    },
+    {
+     "word": "replace",
+     "part_of_speech": "동사",
+     "meaning_ko": "교체하다, 대신하다",
+     "example_en": "The office will replace the lost card.",
+     "example_ko": "사무실에서 분실한 카드를 새로 만들어 줄 거예요."
+    },
+    {
+     "word": "cost",
+     "part_of_speech": "동사",
+     "meaning_ko": "(비용이) 들다",
+     "example_en": "A new card costs fifteen dollars.",
+     "example_ko": "새 카드는 15달러예요."
+    },
+    {
+     "word": "pick up",
+     "part_of_speech": "구동사",
+     "meaning_ko": "찾아가다, 받으러 가다",
+     "example_en": "You can pick up the card tomorrow.",
+     "example_ko": "내일 카드를 찾아가면 돼요."
+    },
+    {
+     "word": "afraid",
+     "part_of_speech": "형용사",
+     "meaning_ko": "유감스럽게 생각하는",
+     "example_en": "Not today, I am afraid.",
+     "example_ko": "유감이지만 오늘은 안 돼요."
+    }
+   ],
+   "examples": [
+    {
+     "en": "I lost my key card for the dormitory yesterday.",
+     "ko": "어제 기숙사 카드키를 잃어버렸어요."
+    },
+    {
+     "en": "First, I will turn off the old card so nobody else can use it.",
+     "ko": "먼저 다른 사람이 쓰지 못하도록 옛 카드를 정지할게요."
+    },
+    {
+     "en": "A new card costs fifteen dollars.",
+     "ko": "새 카드는 15달러예요."
+    },
+    {
+     "en": "You can pay at this desk by credit card.",
+     "ko": "이 창구에서 신용카드로 결제할 수 있어요."
+    },
+    {
+     "en": "I have a night class and need to enter the building afterwards.",
+     "ko": "저는 야간 수업이 있어서 그 후에 건물에 들어가야 해요."
+    },
+    {
+     "en": "Not today, I am afraid.",
+     "ko": "유감이지만 오늘은 안 돼요."
+    },
+    {
+     "en": "The cards are made in another office.",
+     "ko": "카드는 다른 사무실에서 만들어요."
+    },
+    {
+     "en": "It will be ready tomorrow after two o'clock.",
+     "ko": "내일 2시 이후에 준비돼요."
+    },
+    {
+     "en": "For tonight, I can give you a temporary card.",
+     "ko": "오늘 밤에는 임시 카드를 줄 수 있어요."
+    },
+    {
+     "en": "You must bring your student ID to pick up the new one.",
+     "ko": "새 카드를 받으려면 학생증을 가져와야 해요."
+    }
+   ],
+   "questions": [
+    {
+     "type": "single_choice",
+     "stem": "대화(글로 읽는 연습): 'Student: Hi, I lost my key card for the dormitory yesterday, and I do not know what to do. Staff: That happens a lot. First, I will turn off the old card so nobody else can use it. Then we can make a new one. Student: How much does a new card cost? Staff: It costs fifteen dollars. You can pay at this desk by credit card. Student: Okay. Can I get the new card today? I have a night class and I need to enter the building afterwards. Staff: Not today, I am afraid. The cards are made in another office, so it will be ready tomorrow after two o'clock. For tonight, I can give you a temporary card, but you must bring your student ID to pick up the new one. Student: That works. I will return the temporary card tomorrow. Staff: Great. Please return it when you pick up the new card.' 질문: Why does the student talk to the staff member?",
+     "choices": [
+      "She lost her dormitory key card.",
+      "She wants to change rooms.",
+      "She forgot her student ID.",
+      "She needs a night class."
+     ],
+     "answer_index": 0,
+     "explanation_ko": "첫 문장에서 기숙사 카드키를 잃어버렸다고 말합니다.",
+     "error_tag": "purpose",
+     "id": "TOEFL-039-Q1"
+    },
+    {
+     "type": "single_choice",
+     "stem": "대화(글로 읽는 연습): 'Student: Hi, I lost my key card for the dormitory yesterday, and I do not know what to do. Staff: That happens a lot. First, I will turn off the old card so nobody else can use it. Then we can make a new one. Student: How much does a new card cost? Staff: It costs fifteen dollars. You can pay at this desk by credit card. Student: Okay. Can I get the new card today? I have a night class and I need to enter the building afterwards. Staff: Not today, I am afraid. The cards are made in another office, so it will be ready tomorrow after two o'clock. For tonight, I can give you a temporary card, but you must bring your student ID to pick up the new one. Student: That works. I will return the temporary card tomorrow. Staff: Great. Please return it when you pick up the new card.' 질문: What will the staff member do first?",
+     "choices": [
+      "Turn off the old card",
+      "Make a new card",
+      "Collect the fee",
+      "Return the temporary card"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "First, I will turn off the old card 라고 말합니다.",
+     "error_tag": "sequence",
+     "id": "TOEFL-039-Q2"
+    },
+    {
+     "type": "single_choice",
+     "stem": "대화(글로 읽는 연습): 'Student: Hi, I lost my key card for the dormitory yesterday, and I do not know what to do. Staff: That happens a lot. First, I will turn off the old card so nobody else can use it. Then we can make a new one. Student: How much does a new card cost? Staff: It costs fifteen dollars. You can pay at this desk by credit card. Student: Okay. Can I get the new card today? I have a night class and I need to enter the building afterwards. Staff: Not today, I am afraid. The cards are made in another office, so it will be ready tomorrow after two o'clock. For tonight, I can give you a temporary card, but you must bring your student ID to pick up the new one. Student: That works. I will return the temporary card tomorrow. Staff: Great. Please return it when you pick up the new card.' 질문: When will the new card be ready?",
+     "choices": [
+      "Tomorrow after two o'clock",
+      "Today after two o'clock",
+      "Tonight",
+      "Tomorrow morning"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "it will be ready tomorrow after two o'clock 라고 말합니다.",
+     "error_tag": "time",
+     "id": "TOEFL-039-Q3"
+    },
+    {
+     "type": "single_choice",
+     "stem": "대화(글로 읽는 연습): 'Student: Hi, I lost my key card for the dormitory yesterday, and I do not know what to do. Staff: That happens a lot. First, I will turn off the old card so nobody else can use it. Then we can make a new one. Student: How much does a new card cost? Staff: It costs fifteen dollars. You can pay at this desk by credit card. Student: Okay. Can I get the new card today? I have a night class and I need to enter the building afterwards. Staff: Not today, I am afraid. The cards are made in another office, so it will be ready tomorrow after two o'clock. For tonight, I can give you a temporary card, but you must bring your student ID to pick up the new one. Student: That works. I will return the temporary card tomorrow. Staff: Great. Please return it when you pick up the new card.' 질문: Why can't the student get the new card today?",
+     "choices": [
+      "The cards are made in another office.",
+      "The student has no credit card.",
+      "The desk is closed tonight.",
+      "The old card still works."
+     ],
+     "answer_index": 0,
+     "explanation_ko": "The cards are made in another office 가 이유입니다.",
+     "error_tag": "reason",
+     "id": "TOEFL-039-Q4"
+    },
+    {
+     "type": "typing",
+     "stem": "대화(글로 읽는 연습): 'Student: Hi, I lost my key card for the dormitory yesterday, and I do not know what to do. Staff: That happens a lot. First, I will turn off the old card so nobody else can use it. Then we can make a new one. Student: How much does a new card cost? Staff: It costs fifteen dollars. You can pay at this desk by credit card. Student: Okay. Can I get the new card today? I have a night class and I need to enter the building afterwards. Staff: Not today, I am afraid. The cards are made in another office, so it will be ready tomorrow after two o'clock. For tonight, I can give you a temporary card, but you must bring your student ID to pick up the new one. Student: That works. I will return the temporary card tomorrow. Staff: Great. Please return it when you pick up the new card.' 질문: How much does a new card cost? (숫자 또는 영어 단어)",
+     "answer_text": "15",
+     "accepted_answers": [
+      "15",
+      "fifteen",
+      "$15",
+      "fifteen dollars"
+     ],
+     "explanation_ko": "It costs fifteen dollars 라고 말합니다.",
+     "error_tag": "number",
+     "id": "TOEFL-039-Q5"
+    },
+    {
+     "type": "typing",
+     "stem": "대화(글로 읽는 연습): 'Student: Hi, I lost my key card for the dormitory yesterday, and I do not know what to do. Staff: That happens a lot. First, I will turn off the old card so nobody else can use it. Then we can make a new one. Student: How much does a new card cost? Staff: It costs fifteen dollars. You can pay at this desk by credit card. Student: Okay. Can I get the new card today? I have a night class and I need to enter the building afterwards. Staff: Not today, I am afraid. The cards are made in another office, so it will be ready tomorrow after two o'clock. For tonight, I can give you a temporary card, but you must bring your student ID to pick up the new one. Student: That works. I will return the temporary card tomorrow. Staff: Great. Please return it when you pick up the new card.' 질문: What must the student bring to pick up the new card? (영어로 짧게)",
+     "answer_text": "student id",
+     "accepted_answers": [
+      "student id",
+      "id",
+      "her student id",
+      "your student id"
+     ],
+     "explanation_ko": "you must bring your student ID 라고 말합니다.",
+     "error_tag": "detail",
+     "id": "TOEFL-039-Q6"
+    }
+   ],
+   "output_task": {
+    "prompt_ko": "직원에게 카드를 잃어버렸다고 말하고 비용을 묻는 영어 문장 두 개를 써 보세요.",
+    "example_answer_en": "I lost my key card. How much does a new card cost?",
+    "note_ko": "예시 정답만 가능한 것은 아닙니다."
+   },
+   "publish_date": "2026-12-01",
+   "estimated_minutes": 15,
+   "content_kind": "original_practice",
+   "review_status": "draft",
+   "revision": {
+    "version": 1,
+    "last_revised": "2026-12-01"
+   }
   }
  ]
 }

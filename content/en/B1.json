@@ -7549,6 +7549,207 @@
     "version": 1,
     "last_revised": "2026-11-30"
    }
+  },
+  {
+   "id": "B1-040",
+   "level": "B1",
+   "track": "foundation",
+   "day": 40,
+   "title_ko": "관계대명사 생략: the book (that) I read / the man (who) I met",
+   "objective_ko": "목적어 역할을 하는 관계대명사는 생략할 수 있고, 주어 역할일 때는 생략할 수 없음을 구별한다.",
+   "reference_sources": [
+    {
+     "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2",
+     "publisher": "British Council",
+     "supports": "문법 학습 주제",
+     "checked_at": "2026-12-01"
+    }
+   ],
+   "grammar": {
+    "explanation_ko": "관계대명사가 관계절 안에서 목적어(또는 전치사의 목적어)일 때는 생략할 수 있습니다: The book (that) I borrowed was interesting. The woman (who) I met yesterday is my neighbor. 생략해도 되는지는 관계대명사 바로 뒤를 보면 알 수 있습니다. 뒤에 주어(I, we, they 등)가 이어지면 관계대명사가 목적어이므로 생략할 수 있고, 뒤에 곧바로 동사가 오면 관계대명사가 주어이므로 생략할 수 없습니다: The people who live upstairs are quiet. 전치사는 관계절 끝에 남깁니다: The house (that) we live in is old.",
+    "common_mistake_ko": "The man lives next door is a doctor.(X) → The man who lives next door is a doctor. (주어 역할이면 생략 불가) / The house we live is old.(X) → The house we live in is old. (전치사를 빼먹음) / The book that I read it was good.(X) → The book (that) I read was good. (it 중복)"
+   },
+   "vocabulary": [
+    {
+     "word": "neighbor",
+     "part_of_speech": "명사",
+     "meaning_ko": "이웃",
+     "example_en": "My neighbor plays the piano every evening.",
+     "example_ko": "제 이웃은 매일 저녁 피아노를 쳐요."
+    },
+    {
+     "word": "novel",
+     "part_of_speech": "명사",
+     "meaning_ko": "소설",
+     "example_en": "I'm reading a novel about a detective.",
+     "example_ko": "저는 탐정이 나오는 소설을 읽고 있어요."
+    },
+    {
+     "word": "borrow",
+     "part_of_speech": "동사",
+     "meaning_ko": "빌리다",
+     "example_en": "Can I borrow your umbrella?",
+     "example_ko": "우산 좀 빌려도 될까요?"
+    },
+    {
+     "word": "recipe",
+     "part_of_speech": "명사",
+     "meaning_ko": "조리법",
+     "example_en": "This recipe is easy to follow.",
+     "example_ko": "이 조리법은 따라 하기 쉬워요."
+    },
+    {
+     "word": "rent",
+     "part_of_speech": "동사",
+     "meaning_ko": "세내다, 빌리다",
+     "example_en": "They rent a small apartment near the station.",
+     "example_ko": "그들은 역 근처의 작은 아파트를 세 들어 살아요."
+    },
+    {
+     "word": "describe",
+     "part_of_speech": "동사",
+     "meaning_ko": "설명하다, 묘사하다",
+     "example_en": "Can you describe the man you saw?",
+     "example_ko": "당신이 본 남자를 묘사해 줄래요?"
+    }
+   ],
+   "examples": [
+    {
+     "en": "The book (that) I borrowed was really interesting.",
+     "ko": "내가 빌린 책은 정말 재미있었어요."
+    },
+    {
+     "en": "The woman (who) I met yesterday is my new neighbor.",
+     "ko": "내가 어제 만난 여자는 새 이웃이에요."
+    },
+    {
+     "en": "This is the recipe (that) my grandmother taught me.",
+     "ko": "이것은 할머니가 가르쳐 주신 조리법이에요."
+    },
+    {
+     "en": "The apartment they rent is very small.",
+     "ko": "그들이 세 든 아파트는 아주 작아요."
+    },
+    {
+     "en": "Is that the man you were talking about?",
+     "ko": "저분이 당신이 얘기하던 남자예요?"
+    },
+    {
+     "en": "The novel I'm reading now is about a detective.",
+     "ko": "내가 지금 읽는 소설은 탐정 이야기예요."
+    },
+    {
+     "en": "The people who live upstairs are quiet.",
+     "ko": "위층에 사는 사람들은 조용해요."
+    },
+    {
+     "en": "I like the movie you recommended.",
+     "ko": "당신이 추천한 영화가 마음에 들어요."
+    },
+    {
+     "en": "The restaurant we went to was crowded.",
+     "ko": "우리가 간 식당은 붐볐어요."
+    },
+    {
+     "en": "The man who lives next door is a doctor.",
+     "ko": "옆집에 사는 남자는 의사예요."
+    }
+   ],
+   "questions": [
+    {
+     "type": "single_choice",
+     "stem": "다음 중 that 을 생략해도 되는 문장은?",
+     "choices": [
+      "The movie that I saw was great.",
+      "The girl that lives here is kind.",
+      "The shop that sells flowers is closed.",
+      "The man that works with me is Tom."
+     ],
+     "answer_index": 0,
+     "explanation_ko": "that 뒤에 주어(I)가 오므로 목적어 역할이라 생략할 수 있습니다. 나머지는 that 뒤에 동사가 바로 와서 생략할 수 없습니다.",
+     "error_tag": "omit-object",
+     "id": "B1-040-Q1"
+    },
+    {
+     "type": "single_choice",
+     "stem": "The apartment they rent is small. 에서 they 앞에 생략된 말은?",
+     "choices": [
+      "that",
+      "what",
+      "where",
+      "whose"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "rent 의 목적어가 앞의 apartment 이므로 that(또는 which)이 생략된 것입니다.",
+     "error_tag": "omitted-that",
+     "id": "B1-040-Q2"
+    },
+    {
+     "type": "single_choice",
+     "stem": "올바른 문장은?",
+     "choices": [
+      "The house we live in is old.",
+      "The house we live is old.",
+      "The house we live in it is old.",
+      "The house in we live is old."
+     ],
+     "answer_index": 0,
+     "explanation_ko": "전치사 in 은 관계절 끝에 남고, 대명사 it 을 또 쓰지 않습니다.",
+     "error_tag": "preposition-end",
+     "id": "B1-040-Q3"
+    },
+    {
+     "type": "single_choice",
+     "stem": "관계대명사를 생략할 수 없는 문장은?",
+     "choices": [
+      "The people who live upstairs are quiet.",
+      "The song (that) she sang was lovely.",
+      "The coat (that) I bought is warm.",
+      "The friend (who) I called was busy."
+     ],
+     "answer_index": 0,
+     "explanation_ko": "who 뒤에 동사(live)가 바로 오므로 주어 역할이라 생략할 수 없습니다.",
+     "error_tag": "subject-keep",
+     "id": "B1-040-Q4"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 알맞은 한 단어를 쓰세요: The recipe ___ she gave me is easy. (사물을 받는 관계대명사 that 또는 which)",
+     "answer_text": "that",
+     "accepted_answers": [
+      "that",
+      "which"
+     ],
+     "explanation_ko": "사물이므로 that 또는 which 를 쓰며, 이 문장에서는 생략도 가능합니다.",
+     "error_tag": "that-typing",
+     "id": "B1-040-Q5"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 알맞은 한 단어를 쓰세요: The woman ___ lives upstairs is my teacher. (사람, 주어 역할)",
+     "answer_text": "who",
+     "accepted_answers": [
+      "who",
+      "that"
+     ],
+     "explanation_ko": "뒤에 동사(lives)가 바로 오므로 who(또는 that)를 생략할 수 없습니다.",
+     "error_tag": "who-typing",
+     "id": "B1-040-Q6"
+    }
+   ],
+   "output_task": {
+    "prompt_ko": "생략된 관계대명사가 있는 문장을 두 개 써 보세요. (예: 내가 읽은 책)",
+    "example_answer_en": "The book I read last week was great. The friend I met yesterday is kind.",
+    "note_ko": "예시 정답만 가능한 것은 아닙니다."
+   },
+   "publish_date": "2026-12-01",
+   "estimated_minutes": 15,
+   "content_kind": "original_practice",
+   "review_status": "draft",
+   "revision": {
+    "version": 1,
+    "last_revised": "2026-12-01"
+   }
   }
  ]
 }

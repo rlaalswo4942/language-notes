@@ -9861,6 +9861,222 @@
    "content_status": "draft",
    "schema_validation": "passed",
    "editor_note_ko": "AI 초안: 자동 형식 검사만 통과, 언어 교육자 검수 전. 단계 구분은 사이트 자체 기준이며 JLPT 공식 목록이 아님."
+  },
+  {
+   "id": "JP-N5-46",
+   "day_index": 46,
+   "week_index": 7,
+   "level": "N5",
+   "unit_id": "N5-W07",
+   "lesson_type": "new",
+   "title_ko": "たくさん・少し・全部: 양 말하기",
+   "objective_ko": "たくさん・少し・ちょっと・全部로 먹거나 사거나 있는 양을 말한다.",
+   "estimated_minutes": 15,
+   "prerequisite_lesson_ids": [
+    "JP-N5-45"
+   ],
+   "explanation_ko": "たくさん 은 ‘많이’, 少{すこ}し 과 ちょっと 는 ‘조금’, 全部{ぜんぶ} 는 ‘전부’입니다. 동사 앞에 놓습니다: 果物{くだもの}を たくさん 食{た}べます。 사람이나 동물이 많이 있을 때도 たくさん います 라고 합니다. 일본어를 조금 아느냐고 물으면 はい、少{すこ}し わかります 라고 답합니다. ちょっと 는 少{すこ}し 보다 가벼운 말투입니다. 全部{ぜんぶ} 는 ‘하나도 남기지 않고 모두’라는 뜻으로 宿題{しゅくだい}を 全部{ぜんぶ} しました 처럼 씁니다.",
+   "usage_notes": [
+    "たくさん・少{すこ}し・ちょっと・全部{ぜんぶ} 는 동사 앞에 놓는다.",
+    "있다·없다 앞에서는 たくさん あります / たくさん います 라고 말한다.",
+    "ちょっと 는 少{すこ}し 보다 가벼운 말투이다."
+   ],
+   "common_mistakes": [
+    "とても 食{た}べました(X) → たくさん 食{た}べました(O) — ‘많이 먹다’는 たくさん",
+    "たくさん 食{た}べました 는 ‘많이 먹었다’이고, 全部{ぜんぶ} 食{た}べました 는 ‘남김없이 다 먹었다’이다 — 두 말을 바꿔 쓰지 않는다"
+   ],
+   "new_items": [
+    {
+     "kind": "word",
+     "text": "たくさん",
+     "reading_kana": "たくさん",
+     "reading_romanized": "takusan",
+     "meaning_ko": "많이",
+     "part_of_speech": "부사",
+     "id": "w-JP-N5-46-01"
+    },
+    {
+     "kind": "word",
+     "text": "少{すこ}し",
+     "reading_kana": "すこし",
+     "reading_romanized": "sukoshi",
+     "meaning_ko": "조금",
+     "part_of_speech": "부사",
+     "id": "w-JP-N5-46-02"
+    },
+    {
+     "kind": "word",
+     "text": "ちょっと",
+     "reading_kana": "ちょっと",
+     "reading_romanized": "chotto",
+     "meaning_ko": "조금",
+     "part_of_speech": "부사",
+     "id": "w-JP-N5-46-03"
+    },
+    {
+     "kind": "word",
+     "text": "全部{ぜんぶ}",
+     "reading_kana": "ぜんぶ",
+     "reading_romanized": "zenbu",
+     "meaning_ko": "전부",
+     "part_of_speech": "명사・부사",
+     "id": "w-JP-N5-46-04"
+    },
+    {
+     "kind": "word",
+     "text": "果物{くだもの}",
+     "reading_kana": "くだもの",
+     "reading_romanized": "kudamono",
+     "meaning_ko": "과일",
+     "part_of_speech": "명사",
+     "id": "w-JP-N5-46-05"
+    },
+    {
+     "kind": "word",
+     "text": "野菜{やさい}",
+     "reading_kana": "やさい",
+     "reading_romanized": "yasai",
+     "meaning_ko": "채소",
+     "part_of_speech": "명사",
+     "id": "w-JP-N5-46-06"
+    }
+   ],
+   "examples": [
+    {
+     "japanese": "果物{くだもの}を たくさん 食{た}べます。",
+     "meaning_ko": "과일을 많이 먹어요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "私{わたし}は 野菜{やさい}を 少{すこ}し 食{た}べます。",
+     "meaning_ko": "저는 채소를 조금 먹어요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "「日本語{にほんご}が わかりますか。」「はい、少{すこ}し わかります。」",
+     "meaning_ko": "“일본어를 알아요?” “네, 조금 알아요.”",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "公園{こうえん}に 子{こ}どもが たくさん います。",
+     "meaning_ko": "공원에 아이들이 많이 있어요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "昨日{きのう}、宿題{しゅくだい}を 全部{ぜんぶ} しました。",
+     "meaning_ko": "어제 숙제를 전부 했어요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "コーヒーを ちょっと 飲{の}みます。",
+     "meaning_ko": "커피를 조금 마셔요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "「お菓子{かし}を 全部{ぜんぶ} 食{た}べましたか。」「はい、全部{ぜんぶ} 食{た}べました。」",
+     "meaning_ko": "“과자를 전부 먹었어요?” “네, 전부 먹었어요.”",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "スーパーで 野菜{やさい}を たくさん 買{か}いました。",
+     "meaning_ko": "슈퍼에서 채소를 많이 샀어요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "母{はは}は 果物{くだもの}が 好{す}きです。毎日{まいにち} 少{すこ}し 食{た}べます。",
+     "meaning_ko": "어머니는 과일을 좋아해요. 매일 조금 먹어요.",
+     "explanation_ko": ""
+    }
+   ],
+   "exercises": [
+    {
+     "type": "single_choice",
+     "prompt_ko": "「公園に 子どもが（　）います。」 ‘많이’라는 뜻이 되도록 ( )에 알맞은 말은?",
+     "options": [
+      "たくさん",
+      "全部",
+      "まだ",
+      "もう"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "‘많이 있다’는 たくさん います 입니다.",
+     "id": "JP-N5-46-Q1"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「日本語が わかりますか。」「はい、（　）わかります。」 ‘조금’이라는 뜻이 되도록 ( )에 알맞은 말은?",
+     "options": [
+      "少し",
+      "どこ",
+      "いくら",
+      "だれ"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "‘조금 알아요’는 少し わかります 입니다.",
+     "id": "JP-N5-46-Q2"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「全部 食べました」의 뜻으로 알맞은 것은?",
+     "options": [
+      "전부 먹었어요",
+      "조금 먹었어요",
+      "많이 먹고 싶어요",
+      "먹지 않았어요"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "全部 는 ‘전부’입니다.",
+     "id": "JP-N5-46-Q3"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "‘많이’를 뜻하는 말은?",
+     "options": [
+      "たくさん",
+      "ちょっと",
+      "少し",
+      "全部"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "たくさん 이 ‘많이’이고 ちょっと・少し 는 ‘조금’, 全部 는 ‘전부’입니다.",
+     "id": "JP-N5-46-Q4"
+    },
+    {
+     "type": "typing",
+     "prompt_ko": "「果物」의 읽기를 로마자로 입력하세요.",
+     "answer_text": "kudamono",
+     "accepted_answers": [
+      "kudamono"
+     ],
+     "explanation_ko": "果物 = くだもの(kudamono), ‘과일’입니다.",
+     "id": "JP-N5-46-Q5"
+    },
+    {
+     "type": "typing",
+     "prompt_ko": "「全部」의 읽기를 로마자로 입력하세요.",
+     "answer_text": "zenbu",
+     "accepted_answers": [
+      "zenbu",
+      "zembu"
+     ],
+     "explanation_ko": "全部 = ぜんぶ(zenbu), ‘전부’입니다.",
+     "id": "JP-N5-46-Q6"
+    }
+   ],
+   "review_offsets_days": [
+    1,
+    3,
+    7,
+    14,
+    30
+   ],
+   "source_refs": [
+    "JF_IRODORI",
+    "JLPT_LEVELS"
+   ],
+   "content_status": "draft",
+   "schema_validation": "passed",
+   "editor_note_ko": "AI 초안: 자동 형식 검사만 통과, 언어 교육자 검수 전. 단계 구분은 사이트 자체 기준이며 JLPT 공식 목록이 아님."
   }
  ]
 }
