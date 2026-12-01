@@ -7750,6 +7750,205 @@
     "version": 1,
     "last_revised": "2026-12-01"
    }
+  },
+  {
+   "id": "B1-041",
+   "level": "B1",
+   "track": "foundation",
+   "day": 41,
+   "title_ko": "미래 시간절: when / as soon as / until / once 뒤에는 현재시제",
+   "objective_ko": "미래의 일을 말하더라도 when, as soon as, until, before, after, once 가 이끄는 절에서는 will 대신 현재시제를 쓴다.",
+   "reference_sources": [
+    {
+     "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2",
+     "publisher": "British Council",
+     "supports": "문법 학습 주제",
+     "checked_at": "2026-12-02"
+    }
+   ],
+   "grammar": {
+    "explanation_ko": "미래에 일어날 일을 말할 때 주절에는 will 을 쓰지만, when / as soon as / until / before / after / once 가 이끄는 시간절은 미래 뜻이어도 현재시제를 씁니다: I'll call you when I arrive. (when I will arrive 가 아님) The shop won't open until nine o'clock. I'll send it as soon as I finish. 시간절의 동작이 주절보다 먼저 끝나는 것을 강조할 때는 현재완료도 가능합니다: I'll go out once I've finished my homework. 시간절 자리에 will 이 들어가는 것이 가장 흔한 실수입니다.",
+    "common_mistake_ko": "I'll call you when I will arrive.(X) → when I arrive. / Wait here until he will come back.(X) → until he comes back. / I text you as soon as I'll get there.(X) → I'll text you as soon as I get there."
+   },
+   "vocabulary": [
+    {
+     "word": "as soon as",
+     "part_of_speech": "접속사구",
+     "meaning_ko": "~하자마자",
+     "example_en": "I'll call you as soon as I get home.",
+     "example_ko": "집에 도착하자마자 전화할게요."
+    },
+    {
+     "word": "whenever",
+     "part_of_speech": "접속사",
+     "meaning_ko": "~할 때마다",
+     "example_en": "Call me whenever you need help.",
+     "example_ko": "도움이 필요할 때마다 전화하세요."
+    },
+    {
+     "word": "afterwards",
+     "part_of_speech": "부사",
+     "meaning_ko": "그 후에, 나중에",
+     "example_en": "We'll have lunch and go shopping afterwards.",
+     "example_ko": "점심을 먹고 그 후에 쇼핑하러 갈 거예요."
+    },
+    {
+     "word": "eventually",
+     "part_of_speech": "부사",
+     "meaning_ko": "결국, 마침내",
+     "example_en": "He will eventually find a job.",
+     "example_ko": "그는 결국 일자리를 구할 거예요."
+    },
+    {
+     "word": "certainly",
+     "part_of_speech": "부사",
+     "meaning_ko": "확실히, 틀림없이",
+     "example_en": "She will certainly come to the party.",
+     "example_ko": "그녀는 틀림없이 파티에 올 거예요."
+    },
+    {
+     "word": "departure",
+     "part_of_speech": "명사",
+     "meaning_ko": "출발",
+     "example_en": "The departure is at nine o'clock.",
+     "example_ko": "출발은 9시예요."
+    }
+   ],
+   "examples": [
+    {
+     "en": "I'll call you when I arrive at the station.",
+     "ko": "역에 도착하면 전화할게요."
+    },
+    {
+     "en": "We won't start until everyone comes.",
+     "ko": "모두 올 때까지 시작하지 않을 거예요."
+    },
+    {
+     "en": "As soon as the meeting ends, I'll send you the notes.",
+     "ko": "회의가 끝나자마자 메모를 보내 드릴게요."
+    },
+    {
+     "en": "Please lock the door before you leave.",
+     "ko": "나가기 전에 문을 잠가 주세요."
+    },
+    {
+     "en": "Once she finishes the report, she'll go home.",
+     "ko": "그녀는 보고서를 끝내면 집에 갈 거예요."
+    },
+    {
+     "en": "I'll wait here until the bus arrives.",
+     "ko": "버스가 올 때까지 여기서 기다릴게요."
+    },
+    {
+     "en": "After we eat dinner, we'll watch a movie.",
+     "ko": "저녁을 먹은 후에 영화를 볼 거예요."
+    },
+    {
+     "en": "Call me whenever you need help.",
+     "ko": "도움이 필요할 때마다 전화하세요."
+    },
+    {
+     "en": "I'll tell him the news when I see him tomorrow.",
+     "ko": "내일 그를 만나면 그 소식을 전할게요."
+    },
+    {
+     "en": "When the departure time comes, we'll go to the gate.",
+     "ko": "출발 시간이 되면 우리는 탑승구로 갈 거예요."
+    }
+   ],
+   "questions": [
+    {
+     "type": "single_choice",
+     "stem": "I'll call you as soon as I ___ home.",
+     "choices": [
+      "get",
+      "will get",
+      "got",
+      "am getting"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "미래의 일이라도 as soon as 절에는 현재시제를 씁니다.",
+     "error_tag": "present-after-as-soon-as",
+     "id": "B1-041-Q1"
+    },
+    {
+     "type": "single_choice",
+     "stem": "We won't start until everyone ___.",
+     "choices": [
+      "comes",
+      "will come",
+      "came",
+      "is coming"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "until 절에는 will 을 쓰지 않고 현재시제 comes 를 씁니다.",
+     "error_tag": "until-present",
+     "id": "B1-041-Q2"
+    },
+    {
+     "type": "single_choice",
+     "stem": "올바른 문장은?",
+     "choices": [
+      "I'll text you when I get there.",
+      "I'll text you when I will get there.",
+      "I text you when I'll get there.",
+      "I'll text you when I'll get there."
+     ],
+     "answer_index": 0,
+     "explanation_ko": "when 절에는 현재시제, 주절에는 will 입니다.",
+     "error_tag": "no-will-in-when",
+     "id": "B1-041-Q3"
+    },
+    {
+     "type": "single_choice",
+     "stem": "Once she ___ the report, she'll send it to you.",
+     "choices": [
+      "finishes",
+      "will finish",
+      "finished",
+      "finishing"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "once 절도 미래 뜻이지만 현재시제를 씁니다.",
+     "error_tag": "once-present",
+     "id": "B1-041-Q4"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 알맞은 한 단어를 쓰세요: Call me before you ___. (leave, 현재시제)",
+     "answer_text": "leave",
+     "accepted_answers": [
+      "leave"
+     ],
+     "explanation_ko": "before 절에는 will 없이 현재시제를 씁니다.",
+     "error_tag": "before-typing",
+     "id": "B1-041-Q5"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 알맞은 한 단어를 쓰세요: I'll tell her as soon as she ___ back. (come, 현재시제)",
+     "answer_text": "comes",
+     "accepted_answers": [
+      "comes"
+     ],
+     "explanation_ko": "주어 she 는 3인칭 단수이므로 comes 입니다.",
+     "error_tag": "comes-typing",
+     "id": "B1-041-Q6"
+    }
+   ],
+   "output_task": {
+    "prompt_ko": "when 이나 as soon as 를 써서 내일 할 일을 두 문장으로 써 보세요.",
+    "example_answer_en": "I'll call my friend when I get home. I'll study as soon as I finish dinner.",
+    "note_ko": "예시 정답만 가능한 것은 아닙니다."
+   },
+   "publish_date": "2026-12-02",
+   "estimated_minutes": 15,
+   "content_kind": "original_practice",
+   "review_status": "draft",
+   "revision": {
+    "version": 1,
+    "last_revised": "2026-12-02"
+   }
   }
  ]
 }

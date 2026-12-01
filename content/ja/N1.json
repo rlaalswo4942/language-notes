@@ -9763,6 +9763,219 @@
    "content_status": "draft",
    "schema_validation": "passed",
    "editor_note_ko": "AI 초안: 자동 형식 검사만 통과, 언어 교육자 검수 전. 단계 구분은 사이트 자체 기준이며 JLPT 공식 목록이 아님."
+  },
+  {
+   "id": "JP-N1-46",
+   "day_index": 46,
+   "week_index": 7,
+   "level": "N1",
+   "unit_id": "N1-W07",
+   "lesson_type": "new",
+   "title_ko": "〜をものともせず: ~을 아랑곳하지 않고",
+   "objective_ko": "명사 + をものともせず(に) 로 어려움이나 장애를 문제 삼지 않고 맞서는 모습을 말한다.",
+   "estimated_minutes": 15,
+   "prerequisite_lesson_ids": [
+    "JP-N1-45"
+   ],
+   "explanation_ko": "〜をものともせず(に) 는 ‘~을 아랑곳하지 않고, ~을 개의치 않고’라는 뜻입니다. 앞에는 困難{こんなん}・反対{はんたい}・悪天候{あくてんこう}・逆境{ぎゃっきょう} 처럼 보통은 방해가 되거나 두려워할 만한 것이 오고, 뒤에는 그것에 굴하지 않고 나아가는 행동이 옵니다: 彼{かれ}は周囲{しゅうい}の反対{はんたい}をものともせず、自分{じぶん}の道{みち}を貫{つらぬ}いた。 명사를 꾸밀 때는 〜をものともしない + 명사 형태를 씁니다: 逆境{ぎゃっきょう}をものともしない精神力{せいしんりょく}。 문어적이고 칭찬하는 어감이 있어 주로 다른 사람의 의지와 용기를 묘사합니다. 〜をよそに 가 ‘걱정·기대를 무시하고’라는 무관심에 중점을 둔다면, 〜をものともせず 는 ‘어려움에 맞서 이겨 내는’ 쪽에 중점이 있습니다.",
+   "usage_notes": [
+    "명사 + をものともせず(に): ~을 아랑곳하지 않고.",
+    "앞에는 어려움·장애·반대가 오고 뒤에는 굴하지 않는 행동이 온다.",
+    "명사를 꾸밀 때는 〜をものともしない + 명사.",
+    "〜をよそに 는 무관심, 〜をものともせず 는 맞서 이겨 냄에 중점."
+   ],
+   "common_mistakes": [
+    "困難{こんなん}がものともせず(X) → 困難{こんなん}をものともせず(O) — 조사는 を",
+    "悪天候{あくてんこう}をものともせず、登山{とざん}を中止{ちゅうし}した(X: 뒤에는 맞서는 행동) → 悪天候{あくてんこう}をものともせず、頂上{ちょうじょう}を目指{めざ}した(O)",
+    "水{みず}たまりをものともせず(X: 사소한 것에는 어색함) → 激{はげ}しい風雨{ふうう}をものともせず(O) — 상당한 장애일 때 쓴다"
+   ],
+   "new_items": [
+    {
+     "kind": "word",
+     "text": "困難{こんなん}",
+     "reading_kana": "こんなん",
+     "reading_romanized": "konnan",
+     "meaning_ko": "곤란, 어려움",
+     "part_of_speech": "명사",
+     "id": "w-JP-N1-46-01"
+    },
+    {
+     "kind": "word",
+     "text": "逆境{ぎゃっきょう}",
+     "reading_kana": "ぎゃっきょう",
+     "reading_romanized": "gyakkyou",
+     "meaning_ko": "역경",
+     "part_of_speech": "명사",
+     "id": "w-JP-N1-46-02"
+    },
+    {
+     "kind": "word",
+     "text": "猛暑{もうしょ}",
+     "reading_kana": "もうしょ",
+     "reading_romanized": "mousho",
+     "meaning_ko": "무더위",
+     "part_of_speech": "명사",
+     "id": "w-JP-N1-46-03"
+    },
+    {
+     "kind": "word",
+     "text": "風雨{ふうう}",
+     "reading_kana": "ふうう",
+     "reading_romanized": "fuuu",
+     "meaning_ko": "비바람",
+     "part_of_speech": "명사",
+     "id": "w-JP-N1-46-04"
+    },
+    {
+     "kind": "word",
+     "text": "挑{いど}む",
+     "reading_kana": "いどむ",
+     "reading_romanized": "idomu",
+     "meaning_ko": "도전하다",
+     "part_of_speech": "동사",
+     "id": "w-JP-N1-46-05"
+    },
+    {
+     "kind": "word",
+     "text": "乗{の}り越{こ}える",
+     "reading_kana": "のりこえる",
+     "reading_romanized": "norikoeru",
+     "meaning_ko": "극복하다",
+     "part_of_speech": "동사",
+     "id": "w-JP-N1-46-06"
+    }
+   ],
+   "examples": [
+    {
+     "japanese": "彼{かれ}は周囲{しゅうい}の反対{はんたい}をものともせず、自分{じぶん}の道{みち}を貫{つらぬ}いた。",
+     "meaning_ko": "그는 주위의 반대를 아랑곳하지 않고 자신의 길을 관철했다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "登山隊{とざんたい}は悪天候{あくてんこう}をものともせず、頂上{ちょうじょう}を目指{めざ}した。",
+     "meaning_ko": "등산대는 악천후를 아랑곳하지 않고 정상을 향했다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "彼女{かのじょ}は度重{たびかさ}なる困難{こんなん}をものともせず、研究{けんきゅう}を続{つづ}けた。",
+     "meaning_ko": "그녀는 거듭되는 어려움을 아랑곳하지 않고 연구를 계속했다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "逆境{ぎゃっきょう}をものともしない精神力{せいしんりょく}が、彼{かれ}を成功{せいこう}に導{みちび}いた。",
+     "meaning_ko": "역경을 아랑곳하지 않는 정신력이 그를 성공으로 이끌었다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "選手{せんしゅ}たちは猛暑{もうしょ}をものともせず、最後{さいご}まで走{はし}り抜{ぬ}いた。",
+     "meaning_ko": "선수들은 무더위를 아랑곳하지 않고 끝까지 달렸다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "彼{かれ}は病{やまい}をものともせず、舞台{ぶたい}に立{た}ち続{つづ}けた。",
+     "meaning_ko": "그는 병을 아랑곳하지 않고 무대에 계속 섰다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "激{はげ}しい風雨{ふうう}をものともせず、漁師{りょうし}たちは海{うみ}へ出{で}ていった。",
+     "meaning_ko": "거센 비바람을 아랑곳하지 않고 어부들은 바다로 나갔다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "周囲{しゅうい}の心配{しんぱい}をよそに、彼{かれ}は一人{ひとり}で旅{たび}に出{で}た。",
+     "meaning_ko": "주위의 걱정은 아랑곳하지 않고 그는 혼자 여행을 떠났다.",
+     "explanation_ko": ""
+    }
+   ],
+   "exercises": [
+    {
+     "type": "single_choice",
+     "prompt_ko": "「彼{かれ}は周囲{しゅうい}の反対{はんたい}（　）、自分{じぶん}の道{みち}を貫{つらぬ}いた。」 ( )에 알맞은 말은?",
+     "options": [
+      "をものともせず",
+      "ならではの",
+      "に至るまで",
+      "いかんで"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "반대를 개의치 않고 맞서는 뜻이므로 をものともせず 입니다.",
+     "id": "JP-N1-46-Q1"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「〜をものともせず」의 뜻으로 알맞은 것은?",
+     "options": [
+      "장애를 아랑곳하지 않고 맞서",
+      "장애 때문에 포기하고",
+      "장애를 두려워하여",
+      "장애를 만들어 놓고"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "어려움에 굴하지 않고 나아가는 모습을 나타냅니다.",
+     "id": "JP-N1-46-Q2"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「悪天候{あくてんこう}をものともせず、（　）。」 ( )에 알맞은 문장은?",
+     "options": [
+      "頂上{ちょうじょう}を目指{めざ}した",
+      "引{ひ}き返{かえ}した",
+      "登山{とざん}を中止{ちゅうし}した",
+      "出発{しゅっぱつ}を延期{えんき}した"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "맞서 나아가는 행동이 와야 하므로 頂上を目指した 가 알맞습니다.",
+     "id": "JP-N1-46-Q3"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "올바른 표현은?",
+     "options": [
+      "困難{こんなん}をものともせず",
+      "困難{こんなん}がものともせず",
+      "困難{こんなん}にものともせず",
+      "困難{こんなん}のものともせず"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "〜をものともせず 는 조사 を 를 씁니다.",
+     "id": "JP-N1-46-Q4"
+    },
+    {
+     "type": "typing",
+     "prompt_ko": "「逆境{ぎゃっきょう}」의 읽기를 로마자로 입력하세요.",
+     "answer_text": "gyakkyou",
+     "accepted_answers": [
+      "gyakkyou",
+      "gyakkyo"
+     ],
+     "explanation_ko": "逆境 = ぎゃっきょう(gyakkyou), ‘역경’입니다.",
+     "id": "JP-N1-46-Q5"
+    },
+    {
+     "type": "typing",
+     "prompt_ko": "「困難{こんなん}」의 읽기를 로마자로 입력하세요.",
+     "answer_text": "konnan",
+     "accepted_answers": [
+      "konnan"
+     ],
+     "explanation_ko": "困難 = こんなん(konnan), ‘곤란, 어려움’입니다.",
+     "id": "JP-N1-46-Q6"
+    }
+   ],
+   "review_offsets_days": [
+    1,
+    3,
+    7,
+    14,
+    30
+   ],
+   "source_refs": [
+    "JF_IRODORI",
+    "JLPT_LEVELS"
+   ],
+   "content_status": "draft",
+   "schema_validation": "passed",
+   "editor_note_ko": "AI 초안: 자동 형식 검사만 통과, 언어 교육자 검수 전. 단계 구분은 사이트 자체 기준이며 JLPT 공식 목록이 아님."
   }
  ]
 }

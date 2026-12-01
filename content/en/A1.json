@@ -9092,6 +9092,205 @@
     "version": 1,
     "last_revised": "2026-12-01"
    }
+  },
+  {
+   "id": "A1-047",
+   "level": "A1",
+   "track": "foundation",
+   "day": 47,
+   "title_ko": "How was ...?: 주말·여행·하루가 어땠는지 묻고 답하기",
+   "objective_ko": "How was ...? / How were ...? 로 지나간 경험이 어땠는지 묻고, It was ... / They were ... 로 답한다.",
+   "reference_sources": [
+    {
+     "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2",
+     "publisher": "British Council",
+     "supports": "문법 학습 주제",
+     "checked_at": "2026-12-02"
+    }
+   ],
+   "grammar": {
+    "explanation_ko": "이미 끝난 일이 어땠는지 물을 때는 be동사 과거형을 씁니다. 단수(weekend, trip, day)에는 How was ...?, 복수(classes, shoes)에는 How were ...? 입니다: How was your weekend? — It was great. How were your classes? — They were boring. 대답에는 great, wonderful, boring, terrible 같은 형용사를 씁니다. 지금의 상태를 물을 때의 How is ...? 와 구별하세요. 시간 표현은 yesterday, last night, last weekend 를 함께 쓸 수 있습니다.",
+    "common_mistake_ko": "How is your weekend?(X, 주말이 이미 끝났을 때) → How was your weekend? / How was the movies?(X) → How were the movies? (복수는 were) / It were fun.(X) → It was fun."
+   },
+   "vocabulary": [
+    {
+     "word": "boring",
+     "part_of_speech": "형용사",
+     "meaning_ko": "지루한",
+     "example_en": "The movie was boring.",
+     "example_ko": "그 영화는 지루했어요."
+    },
+    {
+     "word": "terrible",
+     "part_of_speech": "형용사",
+     "meaning_ko": "끔찍한",
+     "example_en": "The weather was terrible.",
+     "example_ko": "날씨가 끔찍했어요."
+    },
+    {
+     "word": "wonderful",
+     "part_of_speech": "형용사",
+     "meaning_ko": "아주 멋진",
+     "example_en": "Our trip to Jeju was wonderful.",
+     "example_ko": "우리의 제주 여행은 아주 멋졌어요."
+    },
+    {
+     "word": "awful",
+     "part_of_speech": "형용사",
+     "meaning_ko": "형편없는, 끔찍한",
+     "example_en": "The food was awful.",
+     "example_ko": "음식이 형편없었어요."
+    },
+    {
+     "word": "lovely",
+     "part_of_speech": "형용사",
+     "meaning_ko": "사랑스러운, 아주 좋은",
+     "example_en": "We had a lovely day at the park.",
+     "example_ko": "우리는 공원에서 아주 좋은 하루를 보냈어요."
+    },
+    {
+     "word": "amazing",
+     "part_of_speech": "형용사",
+     "meaning_ko": "놀라운, 굉장한",
+     "example_en": "The view was amazing.",
+     "example_ko": "경치가 굉장했어요."
+    }
+   ],
+   "examples": [
+    {
+     "en": "How was your weekend? — It was great.",
+     "ko": "주말 어땠어요? — 아주 좋았어요."
+    },
+    {
+     "en": "How was your trip? — It was wonderful.",
+     "ko": "여행 어땠어요? — 아주 멋졌어요."
+    },
+    {
+     "en": "How were your classes today? — They were boring.",
+     "ko": "오늘 수업 어땠어요? — 지루했어요."
+    },
+    {
+     "en": "How was the food? — It was awful.",
+     "ko": "음식은 어땠어요? — 형편없었어요."
+    },
+    {
+     "en": "How was the concert last night? — It was amazing.",
+     "ko": "어젯밤 콘서트는 어땠어요? — 굉장했어요."
+    },
+    {
+     "en": "How were the shoes? — They were nice, but expensive.",
+     "ko": "신발은 어땠어요? — 좋았지만 비쌌어요."
+    },
+    {
+     "en": "How was your day? — It was a lovely day.",
+     "ko": "하루 어땠어요? — 아주 좋은 하루였어요."
+    },
+    {
+     "en": "How was the weather in Busan? — It was terrible. It rained all day.",
+     "ko": "부산 날씨는 어땠어요? — 끔찍했어요. 하루 종일 비가 왔어요."
+    },
+    {
+     "en": "The movie was boring, so I was tired.",
+     "ko": "영화가 지루해서 피곤했어요."
+    },
+    {
+     "en": "How were the people there? — They were very kind.",
+     "ko": "거기 사람들은 어땠어요? — 아주 친절했어요."
+    }
+   ],
+   "questions": [
+    {
+     "type": "single_choice",
+     "stem": "A: How ___ your weekend? B: It was great.",
+     "choices": [
+      "was",
+      "were",
+      "is",
+      "are"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "주말이 이미 지나갔고 단수이므로 How was 입니다. 대답도 It was 로 과거입니다.",
+     "error_tag": "how-was",
+     "id": "A1-047-Q1"
+    },
+    {
+     "type": "single_choice",
+     "stem": "A: How ___ the cookies? B: They were delicious.",
+     "choices": [
+      "were",
+      "was",
+      "did",
+      "do"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "cookies 는 복수이고 대답이 They were 이므로 How were 입니다.",
+     "error_tag": "how-were",
+     "id": "A1-047-Q2"
+    },
+    {
+     "type": "single_choice",
+     "stem": "'How was your trip?' 에 알맞은 대답은?",
+     "choices": [
+      "It was wonderful.",
+      "I am a teacher.",
+      "Yes, I do.",
+      "It is at six."
+     ],
+     "answer_index": 0,
+     "explanation_ko": "경험이 어땠는지 묻는 질문에는 It was + 형용사로 답합니다.",
+     "error_tag": "answer",
+     "id": "A1-047-Q3"
+    },
+    {
+     "type": "single_choice",
+     "stem": "올바른 문장은?",
+     "choices": [
+      "How were the movies?",
+      "How was the movies?",
+      "How is the movies?",
+      "How be the movies?"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "movies 는 복수이므로 How were 입니다.",
+     "error_tag": "plural-were",
+     "id": "A1-047-Q4"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 알맞은 한 단어를 쓰세요: A: How ___ your day? B: It was boring.",
+     "answer_text": "was",
+     "accepted_answers": [
+      "was"
+     ],
+     "explanation_ko": "your day 는 단수이고 이미 지나간 일이므로 was 입니다.",
+     "error_tag": "was-typing",
+     "id": "A1-047-Q5"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 알맞은 한 단어를 쓰세요: A: How ___ your classes yesterday? B: They were fun.",
+     "answer_text": "were",
+     "accepted_answers": [
+      "were"
+     ],
+     "explanation_ko": "classes 는 복수이고 어제의 일이므로 were 입니다.",
+     "error_tag": "were-typing",
+     "id": "A1-047-Q6"
+    }
+   ],
+   "output_task": {
+    "prompt_ko": "How was ...? 로 친구에게 지난 주말을 묻고, 내 대답도 한 문장으로 써 보세요.",
+    "example_answer_en": "A: How was your weekend? B: It was lovely. I was at home.",
+    "note_ko": "예시 정답만 가능한 것은 아닙니다."
+   },
+   "publish_date": "2026-12-02",
+   "estimated_minutes": 15,
+   "content_kind": "original_practice",
+   "review_status": "draft",
+   "revision": {
+    "version": 1,
+    "last_revised": "2026-12-02"
+   }
   }
  ]
 }

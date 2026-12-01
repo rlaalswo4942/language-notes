@@ -9834,6 +9834,223 @@
    "content_status": "draft",
    "schema_validation": "passed",
    "editor_note_ko": "AI 초안: 자동 형식 검사만 통과, 언어 교육자 검수 전. 단계 구분은 사이트 자체 기준이며 JLPT 공식 목록이 아님."
+  },
+  {
+   "id": "JP-N3-46",
+   "day_index": 46,
+   "week_index": 7,
+   "level": "N3",
+   "unit_id": "N3-W07",
+   "lesson_type": "new",
+   "title_ko": "〜ことはない: ~할 필요는 없다",
+   "objective_ko": "동사 사전형 + ことはない 로 ‘~할 필요는 없다’고 말하고, 〜たことはない(경험이 없다)와 구별한다.",
+   "estimated_minutes": 15,
+   "prerequisite_lesson_ids": [
+    "JP-N3-45"
+   ],
+   "explanation_ko": "〜ことはない 는 동사 사전형에 붙어 ‘~할 필요는 없다, 굳이 ~하지 않아도 된다’는 뜻을 나타냅니다. 상대를 안심시키거나 격려할 때 자주 씁니다: そんなに急{いそ}ぐことはない。 小{ちい}さな失敗{しっぱい}で落{お}ち込{こ}むことはないよ。 같은 형태라도 동사 た형에 붙으면 뜻이 달라집니다. 〜たことはない 는 ‘~한 적이 없다’는 경험의 부정입니다: 私{わたし}は一度{いちど}も外国{がいこく}へ行{い}ったことはない。 ことはない 앞이 사전형이면 필요 없음, た형이면 경험 없음으로 구별합니다. 〜ことはない 는 문장 끝에 오며, 앞에는 불필요한 걱정·서두름·사과·수고를 나타내는 동사가 자주 옵니다.",
+   "usage_notes": [
+    "동사 사전형 + ことはない: ~할 필요는 없다.",
+    "동사 た형 + ことはない: ~한 적이 없다 (경험의 부정).",
+    "안심·격려할 때 자주 쓴다 (〜ことはないよ).",
+    "앞에는 불필요한 걱정·서두름·사과·수고의 동사가 온다."
+   ],
+   "common_mistakes": [
+    "急{いそ}いだことはない(X: 필요 없다는 뜻이 아님) → 急{いそ}ぐことはない(O)",
+    "謝{あやま}ることはなかった 를 ‘사과한 적이 없다’로 이해(X) → 사과할 필요가 없었다(O) — 사과한 적이 없다는 謝{あやま}ったことはない",
+    "心配{しんぱい}しないことはない(X: 뜻이 반대로 어색함) → 心配{しんぱい}することはない(O)"
+   ],
+   "new_items": [
+    {
+     "kind": "word",
+     "text": "焦{あせ}る",
+     "reading_kana": "あせる",
+     "reading_romanized": "aseru",
+     "meaning_ko": "초조해하다, 서두르다",
+     "part_of_speech": "동사",
+     "id": "w-JP-N3-46-01"
+    },
+    {
+     "kind": "word",
+     "text": "慌{あわ}てる",
+     "reading_kana": "あわてる",
+     "reading_romanized": "awateru",
+     "meaning_ko": "허둥대다, 당황하다",
+     "part_of_speech": "동사",
+     "id": "w-JP-N3-46-02"
+    },
+    {
+     "kind": "word",
+     "text": "落{お}ち込{こ}む",
+     "reading_kana": "おちこむ",
+     "reading_romanized": "ochikomu",
+     "meaning_ko": "풀이 죽다, 낙담하다",
+     "part_of_speech": "동사",
+     "id": "w-JP-N3-46-03"
+    },
+    {
+     "kind": "word",
+     "text": "反省{はんせい}",
+     "reading_kana": "はんせい",
+     "reading_romanized": "hansei",
+     "meaning_ko": "반성",
+     "part_of_speech": "명사・する동사",
+     "id": "w-JP-N3-46-04"
+    },
+    {
+     "kind": "word",
+     "text": "悩{なや}む",
+     "reading_kana": "なやむ",
+     "reading_romanized": "nayamu",
+     "meaning_ko": "고민하다",
+     "part_of_speech": "동사",
+     "id": "w-JP-N3-46-05"
+    },
+    {
+     "kind": "word",
+     "text": "諦{あきら}める",
+     "reading_kana": "あきらめる",
+     "reading_romanized": "akirameru",
+     "meaning_ko": "포기하다",
+     "part_of_speech": "동사",
+     "id": "w-JP-N3-46-06"
+    }
+   ],
+   "examples": [
+    {
+     "japanese": "時間{じかん}はまだあるから、そんなに急{いそ}ぐことはない。",
+     "meaning_ko": "시간은 아직 있으니 그렇게 서두를 필요는 없다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "小{ちい}さな失敗{しっぱい}で、落{お}ち込{こ}むことはないよ。",
+     "meaning_ko": "작은 실패로 풀이 죽을 필요는 없어.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "全部{ぜんぶ}自分{じぶん}でやることはない。",
+     "meaning_ko": "전부 직접 할 필요는 없다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "悪{わる}いのは私{わたし}なのだから、あなたが謝{あやま}ることはない。",
+     "meaning_ko": "잘못한 건 나니까 네가 사과할 필요는 없다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "試験{しけん}はまだ先{さき}だ。今{いま}から焦{あせ}ることはない。",
+     "meaning_ko": "시험은 아직 멀었다. 지금부터 초조해할 필요는 없다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "電話{でんわ}で済{す}むので、わざわざ行{い}くことはない。",
+     "meaning_ko": "전화로 끝나니 일부러 갈 필요는 없다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "慌{あわ}てることはない。落{お}ち着{つ}いて考{かんが}えればいい。",
+     "meaning_ko": "허둥댈 필요 없다. 침착하게 생각하면 된다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "私{わたし}は一度{いちど}も外国{がいこく}へ行{い}ったことはない。",
+     "meaning_ko": "나는 한 번도 외국에 가 본 적이 없다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "一人{ひとり}で悩{なや}むことはない。いつでも相談{そうだん}してください。",
+     "meaning_ko": "혼자 고민할 필요는 없다. 언제든 상담하세요.",
+     "explanation_ko": ""
+    }
+   ],
+   "exercises": [
+    {
+     "type": "single_choice",
+     "prompt_ko": "「そんなに急{いそ}ぐ（　）はない。」 ‘서두를 필요는 없다’가 되도록 ( )에 알맞은 말은?",
+     "options": [
+      "こと",
+      "ため",
+      "ところ",
+      "ばかり"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "사전형 + ことはない 로 ‘~할 필요는 없다’가 됩니다.",
+     "id": "JP-N3-46-Q1"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「あなたが謝{あやま}ることはない」의 뜻으로 알맞은 것은?",
+     "options": [
+      "사과할 필요는 없다",
+      "사과한 적이 없다",
+      "반드시 사과해야 한다",
+      "사과하고 싶지 않다"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "사전형 + ことはない 는 필요 없음을 나타냅니다.",
+     "id": "JP-N3-46-Q2"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「私{わたし}は 一度{いちど}も 外国{がいこく}へ 行{い}ったことはない」의 뜻으로 알맞은 것은?",
+     "options": [
+      "외국에 가 본 적이 없다",
+      "외국에 갈 필요가 없다",
+      "외국에 가고 싶지 않다",
+      "외국에 갈 수 없다"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "た형 + ことはない 는 경험이 없다는 뜻입니다.",
+     "id": "JP-N3-46-Q3"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "‘서두를 필요는 없다’를 올바르게 나타낸 것은?",
+     "options": [
+      "急{いそ}ぐことはない",
+      "急{いそ}いだことはない",
+      "急{いそ}ぎことはない",
+      "急{いそ}いでことはない"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "필요 없음은 동사 사전형에 ことはない 를 붙입니다.",
+     "id": "JP-N3-46-Q4"
+    },
+    {
+     "type": "typing",
+     "prompt_ko": "「焦{あせ}る」의 읽기를 로마자로 입력하세요.",
+     "answer_text": "aseru",
+     "accepted_answers": [
+      "aseru"
+     ],
+     "explanation_ko": "焦る = あせる(aseru), ‘초조해하다’입니다.",
+     "id": "JP-N3-46-Q5"
+    },
+    {
+     "type": "typing",
+     "prompt_ko": "「諦{あきら}める」의 읽기를 로마자로 입력하세요.",
+     "answer_text": "akirameru",
+     "accepted_answers": [
+      "akirameru"
+     ],
+     "explanation_ko": "諦める = あきらめる(akirameru), ‘포기하다’입니다.",
+     "id": "JP-N3-46-Q6"
+    }
+   ],
+   "review_offsets_days": [
+    1,
+    3,
+    7,
+    14,
+    30
+   ],
+   "source_refs": [
+    "JF_IRODORI",
+    "JLPT_LEVELS"
+   ],
+   "content_status": "draft",
+   "schema_validation": "passed",
+   "editor_note_ko": "AI 초안: 자동 형식 검사만 통과, 언어 교육자 검수 전. 단계 구분은 사이트 자체 기준이며 JLPT 공식 목록이 아님."
   }
  ]
 }

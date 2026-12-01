@@ -9854,6 +9854,225 @@
    "content_status": "draft",
    "schema_validation": "passed",
    "editor_note_ko": "AI 초안: 자동 형식 검사만 통과, 언어 교육자 검수 전. 단계 구분은 사이트 자체 기준이며 JLPT 공식 목록이 아님."
+  },
+  {
+   "id": "JP-N4-46",
+   "day_index": 46,
+   "week_index": 7,
+   "level": "N4",
+   "unit_id": "N4-W07",
+   "lesson_type": "new",
+   "title_ko": "〜たり〜たりします: 하는 일을 예로 들어 나열하기",
+   "objective_ko": "동사 た형 + り 를 두 번 이어 해 하는 일 중 몇 가지를 예로 들어 말한다.",
+   "estimated_minutes": 15,
+   "prerequisite_lesson_ids": [
+    "JP-N4-45"
+   ],
+   "explanation_ko": "〜たり〜たりします 는 ‘~하기도 하고 ~하기도 해요’라는 뜻으로, 자주 하는 일 가운데 몇 가지를 예로 들어 나열합니다: 日曜日{にちようび}は 洗濯{せんたく}したり、掃除{そうじ}したり します。 동사의 た형에 り 를 붙여 만듭니다 (読{よ}んだ → 読{よ}んだり, 行{い}った → 行{い}ったり, 食{た}べた → 食{た}べたり). 마지막에는 します・しました 를 붙이고 시제는 여기서 나타냅니다. 서로 반대되는 동작을 나열하면 ‘~했다 ~했다 한다’는 반복을 나타냅니다: 雨{あめ}が 降{ふ}ったり 止{や}んだり して います。 〜て、〜て 는 순서대로 이어 말하고, 〜たり〜たり 는 순서와 상관없이 예를 드는 말입니다. い형용사도 〜かったり 로 만들 수 있습니다.",
+   "usage_notes": [
+    "동사 た형 + り, 보통 두 번 이어서 쓰고 마지막에 します.",
+    "시제는 마지막 します・しました 에서 나타낸다.",
+    "반대되는 동작을 나열하면 ‘~했다 ~했다 한다’는 반복의 뜻.",
+    "〜て、〜て 는 순서, 〜たり〜たり 는 예를 드는 나열."
+   ],
+   "common_mistakes": [
+    "読{よ}むり、見{み}るり します(X) → 読{よ}んだり、見{み}たり します(O) — た형에 り",
+    "日曜日{にちようび}は 掃除{そうじ}したり 洗濯{せんたく}したり、します(X: 마지막 たり 뒤에 쉼표를 두지 않는다) → 掃除{そうじ}したり、洗濯{せんたく}したり します(O) — 각 たり 뒤에 쉼표를 둘 수 있고 마지막은 たり します",
+    "食{た}べたり、飲{の}んだり でした(X) → 食{た}べたり、飲{の}んだり しました(O) — 마지막은 します・しました"
+   ],
+   "new_items": [
+    {
+     "kind": "word",
+     "text": "川{かわ}",
+     "reading_kana": "かわ",
+     "reading_romanized": "kawa",
+     "meaning_ko": "강",
+     "part_of_speech": "명사",
+     "id": "w-JP-N4-46-01"
+    },
+    {
+     "kind": "word",
+     "text": "釣{つ}り",
+     "reading_kana": "つり",
+     "reading_romanized": "tsuri",
+     "meaning_ko": "낚시",
+     "part_of_speech": "명사",
+     "id": "w-JP-N4-46-02"
+    },
+    {
+     "kind": "word",
+     "text": "片付{かたづ}けます",
+     "reading_kana": "かたづけます",
+     "reading_romanized": "katazukemasu",
+     "meaning_ko": "정리하다",
+     "part_of_speech": "동사",
+     "id": "w-JP-N4-46-03"
+    },
+    {
+     "kind": "word",
+     "text": "止{や}みます",
+     "reading_kana": "やみます",
+     "reading_romanized": "yamimasu",
+     "meaning_ko": "(비 등이) 그치다",
+     "part_of_speech": "동사",
+     "id": "w-JP-N4-46-04"
+    },
+    {
+     "kind": "word",
+     "text": "晴{は}れます",
+     "reading_kana": "はれます",
+     "reading_romanized": "haremasu",
+     "meaning_ko": "맑아지다, 개다",
+     "part_of_speech": "동사",
+     "id": "w-JP-N4-46-05"
+    },
+    {
+     "kind": "word",
+     "text": "曇{くも}り",
+     "reading_kana": "くもり",
+     "reading_romanized": "kumori",
+     "meaning_ko": "흐림",
+     "part_of_speech": "명사",
+     "id": "w-JP-N4-46-06"
+    }
+   ],
+   "examples": [
+    {
+     "japanese": "日曜日{にちようび}は 洗濯{せんたく}したり、掃除{そうじ}したり します。",
+     "meaning_ko": "일요일에는 빨래를 하기도 하고 청소를 하기도 해요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "休{やす}みの 日{ひ}は 川{かわ}で 釣{つ}りを したり、遊{あそ}んだり します。",
+     "meaning_ko": "쉬는 날에는 강에서 낚시를 하기도 하고 놀기도 해요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "週末{しゅうまつ}は 本{ほん}を 読{よ}んだり、映画{えいが}を 見{み}たり します。",
+     "meaning_ko": "주말에는 책을 읽기도 하고 영화를 보기도 해요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "雨{あめ}が 降{ふ}ったり 止{や}んだり して います。",
+     "meaning_ko": "비가 내렸다 그쳤다 하고 있어요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "今日{きょう}は 晴{は}れたり 曇{くも}ったり しました。",
+     "meaning_ko": "오늘은 맑았다 흐렸다 했어요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "部屋{へや}を 片付{かたづ}けたり、友{とも}だちに 電話{でんわ}を かけたり しました。",
+     "meaning_ko": "방을 정리하기도 하고 친구에게 전화를 걸기도 했어요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "「昨日{きのう}は 何{なに}を しましたか。」「買{か}い物{もの}に 行{い}ったり、料理{りょうり}を 作{つく}ったり しました。」",
+     "meaning_ko": "“어제는 뭘 했어요?” “쇼핑하러 가기도 하고 요리를 하기도 했어요.”",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "子{こ}どもたちは 公園{こうえん}で 走{はし}ったり 歌{うた}ったり して います。",
+     "meaning_ko": "아이들은 공원에서 달리기도 하고 노래하기도 해요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "夜{よる}は テレビを 見{み}たり、早{はや}く 寝{ね}たり します。",
+     "meaning_ko": "밤에는 텔레비전을 보기도 하고 일찍 자기도 해요.",
+     "explanation_ko": ""
+    }
+   ],
+   "exercises": [
+    {
+     "type": "single_choice",
+     "prompt_ko": "「読{よ}む」의 〜たり형으로 알맞은 것은?",
+     "options": [
+      "読{よ}んだり",
+      "読{よ}みたり",
+      "読{よ}ったり",
+      "読{よ}るり"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "読む 의 た형은 読んだ 이므로 〜たり형은 読んだり 입니다.",
+     "id": "JP-N4-46-Q1"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「日曜日{にちようび}は 掃除{そうじ}（　）、洗濯{せんたく}したり します。」 ( )에 알맞은 말은?",
+     "options": [
+      "したり",
+      "して",
+      "する",
+      "した"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "〜たり〜たり 이므로 掃除したり 입니다.",
+     "id": "JP-N4-46-Q2"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「雨{あめ}が 降{ふ}ったり 止{や}んだり して います」의 뜻으로 알맞은 것은?",
+     "options": [
+      "비가 내렸다 그쳤다 하고 있다",
+      "비가 계속 내리고 있다",
+      "비가 전혀 내리지 않았다",
+      "비가 내리기 시작했다"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "반대되는 동작을 〜たり〜たり 로 이으면 ‘~했다 ~했다 한다’는 뜻입니다.",
+     "id": "JP-N4-46-Q3"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "〜たり〜たりします 에 대한 설명으로 알맞은 것은?",
+     "options": [
+      "하는 일 중 몇 가지를 예로 들어 나열한다",
+      "동작을 반드시 순서대로 이어 말한다",
+      "하고 싶은 일을 말한다",
+      "하지 않은 일을 말한다"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "〜たり〜たり 는 순서와 관계없이 예를 들어 나열하는 말입니다.",
+     "id": "JP-N4-46-Q4"
+    },
+    {
+     "type": "typing",
+     "prompt_ko": "「釣{つ}り」의 읽기를 로마자로 입력하세요.",
+     "answer_text": "tsuri",
+     "accepted_answers": [
+      "tsuri",
+      "turi"
+     ],
+     "explanation_ko": "釣り = つり(tsuri), ‘낚시’입니다.",
+     "id": "JP-N4-46-Q5"
+    },
+    {
+     "type": "typing",
+     "prompt_ko": "「片付{かたづ}けます」의 읽기를 로마자로 입력하세요.",
+     "answer_text": "katazukemasu",
+     "accepted_answers": [
+      "katazukemasu",
+      "katadukemasu"
+     ],
+     "explanation_ko": "片付けます = かたづけます(katazukemasu), ‘정리하다’입니다.",
+     "id": "JP-N4-46-Q6"
+    }
+   ],
+   "review_offsets_days": [
+    1,
+    3,
+    7,
+    14,
+    30
+   ],
+   "source_refs": [
+    "JF_IRODORI",
+    "JLPT_LEVELS"
+   ],
+   "content_status": "draft",
+   "schema_validation": "passed",
+   "editor_note_ko": "AI 초안: 자동 형식 검사만 통과, 언어 교육자 검수 전. 단계 구분은 사이트 자체 기준이며 JLPT 공식 목록이 아님."
   }
  ]
 }

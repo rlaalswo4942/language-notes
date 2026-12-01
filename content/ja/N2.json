@@ -9793,6 +9793,224 @@
    "content_status": "draft",
    "schema_validation": "passed",
    "editor_note_ko": "AI 초안: 자동 형식 검사만 통과, 언어 교육자 검수 전. 단계 구분은 사이트 자체 기준이며 JLPT 공식 목록이 아님."
+  },
+  {
+   "id": "JP-N2-46",
+   "day_index": 46,
+   "week_index": 7,
+   "level": "N2",
+   "unit_id": "N2-W07",
+   "lesson_type": "new",
+   "title_ko": "〜ものだ: 감탄·회상·당연한 도리",
+   "objective_ko": "〜ものだ 로 감탄, 과거의 회상, 일반적인 도리를 말하고, 〜ものではない 로 ‘~해서는 안 된다’고 말한다.",
+   "estimated_minutes": 15,
+   "prerequisite_lesson_ids": [
+    "JP-N2-45"
+   ],
+   "explanation_ko": "〜ものだ 에는 세 가지 쓰임이 있습니다. ① 감탄·감개: 보통형 + ものだ 로 ‘정말 ~하구나’라는 느낌을 나타냅니다: 月日{つきひ}がたつのは早{はや}いものだ。 ② 회상: 동사 た형 + ものだ 는 과거에 자주 했던 일을 그리워하며 말합니다: 子{こ}どもの頃{ころ}は、よく川{かわ}で遊{あそ}んだものだ。 ③ 당연한 도리·상식: 사전형 + ものだ 는 ‘~하는 법이다’라는 일반적인 도리를 나타냅니다: 約束{やくそく}は守{まも}るものだ。 부정형 〜ものではない 는 ‘~해서는 안 된다, ~하는 것이 아니다’라는 충고·금지입니다: 人{ひと}に嘘{うそ}をつくものではない。 회상의 ものだ 는 ‘한 번’이 아니라 반복된 일에 쓰며, 앞에 よく・毎日{まいにち} 같은 말이 자주 옵니다.",
+   "usage_notes": [
+    "보통형 + ものだ: 감탄·감개 (정말 ~하구나).",
+    "た형 + ものだ: 반복했던 일의 회상.",
+    "사전형 + ものだ: ~하는 법이다 (상식·도리).",
+    "〜ものではない: ~해서는 안 된다 (충고·금지)."
+   ],
+   "common_mistakes": [
+    "昨日{きのう}、川{かわ}で遊{あそ}んだものだ(X: 어제 한 번의 일에는 쓰지 않음) → 子{こ}どもの頃{ころ}、よく川{かわ}で遊{あそ}んだものだ(O)",
+    "嘘{うそ}をつくものではありません(O) 와 嘘{うそ}をつかないものだ(X: 도리의 부정은 ものではない) → 嘘{うそ}をつくものではない",
+    "約束{やくそく}は守{まも}るものだ 를 ‘지킬지도 모른다’로 이해(X) → 지키는 법이다(O)"
+   ],
+   "new_items": [
+    {
+     "kind": "word",
+     "text": "月日{つきひ}",
+     "reading_kana": "つきひ",
+     "reading_romanized": "tsukihi",
+     "meaning_ko": "세월, 날과 달",
+     "part_of_speech": "명사",
+     "id": "w-JP-N2-46-01"
+    },
+    {
+     "kind": "word",
+     "text": "思{おも}い出{で}",
+     "reading_kana": "おもいで",
+     "reading_romanized": "omoide",
+     "meaning_ko": "추억",
+     "part_of_speech": "명사",
+     "id": "w-JP-N2-46-02"
+    },
+    {
+     "kind": "word",
+     "text": "人間{にんげん}",
+     "reading_kana": "にんげん",
+     "reading_romanized": "ningen",
+     "meaning_ko": "인간",
+     "part_of_speech": "명사",
+     "id": "w-JP-N2-46-03"
+    },
+    {
+     "kind": "word",
+     "text": "他人{たにん}",
+     "reading_kana": "たにん",
+     "reading_romanized": "tanin",
+     "meaning_ko": "타인, 남",
+     "part_of_speech": "명사",
+     "id": "w-JP-N2-46-04"
+    },
+    {
+     "kind": "word",
+     "text": "悪口{わるぐち}",
+     "reading_kana": "わるぐち",
+     "reading_romanized": "warukuchi",
+     "meaning_ko": "험담",
+     "part_of_speech": "명사",
+     "id": "w-JP-N2-46-05"
+    },
+    {
+     "kind": "word",
+     "text": "大雨{おおあめ}",
+     "reading_kana": "おおあめ",
+     "reading_romanized": "ooame",
+     "meaning_ko": "큰비, 폭우",
+     "part_of_speech": "명사",
+     "id": "w-JP-N2-46-06"
+    }
+   ],
+   "examples": [
+    {
+     "japanese": "月日{つきひ}がたつのは早{はや}いものだ。",
+     "meaning_ko": "세월이 흐르는 것은 정말 빠르구나.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "子{こ}どもの頃{ころ}は、夏休{なつやす}みになるとよく川{かわ}で遊{あそ}んだものだ。",
+     "meaning_ko": "어릴 적에는 여름방학이 되면 곧잘 강에서 놀았었다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "人間{にんげん}とは、弱{よわ}いものだ。",
+     "meaning_ko": "인간이란 약한 존재다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "約束{やくそく}は守{まも}るものだ。",
+     "meaning_ko": "약속은 지키는 법이다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "人{ひと}に嘘{うそ}をつくものではない。",
+     "meaning_ko": "남에게 거짓말을 해서는 안 된다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "年{とし}を取{と}ると、昔{むかし}の思{おも}い出{で}を大切{たいせつ}にするものだ。",
+     "meaning_ko": "나이가 들면 옛 추억을 소중히 여기게 되는 법이다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "他人{たにん}の悪口{わるぐち}は言{い}わないものだ。",
+     "meaning_ko": "남의 험담은 하지 않는 법이다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "若{わか}い頃{ころ}は、毎晩{まいばん}遅{おそ}くまで友{とも}だちと話{はな}したものだ。",
+     "meaning_ko": "젊었을 때는 매일 밤 늦게까지 친구와 이야기하곤 했다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "こんな大雨{おおあめ}の中{なか}を歩{ある}くものではない。",
+     "meaning_ko": "이런 폭우 속을 걸어서는 안 된다.",
+     "explanation_ko": ""
+    }
+   ],
+   "exercises": [
+    {
+     "type": "single_choice",
+     "prompt_ko": "「子{こ}どもの頃{ころ}、毎日{まいにち}川{かわ}で（　）。」 ‘그 시절을 회상하며 곧잘 했었다’는 뜻이 되도록 ( )에 알맞은 말은?",
+     "options": [
+      "遊{あそ}んだものだ",
+      "遊{あそ}ぶものではない",
+      "遊{あそ}んだにすぎない",
+      "遊{あそ}ぶことだ"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "과거에 반복한 일의 회상은 た형 + ものだ 입니다.",
+     "id": "JP-N2-46-Q1"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「嘘{うそ}をつくものではない」의 뜻으로 알맞은 것은?",
+     "options": [
+      "거짓말을 해서는 안 된다",
+      "거짓말을 해야 한다",
+      "거짓말을 한 적이 있다",
+      "거짓말을 할 수 없다"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "〜ものではない 는 ‘~해서는 안 된다’는 충고·금지입니다.",
+     "id": "JP-N2-46-Q2"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「月日{つきひ}がたつのは早{はや}いものだ」의 ものだ 쓰임은?",
+     "options": [
+      "감탄·감개",
+      "과거의 회상",
+      "금지",
+      "의무"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "형용사 + ものだ 는 ‘정말 ~하구나’라는 감탄입니다.",
+     "id": "JP-N2-46-Q3"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「約束{やくそく}は守{まも}るものだ」의 뜻으로 알맞은 것은?",
+     "options": [
+      "약속은 지키는 법이다",
+      "약속을 지킨 적이 있다",
+      "약속을 지킬지도 모른다",
+      "약속을 지킬 수 없다"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "사전형 + ものだ 는 일반적인 도리를 나타냅니다.",
+     "id": "JP-N2-46-Q4"
+    },
+    {
+     "type": "typing",
+     "prompt_ko": "「月日{つきひ}」의 읽기를 로마자로 입력하세요.",
+     "answer_text": "tsukihi",
+     "accepted_answers": [
+      "tsukihi",
+      "tukihi"
+     ],
+     "explanation_ko": "月日 = つきひ(tsukihi), ‘세월’입니다.",
+     "id": "JP-N2-46-Q5"
+    },
+    {
+     "type": "typing",
+     "prompt_ko": "「他人{たにん}」의 읽기를 로마자로 입력하세요.",
+     "answer_text": "tanin",
+     "accepted_answers": [
+      "tanin"
+     ],
+     "explanation_ko": "他人 = たにん(tanin), ‘타인’입니다.",
+     "id": "JP-N2-46-Q6"
+    }
+   ],
+   "review_offsets_days": [
+    1,
+    3,
+    7,
+    14,
+    30
+   ],
+   "source_refs": [
+    "JF_IRODORI",
+    "JLPT_LEVELS"
+   ],
+   "content_status": "draft",
+   "schema_validation": "passed",
+   "editor_note_ko": "AI 초안: 자동 형식 검사만 통과, 언어 교육자 검수 전. 단계 구분은 사이트 자체 기준이며 JLPT 공식 목록이 아님."
   }
  ]
 }

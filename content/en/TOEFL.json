@@ -7590,6 +7590,202 @@
     "version": 1,
     "last_revised": "2026-12-01"
    }
+  },
+  {
+   "id": "TOEFL-040",
+   "level": "TOEFL",
+   "track": "toefl",
+   "day": 40,
+   "title_ko": "TOEFL 2026 Listen and Choose a Response 3: 사과·감사·의견 질문에 알맞은 응답 고르기",
+   "objective_ko": "사과, 감사 인사, 의견을 묻는 질문, 도움 요청에 맞는 짧은 응답을 고른다.",
+   "reference_sources": [
+    {
+     "url": "https://www.ets.org/content/ets-org/language-master/ko/home/toefl/test-takers/ibt/about/content.html",
+     "publisher": "ETS",
+     "supports": "2026 형식 유형명",
+     "checked_at": "2026-12-02"
+    }
+   ],
+   "grammar": {
+    "explanation_ko": "2026-01-21 이후 TOEFL iBT Listening에는 Listen and Choose a Response 유형이 있습니다(공식 안내 유형명). 이 사이트는 소리가 없으므로 아래는 문자로 읽는 비공식 연습입니다. 말의 기능에 따라 알맞은 응답이 정해집니다. ① 사과(I'm sorry I'm late.)에는 수락하는 말(No problem. / That's okay.)로 답합니다. ② 감사(Thanks for your help.)에는 You're welcome. / Anytime. 처럼 받아 줍니다. ③ 의견 질문(What did you think of ...?)에는 내 생각을 말합니다(It was more interesting than I expected.). ④ 잃어버린 것을 말하면 해결 방법이나 장소를 알려 주는 응답이 알맞습니다(Have you checked the lost and found?). 질문의 단어만 그대로 되풀이하는 보기는 정답이 아닙니다.",
+    "common_mistake_ko": "질문의 단어만 반복한 보기를 고르는 실수(예: 'Thanks for helping.' → 'Helping is a good word.') → 인사·사과·질문의 기능을 먼저 판단합니다. / 사과에 Yes, you are late. 처럼 사실만 되풀이하면 대화가 어색해집니다."
+   },
+   "vocabulary": [
+    {
+     "word": "compliment",
+     "part_of_speech": "명사",
+     "meaning_ko": "칭찬",
+     "example_en": "Thank you for the compliment.",
+     "example_ko": "칭찬해 주셔서 감사해요."
+    },
+    {
+     "word": "anytime",
+     "part_of_speech": "부사",
+     "meaning_ko": "언제든지",
+     "example_en": "Anytime. I'm happy to help.",
+     "example_ko": "언제든지요. 도와서 기뻐요."
+    },
+    {
+     "word": "lost and found",
+     "part_of_speech": "명사구",
+     "meaning_ko": "분실물 보관소",
+     "example_en": "Have you checked the lost and found?",
+     "example_ko": "분실물 보관소에 가 봤어요?"
+    },
+    {
+     "word": "no worries",
+     "part_of_speech": "표현",
+     "meaning_ko": "괜찮아요, 걱정 마세요",
+     "example_en": "No worries. It's not a problem.",
+     "example_ko": "괜찮아요. 문제없어요."
+    },
+    {
+     "word": "lecturer",
+     "part_of_speech": "명사",
+     "meaning_ko": "강사, 강연자",
+     "example_en": "The lecturer spoke about climate change.",
+     "example_ko": "강연자는 기후 변화에 대해 말했어요."
+    },
+    {
+     "word": "locate",
+     "part_of_speech": "동사",
+     "meaning_ko": "위치를 찾다",
+     "example_en": "I can't locate my student ID.",
+     "example_ko": "학생증이 어디 있는지 못 찾겠어요."
+    }
+   ],
+   "examples": [
+    {
+     "en": "I'm sorry I'm late. — No problem. We just started.",
+     "ko": "늦어서 미안해요. — 괜찮아요. 방금 시작했어요."
+    },
+    {
+     "en": "What did you think of the lecture? — It was more interesting than I expected.",
+     "ko": "강의 어땠어요? — 생각보다 더 흥미로웠어요."
+    },
+    {
+     "en": "Thanks for helping me with my assignment. — Anytime. Let me know if you need more help.",
+     "ko": "과제 도와줘서 고마워요. — 언제든지요. 더 필요하면 말해요."
+    },
+    {
+     "en": "I can't find my student ID. — Have you checked the lost and found?",
+     "ko": "학생증을 못 찾겠어요. — 분실물 보관소에는 가 봤어요?"
+    },
+    {
+     "en": "Your presentation was great! — Thank you. That's very kind of you.",
+     "ko": "발표 정말 좋았어요! — 고마워요. 친절하시네요."
+    },
+    {
+     "en": "Do you know where the lecturer's office is? — It's on the second floor.",
+     "ko": "강사님 연구실이 어디인지 알아요? — 2층에 있어요."
+    },
+    {
+     "en": "Sorry, I forgot to bring the book. — No worries. You can bring it tomorrow.",
+     "ko": "미안해요, 책 가져오는 걸 잊었어요. — 괜찮아요. 내일 가져와도 돼요."
+    },
+    {
+     "en": "Thanks so much for the notes. — You're welcome.",
+     "ko": "노트 정말 고마워요. — 천만에요."
+    },
+    {
+     "en": "What did you think of the new library? — I liked the quiet study rooms.",
+     "ko": "새 도서관 어떻게 생각해요? — 조용한 스터디룸이 마음에 들었어요."
+    }
+   ],
+   "questions": [
+    {
+     "type": "single_choice",
+     "stem": "질문: 'I'm sorry I'm late.' 가장 알맞은 응답은?",
+     "choices": [
+      "No problem. We just started.",
+      "Late is a good time.",
+      "The class is on Tuesday.",
+      "I'm sorry too. It's very sorry."
+     ],
+     "answer_index": 0,
+     "explanation_ko": "사과에는 받아 주는 응답이 알맞습니다. 나머지는 사과에 답하지 않습니다.",
+     "error_tag": "apology-response",
+     "id": "TOEFL-040-Q1"
+    },
+    {
+     "type": "single_choice",
+     "stem": "질문: 'What did you think of the lecture?' 가장 알맞은 응답은?",
+     "choices": [
+      "It was more interesting than I expected.",
+      "I think at three o'clock.",
+      "Yes, I did the lecture.",
+      "The lecture hall is on the left."
+     ],
+     "answer_index": 0,
+     "explanation_ko": "의견을 묻는 질문에는 내 생각을 말하는 응답이 알맞습니다.",
+     "error_tag": "opinion-response",
+     "id": "TOEFL-040-Q2"
+    },
+    {
+     "type": "single_choice",
+     "stem": "질문: 'Thanks for helping me with my assignment.' 가장 알맞은 응답은?",
+     "choices": [
+      "Anytime. Let me know if you need more help.",
+      "The assignment is due Friday.",
+      "I sign it on the page.",
+      "Thanks is a long word."
+     ],
+     "answer_index": 0,
+     "explanation_ko": "감사 인사에는 Anytime. 처럼 받아 주는 응답이 알맞습니다.",
+     "error_tag": "thanks-response",
+     "id": "TOEFL-040-Q3"
+    },
+    {
+     "type": "single_choice",
+     "stem": "질문: 'I can't find my student ID.' 가장 알맞은 응답은?",
+     "choices": [
+      "Have you checked the lost and found?",
+      "The student is in the office.",
+      "Find is a good word.",
+      "Yes, I found a very high ID."
+     ],
+     "answer_index": 0,
+     "explanation_ko": "잃어버린 것을 말할 때는 찾을 방법을 알려 주는 응답이 알맞습니다.",
+     "error_tag": "help-response",
+     "id": "TOEFL-040-Q4"
+    },
+    {
+     "type": "typing",
+     "stem": "대화를 완성하세요. A: Thank you so much for your help. B: You're ___.",
+     "answer_text": "welcome",
+     "accepted_answers": [
+      "welcome"
+     ],
+     "explanation_ko": "감사에 대한 기본 응답은 You're welcome. 입니다.",
+     "error_tag": "thanks-typing",
+     "id": "TOEFL-040-Q5"
+    },
+    {
+     "type": "typing",
+     "stem": "대화를 완성하세요. A: I'm sorry I'm late. B: No ___. It's fine. (문제없어요)",
+     "answer_text": "problem",
+     "accepted_answers": [
+      "problem",
+      "worries"
+     ],
+     "explanation_ko": "사과를 받아 줄 때는 No problem. 또는 No worries. 라고 합니다.",
+     "error_tag": "apology-typing",
+     "id": "TOEFL-040-Q6"
+    }
+   ],
+   "output_task": {
+    "prompt_ko": "친구에게 사과하는 말과 그에 대한 응답을 두 줄 대화로 써 보세요.",
+    "example_answer_en": "A: I'm sorry I forgot your book. B: No problem. Bring it tomorrow.",
+    "note_ko": "예시 정답만 가능한 것은 아닙니다."
+   },
+   "publish_date": "2026-12-02",
+   "estimated_minutes": 15,
+   "content_kind": "original_practice",
+   "review_status": "draft",
+   "revision": {
+    "version": 1,
+    "last_revised": "2026-12-02"
+   }
   }
  ]
 }

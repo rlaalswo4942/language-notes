@@ -10077,6 +10077,228 @@
    "content_status": "draft",
    "schema_validation": "passed",
    "editor_note_ko": "AI 초안: 자동 형식 검사만 통과, 언어 교육자 검수 전. 단계 구분은 사이트 자체 기준이며 JLPT 공식 목록이 아님."
+  },
+  {
+   "id": "JP-N5-47",
+   "day_index": 47,
+   "week_index": 7,
+   "level": "N5",
+   "unit_id": "N5-W07",
+   "lesson_type": "new",
+   "title_ko": "〜て、〜て: 동작을 순서대로 이어 말하기",
+   "objective_ko": "동사 て형으로 두 개 이상의 동작을 순서대로 이어 말한다.",
+   "estimated_minutes": 15,
+   "prerequisite_lesson_ids": [
+    "JP-N5-46"
+   ],
+   "explanation_ko": "동사의 て형을 쓰면 ‘~하고, ~해서’처럼 동작을 순서대로 이어 말할 수 있습니다: 朝{あさ} 起{お}きて、顔{かお}を 洗{あら}って、ごはんを 食{た}べます。 마지막 동사만 ます・ました 로 시제를 나타냅니다. て형은 ます형으로 만듭니다. 〜います・〜ちます・〜ります → 〜って (洗{あら}います → 洗{あら}って, 帰{かえ}ります → 帰{かえ}って). 〜みます・〜びます → 〜んで (飲{の}みます → 飲{の}んで). 〜きます → 〜いて (書{か}きます → 書{か}いて) 이지만 行{い}きます 는 行{い}って 로 예외입니다. 見{み}ます・食{た}べます・起{お}きます・浴{あ}びます 처럼 ます 앞이 한 글자인 말은 そのまま て (見{み}て, 食{た}べて). します → して 입니다.",
+   "usage_notes": [
+    "동사 て형 + 동사: 동작을 순서대로 이어 말한다.",
+    "시제는 마지막 동사에서만 나타낸다 (〜て、〜ました).",
+    "行{い}きます → 行{い}って 는 예외이다.",
+    "〜みます・〜びます → 〜んで, 〜います・〜ちます・〜ります → 〜って."
+   ],
+   "common_mistakes": [
+    "飲{の}みて(X) → 飲{の}んで(O) — み로 끝나는 동사는 〜んで",
+    "行{い}いて(X) → 行{い}って(O) — 行{い}く 는 예외",
+    "食{た}べました、洗{あら}いました、起{お}きました(X: 모두 과거형으로 나열) → 起{お}きて、洗{あら}って、食{た}べました(O) — 시제는 마지막 동사에만"
+   ],
+   "new_items": [
+    {
+     "kind": "word",
+     "text": "顔{かお}",
+     "reading_kana": "かお",
+     "reading_romanized": "kao",
+     "meaning_ko": "얼굴",
+     "part_of_speech": "명사",
+     "id": "w-JP-N5-47-01"
+    },
+    {
+     "kind": "word",
+     "text": "手{て}",
+     "reading_kana": "て",
+     "reading_romanized": "te",
+     "meaning_ko": "손",
+     "part_of_speech": "명사",
+     "id": "w-JP-N5-47-02"
+    },
+    {
+     "kind": "word",
+     "text": "洗{あら}います",
+     "reading_kana": "あらいます",
+     "reading_romanized": "araimasu",
+     "meaning_ko": "씻다",
+     "part_of_speech": "동사",
+     "id": "w-JP-N5-47-03"
+    },
+    {
+     "kind": "word",
+     "text": "朝{あさ}",
+     "reading_kana": "あさ",
+     "reading_romanized": "asa",
+     "meaning_ko": "아침",
+     "part_of_speech": "명사",
+     "id": "w-JP-N5-47-04"
+    },
+    {
+     "kind": "word",
+     "text": "シャワー",
+     "reading_kana": "シャワー",
+     "reading_romanized": "shawaa",
+     "meaning_ko": "샤워",
+     "part_of_speech": "명사",
+     "id": "w-JP-N5-47-05"
+    },
+    {
+     "kind": "word",
+     "text": "浴{あ}びます",
+     "reading_kana": "あびます",
+     "reading_romanized": "abimasu",
+     "meaning_ko": "(샤워를) 하다, 뒤집어쓰다",
+     "part_of_speech": "동사",
+     "id": "w-JP-N5-47-06"
+    }
+   ],
+   "examples": [
+    {
+     "japanese": "朝{あさ} 起{お}きて、顔{かお}を 洗{あら}って、朝{あさ}ごはんを 食{た}べます。",
+     "meaning_ko": "아침에 일어나서 얼굴을 씻고 아침밥을 먹어요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "昨日{きのう}、図書館{としょかん}に 行{い}って、本{ほん}を 読{よ}みました。",
+     "meaning_ko": "어제 도서관에 가서 책을 읽었어요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "コーヒーを 飲{の}んで、新聞{しんぶん}を 読{よ}みます。",
+     "meaning_ko": "커피를 마시고 신문을 읽어요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "学校{がっこう}から 帰{かえ}って、宿題{しゅくだい}を しました。",
+     "meaning_ko": "학교에서 돌아와서 숙제를 했어요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "夜{よる}、歯{は}を みがいて、寝{ね}ます。",
+     "meaning_ko": "밤에 이를 닦고 자요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "日曜日{にちようび}に 友{とも}だちと 会{あ}って、映画{えいが}を 見{み}ました。",
+     "meaning_ko": "일요일에 친구와 만나서 영화를 봤어요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "駅{えき}で 切符{きっぷ}を 買{か}って、電車{でんしゃ}に 乗{の}ります。",
+     "meaning_ko": "역에서 표를 사서 전철을 타요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "手{て}を 洗{あら}って、ごはんを 食{た}べましょう。",
+     "meaning_ko": "손을 씻고 밥을 먹읍시다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "朝{あさ}、起{お}きて、シャワーを 浴{あ}びます。",
+     "meaning_ko": "아침에 일어나서 샤워를 해요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "「朝{あさ}、何{なに}を しますか。」「起{お}きて、水{みず}を 飲{の}みます。」",
+     "meaning_ko": "“아침에 뭘 해요?” “일어나서 물을 마셔요.”",
+     "explanation_ko": ""
+    }
+   ],
+   "exercises": [
+    {
+     "type": "single_choice",
+     "prompt_ko": "「食{た}べます」의 て형으로 알맞은 것은?",
+     "options": [
+      "食{た}べて",
+      "食{た}べって",
+      "食{た}んで",
+      "食{た}べいて"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "食べます 처럼 ます 앞이 한 글자(べ)인 동사는 そのまま て 를 붙여 食べて 가 됩니다.",
+     "id": "JP-N5-47-Q1"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「飲{の}みます」의 て형으로 알맞은 것은?",
+     "options": [
+      "飲{の}んで",
+      "飲{の}って",
+      "飲{の}いて",
+      "飲{の}みて"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "〜みます 는 〜んで 가 되어 飲んで 입니다.",
+     "id": "JP-N5-47-Q2"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「朝{あさ} 起{お}きて、顔{かお}を 洗{あら}って、ごはんを 食{た}べます」의 뜻으로 알맞은 것은?",
+     "options": [
+      "아침에 일어나서 얼굴을 씻고 밥을 먹어요",
+      "아침에 일어나지 않고 밥을 먹어요",
+      "얼굴을 씻지 않고 일어나요",
+      "아침에 밥을 먹고 나서 잤어요"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "て형으로 이어져 ‘일어나서, 씻고, 먹는다’의 순서를 나타냅니다.",
+     "id": "JP-N5-47-Q3"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「図書館{としょかん}に（　）、本{ほん}を 読{よ}みました。」 ( )에 알맞은 말은?",
+     "options": [
+      "行{い}って",
+      "行{い}いて",
+      "行{い}んで",
+      "行{い}きて"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "行きます 는 예외로 行って 가 됩니다.",
+     "id": "JP-N5-47-Q4"
+    },
+    {
+     "type": "typing",
+     "prompt_ko": "「帰{かえ}って」의 읽기를 로마자로 입력하세요.",
+     "answer_text": "kaette",
+     "accepted_answers": [
+      "kaette"
+     ],
+     "explanation_ko": "帰って = かえって(kaette), ‘돌아와서’입니다.",
+     "id": "JP-N5-47-Q5"
+    },
+    {
+     "type": "typing",
+     "prompt_ko": "「洗{あら}って」의 읽기를 로마자로 입력하세요.",
+     "answer_text": "aratte",
+     "accepted_answers": [
+      "aratte"
+     ],
+     "explanation_ko": "洗って = あらって(aratte), ‘씻고’입니다.",
+     "id": "JP-N5-47-Q6"
+    }
+   ],
+   "review_offsets_days": [
+    1,
+    3,
+    7,
+    14,
+    30
+   ],
+   "source_refs": [
+    "JF_IRODORI",
+    "JLPT_LEVELS"
+   ],
+   "content_status": "draft",
+   "schema_validation": "passed",
+   "editor_note_ko": "AI 초안: 자동 형식 검사만 통과, 언어 교육자 검수 전. 단계 구분은 사이트 자체 기준이며 JLPT 공식 목록이 아님."
   }
  ]
 }

@@ -8868,6 +8868,205 @@
     "version": 1,
     "last_revised": "2026-12-01"
    }
+  },
+  {
+   "id": "B2-046",
+   "level": "B2",
+   "track": "foundation",
+   "day": 46,
+   "title_ko": "I think so / I hope not: so 와 not 으로 앞 절 대신하기",
+   "objective_ko": "think, expect, hope, be afraid 뒤에서 so 와 not 으로 that 절을 대신해 짧게 대답하고, 부정 형태의 짝을 구별한다.",
+   "reference_sources": [
+    {
+     "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2",
+     "publisher": "British Council",
+     "supports": "문법 학습 주제",
+     "checked_at": "2026-12-02"
+    }
+   ],
+   "grammar": {
+    "explanation_ko": "대화에서 앞에 나온 내용을 반복하지 않고 so(그렇다)나 not(그렇지 않다)으로 대신할 수 있습니다. ① think / expect: 긍정은 I think so. / I expect so. 부정은 I don't think so. / I don't expect so. (격식체에서는 I expect not 도 가능) ② hope / be afraid: 긍정은 I hope so. / I'm afraid so. 부정은 I hope not. / I'm afraid not. 입니다. hope 는 I don't hope so 라고 하지 않습니다. I'm afraid so 는 좋지 않은 사실을 확인할 때 쓰며, 부정 쪽 I'm afraid not 은 상대가 바라는 일이 안 된다고 전하는 말입니다. 이 표현은 질문에 대한 짧은 대답에 쓰고, 뒤에 that 절을 따로 이어 쓰지 않습니다.",
+    "common_mistake_ko": "I hope so not.(X) → I hope not. / I don't hope so.(X) → I hope not. / I think not that he will come.(X) → I don't think so. / I'm afraid so 를 기쁜 소식에 쓰는 것(X) → 나쁜 소식 확인에 사용."
+   },
+   "vocabulary": [
+    {
+     "word": "suppose",
+     "part_of_speech": "동사",
+     "meaning_ko": "~라고 생각하다, 추측하다",
+     "example_en": "I suppose he is busy.",
+     "example_ko": "그는 바쁜 것 같아요."
+    },
+    {
+     "word": "doubt",
+     "part_of_speech": "동사",
+     "meaning_ko": "의심하다, ~일 것 같지 않다",
+     "example_en": "I doubt she will come.",
+     "example_ko": "그녀가 올 것 같지 않아요."
+    },
+    {
+     "word": "likely",
+     "part_of_speech": "형용사",
+     "meaning_ko": "~할 것 같은",
+     "example_en": "It is likely to rain tonight.",
+     "example_ko": "오늘 밤 비가 올 것 같아요."
+    },
+    {
+     "word": "unlikely",
+     "part_of_speech": "형용사",
+     "meaning_ko": "~할 것 같지 않은",
+     "example_en": "It is unlikely to rain today.",
+     "example_ko": "오늘은 비가 올 것 같지 않아요."
+    },
+    {
+     "word": "presumably",
+     "part_of_speech": "부사",
+     "meaning_ko": "아마, 추정컨대",
+     "example_en": "Presumably, the train is on time.",
+     "example_ko": "아마 기차는 정시에 올 거예요."
+    },
+    {
+     "word": "apparently",
+     "part_of_speech": "부사",
+     "meaning_ko": "듣자 하니, 보아하니",
+     "example_en": "Apparently, the shop has closed.",
+     "example_ko": "듣자 하니 그 가게는 문을 닫았대요."
+    }
+   ],
+   "examples": [
+    {
+     "en": "A: Will it rain tomorrow? B: I hope not.",
+     "ko": "비가 올까요? 안 오면 좋겠어요."
+    },
+    {
+     "en": "A: Is she coming to the meeting? B: I think so.",
+     "ko": "그녀가 회의에 올까요? 그럴 거예요."
+    },
+    {
+     "en": "A: Is the shop open on Sunday? B: I'm afraid not.",
+     "ko": "그 가게 일요일에 열어요? 안 열어서 아쉽네요."
+    },
+    {
+     "en": "A: Will we win the match? B: I hope so.",
+     "ko": "우리가 경기를 이길까요? 그러면 좋겠어요."
+    },
+    {
+     "en": "A: Do you think he'll pass the test? B: I don't think so.",
+     "ko": "그가 시험에 합격할 것 같아요? 아닐 것 같아요."
+    },
+    {
+     "en": "A: Is the flight delayed again? B: I'm afraid so.",
+     "ko": "비행기가 또 지연됐어요? 안타깝게도 그래요."
+    },
+    {
+     "en": "A: Will the price go up? B: I expect so.",
+     "ko": "가격이 오를까요? 그럴 거라고 예상해요."
+    },
+    {
+     "en": "A: Will the price go down? B: I don't expect so.",
+     "ko": "가격이 내릴까요? 그럴 것 같지 않아요."
+    },
+    {
+     "en": "A: Is he still angry? B: I suppose so.",
+     "ko": "그는 아직도 화났어요? 그런 것 같아요."
+    },
+    {
+     "en": "A: Will it snow tonight? B: I'm afraid so. I wanted to drive home.",
+     "ko": "오늘 밤 눈이 올까요? 안타깝게도 그럴 것 같아요. 차로 집에 가고 싶었는데요."
+    }
+   ],
+   "questions": [
+    {
+     "type": "single_choice",
+     "stem": "A: Will it rain tomorrow? B: I hope ___. (비가 오지 않기를 바란다)",
+     "choices": [
+      "not",
+      "so",
+      "no",
+      "never"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "비가 오지 않기를 바랄 때는 I hope not. 입니다.",
+     "error_tag": "hope-not",
+     "id": "B2-046-Q1"
+    },
+    {
+     "type": "single_choice",
+     "stem": "A: Is the shop open on Sunday? B: I'm afraid ___. (닫았다는 나쁜 소식)",
+     "choices": [
+      "not",
+      "so",
+      "no",
+      "never"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "열지 않는다는 뜻을 전하는 정해진 표현은 I'm afraid not. 입니다.",
+     "error_tag": "afraid-not",
+     "id": "B2-046-Q2"
+    },
+    {
+     "type": "single_choice",
+     "stem": "A: Do you think she'll pass? B: I don't think ___.",
+     "choices": [
+      "so",
+      "not",
+      "it",
+      "yes"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "think 의 부정은 I don't think so. 입니다.",
+     "error_tag": "dont-think-so",
+     "id": "B2-046-Q3"
+    },
+    {
+     "type": "single_choice",
+     "stem": "틀린 표현은?",
+     "choices": [
+      "I hope so not.",
+      "I hope not.",
+      "I think so.",
+      "I'm afraid so."
+     ],
+     "answer_index": 0,
+     "explanation_ko": "hope 의 부정은 I hope not. 이며 I hope so not. 은 쓰지 않습니다.",
+     "error_tag": "wrong-form",
+     "id": "B2-046-Q4"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 알맞은 한 단어를 쓰세요: A: Is he coming to the party? B: I expect ___. (그럴 거라 예상한다)",
+     "answer_text": "so",
+     "accepted_answers": [
+      "so"
+     ],
+     "explanation_ko": "긍정 대답은 I expect so. 입니다.",
+     "error_tag": "expect-so",
+     "id": "B2-046-Q5"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 알맞은 한 단어를 쓰세요: A: Is it going to snow? B: I'm afraid ___. (눈이 올 것 같아 아쉽다)",
+     "answer_text": "so",
+     "accepted_answers": [
+      "so"
+     ],
+     "explanation_ko": "좋지 않은 사실을 확인하는 대답은 I'm afraid so. 입니다.",
+     "error_tag": "afraid-so",
+     "id": "B2-046-Q6"
+    }
+   ],
+   "output_task": {
+    "prompt_ko": "I think so / I hope not 중 하나를 써서 두 줄 대화를 만들어 보세요.",
+    "example_answer_en": "A: Is the café open now? B: I think so. A: Will it be crowded? B: I hope not.",
+    "note_ko": "예시 정답만 가능한 것은 아닙니다."
+   },
+   "publish_date": "2026-12-02",
+   "estimated_minutes": 15,
+   "content_kind": "original_practice",
+   "review_status": "draft",
+   "revision": {
+    "version": 1,
+    "last_revised": "2026-12-02"
+   }
   }
  ]
 }
