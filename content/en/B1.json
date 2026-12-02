@@ -7949,6 +7949,193 @@
     "version": 1,
     "last_revised": "2026-12-02"
    }
+  },
+  {
+   "id": "B1-042",
+   "level": "B1",
+   "track": "general",
+   "day": 42,
+   "title_ko": "6주 복습: for/during/while·제로 조건문·both/either/neither·get + 형용사·관계대명사 생략·미래 시간절",
+   "objective_ko": "B1 여섯째 주에 배운 여섯 가지 문법(B1-036~041)을 섞어서 문제에 적용한다.",
+   "reference_sources": [
+    {
+     "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2",
+     "publisher": "British Council",
+     "supports": "문법 학습 주제",
+     "checked_at": "2026-12-03"
+    }
+   ],
+   "grammar": {
+    "explanation_ko": "이번 주에 배운 여섯 가지를 한 번에 복습합니다. ① for + 기간, during + 명사, while + 주어 + 동사: I studied for two hours. / It rained during the night. / She called while I was cooking. ② 제로 조건문 If + 현재, 현재: If you heat ice, it melts. ③ both / either / neither: Both of my parents work. / I don't like either of these shirts. / Neither of them drives. ④ get + 형용사(변화): It's getting dark. ⑤ 목적격 관계대명사 생략: The book (that) I borrowed is interesting. ⑥ 미래를 뜻하는 시간절은 현재시제: I'll call you as soon as I arrive. / We'll wait until the rain stops.",
+    "common_mistake_ko": "I studied during two hours.(X) → for two hours / I fell asleep while the movie.(X) → during the movie / If you will heat ice, it melts.(X) → If you heat ice / Neither of my parents don't drive.(X) → Neither of my parents drives. / I'll call you as soon as I will arrive.(X) → as soon as I arrive."
+   },
+   "vocabulary": [
+    {
+     "word": "deadline",
+     "part_of_speech": "명사",
+     "meaning_ko": "마감 기한",
+     "example_en": "The deadline is next Friday.",
+     "example_ko": "마감 기한은 다음 주 금요일이에요."
+    },
+    {
+     "word": "available",
+     "part_of_speech": "형용사",
+     "meaning_ko": "시간이 되는, 이용할 수 있는",
+     "example_en": "I'll be available after five.",
+     "example_ko": "5시 이후에는 시간이 돼요."
+    }
+   ],
+   "examples": [
+    {
+     "en": "I lived in Daegu for three years.",
+     "ko": "나는 대구에서 3년 동안 살았어요."
+    },
+    {
+     "en": "It rained during the night.",
+     "ko": "밤사이에 비가 왔어요."
+    },
+    {
+     "en": "She called me while I was cooking dinner.",
+     "ko": "내가 저녁을 만드는 동안 그녀가 전화했어요."
+    },
+    {
+     "en": "If you heat ice, it melts.",
+     "ko": "얼음을 가열하면 녹아요."
+    },
+    {
+     "en": "If I don't sleep well, I feel tired all day.",
+     "ko": "잠을 잘 못 자면 하루 종일 피곤해요."
+    },
+    {
+     "en": "Both my sister and my brother speak Spanish.",
+     "ko": "내 여동생과 남동생 둘 다 스페인어를 해요."
+    },
+    {
+     "en": "I don't like either of these shirts.",
+     "ko": "이 셔츠 둘 다 마음에 들지 않아요."
+    },
+    {
+     "en": "Neither of my parents drives.",
+     "ko": "부모님 두 분 다 운전을 하지 않으세요."
+    },
+    {
+     "en": "It's getting dark. Let's go home.",
+     "ko": "어두워지고 있어요. 집에 가요."
+    },
+    {
+     "en": "He got angry when he heard the news.",
+     "ko": "그는 그 소식을 듣고 화가 났어요."
+    },
+    {
+     "en": "The book I borrowed from the library is very interesting.",
+     "ko": "내가 도서관에서 빌린 책은 아주 재미있어요."
+    },
+    {
+     "en": "Is the man you met yesterday your new teacher?",
+     "ko": "어제 만난 남자분이 새 선생님이에요?"
+    },
+    {
+     "en": "I'll call you as soon as I arrive.",
+     "ko": "도착하자마자 전화할게요."
+    },
+    {
+     "en": "We'll wait until the rain stops.",
+     "ko": "비가 그칠 때까지 기다릴 거예요."
+    }
+   ],
+   "questions": [
+    {
+     "type": "single_choice",
+     "stem": "I studied English ___ two hours last night.",
+     "choices": [
+      "for",
+      "during",
+      "while",
+      "when"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "기간(two hours) 앞에는 for 를 씁니다. during 은 the night 처럼 특정 시기 명사 앞에 씁니다.",
+     "error_tag": "for-during",
+     "id": "B1-042-Q1"
+    },
+    {
+     "type": "single_choice",
+     "stem": "If you ___ water to 100 degrees, it boils.",
+     "choices": [
+      "heat",
+      "will heat",
+      "heated",
+      "would heat"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "항상 사실인 일을 말하는 제로 조건문은 If + 현재, 현재 입니다.",
+     "error_tag": "zero-conditional",
+     "id": "B1-042-Q2"
+    },
+    {
+     "type": "single_choice",
+     "stem": "I don't like ___ of these two jackets.",
+     "choices": [
+      "either",
+      "both",
+      "neither",
+      "all"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "부정문(don't like)에서는 either of 를 씁니다. neither 는 이미 부정의 뜻이라 don't 와 함께 쓰지 않습니다.",
+     "error_tag": "either",
+     "id": "B1-042-Q3"
+    },
+    {
+     "type": "single_choice",
+     "stem": "I'll call you as soon as I ___ home.",
+     "choices": [
+      "get",
+      "will get",
+      "would get",
+      "got"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "as soon as 가 이끄는 시간절은 미래의 일이어도 현재시제를 씁니다.",
+     "error_tag": "future-time-clause",
+     "id": "B1-042-Q4"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 알맞은 한 단어를 쓰세요: It's getting ___ outside. Turn on the light. (어두운)",
+     "answer_text": "dark",
+     "accepted_answers": [
+      "dark"
+     ],
+     "explanation_ko": "get + 형용사로 변화를 나타냅니다: It's getting dark.",
+     "error_tag": "get-adjective",
+     "id": "B1-042-Q5"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 알맞은 한 단어를 쓰세요: I fell asleep ___ the movie. (명사 앞에 쓰는 전치사, d 로 시작)",
+     "answer_text": "during",
+     "accepted_answers": [
+      "during"
+     ],
+     "explanation_ko": "the movie 는 명사이므로 during 을 씁니다. while 뒤에는 주어 + 동사가 옵니다.",
+     "error_tag": "during-typing",
+     "id": "B1-042-Q6"
+    }
+   ],
+   "output_task": {
+    "prompt_ko": "이번 주에 배운 문법 중 두 가지를 골라 나의 이야기를 두 문장으로 써 보세요.",
+    "example_answer_en": "I'll send you the file as soon as I finish. The book I read last week was very interesting.",
+    "note_ko": "예시 정답만 가능한 것은 아닙니다."
+   },
+   "publish_date": "2026-12-03",
+   "estimated_minutes": 15,
+   "content_kind": "original_practice",
+   "review_status": "draft",
+   "revision": {
+    "version": 1,
+    "last_revised": "2026-12-03"
+   }
   }
  ]
 }

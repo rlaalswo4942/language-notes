@@ -10299,6 +10299,233 @@
    "content_status": "draft",
    "schema_validation": "passed",
    "editor_note_ko": "AI 초안: 자동 형식 검사만 통과, 언어 교육자 검수 전. 단계 구분은 사이트 자체 기준이며 JLPT 공식 목록이 아님."
+  },
+  {
+   "id": "JP-N5-48",
+   "day_index": 48,
+   "week_index": 7,
+   "level": "N5",
+   "unit_id": "N5-W07",
+   "lesson_type": "practice",
+   "title_ko": "적용: 일요일 산책 이야기 읽기",
+   "objective_ko": "7주차에 배운 문형(どんな・天気・もう/まだ・たくさん/少し/全部・〜て、〜て)이 들어 있는 일요일 산책 이야기를 읽고 내용을 확인한다.",
+   "estimated_minutes": 15,
+   "prerequisite_lesson_ids": [
+    "JP-N5-47"
+   ],
+   "explanation_ko": "이번 주에 배운 どんな(어떤), 天気と 季節(날씨), もう・まだ(벌써·아직), たくさん・少し・全部(양), 〜て、〜て(동작을 순서대로 잇기)를 일요일 산책 이야기에서 복습합니다. どんな 는 뒤에 명사를 붙여 종류를 묻고(どんな 所{ところ}ですか), 대답은 い형용사・な형용사 + 명사로 합니다(静{しず}かな 所{ところ}です). もう 〜ましたか 에는 はい、もう 〜ました / いいえ、まだです 로 답합니다. 동작을 이을 때는 て형을 쓰고 시제는 마지막 동사에 나타냅니다: 朝{あさ} 起{お}きて、顔{かお}を 洗{あら}って、散歩{さんぽ}に 行{い}きます。",
+   "usage_notes": [
+    "どんな + 명사: 어떤 ~인지 묻는다.",
+    "もう 〜ましたか → はい、もう 〜ました / いいえ、まだです.",
+    "たくさん・少{すこ}し・全部{ぜんぶ} 는 동사 앞에 놓는다.",
+    "〜て、〜て 는 마지막 동사에서만 시제를 나타낸다."
+   ],
+   "common_mistakes": [
+    "公園{こうえん}は どんな 所{ところ}ですか。 — 静{しず}かです(X) → 静{しず}かな 所{ところ}です(O) — 명사를 꾸밀 때 な형용사는 な 가 필요",
+    "もう 宿題{しゅくだい}を しましたか。 — いいえ、もう しません(X) → いいえ、まだです(O)",
+    "公園{こうえん}を 歩{ある}きました、喫茶店{きっさてん}で 飲{の}みました(X: 모두 과거형으로 나열) → 歩{ある}いて、喫茶店{きっさてん}で 飲{の}みました(O)"
+   ],
+   "new_items": [
+    {
+     "kind": "word",
+     "text": "散歩{さんぽ}",
+     "reading_kana": "さんぽ",
+     "reading_romanized": "sanpo",
+     "meaning_ko": "산책",
+     "part_of_speech": "명사・する동사",
+     "id": "w-JP-N5-48-01"
+    },
+    {
+     "kind": "word",
+     "text": "木{き}",
+     "reading_kana": "き",
+     "reading_romanized": "ki",
+     "meaning_ko": "나무",
+     "part_of_speech": "명사",
+     "id": "w-JP-N5-48-02"
+    },
+    {
+     "kind": "word",
+     "text": "所{ところ}",
+     "reading_kana": "ところ",
+     "reading_romanized": "tokoro",
+     "meaning_ko": "곳, 장소",
+     "part_of_speech": "명사",
+     "id": "w-JP-N5-48-03"
+    },
+    {
+     "kind": "word",
+     "text": "歩{ある}きます",
+     "reading_kana": "あるきます",
+     "reading_romanized": "arukimasu",
+     "meaning_ko": "걷다",
+     "part_of_speech": "동사",
+     "id": "w-JP-N5-48-04"
+    },
+    {
+     "kind": "word",
+     "text": "傘{かさ}",
+     "reading_kana": "かさ",
+     "reading_romanized": "kasa",
+     "meaning_ko": "우산",
+     "part_of_speech": "명사",
+     "id": "w-JP-N5-48-05"
+    },
+    {
+     "kind": "word",
+     "text": "空{そら}",
+     "reading_kana": "そら",
+     "reading_romanized": "sora",
+     "meaning_ko": "하늘",
+     "part_of_speech": "명사",
+     "id": "w-JP-N5-48-06"
+    }
+   ],
+   "examples": [
+    {
+     "japanese": "今日{きょう}は 日曜日{にちようび}です。いい 天気{てんき}ですね。",
+     "meaning_ko": "오늘은 일요일이에요. 날씨가 좋네요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "朝{あさ} 起{お}きて、顔{かお}を 洗{あら}って、散歩{さんぽ}に 行{い}きます。",
+     "meaning_ko": "아침에 일어나서 얼굴을 씻고 산책하러 가요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "「公園{こうえん}は どんな 所{ところ}ですか。」「静{しず}かな 所{ところ}です。」",
+     "meaning_ko": "“공원은 어떤 곳이에요?” “조용한 곳이에요.”",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "公園{こうえん}に 木{き}が たくさん あります。",
+     "meaning_ko": "공원에 나무가 많이 있어요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "「もう 朝{あさ}ごはんを 食{た}べましたか。」「はい、もう 食{た}べました。」",
+     "meaning_ko": "“벌써 아침밥을 먹었어요?” “네, 벌써 먹었어요.”",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "「宿題{しゅくだい}は もう しましたか。」「いいえ、まだです。」",
+     "meaning_ko": "“숙제는 벌써 했어요?” “아니요, 아직이에요.”",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "今日{きょう}は 少{すこ}し 寒{さむ}いですが、雨{あめ}は 降{ふ}りません。",
+     "meaning_ko": "오늘은 조금 춥지만 비는 내리지 않아요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "今日{きょう}は 空{そら}が きれいです。",
+     "meaning_ko": "오늘은 하늘이 맑고 예뻐요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "公園{こうえん}を 歩{ある}いて、喫茶店{きっさてん}で コーヒーを 飲{の}みます。",
+     "meaning_ko": "공원을 걷고 찻집에서 커피를 마셔요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "店{みせ}で 果物{くだもの}を 少{すこ}し 買{か}って、うちへ 帰{かえ}ります。",
+     "meaning_ko": "가게에서 과일을 조금 사서 집에 가요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "昨日{きのう}は 雨{あめ}でしたから、傘{かさ}を 持{も}って 行{い}きました。",
+     "meaning_ko": "어제는 비가 왔으니까 우산을 들고 갔어요.",
+     "explanation_ko": ""
+    }
+   ],
+   "exercises": [
+    {
+     "type": "single_choice",
+     "prompt_ko": "「どんな 所{ところ}ですか」의 뜻으로 알맞은 것은?",
+     "options": [
+      "어떤 곳이에요?",
+      "어디에 있어요?",
+      "언제 가요?",
+      "누구와 가요?"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "どんな 는 ‘어떤’이므로 종류·성질을 묻는 말입니다.",
+     "id": "JP-N5-48-Q1"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「宿題{しゅくだい}は もう しましたか」「いいえ、まだです」의 대답이 뜻하는 것은?",
+     "options": [
+      "아직 하지 않았다",
+      "이미 했다",
+      "하지 않을 것이다",
+      "숙제가 없다"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "まだです 는 ‘아직이에요’, 즉 아직 하지 않았다는 뜻입니다.",
+     "id": "JP-N5-48-Q2"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「朝{あさ} 起{お}きて、顔{かお}を 洗{あら}って、散歩{さんぽ}に 行{い}きます」의 뜻으로 알맞은 것은?",
+     "options": [
+      "아침에 일어나서 얼굴을 씻고 산책하러 가요",
+      "산책하고 나서 얼굴을 씻어요",
+      "얼굴을 씻고 다시 자요",
+      "아침에 산책하지 않아요"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "て형으로 이어져 ‘일어나서, 씻고, 산책하러 간다’의 순서를 나타냅니다.",
+     "id": "JP-N5-48-Q3"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「今日{きょう}は 少{すこ}し 寒{さむ}いですが、雨{あめ}は（　）。」 (비는 내리지 않아요) ( )에 알맞은 말은?",
+     "options": [
+      "降{ふ}りません",
+      "降{ふ}ります",
+      "降{ふ}りました",
+      "降{ふ}りましょう"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "비가 내리지 않는다는 뜻이므로 부정형 降りません 입니다.",
+     "id": "JP-N5-48-Q4"
+    },
+    {
+     "type": "typing",
+     "prompt_ko": "「散歩{さんぽ}」의 읽기를 로마자로 입력하세요.",
+     "answer_text": "sanpo",
+     "accepted_answers": [
+      "sanpo"
+     ],
+     "explanation_ko": "散歩 = さんぽ(sanpo), ‘산책’입니다.",
+     "id": "JP-N5-48-Q5"
+    },
+    {
+     "type": "typing",
+     "prompt_ko": "「傘{かさ}」의 읽기를 로마자로 입력하세요.",
+     "answer_text": "kasa",
+     "accepted_answers": [
+      "kasa"
+     ],
+     "explanation_ko": "傘 = かさ(kasa), ‘우산’입니다.",
+     "id": "JP-N5-48-Q6"
+    }
+   ],
+   "review_offsets_days": [
+    1,
+    3,
+    7,
+    14,
+    30
+   ],
+   "source_refs": [
+    "JF_IRODORI",
+    "JLPT_LEVELS"
+   ],
+   "content_status": "draft",
+   "schema_validation": "passed",
+   "editor_note_ko": "AI 초안: 자동 형식 검사만 통과, 언어 교육자 검수 전. 단계 구분은 사이트 자체 기준이며 JLPT 공식 목록이 아님."
   }
  ]
 }

@@ -9291,6 +9291,206 @@
     "version": 1,
     "last_revised": "2026-12-02"
    }
+  },
+  {
+   "id": "A1-048",
+   "level": "A1",
+   "track": "foundation",
+   "day": 48,
+   "title_ko": "What's your favorite ...?: 좋아하는 것 묻고 말하기",
+   "objective_ko": "What's your favorite ...? 로 가장 좋아하는 것을 묻고, My favorite ... is ... 로 답한다.",
+   "reference_sources": [
+    {
+     "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2",
+     "publisher": "British Council",
+     "supports": "문법 학습 주제",
+     "checked_at": "2026-12-03"
+    }
+   ],
+   "grammar": {
+    "explanation_ko": "favorite 는 '가장 좋아하는'이라는 뜻의 형용사로, 뒤에 명사를 붙입니다. 가장 좋아하는 것이 무엇인지 물을 때는 What's your favorite + 명사? 라고 하고, My favorite + 명사 + is ... 또는 It's ... 로 답합니다: What's your favorite color? — My favorite color is blue. 명사 자리에는 food, subject, season, sport, movie, singer 같은 말이 들어갑니다. 누구를 좋아하느냐고 사람을 물을 때는 Who's your favorite singer? 처럼 Who 를 써도 됩니다. 다른 사람의 것을 말할 때는 소유 형용사만 바꿉니다: Her favorite snack is chocolate. 이미 배운 like / love 도 함께 쓸 수 있습니다: I love basketball. It's my favorite sport.",
+    "common_mistake_ko": "What's you favorite color?(X) → What's your favorite color? / My favorite color are blue.(X) → My favorite color is blue. (주어가 단수) / I favorite color is blue.(X) → My favorite color is blue."
+   },
+   "vocabulary": [
+    {
+     "word": "favorite",
+     "part_of_speech": "형용사",
+     "meaning_ko": "가장 좋아하는",
+     "example_en": "My favorite food is pasta.",
+     "example_ko": "내가 가장 좋아하는 음식은 파스타예요."
+    },
+    {
+     "word": "subject",
+     "part_of_speech": "명사",
+     "meaning_ko": "과목",
+     "example_en": "My favorite subject is science.",
+     "example_ko": "내가 가장 좋아하는 과목은 과학이에요."
+    },
+    {
+     "word": "season",
+     "part_of_speech": "명사",
+     "meaning_ko": "계절",
+     "example_en": "Spring is my favorite season.",
+     "example_ko": "봄이 내가 가장 좋아하는 계절이에요."
+    },
+    {
+     "word": "singer",
+     "part_of_speech": "명사",
+     "meaning_ko": "가수",
+     "example_en": "Who is your favorite singer?",
+     "example_ko": "가장 좋아하는 가수가 누구예요?"
+    },
+    {
+     "word": "movie",
+     "part_of_speech": "명사",
+     "meaning_ko": "영화",
+     "example_en": "What's your favorite movie?",
+     "example_ko": "가장 좋아하는 영화가 뭐예요?"
+    },
+    {
+     "word": "snack",
+     "part_of_speech": "명사",
+     "meaning_ko": "간식",
+     "example_en": "Her favorite snack is chocolate.",
+     "example_ko": "그녀가 가장 좋아하는 간식은 초콜릿이에요."
+    }
+   ],
+   "examples": [
+    {
+     "en": "What's your favorite color? — My favorite color is blue.",
+     "ko": "가장 좋아하는 색이 뭐예요? — 내가 가장 좋아하는 색은 파란색이에요."
+    },
+    {
+     "en": "What's your favorite food? — It's kimchi stew.",
+     "ko": "가장 좋아하는 음식이 뭐예요? — 김치찌개예요."
+    },
+    {
+     "en": "Who's your favorite singer? — My favorite singer is Adele.",
+     "ko": "가장 좋아하는 가수가 누구예요? — 내가 가장 좋아하는 가수는 아델이에요."
+    },
+    {
+     "en": "What's your favorite subject at school? — Math is my favorite.",
+     "ko": "학교에서 가장 좋아하는 과목이 뭐예요? — 수학이 제일 좋아요."
+    },
+    {
+     "en": "What's your favorite season? — My favorite season is fall. I like the cool weather.",
+     "ko": "가장 좋아하는 계절이 뭐예요? — 가을이에요. 시원한 날씨가 좋아요."
+    },
+    {
+     "en": "What's your favorite movie? — It's an animated movie about a dog.",
+     "ko": "가장 좋아하는 영화가 뭐예요? — 개가 나오는 애니메이션 영화예요."
+    },
+    {
+     "en": "What's your favorite sport? — I love basketball. It's my favorite sport.",
+     "ko": "가장 좋아하는 운동이 뭐예요? — 농구를 아주 좋아해요. 제일 좋아하는 운동이에요."
+    },
+    {
+     "en": "Her favorite snack is chocolate.",
+     "ko": "그녀가 가장 좋아하는 간식은 초콜릿이에요."
+    },
+    {
+     "en": "My brother's favorite subject is science.",
+     "ko": "내 남동생이 가장 좋아하는 과목은 과학이에요."
+    },
+    {
+     "en": "What's your favorite day of the week? — Saturday. I don't work on Saturday.",
+     "ko": "한 주 중 가장 좋아하는 요일이 뭐예요? — 토요일이에요. 토요일에는 일하지 않아요."
+    }
+   ],
+   "questions": [
+    {
+     "type": "single_choice",
+     "stem": "What's your ___ color? — Blue.",
+     "choices": [
+      "favorite",
+      "favorites",
+      "a favorite",
+      "favoriting"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "favorite 는 명사 앞에 오는 형용사입니다: your favorite color.",
+     "error_tag": "favorite-adjective",
+     "id": "A1-048-Q1"
+    },
+    {
+     "type": "single_choice",
+     "stem": "___ is your favorite season? — Spring.",
+     "choices": [
+      "What",
+      "Who",
+      "Where",
+      "Why"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "계절을 묻는 말이므로 What 입니다. Who 는 사람, Where 는 장소, Why 는 이유를 묻습니다.",
+     "error_tag": "what-favorite",
+     "id": "A1-048-Q2"
+    },
+    {
+     "type": "single_choice",
+     "stem": "'What's your favorite food?' 에 알맞은 대답은?",
+     "choices": [
+      "My favorite food is pasta.",
+      "I'm twenty years old.",
+      "It's at seven o'clock.",
+      "Yes, I do."
+     ],
+     "answer_index": 0,
+     "explanation_ko": "좋아하는 음식을 묻는 질문에는 음식 이름으로 답합니다.",
+     "error_tag": "answer",
+     "id": "A1-048-Q3"
+    },
+    {
+     "type": "single_choice",
+     "stem": "올바른 문장은?",
+     "choices": [
+      "My favorite subject is English.",
+      "My favorite subject are English.",
+      "I favorite subject is English.",
+      "My favorite subject English."
+     ],
+     "answer_index": 0,
+     "explanation_ko": "주어 My favorite subject 는 단수이므로 is 를 쓰고, 동사가 꼭 있어야 합니다.",
+     "error_tag": "sentence",
+     "id": "A1-048-Q4"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 알맞은 한 단어를 쓰세요: What's ___ favorite color? (너의)",
+     "answer_text": "your",
+     "accepted_answers": [
+      "your"
+     ],
+     "explanation_ko": "'너의'는 소유 형용사 your 입니다.",
+     "error_tag": "your-typing",
+     "id": "A1-048-Q5"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 알맞은 한 단어를 쓰세요: A: What's your favorite sport? B: My ___ sport is tennis. (가장 좋아하는)",
+     "answer_text": "favorite",
+     "accepted_answers": [
+      "favorite",
+      "favourite"
+     ],
+     "explanation_ko": "'가장 좋아하는'은 favorite 입니다.",
+     "error_tag": "favorite-typing",
+     "id": "A1-048-Q6"
+    }
+   ],
+   "output_task": {
+    "prompt_ko": "What's your favorite ...? 로 질문을 하나 쓰고, 내 대답도 한 문장으로 써 보세요.",
+    "example_answer_en": "A: What's your favorite season? B: My favorite season is summer. I love the sea.",
+    "note_ko": "예시 정답만 가능한 것은 아닙니다."
+   },
+   "publish_date": "2026-12-03",
+   "estimated_minutes": 15,
+   "content_kind": "original_practice",
+   "review_status": "draft",
+   "revision": {
+    "version": 1,
+    "last_revised": "2026-12-03"
+   }
   }
  ]
 }

@@ -9067,6 +9067,205 @@
     "version": 1,
     "last_revised": "2026-12-02"
    }
+  },
+  {
+   "id": "B2-047",
+   "level": "B2",
+   "track": "general",
+   "day": 47,
+   "title_ko": "needn't have + 과거분사 / didn't need to: 하지 않아도 됐던 일 말하기",
+   "objective_ko": "needn't have + 과거분사 로 '했지만 필요 없었던 일'을 말하고, didn't need to 와 구별한다.",
+   "reference_sources": [
+    {
+     "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2",
+     "publisher": "British Council",
+     "supports": "문법 학습 주제",
+     "checked_at": "2026-12-03"
+    }
+   ],
+   "grammar": {
+    "explanation_ko": "needn't have + 과거분사는 '그럴 필요가 없었는데 (이미) 했다'는 뜻입니다: You needn't have bought a gift. (선물을 샀는데 사실 필요 없었다) 반면 didn't need to + 동사원형은 '필요가 없었다'는 사실만 말하고, 실제로 했는지는 문맥으로 판단합니다: I didn't need to get up early today, so I stayed in bed. 했는데 필요 없었다는 점을 강조하려면 needn't have 를 씁니다. 또 shouldn't have + 과거분사는 '하지 말았어야 했다'는 잘못에 대한 후회·비난이므로, 필요 없었을 뿐 잘못은 아닌 needn't have 와 구별합니다.",
+    "common_mistake_ko": "You needn't to have come.(X) → You needn't have come. / You needn't have to come.(X) → You needn't have come. / You needn't have came.(X) → needn't have come (뒤는 과거분사)"
+   },
+   "vocabulary": [
+    {
+     "word": "unnecessary",
+     "part_of_speech": "형용사",
+     "meaning_ko": "불필요한",
+     "example_en": "The extra fee was unnecessary.",
+     "example_ko": "추가 요금은 필요 없는 것이었어요."
+    },
+    {
+     "word": "in advance",
+     "part_of_speech": "부사구",
+     "meaning_ko": "미리",
+     "example_en": "We booked the tickets in advance.",
+     "example_ko": "우리는 표를 미리 예매했어요."
+    },
+    {
+     "word": "precaution",
+     "part_of_speech": "명사",
+     "meaning_ko": "예방 조치, 대비",
+     "example_en": "I took an umbrella as a precaution.",
+     "example_ko": "대비로 우산을 챙겼어요."
+    },
+    {
+     "word": "extra",
+     "part_of_speech": "형용사",
+     "meaning_ko": "여분의, 추가의",
+     "example_en": "I brought an extra sandwich.",
+     "example_ko": "샌드위치를 하나 더 가져왔어요."
+    },
+    {
+     "word": "waste",
+     "part_of_speech": "동사",
+     "meaning_ko": "낭비하다",
+     "example_en": "We wasted a lot of time.",
+     "example_ko": "우리는 많은 시간을 낭비했어요."
+    },
+    {
+     "word": "apologize",
+     "part_of_speech": "동사",
+     "meaning_ko": "사과하다",
+     "example_en": "He apologized for being late.",
+     "example_ko": "그는 늦은 것을 사과했어요."
+    }
+   ],
+   "examples": [
+    {
+     "en": "You needn't have bought a gift. The party was just for family.",
+     "ko": "선물을 살 필요 없었는데요. 가족끼리만 하는 파티였어요."
+    },
+    {
+     "en": "I needn't have hurried. The train was twenty minutes late.",
+     "ko": "서두를 필요가 없었어요. 기차가 20분 늦었거든요."
+    },
+    {
+     "en": "We needn't have booked a table. The restaurant was almost empty.",
+     "ko": "자리를 예약할 필요가 없었어요. 식당이 거의 비어 있었거든요."
+    },
+    {
+     "en": "She needn't have taken an umbrella. It didn't rain.",
+     "ko": "그녀는 우산을 가져갈 필요가 없었어요. 비가 오지 않았거든요."
+    },
+    {
+     "en": "I didn't need to wake up early today, so I slept until nine.",
+     "ko": "오늘은 일찍 일어날 필요가 없어서 9시까지 잤어요."
+    },
+    {
+     "en": "He didn't need to pay for parking because it was free after six.",
+     "ko": "6시 이후에는 무료라서 그는 주차비를 낼 필요가 없었어요."
+    },
+    {
+     "en": "You needn't have brought so much food. We have plenty.",
+     "ko": "음식을 그렇게 많이 가져올 필요 없었어요. 많이 있거든요."
+    },
+    {
+     "en": "I'm sorry I called so late. — You needn't have apologized.",
+     "ko": "늦게 전화해서 미안해요. — 사과할 필요 없었어요."
+    },
+    {
+     "en": "I shouldn't have shouted at him. That was a mistake.",
+     "ko": "그에게 소리치지 말았어야 했어요. 그건 실수였어요."
+    },
+    {
+     "en": "I took a taxi, but I needn't have. The bus came right after.",
+     "ko": "택시를 탔는데 그럴 필요가 없었어요. 바로 뒤에 버스가 왔거든요."
+    }
+   ],
+   "questions": [
+    {
+     "type": "single_choice",
+     "stem": "It didn't rain, so she ___ an umbrella.",
+     "choices": [
+      "needn't have taken",
+      "needn't to take",
+      "didn't need have taken",
+      "needn't had taken"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "우산을 가져갔지만 필요 없었다는 뜻이므로 needn't have + 과거분사 입니다.",
+     "error_tag": "needn't-have",
+     "id": "B2-047-Q1"
+    },
+    {
+     "type": "single_choice",
+     "stem": "'You needn't have brought food.' 의 뜻으로 알맞은 것은?",
+     "choices": [
+      "음식을 가져왔는데 사실 필요 없었다",
+      "음식을 가져오지 말았어야 했다(잘못)",
+      "음식을 가져올 수 없었다",
+      "음식을 반드시 가져와야 했다"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "needn't have + 과거분사는 한 일이 필요 없었다는 뜻입니다. 잘못이라는 뜻은 shouldn't have 입니다.",
+     "error_tag": "meaning",
+     "id": "B2-047-Q2"
+    },
+    {
+     "type": "single_choice",
+     "stem": "I ___ get up early today, so I stayed in bed.",
+     "choices": [
+      "didn't need to",
+      "needn't have",
+      "didn't must",
+      "mustn't"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "필요가 없었다는 사실을 말하는 didn't need to + 동사원형 입니다. needn't have 뒤에는 과거분사가 와야 합니다.",
+     "error_tag": "didn't-need-to",
+     "id": "B2-047-Q3"
+    },
+    {
+     "type": "single_choice",
+     "stem": "올바른 문장은?",
+     "choices": [
+      "You needn't have come.",
+      "You needn't to have come.",
+      "You needn't have to come.",
+      "You needn't have came."
+     ],
+     "answer_index": 0,
+     "explanation_ko": "needn't have 뒤에는 과거분사(come)가 옵니다.",
+     "error_tag": "form",
+     "id": "B2-047-Q4"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 알맞은 한 단어를 쓰세요: I took a taxi, but I needn't ___. The bus came right away.",
+     "answer_text": "have",
+     "accepted_answers": [
+      "have"
+     ],
+     "explanation_ko": "needn't have (taken) 에서 반복되는 부분은 생략하고 needn't have 로 끝낼 수 있습니다.",
+     "error_tag": "have-typing",
+     "id": "B2-047-Q5"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 알맞은 단어를 쓰세요: We needn't have ___ so early. The shop opened late. (leave 의 과거분사)",
+     "answer_text": "left",
+     "accepted_answers": [
+      "left"
+     ],
+     "explanation_ko": "leave 의 과거분사는 left 입니다.",
+     "error_tag": "participle-typing",
+     "id": "B2-047-Q6"
+    }
+   ],
+   "output_task": {
+    "prompt_ko": "needn't have 를 써서 '했지만 필요 없었던 일'을 두 문장으로 써 보세요.",
+    "example_answer_en": "I needn't have brought my laptop. The meeting was online.",
+    "note_ko": "예시 정답만 가능한 것은 아닙니다."
+   },
+   "publish_date": "2026-12-03",
+   "estimated_minutes": 15,
+   "content_kind": "original_practice",
+   "review_status": "draft",
+   "revision": {
+    "version": 1,
+    "last_revised": "2026-12-03"
+   }
   }
  ]
 }

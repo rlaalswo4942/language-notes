@@ -10051,6 +10051,231 @@
    "content_status": "draft",
    "schema_validation": "passed",
    "editor_note_ko": "AI 초안: 자동 형식 검사만 통과, 언어 교육자 검수 전. 단계 구분은 사이트 자체 기준이며 JLPT 공식 목록이 아님."
+  },
+  {
+   "id": "JP-N3-47",
+   "day_index": 47,
+   "week_index": 7,
+   "level": "N3",
+   "unit_id": "N3-W07",
+   "lesson_type": "new",
+   "title_ko": "〜しかない: ~밖에 없다, ~할 수밖에 없다",
+   "objective_ko": "名詞 + しか + ない 로 ‘~밖에 없다’, 동사 사전형 + しかない 로 ‘~할 수밖에 없다’고 말한다.",
+   "estimated_minutes": 15,
+   "prerequisite_lesson_ids": [
+    "JP-N3-46"
+   ],
+   "explanation_ko": "〜しか 는 뒤에 반드시 부정 표현이 와서 ‘~밖에 (없다)’라는 뜻을 나타냅니다: 財布{さいふ}に千円{せんえん}しかない。 시간·수량이 적다는 불만이나 아쉬움이 담깁니다. 동사 사전형에 붙은 〜しかない 는 ‘다른 방법이 없으니 ~할 수밖에 없다’는 뜻입니다: 終電{しゅうでん}に乗{の}り遅{おく}れたので、タクシーで帰{かえ}るしかない。 선택지가 하나뿐이어서 각오하고 하겠다는 어감이 있습니다. 비슷한 〜わけにはいかない 는 ‘사정상 ~할 수 없다’는 뜻으로 방향이 반대이고, 〜ざるを得ない 는 같은 뜻을 더 문어적으로 말하는 표현입니다. 〜しか 는 だけ 와 달리 뒤에 부정이 필요합니다: 水{みず}だけ飲{の}む / 水{みず}しか飲{の}まない.",
+   "usage_notes": [
+    "名詞 + しか + 부정: ~밖에 없다·~뿐이다.",
+    "동사 사전형 + しかない: 다른 방법이 없어 ~할 수밖에 없다.",
+    "〜しか 뒤에는 항상 부정 표현이 온다.",
+    "〜わけにはいかない(~할 수 없다)와 구별한다."
+   ],
+   "common_mistakes": [
+    "水{みず}しか飲{の}みます(X) → 水{みず}しか飲{の}まない(O) — 〜しか 뒤는 부정",
+    "帰{かえ}ったしかない(X) → 帰{かえ}るしかない(O) — 사전형에 붙는다",
+    "千円{せんえん}しかある(X) → 千円{せんえん}しかない(O)"
+   ],
+   "new_items": [
+    {
+     "kind": "word",
+     "text": "終電{しゅうでん}",
+     "reading_kana": "しゅうでん",
+     "reading_romanized": "shuuden",
+     "meaning_ko": "마지막 전철",
+     "part_of_speech": "명사",
+     "id": "w-JP-N3-47-01"
+    },
+    {
+     "kind": "word",
+     "text": "手段{しゅだん}",
+     "reading_kana": "しゅだん",
+     "reading_romanized": "shudan",
+     "meaning_ko": "수단",
+     "part_of_speech": "명사",
+     "id": "w-JP-N3-47-02"
+    },
+    {
+     "kind": "word",
+     "text": "覚悟{かくご}",
+     "reading_kana": "かくご",
+     "reading_romanized": "kakugo",
+     "meaning_ko": "각오",
+     "part_of_speech": "명사・する동사",
+     "id": "w-JP-N3-47-03"
+    },
+    {
+     "kind": "word",
+     "text": "頼{たよ}る",
+     "reading_kana": "たよる",
+     "reading_romanized": "tayoru",
+     "meaning_ko": "의지하다",
+     "part_of_speech": "동사",
+     "id": "w-JP-N3-47-04"
+    },
+    {
+     "kind": "word",
+     "text": "我慢{がまん}",
+     "reading_kana": "がまん",
+     "reading_romanized": "gaman",
+     "meaning_ko": "참음, 인내",
+     "part_of_speech": "명사・する동사",
+     "id": "w-JP-N3-47-05"
+    },
+    {
+     "kind": "word",
+     "text": "残{のこ}る",
+     "reading_kana": "のこる",
+     "reading_romanized": "nokoru",
+     "meaning_ko": "남다",
+     "part_of_speech": "동사",
+     "id": "w-JP-N3-47-06"
+    }
+   ],
+   "examples": [
+    {
+     "japanese": "財布{さいふ}に千円{せんえん}しかない。",
+     "meaning_ko": "지갑에 천 엔밖에 없다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "終電{しゅうでん}に乗{の}り遅{おく}れたので、タクシーで帰{かえ}るしかない。",
+     "meaning_ko": "막차를 놓쳐서 택시로 돌아갈 수밖에 없다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "試験{しけん}まであと三日{みっか}しかない。",
+     "meaning_ko": "시험까지 앞으로 사흘밖에 없다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "ほかに手段{しゅだん}がないのだから、自分{じぶん}でやるしかない。",
+     "meaning_ko": "달리 수단이 없으니 직접 할 수밖에 없다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "雨{あめ}が止{や}まないなら、今日{きょう}は中止{ちゅうし}するしかない。",
+     "meaning_ko": "비가 그치지 않으면 오늘은 중지할 수밖에 없다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "ここまで来{き}たら、覚悟{かくご}を決{き}めて進{すす}むしかない。",
+     "meaning_ko": "여기까지 왔으니 각오를 하고 나아갈 수밖에 없다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "彼{かれ}は朝{あさ}、水{みず}しか飲{の}まない。",
+     "meaning_ko": "그는 아침에 물밖에 마시지 않는다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "治{なお}るまでは、痛{いた}みを我慢{がまん}するしかない。",
+     "meaning_ko": "나을 때까지는 통증을 참을 수밖에 없다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "頼{たよ}れる人{ひと}は、もう君{きみ}しかいない。",
+     "meaning_ko": "의지할 사람은 이제 너밖에 없다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "この仕事{しごと}を続{つづ}けるには、毎日{まいにち}練習{れんしゅう}するしかない。",
+     "meaning_ko": "이 일을 계속하려면 매일 연습할 수밖에 없다.",
+     "explanation_ko": ""
+    }
+   ],
+   "exercises": [
+    {
+     "type": "single_choice",
+     "prompt_ko": "「財布{さいふ}に千円{せんえん}（　）ない。」 ‘천 엔밖에 없다’가 되도록 ( )에 알맞은 말은?",
+     "options": [
+      "しか",
+      "だけ",
+      "さえ",
+      "ばかり"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "〜しか 는 뒤에 부정 ない 가 와서 ‘~밖에 없다’가 됩니다.",
+     "id": "JP-N3-47-Q1"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「タクシーで帰{かえ}るしかない」의 뜻으로 알맞은 것은?",
+     "options": [
+      "택시로 돌아갈 수밖에 없다",
+      "택시로 돌아갈 필요는 없다",
+      "택시로 돌아가서는 안 된다",
+      "택시로 돌아가고 싶지 않다"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "사전형 + しかない 는 다른 방법이 없어 ~할 수밖에 없다는 뜻입니다.",
+     "id": "JP-N3-47-Q2"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「時間{じかん}がないので、今日中{きょうじゅう}に終{お}わらせる（　）。」 ‘끝낼 수밖에 없다’가 되도록 ( )에 알맞은 말은?",
+     "options": [
+      "しかない",
+      "ことはない",
+      "わけがない",
+      "かもしれない"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "방법이 하나뿐일 때는 しかない 입니다. ことはない 는 ‘~할 필요는 없다’입니다.",
+     "id": "JP-N3-47-Q3"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "올바른 문장은?",
+     "options": [
+      "水{みず}しか飲{の}まない",
+      "水{みず}しか飲{の}む",
+      "水{みず}しか飲{の}んでいる",
+      "水{みず}しか飲{の}みたい"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "〜しか 뒤에는 부정이 와야 하므로 飲まない 입니다.",
+     "id": "JP-N3-47-Q4"
+    },
+    {
+     "type": "typing",
+     "prompt_ko": "「終電{しゅうでん}」의 읽기를 로마자로 입력하세요.",
+     "answer_text": "shuuden",
+     "accepted_answers": [
+      "shuuden",
+      "shuden",
+      "syuuden",
+      "syuden"
+     ],
+     "explanation_ko": "終電 = しゅうでん(shuuden), ‘마지막 전철’입니다.",
+     "id": "JP-N3-47-Q5"
+    },
+    {
+     "type": "typing",
+     "prompt_ko": "「覚悟{かくご}」의 읽기를 로마자로 입력하세요.",
+     "answer_text": "kakugo",
+     "accepted_answers": [
+      "kakugo"
+     ],
+     "explanation_ko": "覚悟 = かくご(kakugo), ‘각오’입니다.",
+     "id": "JP-N3-47-Q6"
+    }
+   ],
+   "review_offsets_days": [
+    1,
+    3,
+    7,
+    14,
+    30
+   ],
+   "source_refs": [
+    "JF_IRODORI",
+    "JLPT_LEVELS"
+   ],
+   "content_status": "draft",
+   "schema_validation": "passed",
+   "editor_note_ko": "AI 초안: 자동 형식 검사만 통과, 언어 교육자 검수 전. 단계 구분은 사이트 자체 기준이며 JLPT 공식 목록이 아님."
   }
  ]
 }

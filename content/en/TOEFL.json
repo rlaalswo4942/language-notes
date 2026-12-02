@@ -7786,6 +7786,203 @@
     "version": 1,
     "last_revised": "2026-12-02"
    }
+  },
+  {
+   "id": "TOEFL-041",
+   "level": "TOEFL",
+   "track": "toefl",
+   "day": 41,
+   "title_ko": "TOEFL 2026 Listen to an Announcement 3: 장소 변경·이유·이용 조건 찾기",
+   "objective_ko": "공지에서 바뀐 장소와 변경 이유, 이용 조건, 금지 사항을 구별해 찾는다.",
+   "reference_sources": [
+    {
+     "url": "https://www.ets.org/content/ets-org/language-master/ko/home/toefl/test-takers/ibt/about/content.html",
+     "publisher": "ETS",
+     "supports": "2026 형식 유형명",
+     "checked_at": "2026-12-03"
+    }
+   ],
+   "grammar": {
+    "explanation_ko": "2026-01-21 이후 TOEFL iBT Listening에는 Listen to an Announcement 유형이 안내되어 있습니다(공식 안내 유형명). 이 사이트는 소리가 없으므로 아래는 공지문을 글로 읽는 비공식 자체 연습입니다. 이번에는 교통 안내 공지에서 다섯 가지를 차례로 찾습니다. ① 목적: 무엇이 바뀌었는가. ② 변경: instead of 앞이 새 장소입니다. ③ 이유: because of 뒤. ④ 조건: must, at least 뒤의 행동과 시간. ⑤ 금지: not allowed 앞의 대상. 숫자(fifteen minutes, thirty minutes)가 여러 개 나오므로 '무엇의 숫자인가'를 구별하세요. 점수를 예측하는 자료가 아닙니다.",
+    "common_mistake_ko": "이전 장소(the main gate)를 새 출발 장소로 착각하는 실수 → instead of 앞의 Science Building 이 새 장소입니다. / 셔틀 간격(fifteen minutes)과 밴 예약 시간(thirty minutes)을 섞는 실수 / 허용되는 것과 금지된 것(bicycles)을 반대로 고르는 실수"
+   },
+   "vocabulary": [
+    {
+     "word": "shuttle",
+     "part_of_speech": "명사",
+     "meaning_ko": "셔틀버스",
+     "example_en": "The shuttle runs every fifteen minutes.",
+     "example_ko": "셔틀은 15분마다 다녀요."
+    },
+    {
+     "word": "construction",
+     "part_of_speech": "명사",
+     "meaning_ko": "공사",
+     "example_en": "Construction will continue until March.",
+     "example_ko": "공사는 3월까지 계속될 거예요."
+    },
+    {
+     "word": "departure",
+     "part_of_speech": "명사",
+     "meaning_ko": "출발",
+     "example_en": "The departure point has changed.",
+     "example_ko": "출발 지점이 바뀌었어요."
+    },
+    {
+     "word": "pickup",
+     "part_of_speech": "명사",
+     "meaning_ko": "(차로) 태우러 오기",
+     "example_en": "Please call before your pickup time.",
+     "example_ko": "탑승 시간 전에 전화해 주세요."
+    },
+    {
+     "word": "bicycle",
+     "part_of_speech": "명사",
+     "meaning_ko": "자전거",
+     "example_en": "Bicycles are not allowed on the shuttle.",
+     "example_ko": "셔틀에는 자전거를 가지고 탈 수 없어요."
+    },
+    {
+     "word": "run",
+     "part_of_speech": "동사",
+     "meaning_ko": "(버스 등이) 운행하다",
+     "example_en": "The bus runs every ten minutes.",
+     "example_ko": "버스는 10분마다 운행해요."
+    }
+   ],
+   "examples": [
+    {
+     "en": "The announcement is about a change to the North Campus shuttle.",
+     "ko": "공지는 북캠퍼스 셔틀의 변경에 대한 거예요."
+    },
+    {
+     "en": "The shuttle will leave from the Science Building instead of the main gate.",
+     "ko": "셔틀은 정문 대신 과학관에서 출발해요."
+    },
+    {
+     "en": "Construction near the main gate will continue until the end of March.",
+     "ko": "정문 근처 공사는 3월 말까지 계속돼요."
+    },
+    {
+     "en": "The shuttle will run every fifteen minutes between 8 a.m. and 6 p.m.",
+     "ko": "셔틀은 오전 8시부터 오후 6시까지 15분마다 운행해요."
+    },
+    {
+     "en": "After 6 p.m., students can call the evening van service.",
+     "ko": "오후 6시 이후에는 저녁 밴 서비스를 부를 수 있어요."
+    },
+    {
+     "en": "Students must call at least thirty minutes before the pickup time.",
+     "ko": "학생들은 탑승 시간 최소 30분 전에 전화해야 해요."
+    },
+    {
+     "en": "Bicycles are not allowed on the shuttle.",
+     "ko": "셔틀에는 자전거를 가지고 탈 수 없어요."
+    },
+    {
+     "en": "A map of the new stop is on the Transportation Services website.",
+     "ko": "새 정류장 지도는 교통 서비스 웹사이트에 있어요."
+    },
+    {
+     "en": "The speaker uses 'please note' to point out an important rule.",
+     "ko": "화자는 'please note' 로 중요한 규칙을 짚어요."
+    }
+   ],
+   "questions": [
+    {
+     "type": "single_choice",
+     "stem": "공지(글로 읽는 연습): 'Attention students. This is a message from Campus Transportation Services. Beginning Monday, the North Campus shuttle will leave from the Science Building instead of the main gate, because of new construction near the main gate that will continue until the end of March. The shuttle will run every fifteen minutes between 8 a.m. and 6 p.m. Students who need a ride after 6 p.m. can call the evening van service, but they must call at least thirty minutes before the pickup time. Please note that bicycles are not allowed on the shuttle. For a map of the new stop, visit the Transportation Services website. Thank you.' 질문: What is the main purpose of the announcement?",
+     "choices": [
+      "To announce a change in where the shuttle leaves from",
+      "To say the shuttle service will end",
+      "To ask students to ride bicycles",
+      "To sell tickets for the evening van"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "공지는 셔틀 출발 장소가 정문에서 과학관으로 바뀐다고 알립니다.",
+     "error_tag": "purpose",
+     "id": "TOEFL-041-Q1"
+    },
+    {
+     "type": "single_choice",
+     "stem": "공지(글로 읽는 연습): 'Attention students. This is a message from Campus Transportation Services. Beginning Monday, the North Campus shuttle will leave from the Science Building instead of the main gate, because of new construction near the main gate that will continue until the end of March. The shuttle will run every fifteen minutes between 8 a.m. and 6 p.m. Students who need a ride after 6 p.m. can call the evening van service, but they must call at least thirty minutes before the pickup time. Please note that bicycles are not allowed on the shuttle. For a map of the new stop, visit the Transportation Services website. Thank you.' 질문: Why is the shuttle stop changing?",
+     "choices": [
+      "There is construction near the main gate.",
+      "The Science Building is closing.",
+      "There are too many bicycles.",
+      "The evening van is broken."
+     ],
+     "answer_index": 0,
+     "explanation_ko": "because of new construction near the main gate 에 이유가 나옵니다.",
+     "error_tag": "reason",
+     "id": "TOEFL-041-Q2"
+    },
+    {
+     "type": "single_choice",
+     "stem": "공지(글로 읽는 연습): 'Attention students. This is a message from Campus Transportation Services. Beginning Monday, the North Campus shuttle will leave from the Science Building instead of the main gate, because of new construction near the main gate that will continue until the end of March. The shuttle will run every fifteen minutes between 8 a.m. and 6 p.m. Students who need a ride after 6 p.m. can call the evening van service, but they must call at least thirty minutes before the pickup time. Please note that bicycles are not allowed on the shuttle. For a map of the new stop, visit the Transportation Services website. Thank you.' 질문: What must students do to use the evening van service?",
+     "choices": [
+      "Call at least thirty minutes before the pickup time",
+      "Visit the website one day before",
+      "Wait at the main gate after 6 p.m.",
+      "Bring a bicycle to the Science Building"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "must call at least thirty minutes before the pickup time 이 조건입니다.",
+     "error_tag": "condition",
+     "id": "TOEFL-041-Q3"
+    },
+    {
+     "type": "single_choice",
+     "stem": "공지(글로 읽는 연습): 'Attention students. This is a message from Campus Transportation Services. Beginning Monday, the North Campus shuttle will leave from the Science Building instead of the main gate, because of new construction near the main gate that will continue until the end of March. The shuttle will run every fifteen minutes between 8 a.m. and 6 p.m. Students who need a ride after 6 p.m. can call the evening van service, but they must call at least thirty minutes before the pickup time. Please note that bicycles are not allowed on the shuttle. For a map of the new stop, visit the Transportation Services website. Thank you.' 질문: What is NOT allowed on the shuttle?",
+     "choices": [
+      "Bicycles",
+      "Backpacks",
+      "Phones",
+      "Umbrellas"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "Bicycles are not allowed on the shuttle. 이라고 합니다. 나머지는 언급되지 않았습니다.",
+     "error_tag": "not-allowed",
+     "id": "TOEFL-041-Q4"
+    },
+    {
+     "type": "typing",
+     "stem": "공지(글로 읽는 연습): 'Attention students. This is a message from Campus Transportation Services. Beginning Monday, the North Campus shuttle will leave from the Science Building instead of the main gate, because of new construction near the main gate that will continue until the end of March. The shuttle will run every fifteen minutes between 8 a.m. and 6 p.m. Students who need a ride after 6 p.m. can call the evening van service, but they must call at least thirty minutes before the pickup time. Please note that bicycles are not allowed on the shuttle. For a map of the new stop, visit the Transportation Services website. Thank you.' 질문: How often will the shuttle run between 8 a.m. and 6 p.m.? Every ___ minutes. (숫자)",
+     "answer_text": "15",
+     "accepted_answers": [
+      "15",
+      "fifteen"
+     ],
+     "explanation_ko": "The shuttle will run every fifteen minutes. 입니다. thirty minutes 는 밴 호출 시간입니다.",
+     "error_tag": "number-typing",
+     "id": "TOEFL-041-Q5"
+    },
+    {
+     "type": "typing",
+     "stem": "공지(글로 읽는 연습): 'Attention students. This is a message from Campus Transportation Services. Beginning Monday, the North Campus shuttle will leave from the Science Building instead of the main gate, because of new construction near the main gate that will continue until the end of March. The shuttle will run every fifteen minutes between 8 a.m. and 6 p.m. Students who need a ride after 6 p.m. can call the evening van service, but they must call at least thirty minutes before the pickup time. Please note that bicycles are not allowed on the shuttle. For a map of the new stop, visit the Transportation Services website. Thank you.' 질문: Until when will the construction continue? (달 이름, 영어 한 단어)",
+     "answer_text": "March",
+     "accepted_answers": [
+      "March",
+      "march"
+     ],
+     "explanation_ko": "construction ... will continue until the end of March. 입니다.",
+     "error_tag": "date-typing",
+     "id": "TOEFL-041-Q6"
+    }
+   ],
+   "output_task": {
+    "prompt_ko": "셔틀버스의 장소가 바뀐다는 짧은 공지를 영어 두 문장으로 써 보세요.",
+    "example_answer_en": "The bus will leave from the library instead of the gate. Please arrive five minutes early.",
+    "note_ko": "예시 정답만 가능한 것은 아닙니다."
+   },
+   "publish_date": "2026-12-03",
+   "estimated_minutes": 15,
+   "content_kind": "original_practice",
+   "review_status": "draft",
+   "revision": {
+    "version": 1,
+    "last_revised": "2026-12-03"
+   }
   }
  ]
 }

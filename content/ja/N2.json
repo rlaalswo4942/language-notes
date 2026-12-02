@@ -10011,6 +10011,229 @@
    "content_status": "draft",
    "schema_validation": "passed",
    "editor_note_ko": "AI 초안: 자동 형식 검사만 통과, 언어 교육자 검수 전. 단계 구분은 사이트 자체 기준이며 JLPT 공식 목록이 아님."
+  },
+  {
+   "id": "JP-N2-47",
+   "day_index": 47,
+   "week_index": 7,
+   "level": "N2",
+   "unit_id": "N2-W07",
+   "lesson_type": "new",
+   "title_ko": "〜とはいえ: ~라고는 하지만",
+   "objective_ko": "〜とはいえ 로 앞의 사실을 인정하면서도 그것에서 예상되는 것과 다른 내용을 이어 말한다.",
+   "estimated_minutes": 15,
+   "prerequisite_lesson_ids": [
+    "JP-N2-46"
+   ],
+   "explanation_ko": "〜とはいえ 는 ‘~라고는 하지만, ~라고 해도’라는 뜻으로, 앞의 내용을 사실로 인정하면서 거기서 예상되는 것과 다른 판단을 뒤에 말합니다: 春{はる}とはいえ、朝晩{あさばん}はまだ冷{ひ}え込{こ}む。 명사・형용사・동사의 보통형에 붙습니다 (初心者{しょしんしゃ}とはいえ / 値段{ねだん}が安{やす}いとはいえ / 合格{ごうかく}したとはいえ). 뒤에는 앞과 대조되는 화자의 판단·평가가 옵니다. 〜ものの 와 비슷하지만 〜とはいえ 는 ‘春{はる}’ 같은 이름이나 상식적인 기대를 앞에 두고 쓰기 좋고, 문어에서 자주 씁니다. 앞의 내용은 이미 사실로 인정된 것이어야 하며, 뒤에는 그것에서 당연히 예상되는 내용이 오지 않습니다.",
+   "usage_notes": [
+    "명사・보통형 + とはいえ: ~라고는 하지만.",
+    "앞의 사실을 인정한 뒤 예상과 다른 내용을 뒤에 둔다.",
+    "〜ものの 와 비슷하며 문어적이다.",
+    "뒤에는 화자의 판단·평가가 온다."
+   ],
+   "common_mistakes": [
+    "春{はる}とはいえ、今日{きょう}は暖{あたた}かい(X: 예상과 같은 내용) → 春{はる}とはいえ、今日{きょう}はまだ寒{さむ}い(O)",
+    "春{はる}はいえ(X) → 春{はる}とはいえ(O) — と 를 빠뜨리지 않는다",
+    "初心者{しょしんしゃ}とはいえ、ルールを守{まも}らなくてもいい(X: 어색한 결론) → 初心者{しょしんしゃ}とはいえ、基本{きほん}的{てき}なルールは守{まも}らなければならない(O)"
+   ],
+   "new_items": [
+    {
+     "kind": "word",
+     "text": "初心者{しょしんしゃ}",
+     "reading_kana": "しょしんしゃ",
+     "reading_romanized": "shoshinsha",
+     "meaning_ko": "초보자",
+     "part_of_speech": "명사",
+     "id": "w-JP-N2-47-01"
+    },
+    {
+     "kind": "word",
+     "text": "評価{ひょうか}",
+     "reading_kana": "ひょうか",
+     "reading_romanized": "hyouka",
+     "meaning_ko": "평가",
+     "part_of_speech": "명사・する동사",
+     "id": "w-JP-N2-47-02"
+    },
+    {
+     "kind": "word",
+     "text": "厳{きび}しい",
+     "reading_kana": "きびしい",
+     "reading_romanized": "kibishii",
+     "meaning_ko": "엄하다, 혹독하다",
+     "part_of_speech": "い형용사",
+     "id": "w-JP-N2-47-03"
+    },
+    {
+     "kind": "word",
+     "text": "実力{じつりょく}",
+     "reading_kana": "じつりょく",
+     "reading_romanized": "jitsuryoku",
+     "meaning_ko": "실력",
+     "part_of_speech": "명사",
+     "id": "w-JP-N2-47-04"
+    },
+    {
+     "kind": "word",
+     "text": "余裕{よゆう}",
+     "reading_kana": "よゆう",
+     "reading_romanized": "yoyuu",
+     "meaning_ko": "여유",
+     "part_of_speech": "명사",
+     "id": "w-JP-N2-47-05"
+    },
+    {
+     "kind": "word",
+     "text": "油断{ゆだん}",
+     "reading_kana": "ゆだん",
+     "reading_romanized": "yudan",
+     "meaning_ko": "방심",
+     "part_of_speech": "명사・する동사",
+     "id": "w-JP-N2-47-06"
+    }
+   ],
+   "examples": [
+    {
+     "japanese": "春{はる}とはいえ、朝晩{あさばん}はまだ冷{ひ}え込{こ}む。",
+     "meaning_ko": "봄이라고는 하지만 아침저녁은 아직 쌀쌀하다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "初心者{しょしんしゃ}とはいえ、基本的{きほんてき}なルールは守{まも}らなければならない。",
+     "meaning_ko": "초보자라고는 하지만 기본적인 규칙은 지켜야 한다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "いくら親友{しんゆう}とはいえ、お金{かね}の貸{か}し借{か}りは慎重{しんちょう}にすべきだ。",
+     "meaning_ko": "아무리 친한 친구라고는 하지만 돈거래는 신중히 해야 한다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "値段{ねだん}が安{やす}いとはいえ、品質{ひんしつ}が悪{わる}ければ買{か}う気{き}になれない。",
+     "meaning_ko": "값이 싸다고는 하지만 품질이 나쁘면 살 마음이 들지 않는다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "彼{かれ}は新人{しんじん}とはいえ、実力{じつりょく}は先輩{せんぱい}に劣{おと}らない。",
+     "meaning_ko": "그는 신입이라고는 하지만 실력은 선배에게 뒤지지 않는다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "休日{きゅうじつ}とはいえ、仕事{しごと}のメールが気{き}になって落{お}ち着{つ}かない。",
+     "meaning_ko": "휴일이라고는 하지만 업무 메일이 신경 쓰여 마음이 놓이지 않는다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "余裕{よゆう}があるとはいえ、油断{ゆだん}は禁物{きんもつ}だ。",
+     "meaning_ko": "여유가 있다고는 하지만 방심은 금물이다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "子{こ}どものいたずらとはいえ、人{ひと}に迷惑{めいわく}をかけたのだから、謝{あやま}るべきだ。",
+     "meaning_ko": "아이의 장난이라고는 하지만 남에게 폐를 끼쳤으니 사과해야 한다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "試験{しけん}に合格{ごうかく}したとはいえ、まだ勉強{べんきょう}は終{お}わらない。",
+     "meaning_ko": "시험에 합격했다고는 하지만 공부는 아직 끝나지 않는다.",
+     "explanation_ko": ""
+    }
+   ],
+   "exercises": [
+    {
+     "type": "single_choice",
+     "prompt_ko": "「春{はる}（　）、朝晩{あさばん}はまだ冷{ひ}え込{こ}む。」 ( )에 알맞은 말은?",
+     "options": [
+      "とはいえ",
+      "につれて",
+      "ばかりか",
+      "をもとに"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "봄이라고 인정하면서도 예상과 달리 춥다는 뜻이므로 とはいえ 입니다.",
+     "id": "JP-N2-47-Q1"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「初心者{しょしんしゃ}とはいえ、基本的{きほんてき}なルールは守{まも}らなければならない」의 뜻으로 알맞은 것은?",
+     "options": [
+      "초보자라고는 하지만 기본 규칙은 지켜야 한다",
+      "초보자라서 규칙을 지키지 않아도 된다",
+      "초보자가 되려면 규칙을 지켜야 한다",
+      "초보자뿐 아니라 규칙을 지켜야 한다"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "とはいえ 는 앞의 사실을 인정하면서 예상과 다른 내용을 말합니다.",
+     "id": "JP-N2-47-Q2"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「休日{きゅうじつ}とはいえ、（　）。」 ( )에 알맞은 문장은?",
+     "options": [
+      "仕事{しごと}のメールが気{き}になって落{お}ち着{つ}かない",
+      "ゆっくり休{やす}めて、とても楽{たの}しい",
+      "一日中{いちにちじゅう}何{なに}もしなくてよくて気{き}が楽{らく}だ",
+      "朝{あさ}から晩{ばん}まで遊{あそ}んで過{す}ごした"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "휴일에서 예상되는 ‘쉬는 모습’과 반대되는 내용이 와야 하므로 첫 번째가 알맞습니다.",
+     "id": "JP-N2-47-Q3"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "‘봄이라고는 하지만’의 올바른 표현은?",
+     "options": [
+      "春{はる}とはいえ",
+      "春{はる}がはいえ",
+      "春{はる}にはいえ",
+      "春{はる}ではいえ"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "명사 + とはいえ 의 형태입니다.",
+     "id": "JP-N2-47-Q4"
+    },
+    {
+     "type": "typing",
+     "prompt_ko": "「初心者{しょしんしゃ}」의 읽기를 로마자로 입력하세요.",
+     "answer_text": "shoshinsha",
+     "accepted_answers": [
+      "shoshinsha",
+      "shosinsya",
+      "syoshinsha",
+      "syosinsya"
+     ],
+     "explanation_ko": "初心者 = しょしんしゃ(shoshinsha), ‘초보자’입니다.",
+     "id": "JP-N2-47-Q5"
+    },
+    {
+     "type": "typing",
+     "prompt_ko": "「実力{じつりょく}」의 읽기를 로마자로 입력하세요.",
+     "answer_text": "jitsuryoku",
+     "accepted_answers": [
+      "jitsuryoku",
+      "jituryoku",
+      "zitsuryoku",
+      "zituryoku"
+     ],
+     "explanation_ko": "実力 = じつりょく(jitsuryoku), ‘실력’입니다.",
+     "id": "JP-N2-47-Q6"
+    }
+   ],
+   "review_offsets_days": [
+    1,
+    3,
+    7,
+    14,
+    30
+   ],
+   "source_refs": [
+    "JF_IRODORI",
+    "JLPT_LEVELS"
+   ],
+   "content_status": "draft",
+   "schema_validation": "passed",
+   "editor_note_ko": "AI 초안: 자동 형식 검사만 통과, 언어 교육자 검수 전. 단계 구분은 사이트 자체 기준이며 JLPT 공식 목록이 아님."
   }
  ]
 }

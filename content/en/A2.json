@@ -9065,6 +9065,205 @@
     "version": 1,
     "last_revised": "2026-12-02"
    }
+  },
+  {
+   "id": "A2-047",
+   "level": "A2",
+   "track": "general",
+   "day": 47,
+   "title_ko": "Sorry, could you say that again?: 다시 말해 달라고 하고 뜻·철자 묻기",
+   "objective_ko": "못 알아들었을 때 다시 말해 달라고 하고, 단어의 뜻·철자·발음을 영어로 묻는다.",
+   "reference_sources": [
+    {
+     "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2",
+     "publisher": "British Council",
+     "supports": "문법 학습 주제",
+     "checked_at": "2026-12-03"
+    }
+   ],
+   "grammar": {
+    "explanation_ko": "대화에서 못 알아들었을 때는 Sorry, could you say that again? / Could you repeat that, please? 라고 정중하게 부탁합니다. 너무 빠르면 Could you speak more slowly, please? 라고 합니다. 단어를 모를 때는 What does 'borrow' mean? (뜻), How do you spell your name? (철자), How do you pronounce this word? (발음), How do you say '우산' in English? (영어 표현)처럼 묻습니다. 상대의 말이 이해되지 않으면 What do you mean? 이라고 하고, 내가 이해한 내용을 확인하려면 Do you mean ...? 이라고 합니다. 묻는 문장은 의문사 뒤에 do / does 를 쓰는 어순을 지킵니다.",
+    "common_mistake_ko": "What means 'borrow'?(X) → What does 'borrow' mean? / Could you speak slow?(X) → Could you speak slowly? (동사를 꾸미는 부사) / How spell you your name?(X) → How do you spell your name?"
+   },
+   "vocabulary": [
+    {
+     "word": "repeat",
+     "part_of_speech": "동사",
+     "meaning_ko": "다시 말하다, 되풀이하다",
+     "example_en": "Could you repeat the question, please?",
+     "example_ko": "질문을 다시 말씀해 주시겠어요?"
+    },
+    {
+     "word": "slowly",
+     "part_of_speech": "부사",
+     "meaning_ko": "천천히",
+     "example_en": "Could you speak more slowly, please?",
+     "example_ko": "좀 더 천천히 말씀해 주시겠어요?"
+    },
+    {
+     "word": "spell",
+     "part_of_speech": "동사",
+     "meaning_ko": "철자를 쓰다·말하다",
+     "example_en": "How do you spell your last name?",
+     "example_ko": "성의 철자가 어떻게 돼요?"
+    },
+    {
+     "word": "mean",
+     "part_of_speech": "동사",
+     "meaning_ko": "의미하다",
+     "example_en": "What does this word mean?",
+     "example_ko": "이 단어는 무슨 뜻이에요?"
+    },
+    {
+     "word": "pronounce",
+     "part_of_speech": "동사",
+     "meaning_ko": "발음하다",
+     "example_en": "How do you pronounce this word?",
+     "example_ko": "이 단어는 어떻게 발음해요?"
+    },
+    {
+     "word": "catch",
+     "part_of_speech": "동사",
+     "meaning_ko": "(말을) 알아듣다",
+     "example_en": "Sorry, I didn't catch that.",
+     "example_ko": "미안해요, 못 알아들었어요."
+    }
+   ],
+   "examples": [
+    {
+     "en": "Sorry, could you say that again? — Sure. The meeting is at ten.",
+     "ko": "미안하지만 다시 말씀해 주시겠어요? — 네. 회의는 10시예요."
+    },
+    {
+     "en": "Could you speak more slowly, please? — Of course.",
+     "ko": "좀 더 천천히 말씀해 주시겠어요? — 물론이죠."
+    },
+    {
+     "en": "What does 'borrow' mean? — It means to take something and give it back later.",
+     "ko": "'borrow' 는 무슨 뜻이에요? — 무엇인가를 가져갔다가 나중에 돌려준다는 뜻이에요."
+    },
+    {
+     "en": "How do you spell your last name? — K-I-M.",
+     "ko": "성의 철자가 어떻게 돼요? — K-I-M 이에요."
+    },
+    {
+     "en": "How do you say '우산' in English? — Umbrella.",
+     "ko": "'우산'은 영어로 어떻게 말해요? — Umbrella 예요."
+    },
+    {
+     "en": "Could you repeat the question, please?",
+     "ko": "질문을 다시 말씀해 주시겠어요?"
+    },
+    {
+     "en": "How do you pronounce 'know'? — The k is silent. It sounds like 'no'.",
+     "ko": "'know' 는 어떻게 발음해요? — k 는 소리가 나지 않아요. 'no' 처럼 들려요."
+    },
+    {
+     "en": "What do you mean? — I mean we should leave at eight, not nine.",
+     "ko": "무슨 뜻이에요? — 9시가 아니라 8시에 출발해야 한다는 뜻이에요."
+    },
+    {
+     "en": "Do you mean the red bag or the blue bag? — The blue one.",
+     "ko": "빨간 가방이요, 파란 가방이요? — 파란 거요."
+    },
+    {
+     "en": "Sorry, I didn't catch that. — I said the bus leaves at 7:30.",
+     "ko": "미안해요, 못 알아들었어요. — 버스가 7시 30분에 떠난다고 했어요."
+    }
+   ],
+   "questions": [
+    {
+     "type": "single_choice",
+     "stem": "Sorry, I didn't understand. Could you ___ that again?",
+     "choices": [
+      "say",
+      "said",
+      "saying",
+      "to say"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "Could you 뒤에는 동사원형이 옵니다: Could you say that again?",
+     "error_tag": "could-you-base",
+     "id": "A2-047-Q1"
+    },
+    {
+     "type": "single_choice",
+     "stem": "___ does 'borrow' mean?",
+     "choices": [
+      "What",
+      "Who",
+      "Where",
+      "How"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "단어의 뜻을 물을 때는 What does ... mean? 입니다.",
+     "error_tag": "what-does-mean",
+     "id": "A2-047-Q2"
+    },
+    {
+     "type": "single_choice",
+     "stem": "Could you speak more ___, please? I'm still learning English.",
+     "choices": [
+      "slowly",
+      "slow",
+      "slowness",
+      "slowed"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "동사 speak 를 꾸미므로 부사 slowly 가 알맞습니다.",
+     "error_tag": "adverb",
+     "id": "A2-047-Q3"
+    },
+    {
+     "type": "single_choice",
+     "stem": "이름의 철자를 물을 때 알맞은 문장은?",
+     "choices": [
+      "How do you spell your name?",
+      "What does your name mean?",
+      "Where is your name?",
+      "How old is your name?"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "철자는 How do you spell ...? 로 묻습니다. 두 번째 문장은 이름의 뜻을 묻는 말입니다.",
+     "error_tag": "spell",
+     "id": "A2-047-Q4"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 알맞은 한 단어를 쓰세요: How do you ___ 'umbrella'? (철자를 쓰다)",
+     "answer_text": "spell",
+     "accepted_answers": [
+      "spell"
+     ],
+     "explanation_ko": "철자를 묻는 동사는 spell 입니다.",
+     "error_tag": "spell-typing",
+     "id": "A2-047-Q5"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 알맞은 한 단어를 쓰세요: A: What does 'borrow' ___? B: It means to take something for a short time.",
+     "answer_text": "mean",
+     "accepted_answers": [
+      "mean"
+     ],
+     "explanation_ko": "What does ... mean? 에서 does 뒤에는 동사원형 mean 이 옵니다.",
+     "error_tag": "mean-typing",
+     "id": "A2-047-Q6"
+    }
+   ],
+   "output_task": {
+    "prompt_ko": "못 알아들었을 때 쓰는 말 하나와 단어의 뜻을 묻는 말 하나로 짧은 대화를 써 보세요.",
+    "example_answer_en": "A: Sorry, could you say that again? B: Sure. The class starts at nine. A: Thanks. How do you spell 'class'?",
+    "note_ko": "예시 정답만 가능한 것은 아닙니다."
+   },
+   "publish_date": "2026-12-03",
+   "estimated_minutes": 15,
+   "content_kind": "original_practice",
+   "review_status": "draft",
+   "revision": {
+    "version": 1,
+    "last_revised": "2026-12-03"
+   }
   }
  ]
 }

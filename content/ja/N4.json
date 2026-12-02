@@ -10073,6 +10073,228 @@
    "content_status": "draft",
    "schema_validation": "passed",
    "editor_note_ko": "AI 초안: 자동 형식 검사만 통과, 언어 교육자 검수 전. 단계 구분은 사이트 자체 기준이며 JLPT 공식 목록이 아님."
+  },
+  {
+   "id": "JP-N4-47",
+   "day_index": 47,
+   "week_index": 7,
+   "level": "N4",
+   "unit_id": "N4-W07",
+   "lesson_type": "new",
+   "title_ko": "受身形(〜られる): ~당하다·~받다",
+   "objective_ko": "동사의 수동형을 만들고, 〜に + 수동형으로 ‘~에게 ~당하다·~받다’를 말한다.",
+   "estimated_minutes": 15,
+   "prerequisite_lesson_ids": [
+    "JP-N4-46"
+   ],
+   "explanation_ko": "수동형은 다른 사람의 행동을 받는 쪽에서 말하는 표현입니다. 先生{せんせい}が 私{わたし}を 褒{ほ}めました → 私{わたし}は 先生{せんせい}に 褒{ほ}められました (나는 선생님께 칭찬받았어요). 행동을 한 사람은 〜に 로 나타냅니다. 만드는 법: ① 〜う 로 끝나는 5단 동사는 끝을 あ단으로 바꿔 れる 를 붙입니다 (踏{ふ}む → 踏{ふ}まれる, 笑{わら}う → 笑{わら}われる, 頼{たの}む → 頼{たの}まれる, 呼{よ}ぶ → 呼{よ}ばれる). 〜う 로 끝나면 わ 가 됩니다. ② 1단 동사는 る 를 られる 로 바꿉니다 (褒{ほ}める → 褒{ほ}められる, 捨{す}てる → 捨{す}てられる). ③ する → される, 来{く}る → 来{こ}られる. 몸의 일부를 밟히거나 물리는 경우도 같은 모양입니다: 知{し}らない 人{ひと}に 足{あし}を 踏{ふ}まれました。 사물이 주어가 될 수도 있습니다: この 本{ほん}は 多{おお}くの 人{ひと}に 読{よ}まれて います。",
+   "usage_notes": [
+    "수동형: 〜(ら)れる. 행동한 사람은 〜に.",
+    "5단 동사: 끝을 あ단으로 + れる (踏{ふ}む → 踏{ふ}まれる).",
+    "1단 동사: 〜られる (褒{ほ}める → 褒{ほ}められる).",
+    "する → される, 来{く}る → 来{こ}られる."
+   ],
+   "common_mistakes": [
+    "先生{せんせい}を 褒{ほ}められました(X) → 先生{せんせい}に 褒{ほ}められました(O) — 한 사람은 に",
+    "踏{ふ}みれました(X) → 踏{ふ}まれました(O) — 5단 동사는 あ단 + れる",
+    "笑{わら}うれました(X) → 笑{わら}われました(O) — 〜う 는 わ 로 바뀐다"
+   ],
+   "new_items": [
+    {
+     "kind": "word",
+     "text": "褒{ほ}める",
+     "reading_kana": "ほめる",
+     "reading_romanized": "homeru",
+     "meaning_ko": "칭찬하다",
+     "part_of_speech": "동사",
+     "id": "w-JP-N4-47-01"
+    },
+    {
+     "kind": "word",
+     "text": "踏{ふ}む",
+     "reading_kana": "ふむ",
+     "reading_romanized": "fumu",
+     "meaning_ko": "밟다",
+     "part_of_speech": "동사",
+     "id": "w-JP-N4-47-02"
+    },
+    {
+     "kind": "word",
+     "text": "笑{わら}う",
+     "reading_kana": "わらう",
+     "reading_romanized": "warau",
+     "meaning_ko": "웃다",
+     "part_of_speech": "동사",
+     "id": "w-JP-N4-47-03"
+    },
+    {
+     "kind": "word",
+     "text": "頼{たの}む",
+     "reading_kana": "たのむ",
+     "reading_romanized": "tanomu",
+     "meaning_ko": "부탁하다",
+     "part_of_speech": "동사",
+     "id": "w-JP-N4-47-04"
+    },
+    {
+     "kind": "word",
+     "text": "注意{ちゅうい}",
+     "reading_kana": "ちゅうい",
+     "reading_romanized": "chuui",
+     "meaning_ko": "주의, 주의를 줌",
+     "part_of_speech": "명사・する동사",
+     "id": "w-JP-N4-47-05"
+    },
+    {
+     "kind": "word",
+     "text": "捨{す}てる",
+     "reading_kana": "すてる",
+     "reading_romanized": "suteru",
+     "meaning_ko": "버리다",
+     "part_of_speech": "동사",
+     "id": "w-JP-N4-47-06"
+    }
+   ],
+   "examples": [
+    {
+     "japanese": "先生{せんせい}に 褒{ほ}められました。",
+     "meaning_ko": "선생님께 칭찬받았어요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "母{はは}に 部屋{へや}の そうじを 頼{たの}まれました。",
+     "meaning_ko": "어머니께 방 청소를 부탁받았어요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "バスの 中{なか}で 知{し}らない 人{ひと}に 足{あし}を 踏{ふ}まれました。",
+     "meaning_ko": "버스 안에서 모르는 사람에게 발을 밟혔어요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "友{とも}だちに 笑{わら}われて、恥{は}ずかしかったです。",
+     "meaning_ko": "친구에게 웃음거리가 되어 부끄러웠어요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "先生{せんせい}に 名前{なまえ}を 呼{よ}ばれて、前{まえ}に 出{で}ました。",
+     "meaning_ko": "선생님이 내 이름을 불러서 앞으로 나갔어요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "犬{いぬ}に 手{て}を かまれました。",
+     "meaning_ko": "개에게 손을 물렸어요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "この 本{ほん}は 多{おお}くの 人{ひと}に 読{よ}まれて います。",
+     "meaning_ko": "이 책은 많은 사람에게 읽히고 있어요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "昨日{きのう}、会社{かいしゃ}で 部長{ぶちょう}に 注意{ちゅうい}されました。",
+     "meaning_ko": "어제 회사에서 부장님께 주의를 받았어요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "私{わたし}は 兄{あに}に 大事{だいじ}な 本{ほん}を 捨{す}てられました。",
+     "meaning_ko": "나는 형에게 소중한 책을 버림당했어요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "田中{たなか}さんは みんなに 好{す}かれて います。",
+     "meaning_ko": "다나카 씨는 모두에게 사랑받고 있어요.",
+     "explanation_ko": ""
+    }
+   ],
+   "exercises": [
+    {
+     "type": "single_choice",
+     "prompt_ko": "「褒{ほ}める」의 수동형으로 알맞은 것은?",
+     "options": [
+      "褒{ほ}められる",
+      "褒{ほ}めれる",
+      "褒{ほ}まれる",
+      "褒{ほ}めさせる"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "1단 동사는 る 를 られる 로 바꿉니다. 褒める → 褒められる.",
+     "id": "JP-N4-47-Q1"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「踏{ふ}む」의 수동형으로 알맞은 것은?",
+     "options": [
+      "踏{ふ}まれる",
+      "踏{ふ}められる",
+      "踏{ふ}みられる",
+      "踏{ふ}んれる"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "5단 동사 む → ま + れる 이므로 踏まれる 입니다.",
+     "id": "JP-N4-47-Q2"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「先生{せんせい}に 褒{ほ}められました」의 뜻으로 알맞은 것은?",
+     "options": [
+      "선생님께 칭찬을 받았어요",
+      "선생님을 칭찬했어요",
+      "선생님께 칭찬을 해 드렸어요",
+      "선생님이 칭찬을 받았어요"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "수동형 + に 는 ‘~에게 ~받다·당하다’입니다. 칭찬한 사람이 선생님이고 받은 사람이 나입니다.",
+     "id": "JP-N4-47-Q3"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「母{はは}（　）部屋{へや}の そうじを 頼{たの}まれました。」 ( )에 알맞은 조사는?",
+     "options": [
+      "に",
+      "を",
+      "で",
+      "へ"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "수동문에서 행동한 사람은 〜に 로 나타냅니다.",
+     "id": "JP-N4-47-Q4"
+    },
+    {
+     "type": "typing",
+     "prompt_ko": "「笑{わら}われる」의 읽기를 로마자로 입력하세요.",
+     "answer_text": "warawareru",
+     "accepted_answers": [
+      "warawareru"
+     ],
+     "explanation_ko": "笑われる = わらわれる(warawareru), ‘웃음을 사다·비웃음을 당하다’입니다.",
+     "id": "JP-N4-47-Q5"
+    },
+    {
+     "type": "typing",
+     "prompt_ko": "「捨{す}てられる」의 읽기를 로마자로 입력하세요.",
+     "answer_text": "suterareru",
+     "accepted_answers": [
+      "suterareru"
+     ],
+     "explanation_ko": "捨てられる = すてられる(suterareru), ‘버림받다·버려지다’입니다.",
+     "id": "JP-N4-47-Q6"
+    }
+   ],
+   "review_offsets_days": [
+    1,
+    3,
+    7,
+    14,
+    30
+   ],
+   "source_refs": [
+    "JF_IRODORI",
+    "JLPT_LEVELS"
+   ],
+   "content_status": "draft",
+   "schema_validation": "passed",
+   "editor_note_ko": "AI 초안: 자동 형식 검사만 통과, 언어 교육자 검수 전. 단계 구분은 사이트 자체 기준이며 JLPT 공식 목록이 아님."
   }
  ]
 }

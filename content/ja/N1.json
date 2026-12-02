@@ -9976,6 +9976,224 @@
    "content_status": "draft",
    "schema_validation": "passed",
    "editor_note_ko": "AI 초안: 자동 형식 검사만 통과, 언어 교육자 검수 전. 단계 구분은 사이트 자체 기준이며 JLPT 공식 목록이 아님."
+  },
+  {
+   "id": "JP-N1-47",
+   "day_index": 47,
+   "week_index": 7,
+   "level": "N1",
+   "unit_id": "N1-W07",
+   "lesson_type": "new",
+   "title_ko": "〜とあれば: ~라면, ~라는 상황이라면 (각오·결의)",
+   "objective_ko": "〜とあれば 로 특별한 사정이 있다면 평소와 다른 일도 마다하지 않겠다는 각오를 말한다.",
+   "estimated_minutes": 15,
+   "prerequisite_lesson_ids": [
+    "JP-N1-46"
+   ],
+   "explanation_ko": "〜とあれば 는 ‘~라는 특별한 사정이 있다면, ~라면’이라는 뜻입니다. 앞에는 子{こ}どものため・恩人{おんじん}の頼{たの}み 같은 중요한 사정이 오고, 뒤에는 보통은 하지 않을 일도 하겠다, 또는 어쩔 수 없다는 각오·판단이 옵니다: 子{こ}どものためとあれば、どんな苦労{くろう}も厭{いと}わない。 명사나 보통형에 붙고, 뒤는 현재·미래의 의지나 판단으로 끝납니다. 〜とあって 는 이미 있는 특별한 사정 때문에 일어난 결과를 말하는 반면(大会{たいかい}が近{ちか}いとあって、…練習{れんしゅう}している), 〜とあれば 는 가정의 조건과 각오를 말합니다. 어휘는 문어적이고 격식 있는 표현입니다.",
+   "usage_notes": [
+    "명사・보통형 + とあれば: ~라는 사정이 있다면.",
+    "뒤에는 각오·행동·어쩔 수 없다는 판단이 온다.",
+    "과거의 사실을 말하는 문장과는 어울리지 않는다.",
+    "〜とあって(실제 사정의 결과)와 구별한다."
+   ],
+   "common_mistakes": [
+    "大会{たいかい}が近{ちか}いとあれば、昨日{きのう}は遅{おそ}くまで練習{れんしゅう}した(X: 과거 사실) → 大会{たいかい}が近{ちか}いとあって、昨日{きのう}は遅{おそ}くまで練習{れんしゅう}した(O)",
+    "恩人{おんじん}の頼{たの}みとあるば(X) → 恩人{おんじん}の頼{たの}みとあれば(O) — 형태에 주의",
+    "子{こ}どものためとあって、どんな苦労{くろう}も厭{いと}わない(△) → 子{こ}どものためとあれば(O) — 각오를 말할 때는 とあれば"
+   ],
+   "new_items": [
+    {
+     "kind": "word",
+     "text": "苦労{くろう}",
+     "reading_kana": "くろう",
+     "reading_romanized": "kurou",
+     "meaning_ko": "고생",
+     "part_of_speech": "명사・する동사",
+     "id": "w-JP-N1-47-01"
+    },
+    {
+     "kind": "word",
+     "text": "厭{いと}う",
+     "reading_kana": "いとう",
+     "reading_romanized": "itou",
+     "meaning_ko": "마다하다, 꺼리다",
+     "part_of_speech": "동사",
+     "id": "w-JP-N1-47-02"
+    },
+    {
+     "kind": "word",
+     "text": "犠牲{ぎせい}",
+     "reading_kana": "ぎせい",
+     "reading_romanized": "gisei",
+     "meaning_ko": "희생",
+     "part_of_speech": "명사",
+     "id": "w-JP-N1-47-03"
+    },
+    {
+     "kind": "word",
+     "text": "恩人{おんじん}",
+     "reading_kana": "おんじん",
+     "reading_romanized": "onjin",
+     "meaning_ko": "은인",
+     "part_of_speech": "명사",
+     "id": "w-JP-N1-47-04"
+    },
+    {
+     "kind": "word",
+     "text": "手間{てま}",
+     "reading_kana": "てま",
+     "reading_romanized": "tema",
+     "meaning_ko": "수고, 품",
+     "part_of_speech": "명사",
+     "id": "w-JP-N1-47-05"
+    },
+    {
+     "kind": "word",
+     "text": "駆{か}けつける",
+     "reading_kana": "かけつける",
+     "reading_romanized": "kaketsukeru",
+     "meaning_ko": "달려가다, 급히 찾아가다",
+     "part_of_speech": "동사",
+     "id": "w-JP-N1-47-06"
+    }
+   ],
+   "examples": [
+    {
+     "japanese": "子{こ}どものためとあれば、どんな苦労{くろう}も厭{いと}わない。",
+     "meaning_ko": "아이를 위해서라면 어떤 고생도 마다하지 않는다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "恩人{おんじん}の頼{たの}みとあれば、断{ことわ}るわけにはいかない。",
+     "meaning_ko": "은인의 부탁이라면 거절할 수는 없다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "大切{たいせつ}な客{きゃく}の注文{ちゅうもん}とあれば、深夜{しんや}でも駆{か}けつける。",
+     "meaning_ko": "소중한 손님의 주문이라면 한밤중에도 달려간다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "家族{かぞく}を守{まも}るためとあれば、多少{たしょう}の犠牲{ぎせい}はやむを得{え}ない。",
+     "meaning_ko": "가족을 지키기 위해서라면 다소의 희생은 어쩔 수 없다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "彼女{かのじょ}の頼{たの}みとあれば、手間{てま}を惜{お}しまず協力{きょうりょく}しよう。",
+     "meaning_ko": "그녀의 부탁이라면 수고를 아끼지 않고 협력하겠다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "優勝{ゆうしょう}のためとあれば、厳{きび}しい練習{れんしゅう}にも耐{た}える覚悟{かくご}だ。",
+     "meaning_ko": "우승을 위해서라면 혹독한 연습도 견딜 각오다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "命{いのち}にかかわることとあれば、すぐに対応{たいおう}しなければならない。",
+     "meaning_ko": "생명에 관한 일이라면 즉시 대응해야 한다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "師匠{ししょう}の命令{めいれい}とあれば、逆{さか}らうことはできない。",
+     "meaning_ko": "스승의 명령이라면 거스를 수 없다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "大会{たいかい}が近{ちか}いとあって、選手{せんしゅ}たちは遅{おそ}くまで練習{れんしゅう}している。",
+     "meaning_ko": "대회가 가까워서 선수들은 늦게까지 연습하고 있다.",
+     "explanation_ko": ""
+    }
+   ],
+   "exercises": [
+    {
+     "type": "single_choice",
+     "prompt_ko": "「子{こ}どものため（　）、どんな苦労{くろう}も厭{いと}わない。」 ( )에 알맞은 말은?",
+     "options": [
+      "とあれば",
+      "いかんでは",
+      "を限{かぎ}りに",
+      "ならいざ知{し}らず"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "특별한 사정이 있다면 각오하고 하겠다는 뜻이므로 とあれば 입니다.",
+     "id": "JP-N1-47-Q1"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「恩人{おんじん}の頼{たの}みとあれば、断{ことわ}るわけにはいかない」의 뜻으로 알맞은 것은?",
+     "options": [
+      "은인의 부탁이라면 거절할 수는 없다",
+      "은인의 부탁이 있어서 이미 거절했다",
+      "은인의 부탁이 아니면 거절한다",
+      "은인에게 부탁했지만 거절당했다"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "とあれば 는 ‘~라는 사정이라면’이라는 조건과 각오를 나타냅니다.",
+     "id": "JP-N1-47-Q2"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「大会{たいかい}が近{ちか}い（　）、選手{せんしゅ}たちは夜遅{よるおそ}くまで練習{れんしゅう}している。」 (실제 사정 때문에) ( )에 알맞은 말은?",
+     "options": [
+      "とあって",
+      "とあれば",
+      "ともなく",
+      "をよそに"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "이미 있는 사정의 결과를 말할 때는 とあって 입니다.",
+     "id": "JP-N1-47-Q3"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「〜とあれば」 뒤에 올 수 있는 문장은?",
+     "options": [
+      "何{なん}でもする覚悟{かくご}だ",
+      "昨日{きのう}は何{なに}もしなかった",
+      "きっと雨{あめ}が降{ふ}っていた",
+      "いつも寝坊{ねぼう}していた"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "とあれば 뒤에는 현재·미래의 각오나 판단이 오고, 과거 사실은 어울리지 않습니다.",
+     "id": "JP-N1-47-Q4"
+    },
+    {
+     "type": "typing",
+     "prompt_ko": "「苦労{くろう}」의 읽기를 로마자로 입력하세요.",
+     "answer_text": "kurou",
+     "accepted_answers": [
+      "kurou",
+      "kuro"
+     ],
+     "explanation_ko": "苦労 = くろう(kurou), ‘고생’입니다.",
+     "id": "JP-N1-47-Q5"
+    },
+    {
+     "type": "typing",
+     "prompt_ko": "「犠牲{ぎせい}」의 읽기를 로마자로 입력하세요.",
+     "answer_text": "gisei",
+     "accepted_answers": [
+      "gisei"
+     ],
+     "explanation_ko": "犠牲 = ぎせい(gisei), ‘희생’입니다.",
+     "id": "JP-N1-47-Q6"
+    }
+   ],
+   "review_offsets_days": [
+    1,
+    3,
+    7,
+    14,
+    30
+   ],
+   "source_refs": [
+    "JF_IRODORI",
+    "JLPT_LEVELS"
+   ],
+   "content_status": "draft",
+   "schema_validation": "passed",
+   "editor_note_ko": "AI 초안: 자동 형식 검사만 통과, 언어 교육자 검수 전. 단계 구분은 사이트 자체 기준이며 JLPT 공식 목록이 아님."
   }
  ]
 }
