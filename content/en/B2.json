@@ -9266,6 +9266,206 @@
     "version": 1,
     "last_revised": "2026-12-03"
    }
+  },
+  {
+   "id": "B2-048",
+   "level": "B2",
+   "track": "general",
+   "day": 48,
+   "title_ko": "should have + 과거분사: 과거에 하지 않은 일·한 일에 대한 후회와 비판",
+   "objective_ko": "should have / shouldn't have + 과거분사로 지나간 일에 대한 후회와 비판을 말하고, must have·needn't have 와 구별한다.",
+   "reference_sources": [
+    {
+     "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2",
+     "publisher": "British Council",
+     "supports": "문법 학습 주제",
+     "checked_at": "2026-12-04"
+    }
+   ],
+   "grammar": {
+    "explanation_ko": "should have + 과거분사는 ‘~했어야 했는데(실제로는 하지 않았다)’, shouldn't have + 과거분사는 ‘~하지 말았어야 했는데(실제로는 했다)’라는 뜻입니다. 지나간 일에 대한 후회(자기 자신)나 비판(다른 사람)을 나타내고, 말하는 사람은 실제 일이 그와 반대였다는 것을 알고 있습니다: I should have studied harder.(= 열심히 공부하지 않았다.) / He shouldn't have shouted at her.(= 소리를 질렀다.) ought to have + 과거분사도 같은 뜻이지만 더 격식 있는 느낌입니다. 의문문은 Should I have called him? 처럼 should 를 앞으로 보냅니다. 같은 have + 과거분사 틀이라도 must have 는 과거에 대한 확신 있는 추측(B2-025), needn't have 는 ‘할 필요가 없었는데 했다’(B2-047)로 뜻이 다릅니다. 현재·미래의 충고는 이미 배운 대로 should + 동사원형입니다: You should sleep more.",
+    "common_mistake_ko": "I should of studied.(X) → I should have studied.(O) — 발음이 같아도 of 는 쓰지 않습니다. / I should have study.(X) → I should have studied.(O) — have 뒤는 과거분사 / He should have shouted at her.(X, 소리 지른 것을 후회할 때) → He shouldn't have shouted at her.(O) / You should have told me.(비판) 와 You must have told me.(추측)를 같은 뜻으로 착각 → 앞은 ‘말했어야 했는데 안 했다’입니다."
+   },
+   "vocabulary": [
+    {
+     "word": "hindsight",
+     "part_of_speech": "명사",
+     "meaning_ko": "뒤늦은 깨달음, 나중에 알게 된 사실",
+     "example_en": "In hindsight, I should have checked the schedule.",
+     "example_ko": "지금 생각해 보면 일정을 확인했어야 했어요."
+    },
+    {
+     "word": "careless",
+     "part_of_speech": "형용사",
+     "meaning_ko": "부주의한, 조심성 없는",
+     "example_en": "It was a careless mistake.",
+     "example_ko": "그건 부주의한 실수였어요."
+    },
+    {
+     "word": "reminder",
+     "part_of_speech": "명사",
+     "meaning_ko": "알림, 상기시키는 것",
+     "example_en": "She shouldn't have ignored the reminder.",
+     "example_ko": "그녀는 그 알림을 무시하지 말았어야 했어요."
+    },
+    {
+     "word": "ignore",
+     "part_of_speech": "동사",
+     "meaning_ko": "무시하다",
+     "example_en": "You shouldn't ignore a warning sign.",
+     "example_ko": "경고 표지를 무시해서는 안 돼요."
+    },
+    {
+     "word": "fault",
+     "part_of_speech": "명사",
+     "meaning_ko": "잘못, 책임",
+     "example_en": "It's not entirely her fault.",
+     "example_ko": "전적으로 그녀의 잘못만은 아니에요."
+    },
+    {
+     "word": "mistake",
+     "part_of_speech": "명사",
+     "meaning_ko": "실수",
+     "example_en": "I made a mistake on the first page.",
+     "example_ko": "첫 페이지에서 실수를 했어요."
+    }
+   ],
+   "examples": [
+    {
+     "en": "I should have studied harder. I failed the exam.",
+     "ko": "더 열심히 공부했어야 했어요. 시험에서 떨어졌거든요."
+    },
+    {
+     "en": "You should have told me earlier. Now it's too late.",
+     "ko": "더 일찍 말해 주었어야죠. 이제는 너무 늦었어요."
+    },
+    {
+     "en": "He shouldn't have shouted at her.",
+     "ko": "그는 그녀에게 소리를 지르지 말았어야 했어요."
+    },
+    {
+     "en": "We should have booked a table. The restaurant is full.",
+     "ko": "테이블을 예약했어야 했어요. 식당이 만석이에요."
+    },
+    {
+     "en": "You ought to have called her yesterday.",
+     "ko": "어제 그녀에게 전화했어야 했어요."
+    },
+    {
+     "en": "Should I have called him? — No, I think it was fine to wait.",
+     "ko": "내가 그에게 전화했어야 했나요? — 아니요, 기다려도 괜찮았다고 생각해요."
+    },
+    {
+     "en": "She shouldn't have ignored the reminder, but it's not entirely her fault.",
+     "ko": "그녀는 알림을 무시하지 말았어야 했지만 전적으로 그녀의 잘못만은 아니에요."
+    },
+    {
+     "en": "In hindsight, I should have checked the schedule.",
+     "ko": "지금 생각해 보면 일정을 확인했어야 했어요."
+    },
+    {
+     "en": "It was a careless mistake. I should have read the question again.",
+     "ko": "부주의한 실수였어요. 문제를 다시 읽었어야 했어요."
+    },
+    {
+     "en": "He must have forgotten the meeting, but he should have remembered it.",
+     "ko": "그는 회의를 잊었음이 틀림없지만, 기억했어야 했어요."
+    }
+   ],
+   "questions": [
+    {
+     "type": "single_choice",
+     "stem": "I failed the test. I ___ harder.",
+     "choices": [
+      "should have studied",
+      "should have study",
+      "should of studied",
+      "should be studied"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "지난 일에 대한 후회는 should have + 과거분사(studied)입니다. of 는 쓰지 않고, have 뒤에 원형은 올 수 없습니다.",
+     "error_tag": "should-have-form",
+     "id": "B2-048-Q1"
+    },
+    {
+     "type": "single_choice",
+     "stem": "\"You should have told me.\" 가 뜻하는 것은?",
+     "choices": [
+      "나에게 말해 주지 않았다 (말했어야 했다는 비판)",
+      "나에게 이미 말해 주었다",
+      "나에게 앞으로 말해야 한다",
+      "나에게 말할 필요가 없었다"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "should have + 과거분사는 실제로는 하지 않았다는 뜻을 담은 비판입니다. 필요가 없었다는 말은 needn't have told 입니다.",
+     "error_tag": "should-have-meaning",
+     "id": "B2-048-Q2"
+    },
+    {
+     "type": "single_choice",
+     "stem": "그는 그녀에게 소리를 질렀고, 지금은 그것을 후회합니다. 알맞은 문장은?",
+     "choices": [
+      "He shouldn't have shouted at her.",
+      "He should have shouted at her.",
+      "He shouldn't shout at her.",
+      "He mustn't have shouted at her."
+     ],
+     "answer_index": 0,
+     "explanation_ko": "한 일을 ‘하지 말았어야 했다’고 후회할 때는 shouldn't have + 과거분사입니다.",
+     "error_tag": "shouldnt-have",
+     "id": "B2-048-Q3"
+    },
+    {
+     "type": "single_choice",
+     "stem": "The restaurant is full, and we didn't book. → ",
+     "choices": [
+      "We should have booked a table.",
+      "We needn't have booked a table.",
+      "We must have booked a table.",
+      "We should book a table."
+     ],
+     "answer_index": 0,
+     "explanation_ko": "예약하지 않아서 곤란한 상황이므로 ‘예약했어야 했다’입니다. needn't have 는 불필요하게 했다는 뜻이고, must have 는 예약했다는 추측이라 사실과 맞지 않습니다.",
+     "error_tag": "should-vs-others",
+     "id": "B2-048-Q4"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 알맞은 한 단어를 쓰세요: You ___ have told me earlier. (했어야 했다)",
+     "answer_text": "should",
+     "accepted_answers": [
+      "should",
+      "ought to"
+     ],
+     "explanation_ko": "‘~했어야 했다’는 should have + 과거분사입니다. ought to have 도 같은 뜻입니다.",
+     "error_tag": "should-typing",
+     "id": "B2-048-Q5"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 알맞은 한 단어를 쓰세요: I should have ___ home earlier. (go 의 과거분사)",
+     "answer_text": "gone",
+     "accepted_answers": [
+      "gone"
+     ],
+     "explanation_ko": "go - went - gone 이므로 have 뒤에는 gone 입니다.",
+     "error_tag": "past-participle-typing",
+     "id": "B2-048-Q6"
+    }
+   ],
+   "output_task": {
+    "prompt_ko": "최근에 후회한 일 하나를 should have 또는 shouldn't have 를 써서 영어 두 문장으로 써 보세요.",
+    "example_answer_en": "I shouldn't have stayed up so late. I should have gone to bed at eleven.",
+    "note_ko": "예시 정답만 가능한 것은 아닙니다."
+   },
+   "publish_date": "2026-12-04",
+   "estimated_minutes": 15,
+   "content_kind": "original_practice",
+   "review_status": "draft",
+   "revision": {
+    "version": 1,
+    "last_revised": "2026-12-04"
+   }
   }
  ]
 }

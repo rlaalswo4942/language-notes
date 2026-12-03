@@ -10295,6 +10295,241 @@
    "content_status": "draft",
    "schema_validation": "passed",
    "editor_note_ko": "AI 초안: 자동 형식 검사만 통과, 언어 교육자 검수 전. 단계 구분은 사이트 자체 기준이며 JLPT 공식 목록이 아님."
+  },
+  {
+   "id": "JP-N4-48",
+   "day_index": 48,
+   "week_index": 7,
+   "level": "N4",
+   "unit_id": "N4-W07",
+   "lesson_type": "practice",
+   "title_ko": "적용: 수영 교실에 다니는 이야기 읽기",
+   "objective_ko": "7주차에 배운 문형(意向形・〜(よ)うと 思います・〜て ほしい・〜たり〜たり・受身形)이 들어 있는 수영 교실 이야기를 읽고 내용을 확인한다.",
+   "estimated_minutes": 15,
+   "prerequisite_lesson_ids": [
+    "JP-N4-47"
+   ],
+   "explanation_ko": "이번 주에 배운 意向形(~하자·~해야지), 〜(よ)うと 思います(~하려고 해요), 〜て ほしい(~해 주었으면 좋겠다), 〜たり〜たりします(~하기도 하고 ~하기도 해요), 受身形(~당하다·~받다)를 수영 교실 이야기에서 복습합니다. 의지·계획은 習{なら}おうと 思{おも}います 처럼 意向形 + と 思{おも}います 로 말하고, 상대에게 바라는 것은 コーチに 説明{せつめい}して ほしいです 처럼 〜に + て형 + ほしい 로 말합니다. 예를 드는 나열은 泳{およ}いだり、休{やす}んだり します 로, 남에게 받은 행동은 コーチに 褒{ほ}められました 처럼 행동한 사람에 を 가 아니라 に 를 붙여 말합니다.",
+   "usage_notes": [
+    "意向形: 1그룹은 어미를 お단 + う (泳{およ}ぐ → 泳{およ}ごう), 2그룹은 る → よう (起{お}きる → 起{お}きよう).",
+    "〜(よ)うと 思{おも}います: 말하는 사람의 의지·계획.",
+    "〜に 〜て ほしいです: 상대가 ~해 주었으면 좋겠다 / 〜ないで ほしいです: ~하지 않았으면 좋겠다.",
+    "〜たり、〜たり します: 예를 드는 나열 / 수동: 행동한 사람은 〜に (褒{ほ}められました)."
+   ],
+   "common_mistakes": [
+    "泳{およ}ぐうと 思{おも}います(X) → 泳{およ}ごうと 思{おも}います(O) — 1그룹은 어미를 お단으로 바꿉니다",
+    "コーチを 褒{ほ}められました(X) → コーチに 褒{ほ}められました(O) — 행동한 사람은 に",
+    "遅{おく}れなくて ほしいです(X) → 遅{おく}れないで ほしいです(O) — 부정은 〜ないで"
+   ],
+   "new_items": [
+    {
+     "kind": "word",
+     "text": "プール",
+     "reading_kana": "プール",
+     "reading_romanized": "puuru",
+     "meaning_ko": "수영장",
+     "part_of_speech": "명사",
+     "id": "w-JP-N4-48-01"
+    },
+    {
+     "kind": "word",
+     "text": "練習{れんしゅう}",
+     "reading_kana": "れんしゅう",
+     "reading_romanized": "renshuu",
+     "meaning_ko": "연습",
+     "part_of_speech": "명사・する동사",
+     "id": "w-JP-N4-48-02"
+    },
+    {
+     "kind": "word",
+     "text": "水泳{すいえい}",
+     "reading_kana": "すいえい",
+     "reading_romanized": "suiei",
+     "meaning_ko": "수영",
+     "part_of_speech": "명사",
+     "id": "w-JP-N4-48-03"
+    },
+    {
+     "kind": "word",
+     "text": "コーチ",
+     "reading_kana": "コーチ",
+     "reading_romanized": "koochi",
+     "meaning_ko": "코치",
+     "part_of_speech": "명사",
+     "id": "w-JP-N4-48-04"
+    },
+    {
+     "kind": "word",
+     "text": "水着{みずぎ}",
+     "reading_kana": "みずぎ",
+     "reading_romanized": "mizugi",
+     "meaning_ko": "수영복",
+     "part_of_speech": "명사",
+     "id": "w-JP-N4-48-05"
+    },
+    {
+     "kind": "word",
+     "text": "会員{かいいん}",
+     "reading_kana": "かいいん",
+     "reading_romanized": "kaiin",
+     "meaning_ko": "회원",
+     "part_of_speech": "명사",
+     "id": "w-JP-N4-48-06"
+    }
+   ],
+   "examples": [
+    {
+     "japanese": "来月{らいげつ}から プールで 水泳{すいえい}を 習{なら}おうと 思{おも}います。",
+     "meaning_ko": "다음 달부터 수영장에서 수영을 배우려고 해요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "毎週{まいしゅう} 土曜日{どようび}は プールで 泳{およ}いだり、休{やす}んだり します。",
+     "meaning_ko": "매주 토요일에는 수영장에서 수영하기도 하고 쉬기도 해요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "友{とも}だちを 誘{さそ}って、一緒{いっしょ}に 行{い}こう。",
+     "meaning_ko": "친구를 불러서 같이 가야지.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "コーチに もう 一度{いちど} 説明{せつめい}して ほしいです。",
+     "meaning_ko": "코치님이 한 번 더 설명해 주셨으면 좋겠어요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "友{とも}だちには 約束{やくそく}に 遅{おく}れないで ほしいです。",
+     "meaning_ko": "친구는 약속에 늦지 않았으면 좋겠어요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "コーチに 泳{およ}ぎが 上手{じょうず}だと 褒{ほ}められました。",
+     "meaning_ko": "코치님께 수영을 잘한다고 칭찬받았어요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "昨日{きのう}は 弟{おとうと}に プールの 準備{じゅんび}を 頼{たの}まれました。",
+     "meaning_ko": "어제는 동생에게 수영장 준비를 부탁받았어요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "プールの 前{まえ}で 走{はし}って、コーチに 注意{ちゅうい}されました。",
+     "meaning_ko": "수영장 앞에서 뛰어서 코치님께 주의를 들었어요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "雨{あめ}の 日{ひ}は 家{いえ}で 本{ほん}を 読{よ}んだり、テレビを 見{み}たり します。",
+     "meaning_ko": "비 오는 날은 집에서 책을 읽기도 하고 텔레비전을 보기도 해요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "来年{らいねん}は もっと 上手{じょうず}に 泳{およ}ごうと 思{おも}って います。",
+     "meaning_ko": "내년에는 더 잘 수영하려고 생각하고 있어요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "会員{かいいん}に なって、毎日{まいにち} 練習{れんしゅう}しよう。",
+     "meaning_ko": "회원이 되어서 매일 연습해야지.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "明日{あした}も 早{はや}く 起{お}きて、泳{およ}ごう。",
+     "meaning_ko": "내일도 일찍 일어나서 수영해야지.",
+     "explanation_ko": ""
+    }
+   ],
+   "exercises": [
+    {
+     "type": "single_choice",
+     "prompt_ko": "「来月{らいげつ}から 泳{およ}ごうと 思{おも}います」의 뜻으로 알맞은 것은?",
+     "options": [
+      "다음 달부터 수영하려고 해요",
+      "다음 달부터 수영했어요",
+      "다음 달부터 수영한다고 들었어요",
+      "다음 달부터 수영하지 않으려고 해요"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "意向形 + と 思{おも}います 는 말하는 사람의 의지·계획(~하려고 해요)을 나타냅니다.",
+     "id": "JP-N4-48-Q1"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「コーチに もう 一度{いちど} 説明{せつめい}して（　）です」 ( )에 알맞은 말은?",
+     "options": [
+      "ほしい",
+      "たい",
+      "ように",
+      "そうに"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "상대가 해 주었으면 좋겠다고 할 때는 〜て ほしいです 를 씁니다. 〜たいです 는 내가 하고 싶다는 뜻이라 説明してたいです 는 틀립니다.",
+     "id": "JP-N4-48-Q2"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「弟{おとうと}に プールの 準備{じゅんび}を 頼{たの}まれました」의 뜻으로 알맞은 것은?",
+     "options": [
+      "동생에게 수영장 준비를 부탁받았어요",
+      "동생에게 수영장 준비를 부탁했어요",
+      "동생이 수영장 준비를 부탁받았어요",
+      "동생의 수영장 준비를 도와주었어요"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "頼{たの}まれました 는 受身形(부탁받았다)이고, 부탁한 사람은 に(弟に)로 나타냅니다.",
+     "id": "JP-N4-48-Q3"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「雨{あめ}の 日{ひ}は 家{いえ}で 本{ほん}を 読{よ}んだり、テレビを 見{み}たり します」의 뜻으로 알맞은 것은?",
+     "options": [
+      "비 오는 날은 집에서 책을 읽기도 하고 텔레비전을 보기도 해요",
+      "비 오는 날은 책을 읽고 나서 텔레비전을 봤어요",
+      "비 오는 날은 책도 텔레비전도 보지 않아요",
+      "비 오는 날은 텔레비전을 보기 전에 책을 읽어요"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "〜たり、〜たり します 는 자주 하는 일을 예로 들어 나열하는 말입니다. 순서를 나타내는 것이 아닙니다.",
+     "id": "JP-N4-48-Q4"
+    },
+    {
+     "type": "typing",
+     "prompt_ko": "「泳{およ}ぐ」의 읽기를 로마자로 입력하세요.",
+     "answer_text": "oyogu",
+     "accepted_answers": [
+      "oyogu"
+     ],
+     "explanation_ko": "泳ぐ 는 およぐ(oyogu)입니다.",
+     "id": "JP-N4-48-Q5"
+    },
+    {
+     "type": "typing",
+     "prompt_ko": "「練習{れんしゅう}」의 읽기를 로마자로 입력하세요.",
+     "answer_text": "renshuu",
+     "accepted_answers": [
+      "renshuu",
+      "renshu",
+      "rensyuu",
+      "rensyu"
+     ],
+     "explanation_ko": "練習 는 れんしゅう(renshuu)입니다.",
+     "id": "JP-N4-48-Q6"
+    }
+   ],
+   "review_offsets_days": [
+    1,
+    3,
+    7,
+    14,
+    30
+   ],
+   "source_refs": [
+    "JF_IRODORI",
+    "JLPT_LEVELS"
+   ],
+   "content_status": "draft",
+   "schema_validation": "passed",
+   "editor_note_ko": "AI 초안: 자동 형식 검사만 통과, 언어 교육자 검수 전. 단계 구분은 사이트 자체 기준이며 JLPT 공식 목록이 아님."
   }
  ]
 }

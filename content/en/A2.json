@@ -9264,6 +9264,205 @@
     "version": 1,
     "last_revised": "2026-12-03"
    }
+  },
+  {
+   "id": "A2-048",
+   "level": "A2",
+   "track": "general",
+   "day": 48,
+   "title_ko": "Who called you? / What happened?: 의문사가 주어인 질문",
+   "objective_ko": "Who·What·Which 가 주어일 때 do / does / did 없이 묻고, 목적어를 묻는 질문과 구별한다.",
+   "reference_sources": [
+    {
+     "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2",
+     "publisher": "British Council",
+     "supports": "문법 학습 주제",
+     "checked_at": "2026-12-04"
+    }
+   ],
+   "grammar": {
+    "explanation_ko": "의문사가 문장의 주어 자리에 오면 do / does / did 를 쓰지 않고 평서문과 같은 어순으로 묻습니다. Tom called you. 에서 Tom 을 묻는다면 Who called you? 입니다. 현재 시제에서는 Who 를 3인칭 단수로 보고 동사에 -s 를 붙입니다: Who lives here? / Who wants some tea? / What happens next? 과거는 동사의 과거형 하나로 충분합니다: What happened? / Who broke the window? 반대로 목적어를 물을 때는 지금까지 배운 대로 do / did 가 필요합니다: Who did you call? (너는 누구에게 전화했어?) 두 질문은 같은 단어로 시작하지만 의문사의 역할이 다릅니다. 대답은 짧게 Tom did. / I do. 처럼 주어 + do / does / did 로 할 수 있습니다. Which 와 What 도 명사와 함께 주어가 될 수 있습니다: Which team won the game?",
+    "common_mistake_ko": "Who did call you yesterday?(X, 보통의 질문에서는) → Who called you yesterday?(O) / Who want some tea?(X) → Who wants some tea?(O) — 현재 시제에서 Who 는 3인칭 단수 취급 / What did happen?(X, 보통의 질문에서는) → What happened?(O) / Who did you call? 와 Who called you? 를 같은 뜻으로 착각 → 앞은 ‘내가 전화한 사람’, 뒤는 ‘나에게 전화한 사람’을 묻습니다."
+   },
+   "vocabulary": [
+    {
+     "word": "happen",
+     "part_of_speech": "동사",
+     "meaning_ko": "일어나다, 벌어지다",
+     "example_en": "What happened to your bike?",
+     "example_ko": "자전거에 무슨 일이 있었어요?"
+    },
+    {
+     "word": "noise",
+     "part_of_speech": "명사",
+     "meaning_ko": "소음, 시끄러운 소리",
+     "example_en": "What made that noise?",
+     "example_ko": "무엇이 그런 소리를 냈어요?"
+    },
+    {
+     "word": "loud",
+     "part_of_speech": "형용사",
+     "meaning_ko": "(소리가) 큰, 시끄러운",
+     "example_en": "The music was very loud.",
+     "example_ko": "음악 소리가 아주 컸어요."
+    },
+    {
+     "word": "win",
+     "part_of_speech": "동사",
+     "meaning_ko": "이기다, 우승하다",
+     "example_en": "Which team won the game?",
+     "example_ko": "어느 팀이 경기에서 이겼어요?"
+    },
+    {
+     "word": "winner",
+     "part_of_speech": "명사",
+     "meaning_ko": "우승자, 승자",
+     "example_en": "Who is the winner of the race?",
+     "example_ko": "달리기 우승자가 누구예요?"
+    },
+    {
+     "word": "prize",
+     "part_of_speech": "명사",
+     "meaning_ko": "상, 상품",
+     "example_en": "Who won the first prize?",
+     "example_ko": "누가 1등 상을 받았어요?"
+    }
+   ],
+   "examples": [
+    {
+     "en": "Who lives in this apartment? — My cousin does.",
+     "ko": "이 아파트에는 누가 살아요? — 제 사촌이요."
+    },
+    {
+     "en": "Who wants some tea? — I do.",
+     "ko": "차 마실 사람? — 저요."
+    },
+    {
+     "en": "What happened? — The power went out.",
+     "ko": "무슨 일이에요? — 전기가 나갔어요."
+    },
+    {
+     "en": "Who broke the window? — Tom did.",
+     "ko": "누가 창문을 깼어요? — 톰이요."
+    },
+    {
+     "en": "Who called you last night? — My mother did.",
+     "ko": "어젯밤에 누가 전화했어요? — 어머니요."
+    },
+    {
+     "en": "Who called you? / Who did you call?",
+     "ko": "누가 너에게 전화했어? / 너는 누구에게 전화했어?"
+    },
+    {
+     "en": "Which team won the game? — The red team won.",
+     "ko": "어느 팀이 경기에서 이겼어요? — 빨간 팀이요."
+    },
+    {
+     "en": "What made that loud noise? — A big truck.",
+     "ko": "무엇이 그렇게 큰 소리를 냈어요? — 큰 트럭이요."
+    },
+    {
+     "en": "Who won the prize? — Mina did.",
+     "ko": "누가 상을 받았어요? — 미나요."
+    },
+    {
+     "en": "Who has a pen? — I do.",
+     "ko": "펜 가진 사람? — 저요."
+    }
+   ],
+   "questions": [
+    {
+     "type": "single_choice",
+     "stem": "___ called you last night? — My brother did.",
+     "choices": [
+      "Who",
+      "Who did",
+      "Whom did",
+      "Who does"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "Who 가 주어이므로 do / did 없이 Who called ...? 로 묻습니다.",
+     "error_tag": "subject-question",
+     "id": "A2-048-Q1"
+    },
+    {
+     "type": "single_choice",
+     "stem": "올바른 질문은?",
+     "choices": [
+      "Who wants some coffee?",
+      "Who want some coffee?",
+      "Who do want some coffee?",
+      "Who wanting some coffee?"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "현재 시제에서 Who 는 3인칭 단수로 취급하므로 동사에 -s 를 붙여 Who wants ...? 입니다.",
+     "error_tag": "who-wants",
+     "id": "A2-048-Q2"
+    },
+    {
+     "type": "single_choice",
+     "stem": "\"What happened?\" 에 알맞은 대답은?",
+     "choices": [
+      "The power went out.",
+      "Yes, it did.",
+      "At the station.",
+      "My sister did."
+     ],
+     "answer_index": 0,
+     "explanation_ko": "What 은 ‘무슨 일’을 묻는 말이므로 일어난 일로 대답합니다. 사람(my sister)이나 장소로 답하는 것이 아닙니다.",
+     "error_tag": "what-happened",
+     "id": "A2-048-Q3"
+    },
+    {
+     "type": "single_choice",
+     "stem": "Tom called Anna. 에서 Tom 이 누구인지 묻는 질문은?",
+     "choices": [
+      "Who called Anna?",
+      "Who did Anna call?",
+      "Who Tom called?",
+      "Who does call Anna?"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "Tom(주어)을 묻는 질문이므로 Who called Anna? 입니다. Who did Anna call? 은 Anna 가 전화한 사람(목적어)을 묻습니다.",
+     "error_tag": "subject-vs-object",
+     "id": "A2-048-Q4"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 알맞은 한 단어를 쓰세요: ___ broke the window? — Tom did.",
+     "answer_text": "Who",
+     "accepted_answers": [
+      "who"
+     ],
+     "explanation_ko": "사람이 주어이므로 Who 입니다. 대답 Tom did 에서도 Tom 이 주어입니다.",
+     "error_tag": "who-typing",
+     "id": "A2-048-Q5"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 알맞은 한 단어를 쓰세요: Who ___ in this house? — My uncle does. (live, 현재)",
+     "answer_text": "lives",
+     "accepted_answers": [
+      "lives"
+     ],
+     "explanation_ko": "Who 가 주어이면 현재 시제 동사에 -s 를 붙여 lives 입니다.",
+     "error_tag": "lives-typing",
+     "id": "A2-048-Q6"
+    }
+   ],
+   "output_task": {
+    "prompt_ko": "Who 나 What 으로 시작하는 질문 하나와 그 대답을 영어로 써 보세요. (do / did 없이)",
+    "example_answer_en": "Who cooked dinner? — My father did.",
+    "note_ko": "예시 정답만 가능한 것은 아닙니다."
+   },
+   "publish_date": "2026-12-04",
+   "estimated_minutes": 15,
+   "content_kind": "original_practice",
+   "review_status": "draft",
+   "revision": {
+    "version": 1,
+    "last_revised": "2026-12-04"
+   }
   }
  ]
 }

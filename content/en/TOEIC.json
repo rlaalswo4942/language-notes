@@ -8003,6 +8003,213 @@
     "version": 1,
     "last_revised": "2026-12-03"
    }
+  },
+  {
+   "id": "TOEIC-042",
+   "level": "TOEIC",
+   "track": "toeic",
+   "day": 42,
+   "title_ko": "6주 복습: TOEIC Part 7 구인 공고·일정 변경 이메일·이중 지문 + Part 5 전치사구·양보·사람/사물 명사",
+   "objective_ko": "TOEIC 36~41일차(구인 공고, 회의 일정 변경 이메일, 전치사구, 양보 표현, 사람 명사와 사물 명사, 이중 지문)를 섞어 다시 확인한다.",
+   "reference_sources": [
+    {
+     "url": "https://www.ets.org/toeic/about/listening-reading.html",
+     "publisher": "ETS",
+     "supports": "공식 시험 형식",
+     "checked_at": "2026-12-04"
+    }
+   ],
+   "grammar": {
+    "explanation_ko": "이번 주에 배운 여섯 가지를 복습합니다(자체 제작 연습이며 ETS 공식 문항이 아닙니다). ① 구인 공고: Requirements 는 필수, an advantage 는 ‘있으면 좋은’ 우대 사항이고, 지원 방법과 마감(To apply ... by April 15)은 끝에 있습니다(TOEIC-036). ② 일정 변경 이메일: was scheduled for 는 변경 전, has been rescheduled to / will now be held 는 변경 후이며, 회신 기한과 회의 날짜를 구별합니다(TOEIC-037). ③ 전치사구: in charge of, in addition to, according to, due to / because of, regardless of, instead of 뒤에는 명사(구)가 옵니다(TOEIC-038). ④ 양보: although / even though 뒤는 절, despite / in spite of 뒤는 명사구이고 despite of 는 틀립니다(TOEIC-039). ⑤ 사람 명사와 사물 명사: applicant · instructor · employer 는 사람, application · instruction · participation 은 행위·서류입니다(TOEIC-040). ⑥ 이중 지문: 가격은 가격표, 주문·기한은 이메일에서 찾아 합산하고 추가 요금을 빠뜨리지 않습니다(TOEIC-041). 점수 예측과는 무관합니다.",
+    "common_mistake_ko": "Despite of the delay ...(X) → Despite the delay ...(O) / The flight was canceled because heavy snow.(X) → due to / because of heavy snow(O) / Each application must submit a résumé.(X) → Each applicant ...(O) / 우대 사항(an advantage)을 필수 조건으로 읽는다 → 필수는 Requirements 입니다. / 변경 전 날짜를 새 날짜로 착각한다 → rescheduled to 뒤가 새 날짜입니다. / 이중 지문 합계에서 추가 요금($5)을 빠뜨린다."
+   },
+   "vocabulary": [
+    {
+     "word": "applicant",
+     "part_of_speech": "명사",
+     "meaning_ko": "지원자",
+     "example_en": "Every applicant must send a résumé.",
+     "example_ko": "모든 지원자는 이력서를 보내야 해요."
+    },
+    {
+     "word": "attendee",
+     "part_of_speech": "명사",
+     "meaning_ko": "참석자",
+     "example_en": "All attendees should arrive ten minutes early.",
+     "example_ko": "모든 참석자는 10분 일찍 도착해 주세요."
+    },
+    {
+     "word": "due to",
+     "part_of_speech": "전치사구",
+     "meaning_ko": "~ 때문에",
+     "example_en": "The event was canceled due to heavy rain.",
+     "example_ko": "행사는 폭우 때문에 취소되었어요."
+    },
+    {
+     "word": "despite",
+     "part_of_speech": "전치사",
+     "meaning_ko": "~에도 불구하고",
+     "example_en": "Despite the traffic, we arrived on time.",
+     "example_ko": "교통 체증에도 우리는 제시간에 도착했어요."
+    },
+    {
+     "word": "instruction",
+     "part_of_speech": "명사",
+     "meaning_ko": "지시, 설명",
+     "example_en": "Please read the instructions before you begin.",
+     "example_ko": "시작하기 전에 설명서를 읽어 주세요."
+    },
+    {
+     "word": "rush",
+     "part_of_speech": "형용사",
+     "meaning_ko": "급히 처리하는",
+     "example_en": "A rush order costs five dollars extra.",
+     "example_ko": "급행 주문은 5달러가 추가돼요."
+    }
+   ],
+   "examples": [
+    {
+     "en": "Requirements: at least one year of experience. Experience with computers is an advantage.",
+     "ko": "필수 조건: 최소 1년의 경력. 컴퓨터 경험은 우대 사항입니다."
+    },
+    {
+     "en": "To apply, send a résumé by April 15.",
+     "ko": "지원하려면 4월 15일까지 이력서를 보내세요."
+    },
+    {
+     "en": "The meeting that was scheduled for Tuesday has been rescheduled to Thursday.",
+     "ko": "화요일로 예정되었던 회의가 목요일로 변경되었습니다."
+    },
+    {
+     "en": "Please reply by Wednesday if you cannot attend.",
+     "ko": "참석하지 못하시면 수요일까지 회신해 주세요."
+    },
+    {
+     "en": "According to the schedule, the training starts at 9:00 A.M.",
+     "ko": "일정표에 따르면 교육은 오전 9시에 시작합니다."
+    },
+    {
+     "en": "The event was canceled due to heavy rain.",
+     "ko": "행사는 폭우 때문에 취소되었습니다."
+    },
+    {
+     "en": "Although the manager was absent, the meeting started on time.",
+     "ko": "매니저가 없었지만 회의는 제시간에 시작했습니다."
+    },
+    {
+     "en": "Despite the heavy rain, the outdoor event started on time.",
+     "ko": "폭우에도 불구하고 야외 행사는 제시간에 시작했습니다."
+    },
+    {
+     "en": "Each applicant must submit an application form.",
+     "ko": "각 지원자는 지원서를 제출해야 합니다."
+    },
+    {
+     "en": "The instructor will give the instructions for the lab.",
+     "ko": "강사가 실습 설명을 해 줄 것입니다."
+    },
+    {
+     "en": "Add the price of each item and the rush fee to find the total.",
+     "ko": "합계를 구하려면 각 항목의 가격과 급행 요금을 더하세요."
+    }
+   ],
+   "questions": [
+    {
+     "type": "single_choice",
+     "stem": "___ heavy snow, the train was delayed for an hour.",
+     "choices": [
+      "Due to",
+      "Because",
+      "Although",
+      "Despite"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "빈칸 뒤가 명사구(heavy snow)이고 이유를 나타내므로 Due to 입니다. Because 와 Although 는 뒤에 절이 오고, Despite 는 뜻이 맞지 않습니다.",
+     "error_tag": "preposition-phrase",
+     "id": "TOEIC-042-Q1"
+    },
+    {
+     "type": "single_choice",
+     "stem": "___ the manager was absent, the meeting started on time.",
+     "choices": [
+      "Although",
+      "Despite",
+      "In spite of",
+      "Due to"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "뒤에 절(the manager was absent)이 있으므로 접속사 Although 입니다. Despite 와 In spite of 는 뒤에 명사구가 와야 하고, Due to 는 뜻이 맞지 않습니다.",
+     "error_tag": "concession",
+     "id": "TOEIC-042-Q2"
+    },
+    {
+     "type": "single_choice",
+     "stem": "The ___ will explain how to use the machine.",
+     "choices": [
+      "instructor",
+      "instruction",
+      "instruct",
+      "instructive"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "‘설명하는’ 주체는 사람이므로 사람 명사 instructor(강사)입니다. instruction 은 설명·지시 자체를 뜻합니다.",
+     "error_tag": "person-noun",
+     "id": "TOEIC-042-Q3"
+    },
+    {
+     "type": "single_choice",
+     "stem": "To: All staff\nSubject: Meeting moved\n\nThe staff meeting that was scheduled for Tuesday, June 3, has been rescheduled to Thursday, June 5, at 10 A.M. in Room 204 because the usual room is being repaired. Please reply by Wednesday if you cannot attend.\n\nWhen will the staff meeting be held now?",
+     "choices": [
+      "On Thursday, June 5",
+      "On Tuesday, June 3",
+      "On Wednesday, June 4",
+      "On Friday, June 6"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "has been rescheduled to Thursday, June 5 가 변경 후 날짜입니다. June 3 은 변경 전 날짜이고, Wednesday 는 회신 기한입니다.",
+     "error_tag": "schedule-change",
+     "id": "TOEIC-042-Q4"
+    },
+    {
+     "type": "typing",
+     "stem": "Job Posting: Part-Time Library Assistant\nResponsibilities: helping visitors, organizing books\nRequirements: at least one year of customer service experience\nExperience with computers is an advantage.\nTo apply: send a résumé by April 15.\n\nAt least how many years of customer service experience are required? (숫자)",
+     "answer_text": "1",
+     "accepted_answers": [
+      "1",
+      "one"
+     ],
+     "explanation_ko": "Requirements 에 at least one year of customer service experience 라고 나옵니다. 컴퓨터 경험은 우대 사항일 뿐 필수가 아닙니다.",
+     "error_tag": "requirement-typing",
+     "id": "TOEIC-042-Q5"
+    },
+    {
+     "type": "typing",
+     "stem": "Price List: Mug $8 each / T-shirt $15 each / Rush service: add $5 to any order\n\nE-mail: Hello, I would like to order 2 mugs and 1 T-shirt. Please use your rush service because I need them by Friday.\n\nWhat is the total price of the order, including rush service? (숫자만)",
+     "answer_text": "36",
+     "accepted_answers": [
+      "36",
+      "36.00",
+      "$36",
+      "$36.00"
+     ],
+     "explanation_ko": "머그잔 2개 $8 × 2 = $16, 티셔츠 1장 $15, 급행 $5 이므로 16 + 15 + 5 = $36 입니다.",
+     "error_tag": "double-passage-total",
+     "id": "TOEIC-042-Q6"
+    }
+   ],
+   "output_task": {
+    "prompt_ko": "회의나 행사의 일정이 바뀐 것을 변경된 요일과 이유를 넣어 영어 한 문장으로 써 보세요.",
+    "example_answer_en": "The meeting was moved to Thursday because the room is being repaired.",
+    "note_ko": "예시 정답만 가능한 것은 아닙니다."
+   },
+   "publish_date": "2026-12-04",
+   "estimated_minutes": 15,
+   "content_kind": "original_practice",
+   "review_status": "draft",
+   "revision": {
+    "version": 1,
+    "last_revised": "2026-12-04"
+   }
   }
  ]
 }

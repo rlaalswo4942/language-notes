@@ -8136,6 +8136,205 @@
     "version": 1,
     "last_revised": "2026-12-03"
    }
+  },
+  {
+   "id": "B1-043",
+   "level": "B1",
+   "track": "general",
+   "day": 43,
+   "title_ko": "세 단어 구동사: run out of / get along with / come up with / put up with / catch up with / keep up with",
+   "objective_ko": "동사 + 부사 + 전치사로 이루어진 구동사의 뜻을 알고, 목적어를 항상 맨 뒤에 두어 문장을 만든다.",
+   "reference_sources": [
+    {
+     "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2",
+     "publisher": "British Council",
+     "supports": "문법 학습 주제",
+     "checked_at": "2026-12-04"
+    }
+   ],
+   "grammar": {
+    "explanation_ko": "구동사 중에는 ‘동사 + 부사 + 전치사’ 세 단어가 한 덩어리인 것이 있습니다. ① run out of: ~이 다 떨어지다 (We ran out of milk.) ② get along with: ~와 사이좋게 지내다 (I get along with my neighbors.) ③ come up with: (생각·계획을) 떠올리다 (She came up with a good idea.) ④ put up with: ~을 참다, 견디다 (I can't put up with this noise.) ⑤ catch up with: ~을 따라잡다 (I ran to catch up with my friends.) ⑥ keep up with: ~에 뒤처지지 않고 따라가다 (It's hard to keep up with the news.) 이런 구동사는 세 단어를 떼어 쓰지 않습니다. 목적어는 항상 덩어리 맨 뒤에 오고, 대명사도 마찬가지입니다: I get along with them. / We ran out of it. 앞에서 배운 turn it on 처럼 대명사를 가운데에 넣는 구동사와 다른 점입니다. 시제와 인칭은 첫 번째 동사만 바뀝니다: She runs out of time. / We ran out of time. / They have run out of time.",
+    "common_mistake_ko": "I get along them.(X) → I get along with them.(O) — with 를 빠뜨리지 않기 / Who came this idea up with?(X) → Who came up with this idea?(O) — 세 단어를 떼지 않기 / I can't put it up with.(X) → I can't put up with it.(O) — 대명사도 맨 뒤 / She runs out time.(X) → She runs out of time.(O)"
+   },
+   "vocabulary": [
+    {
+     "word": "run out of",
+     "part_of_speech": "구동사",
+     "meaning_ko": "~이 다 떨어지다",
+     "example_en": "We have run out of eggs, so let's buy some.",
+     "example_ko": "달걀이 다 떨어졌으니 좀 사요."
+    },
+    {
+     "word": "get along with",
+     "part_of_speech": "구동사",
+     "meaning_ko": "~와 사이좋게 지내다",
+     "example_en": "I get along with all my coworkers.",
+     "example_ko": "저는 모든 동료와 사이좋게 지내요."
+    },
+    {
+     "word": "come up with",
+     "part_of_speech": "구동사",
+     "meaning_ko": "(생각·계획을) 떠올리다",
+     "example_en": "Our team came up with a new plan.",
+     "example_ko": "우리 팀이 새 계획을 생각해 냈어요."
+    },
+    {
+     "word": "put up with",
+     "part_of_speech": "구동사",
+     "meaning_ko": "~을 참다, 견디다",
+     "example_en": "I can't put up with the noise any longer.",
+     "example_ko": "더 이상 그 소음을 참을 수 없어요."
+    },
+    {
+     "word": "catch up with",
+     "part_of_speech": "구동사",
+     "meaning_ko": "~을 따라잡다",
+     "example_en": "Walk slowly, and I'll catch up with you.",
+     "example_ko": "천천히 걸어요, 제가 따라잡을게요."
+    },
+    {
+     "word": "keep up with",
+     "part_of_speech": "구동사",
+     "meaning_ko": "~에 뒤처지지 않고 따라가다",
+     "example_en": "It's hard to keep up with the news every day.",
+     "example_ko": "매일 뉴스를 따라가기는 어려워요."
+    }
+   ],
+   "examples": [
+    {
+     "en": "We ran out of milk, so I went to the store.",
+     "ko": "우유가 떨어져서 가게에 갔어요."
+    },
+    {
+     "en": "The printer has run out of paper.",
+     "ko": "프린터에 종이가 떨어졌어요."
+    },
+    {
+     "en": "I get along with my neighbors very well.",
+     "ko": "저는 이웃들과 아주 잘 지내요."
+    },
+    {
+     "en": "I like my new classmates. I'm already getting along with them.",
+     "ko": "새 반 친구들이 좋아요. 벌써 잘 지내고 있어요."
+    },
+    {
+     "en": "Who came up with this idea? — Our team leader did.",
+     "ko": "누가 이 아이디어를 냈어요? — 우리 팀장님이요."
+    },
+    {
+     "en": "She came up with a plan to save money.",
+     "ko": "그녀는 돈을 아낄 계획을 생각해 냈어요."
+    },
+    {
+     "en": "I can't put up with this noise any longer.",
+     "ko": "더 이상 이 소음을 참을 수 없어요."
+    },
+    {
+     "en": "He has put up with long hours at work for years.",
+     "ko": "그는 몇 년 동안 긴 근무 시간을 견뎌 왔어요."
+    },
+    {
+     "en": "Walk slowly, and I'll catch up with you.",
+     "ko": "천천히 걸어요, 제가 따라잡을게요."
+    },
+    {
+     "en": "It's hard to keep up with the news every day.",
+     "ko": "매일 뉴스를 따라가기는 어려워요."
+    }
+   ],
+   "questions": [
+    {
+     "type": "single_choice",
+     "stem": "It's hard to ___ with the news every day. (뒤처지지 않고 따라가다)",
+     "choices": [
+      "keep up",
+      "keep in",
+      "keep out",
+      "keep off"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "keep up with 가 ‘~에 뒤처지지 않고 따라가다’입니다.",
+     "error_tag": "keep-up-with",
+     "id": "B1-043-Q1"
+    },
+    {
+     "type": "single_choice",
+     "stem": "\"I can't put up with the noise.\" 의 뜻은?",
+     "choices": [
+      "그 소음을 참을 수 없어요.",
+      "그 소음을 줄일 수 없어요.",
+      "그 소음을 만들 수 없어요.",
+      "그 소음을 기록할 수 없어요."
+     ],
+     "answer_index": 0,
+     "explanation_ko": "put up with 는 ‘~을 참다, 견디다’입니다.",
+     "error_tag": "put-up-with",
+     "id": "B1-043-Q2"
+    },
+    {
+     "type": "single_choice",
+     "stem": "올바른 문장은?",
+     "choices": [
+      "Who came up with this idea?",
+      "Who came up this idea with?",
+      "Who came with up this idea?",
+      "Who came this idea up with?"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "come up with 는 세 단어를 떼지 않고, 목적어(this idea)는 맨 뒤에 둡니다.",
+     "error_tag": "word-order",
+     "id": "B1-043-Q3"
+    },
+    {
+     "type": "single_choice",
+     "stem": "My new neighbors are friendly. I get along ___ very well.",
+     "choices": [
+      "with them",
+      "them with",
+      "with they",
+      "they with"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "get along with 의 목적어는 맨 뒤에 오고, 전치사 뒤 대명사는 목적격(them)입니다.",
+     "error_tag": "pronoun-after",
+     "id": "B1-043-Q4"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 알맞은 한 단어를 쓰세요: I ran fast to catch ___ with my friends. (따라잡다)",
+     "answer_text": "up",
+     "accepted_answers": [
+      "up"
+     ],
+     "explanation_ko": "catch up with 는 ‘~을 따라잡다’입니다.",
+     "error_tag": "catch-up-typing",
+     "id": "B1-043-Q5"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 알맞은 한 단어를 쓰세요: The printer has run ___ of paper. (다 떨어졌다)",
+     "answer_text": "out",
+     "accepted_answers": [
+      "out"
+     ],
+     "explanation_ko": "run out of 는 ‘~이 다 떨어지다’입니다.",
+     "error_tag": "run-out-typing",
+     "id": "B1-043-Q6"
+    }
+   ],
+   "output_task": {
+    "prompt_ko": "오늘 배운 구동사 중 하나를 골라 내 생활에 관한 영어 문장을 두 개 써 보세요.",
+    "example_answer_en": "We ran out of rice yesterday. I get along with my roommates.",
+    "note_ko": "예시 정답만 가능한 것은 아닙니다."
+   },
+   "publish_date": "2026-12-04",
+   "estimated_minutes": 15,
+   "content_kind": "original_practice",
+   "review_status": "draft",
+   "revision": {
+    "version": 1,
+    "last_revised": "2026-12-04"
+   }
   }
  ]
 }

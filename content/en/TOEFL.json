@@ -7983,6 +7983,208 @@
     "version": 1,
     "last_revised": "2026-12-03"
    }
+  },
+  {
+   "id": "TOEFL-042",
+   "level": "TOEFL",
+   "track": "toefl",
+   "day": 42,
+   "title_ko": "TOEFL 2026 6주 복습: 단어 완성·강의·학술 지문·대화·응답 고르기·공지",
+   "objective_ko": "TOEFL 36~41일차(Complete the Words, Academic Talk, Academic Passage, Conversation, Choose a Response, Announcement)를 섞어 다시 확인한다.",
+   "reference_sources": [
+    {
+     "url": "https://www.ets.org/content/ets-org/language-master/ko/home/toefl/test-takers/ibt/about/content.html",
+     "publisher": "ETS",
+     "supports": "2026 형식 유형명",
+     "checked_at": "2026-12-04"
+    }
+   ],
+   "grammar": {
+    "explanation_ko": "이번 주에 배운 여섯 가지를 복습합니다(2026-01-21 이후 TOEFL iBT 유형명을 쓴 비공식 자체 연습이며 점수를 예측하지 않습니다). ① Complete the Words: 접미사로 품사를 정합니다. -tion · -ment · -ness 는 명사, -ful · -able · -ive 는 형용사, -ly 는 부사입니다(TOEFL-036). ② Academic Talk: because 앞뒤에서 원인을, As a result 뒤에서 결과를, but · however 뒤에서 대조를 찾습니다. Next week 는 다음 주제입니다(TOEFL-037). ③ Academic Passage: For example 뒤의 예는 바로 앞 주장을 뒷받침하고, 추론 문제는 지문에서 자연스럽게 따라 나오는 것을 고릅니다(TOEFL-038). ④ Conversation: 문제 → 처리 순서 → 숫자(비용·시각) → 거절과 대안(Not today, I am afraid) → 준비물을 구별합니다(TOEFL-039). ⑤ Choose a Response: 사과에는 No problem., 감사에는 You're welcome., 의견 질문에는 내 생각으로 답합니다(TOEFL-040). ⑥ Announcement: instead of 앞이 새 장소, because of 뒤가 이유, must 뒤가 조건입니다(TOEFL-041).",
+    "common_mistake_ko": "명사 자리에 형용사 어미를 고른다 → 빈칸 앞뒤로 필요한 품사를 먼저 정합니다. / 원인과 결과를 뒤바꾼다 → As a result 앞이 원인, 뒤가 결과입니다. / For example 뒤의 예를 주장 자체로 착각한다 → 예는 앞 주장을 뒷받침합니다. / Not today 를 허락으로 착각한다 → 임시 해결책이 대신 제시됩니다. / 질문의 단어만 되풀이한 응답을 고른다 → 말의 기능에 맞는 응답을 고릅니다."
+   },
+   "vocabulary": [
+    {
+     "word": "development",
+     "part_of_speech": "명사",
+     "meaning_ko": "발전, 개발",
+     "example_en": "The development of the harbor area took five years.",
+     "example_ko": "항구 지역의 개발에는 5년이 걸렸어요."
+    },
+    {
+     "word": "absorb",
+     "part_of_speech": "동사",
+     "meaning_ko": "흡수하다",
+     "example_en": "Plants absorb sunlight to make food.",
+     "example_ko": "식물은 햇빛을 흡수해 양분을 만들어요."
+    },
+    {
+     "word": "temporary",
+     "part_of_speech": "형용사",
+     "meaning_ko": "임시의",
+     "example_en": "You can use a temporary card until the new one arrives.",
+     "example_ko": "새 카드가 올 때까지 임시 카드를 쓸 수 있어요."
+    },
+    {
+     "word": "replace",
+     "part_of_speech": "동사",
+     "meaning_ko": "교체하다, 대신하다",
+     "example_en": "We need to replace the broken key.",
+     "example_ko": "고장 난 열쇠를 교체해야 해요."
+    },
+    {
+     "word": "anytime",
+     "part_of_speech": "부사",
+     "meaning_ko": "언제든지",
+     "example_en": "Thanks for your help. — Anytime.",
+     "example_ko": "도와주셔서 고마워요. — 언제든지요."
+    },
+    {
+     "word": "construction",
+     "part_of_speech": "명사",
+     "meaning_ko": "공사",
+     "example_en": "Construction near the gate will last until March.",
+     "example_ko": "정문 근처 공사는 3월까지 계속돼요."
+    }
+   ],
+   "examples": [
+    {
+     "en": "The museum plans a new exhibition about ancient tools.",
+     "ko": "박물관은 고대 도구에 관한 새 전시회를 계획하고 있어요."
+    },
+    {
+     "en": "The plant grows quickly in warm weather.",
+     "ko": "그 식물은 따뜻한 날씨에 빠르게 자라요."
+    },
+    {
+     "en": "Many trees make a red chemical in autumn, so the red color appears only then.",
+     "ko": "많은 나무가 가을에 붉은 물질을 만들어서 붉은색은 그때만 나타나요."
+    },
+    {
+     "en": "Because the dance shows direction and distance, other bees can find the flowers.",
+     "ko": "춤이 방향과 거리를 알려 주기 때문에 다른 벌들이 꽃을 찾을 수 있어요."
+    },
+    {
+     "en": "For example, a roof covered with plants can keep a building cooler.",
+     "ko": "예를 들어, 식물로 덮인 지붕은 건물을 더 시원하게 유지해 줄 수 있어요."
+    },
+    {
+     "en": "You can get a replacement key for ten dollars.",
+     "ko": "대체 열쇠는 10달러에 받을 수 있어요."
+    },
+    {
+     "en": "Not today, I am afraid, but I can give you a temporary key.",
+     "ko": "오늘은 어렵겠어요, 하지만 임시 열쇠는 드릴 수 있어요."
+    },
+    {
+     "en": "I'm sorry I'm late. — No problem. We just started.",
+     "ko": "늦어서 미안해요. — 괜찮아요. 막 시작했어요."
+    },
+    {
+     "en": "Thanks for your help. — You're welcome.",
+     "ko": "도와줘서 고마워요. — 천만에요."
+    },
+    {
+     "en": "The library will close at 6 p.m. instead of 9 p.m. because of a staff meeting.",
+     "ko": "도서관은 직원 회의 때문에 오후 9시 대신 6시에 문을 닫아요."
+    }
+   ],
+   "questions": [
+    {
+     "type": "single_choice",
+     "stem": "The teacher gave us clear instruc___ for the lab. 빈칸에 알맞은 끝부분은? (명사)",
+     "choices": [
+      "tions",
+      "ly",
+      "ful",
+      "ize"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "clear 뒤에는 명사가 필요하므로 명사형 어미 -tions 를 붙여 instructions 가 됩니다. -ly 는 부사, -ful 은 형용사, -ize 는 동사를 만듭니다.",
+     "error_tag": "complete-words",
+     "id": "TOEFL-042-Q1"
+    },
+    {
+     "type": "single_choice",
+     "stem": "강의(글로 읽는 연습): 'When a worker bee finds flowers, it returns to the hive and performs a dance. Because the dance shows the direction and the distance of the flowers, other bees can find the same place. As a result, the hive collects food faster.' 질문: Why can other bees find the same flowers?",
+     "choices": [
+      "The dance shows the direction and the distance.",
+      "They smell the flowers from the hive.",
+      "The queen leads every bee to the flowers.",
+      "They can see the flowers from the hive."
+     ],
+     "answer_index": 0,
+     "explanation_ko": "Because the dance shows the direction and the distance 가 원인입니다. 나머지는 강의에 나오지 않습니다.",
+     "error_tag": "cause-result",
+     "id": "TOEFL-042-Q2"
+    },
+    {
+     "type": "single_choice",
+     "stem": "지문: 'Many cities are adding green roofs. For example, a roof covered with plants can keep a building cooler in summer, because the plants absorb sunlight and release water. However, green roofs are heavy, so older buildings may need extra support.' 질문: Why does the author mention 'a roof covered with plants can keep a building cooler'?",
+     "choices": [
+      "To give an example of a benefit of green roofs",
+      "To show that green roofs are cheap",
+      "To explain why older buildings are heavy",
+      "To argue that roofs should be removed"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "For example 뒤의 내용은 앞의 주장(도시들이 녹색 지붕을 늘린다)을 뒷받침하는 장점의 예입니다.",
+     "error_tag": "example-purpose",
+     "id": "TOEFL-042-Q3"
+    },
+    {
+     "type": "single_choice",
+     "stem": "질문: 'Thanks for lending me your notes.' 가장 알맞은 응답은?",
+     "choices": [
+      "Sure. I'm glad they helped.",
+      "Yes, you did lend notes.",
+      "Notes are made of paper.",
+      "I'm sorry you are late."
+     ],
+     "answer_index": 0,
+     "explanation_ko": "감사의 말에는 받아 주는 응답이 알맞습니다. 나머지는 말의 기능과 맞지 않습니다.",
+     "error_tag": "choose-response",
+     "id": "TOEFL-042-Q4"
+    },
+    {
+     "type": "typing",
+     "stem": "공지(글로 읽는 연습): 'Attention students. The library will close at 6 p.m. instead of 9 p.m. on Friday because of a staff meeting. Students who want to borrow books must check them out before 5:45 p.m.' 질문: On Friday, the library will close at ___ p.m. (숫자)",
+     "answer_text": "6",
+     "accepted_answers": [
+      "6",
+      "six"
+     ],
+     "explanation_ko": "instead of 9 p.m. 앞의 6 p.m. 이 새 마감 시각입니다. 5:45 는 대출 마감 시각입니다.",
+     "error_tag": "announcement-typing",
+     "id": "TOEFL-042-Q5"
+    },
+    {
+     "type": "typing",
+     "stem": "대화(글로 읽는 연습): 'Student: Hi, I lost my locker key. Staff: You can get a replacement for ten dollars, but it takes two days. Student: Can I get it today? Staff: Not today, I am afraid. I can give you a temporary key for tomorrow, and you must return it when the new key is ready.' 질문: How much does the replacement key cost? (숫자)",
+     "answer_text": "10",
+     "accepted_answers": [
+      "10",
+      "ten",
+      "$10"
+     ],
+     "explanation_ko": "replacement for ten dollars 라고 합니다. two days 는 걸리는 기간입니다.",
+     "error_tag": "conversation-number-typing",
+     "id": "TOEFL-042-Q6"
+    }
+   ],
+   "output_task": {
+    "prompt_ko": "도서관이나 학교 시설의 운영 시간이 바뀐다는 짧은 공지를 영어 두 문장으로 써 보세요.",
+    "example_answer_en": "The gym will close at 7 p.m. on Friday instead of 9 p.m. Please finish your workout before 6:45 p.m.",
+    "note_ko": "예시 정답만 가능한 것은 아닙니다."
+   },
+   "publish_date": "2026-12-04",
+   "estimated_minutes": 15,
+   "content_kind": "original_practice",
+   "review_status": "draft",
+   "revision": {
+    "version": 1,
+    "last_revised": "2026-12-04"
+   }
   }
  ]
 }

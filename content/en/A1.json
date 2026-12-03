@@ -9491,6 +9491,205 @@
     "version": 1,
     "last_revised": "2026-12-03"
    }
+  },
+  {
+   "id": "A1-049",
+   "level": "A1",
+   "track": "foundation",
+   "day": 49,
+   "title_ko": "7주 복습: 사람 묘사·옷 가게·빈도·초대·How was·favorite",
+   "objective_ko": "A1 43~48일차(사람 묘사, 옷 가게, 빈도 표현, 초대하기, How was ...?, What's your favorite ...?)를 섞어 다시 확인한다.",
+   "reference_sources": [
+    {
+     "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2",
+     "publisher": "British Council",
+     "supports": "문법 학습 주제",
+     "checked_at": "2026-12-04"
+    }
+   ],
+   "grammar": {
+    "explanation_ko": "이번 주에 배운 여섯 가지를 복습합니다. ① 사람 묘사: 키·체형은 be + 형용사(She is tall.), 머리·수염은 have / has(She has long hair.), 입거나 쓴 것은 wear(He wears glasses.) (A1-043) ② 옷 가게: Can I try it on? 처럼 대명사는 try 와 on 사이에 넣고, 사이즈는 What size are you? / Do you have this in a larger size? 로 묻습니다. (A1-044) ③ 빈도: How often do you ...? — once a week, twice a month, three times a year. (A1-045) ④ 초대: Do you want to come to my party? — Sure! / I'd love to, but I can't. I'm busy. (A1-046) ⑤ 끝난 일이 어땠는지: How was your weekend? — It was great. 복수는 How were your classes? (A1-047) ⑥ 좋아하는 것: What's your favorite color? — My favorite color is blue. (A1-048)",
+    "common_mistake_ko": "She is long hair.(X) → She has long hair.(O) / Can I try on it?(X) → Can I try it on?(O) / I go to the gym three time a week.(X) → three times a week.(O) / Do you want come to my party?(X) → Do you want to come ...?(O) / How is your weekend?(X, 이미 끝났을 때) → How was your weekend?(O) / What's you favorite color?(X) → What's your favorite color?(O)"
+   },
+   "vocabulary": [
+    {
+     "word": "curly",
+     "part_of_speech": "형용사",
+     "meaning_ko": "곱슬곱슬한",
+     "example_en": "My sister has curly hair.",
+     "example_ko": "내 여동생은 곱슬머리예요."
+    },
+    {
+     "word": "jacket",
+     "part_of_speech": "명사",
+     "meaning_ko": "재킷, 겉옷",
+     "example_en": "Can I try this jacket on?",
+     "example_ko": "이 재킷을 입어 봐도 될까요?"
+    },
+    {
+     "word": "once",
+     "part_of_speech": "부사",
+     "meaning_ko": "한 번",
+     "example_en": "I visit my grandmother once a month.",
+     "example_ko": "저는 한 달에 한 번 할머니를 찾아뵈어요."
+    },
+    {
+     "word": "busy",
+     "part_of_speech": "형용사",
+     "meaning_ko": "바쁜",
+     "example_en": "I'm busy tonight, so I can't come.",
+     "example_ko": "오늘 밤에는 바빠서 갈 수 없어요."
+    },
+    {
+     "word": "boring",
+     "part_of_speech": "형용사",
+     "meaning_ko": "지루한",
+     "example_en": "The movie was boring.",
+     "example_ko": "그 영화는 지루했어요."
+    },
+    {
+     "word": "season",
+     "part_of_speech": "명사",
+     "meaning_ko": "계절",
+     "example_en": "Winter is my favorite season.",
+     "example_ko": "겨울이 내가 가장 좋아하는 계절이에요."
+    }
+   ],
+   "examples": [
+    {
+     "en": "My father is tall. He has short hair and a beard.",
+     "ko": "우리 아버지는 키가 크세요. 머리는 짧고 수염이 있어요."
+    },
+    {
+     "en": "What does your teacher look like? — She is slim and she wears glasses.",
+     "ko": "선생님은 어떻게 생겼어요? — 날씬하고 안경을 써요."
+    },
+    {
+     "en": "Can I try it on? — Sure. What size are you?",
+     "ko": "입어 봐도 될까요? — 그럼요. 사이즈가 어떻게 되세요?"
+    },
+    {
+     "en": "Do you have this jacket in a smaller size?",
+     "ko": "이 재킷 더 작은 사이즈 있어요?"
+    },
+    {
+     "en": "How often do you go swimming? — Twice a week.",
+     "ko": "얼마나 자주 수영하러 가요? — 일주일에 두 번이요."
+    },
+    {
+     "en": "I clean my room every day, but I wash my car once a month.",
+     "ko": "저는 매일 방을 청소하지만 세차는 한 달에 한 번 해요."
+    },
+    {
+     "en": "Do you want to come to my party on Saturday? — I'd love to, but I'm busy.",
+     "ko": "토요일에 내 파티에 올래요? — 가고 싶지만 바빠요."
+    },
+    {
+     "en": "Are you free tonight? — Yes, I am. Sounds good!",
+     "ko": "오늘 밤에 시간 돼요? — 네, 돼요. 좋아요!"
+    },
+    {
+     "en": "How was your weekend? — It was great. How were your classes? — They were boring.",
+     "ko": "주말 어땠어요? — 아주 좋았어요. 수업은 어땠어요? — 지루했어요."
+    },
+    {
+     "en": "What's your favorite season? — My favorite season is winter. I love snow.",
+     "ko": "가장 좋아하는 계절이 뭐예요? — 겨울이에요. 눈을 아주 좋아해요."
+    }
+   ],
+   "questions": [
+    {
+     "type": "single_choice",
+     "stem": "My sister ___ long curly hair.",
+     "choices": [
+      "has",
+      "is",
+      "wears",
+      "have"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "머리카락은 가지고 있는 특징이므로 have / has 를 씁니다. 주어가 3인칭 단수(My sister)이므로 has 입니다.",
+     "error_tag": "describe-have",
+     "id": "A1-049-Q1"
+    },
+    {
+     "type": "single_choice",
+     "stem": "This jacket is nice. Can I try ___ on?",
+     "choices": [
+      "it",
+      "them",
+      "they",
+      "its"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "try on 사이에는 대명사를 넣습니다. 재킷 한 벌이므로 it 입니다. them 은 복수에 씁니다.",
+     "error_tag": "try-it-on",
+     "id": "A1-049-Q2"
+    },
+    {
+     "type": "single_choice",
+     "stem": "\"How often do you go to the gym?\" 에 알맞은 대답은?",
+     "choices": [
+      "Twice a week.",
+      "Two time a week.",
+      "Yesterday.",
+      "At seven o'clock."
+     ],
+     "answer_index": 0,
+     "explanation_ko": "How often 은 횟수를 묻습니다. 두 번은 twice 이고, 세 번 이상일 때만 times 를 씁니다.",
+     "error_tag": "how-often",
+     "id": "A1-049-Q3"
+    },
+    {
+     "type": "single_choice",
+     "stem": "파티에 초대받았을 때 정중하게 거절하는 문장은?",
+     "choices": [
+      "I'd love to, but I have homework.",
+      "I'd love to, but I'm free tonight.",
+      "Yes, I'd love to, but I can't to go.",
+      "Sorry, I want come."
+     ],
+     "answer_index": 0,
+     "explanation_ko": "I'd love to, but ... 뒤에 짧은 이유를 덧붙이면 정중한 거절입니다. 두 번째는 이유가 되지 않고, 세 번째는 can't 뒤에 to 가 있어 틀리며, 네 번째는 want 뒤에 to 가 빠졌습니다.",
+     "error_tag": "decline-invite",
+     "id": "A1-049-Q4"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 알맞은 한 단어를 쓰세요: How ___ your weekend? — It was great. (주말은 이미 끝났습니다.)",
+     "answer_text": "was",
+     "accepted_answers": [
+      "was"
+     ],
+     "explanation_ko": "이미 끝난 단수의 일은 How was ...? 입니다.",
+     "error_tag": "how-was-typing",
+     "id": "A1-049-Q5"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 알맞은 한 단어를 쓰세요: He ___ glasses every day. (쓰다, 3인칭 단수 현재)",
+     "answer_text": "wears",
+     "accepted_answers": [
+      "wears"
+     ],
+     "explanation_ko": "쓰거나 입거나 낀 것은 wear 이고, 3인칭 단수 현재에는 -s 를 붙여 wears 입니다.",
+     "error_tag": "wear-typing",
+     "id": "A1-049-Q6"
+    }
+   ],
+   "output_task": {
+    "prompt_ko": "가장 좋아하는 것(계절·음식·과목 등) 하나와 그것을 얼마나 자주 하는지를 영어 두 문장으로 써 보세요.",
+    "example_answer_en": "My favorite sport is tennis. I play it twice a week.",
+    "note_ko": "예시 정답만 가능한 것은 아닙니다."
+   },
+   "publish_date": "2026-12-04",
+   "estimated_minutes": 15,
+   "content_kind": "original_practice",
+   "review_status": "draft",
+   "revision": {
+    "version": 1,
+    "last_revised": "2026-12-04"
+   }
   }
  ]
 }
