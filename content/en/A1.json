@@ -9690,6 +9690,207 @@
     "version": 1,
     "last_revised": "2026-12-04"
    }
+  },
+  {
+   "id": "A1-050",
+   "level": "A1",
+   "track": "foundation",
+   "day": 50,
+   "title_ko": "be going to: 가까운 계획 말하기",
+   "objective_ko": "I'm going to ... 로 앞으로 할 계획을 말하고, Are you going to ...? 로 상대의 계획을 묻는다.",
+   "reference_sources": [
+    {
+     "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2",
+     "publisher": "British Council",
+     "supports": "문법 학습 주제",
+     "checked_at": "2026-12-05"
+    }
+   ],
+   "grammar": {
+    "explanation_ko": "이미 정해 둔 계획이나 곧 할 일은 be going to + 동사원형 으로 말합니다: I'm going to visit my aunt tomorrow. be 동사는 주어에 맞춰 am / is / are 를 씁니다: I'm going to ... / She's going to ... / They're going to ... . 부정문은 be 동사 뒤에 not 을 넣고(I'm not going to cook tonight.), 의문문은 be 동사를 앞으로 보냅니다: Are you going to travel next week? — Yes, I am. / No, I'm not. 무엇을 할지 물을 때는 What are you going to do tomorrow? 입니다. tomorrow, next week, soon, tonight 같은 미래 시간 표현과 자주 함께 씁니다.",
+    "common_mistake_ko": "I going to visit him.(X) → I'm going to visit him. (be 동사 필요) / She's going to visits her aunt.(X) → She's going to visit her aunt. (to 뒤는 동사원형) / Do you going to cook?(X) → Are you going to cook?"
+   },
+   "vocabulary": [
+    {
+     "word": "tomorrow",
+     "part_of_speech": "부사·명사",
+     "meaning_ko": "내일",
+     "example_en": "I'm going to rest tomorrow.",
+     "example_ko": "나는 내일 쉴 거예요."
+    },
+    {
+     "word": "plan",
+     "part_of_speech": "명사",
+     "meaning_ko": "계획",
+     "example_en": "What's your plan for the weekend?",
+     "example_ko": "주말 계획이 뭐예요?"
+    },
+    {
+     "word": "next",
+     "part_of_speech": "형용사",
+     "meaning_ko": "다음의",
+     "example_en": "We're going to visit Busan next month.",
+     "example_ko": "우리는 다음 달에 부산에 갈 거예요."
+    },
+    {
+     "word": "soon",
+     "part_of_speech": "부사",
+     "meaning_ko": "곧",
+     "example_en": "The class is going to start soon.",
+     "example_ko": "수업이 곧 시작할 거예요."
+    },
+    {
+     "word": "travel",
+     "part_of_speech": "동사",
+     "meaning_ko": "여행하다",
+     "example_en": "They're going to travel by train.",
+     "example_ko": "그들은 기차로 여행할 거예요."
+    },
+    {
+     "word": "lesson",
+     "part_of_speech": "명사",
+     "meaning_ko": "수업, 레슨",
+     "example_en": "I'm going to have a piano lesson on Friday.",
+     "example_ko": "나는 금요일에 피아노 수업을 받을 거예요."
+    }
+   ],
+   "examples": [
+    {
+     "en": "I'm going to visit my aunt tomorrow.",
+     "ko": "나는 내일 이모를 방문할 거예요."
+    },
+    {
+     "en": "She's going to study English tonight.",
+     "ko": "그녀는 오늘 밤 영어를 공부할 거예요."
+    },
+    {
+     "en": "They're going to travel next week.",
+     "ko": "그들은 다음 주에 여행할 거예요."
+    },
+    {
+     "en": "We're going to have lunch soon.",
+     "ko": "우리는 곧 점심을 먹을 거예요."
+    },
+    {
+     "en": "I'm not going to cook tonight. I'm going to order pasta.",
+     "ko": "나는 오늘 밤 요리하지 않을 거예요. 파스타를 주문할 거예요."
+    },
+    {
+     "en": "Are you going to come to the party? — Yes, I am.",
+     "ko": "파티에 올 거예요? — 네, 갈 거예요."
+    },
+    {
+     "en": "Is he going to take the subway? — No, he isn't. He's going to walk.",
+     "ko": "그는 지하철을 탈 거예요? — 아니요. 걸어갈 거예요."
+    },
+    {
+     "en": "What are you going to do tomorrow? — I'm going to meet my cousin.",
+     "ko": "내일 뭐 할 거예요? — 사촌을 만날 거예요."
+    },
+    {
+     "en": "What's your plan for next weekend? — I'm going to go to the lake.",
+     "ko": "다음 주말 계획이 뭐예요? — 호수에 갈 거예요."
+    },
+    {
+     "en": "My brother is going to have a piano lesson on Friday.",
+     "ko": "내 남동생은 금요일에 피아노 수업을 받을 거예요."
+    }
+   ],
+   "questions": [
+    {
+     "type": "single_choice",
+     "stem": "I ___ going to visit my uncle tomorrow.",
+     "choices": [
+      "am",
+      "is",
+      "are",
+      "do"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "주어 I 에는 be 동사 am 을 씁니다: I'm going to visit ...",
+     "error_tag": "be-agreement",
+     "id": "A1-050-Q1"
+    },
+    {
+     "type": "single_choice",
+     "stem": "She is going to ___ a lesson on Monday.",
+     "choices": [
+      "have",
+      "has",
+      "having",
+      "had"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "be going to 뒤에는 동사원형을 씁니다: going to have.",
+     "error_tag": "base-form",
+     "id": "A1-050-Q2"
+    },
+    {
+     "type": "single_choice",
+     "stem": "'Are you going to travel next week?' 에 알맞은 대답은?",
+     "choices": [
+      "No, I'm not.",
+      "No, I don't.",
+      "No, I didn't.",
+      "No, I can't."
+     ],
+     "answer_index": 0,
+     "explanation_ko": "Are you going to ...? 에는 be 동사로 답합니다: Yes, I am. / No, I'm not.",
+     "error_tag": "short-answer",
+     "id": "A1-050-Q3"
+    },
+    {
+     "type": "single_choice",
+     "stem": "올바른 문장은?",
+     "choices": [
+      "We're not going to cook tonight.",
+      "We don't going to cook tonight.",
+      "We're not go to cook tonight.",
+      "We not going to cook tonight."
+     ],
+     "answer_index": 0,
+     "explanation_ko": "부정문은 be 동사 뒤에 not 을 넣습니다: We're not going to cook.",
+     "error_tag": "negative",
+     "id": "A1-050-Q4"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 알맞은 한 단어를 쓰세요: What are you going ___ do tomorrow?",
+     "answer_text": "to",
+     "accepted_answers": [
+      "to"
+     ],
+     "explanation_ko": "be going to 의 to 입니다: going to do.",
+     "error_tag": "to-typing",
+     "id": "A1-050-Q5"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 알맞은 한 단어를 쓰세요: He ___ going to meet his cousin soon. (be 동사)",
+     "answer_text": "is",
+     "accepted_answers": [
+      "is",
+      "he's",
+      "He's"
+     ],
+     "explanation_ko": "주어 He 에는 is 를 씁니다. 줄여서 He's 도 가능합니다.",
+     "error_tag": "is-typing",
+     "id": "A1-050-Q6"
+    }
+   ],
+   "output_task": {
+    "prompt_ko": "내일 또는 다음 주에 할 계획을 I'm going to ... 로 두 문장 써 보세요.",
+    "example_answer_en": "I'm going to meet my cousin tomorrow. I'm going to study English next week.",
+    "note_ko": "예시 정답만 가능한 것은 아닙니다."
+   },
+   "publish_date": "2026-12-05",
+   "estimated_minutes": 15,
+   "content_kind": "original_practice",
+   "review_status": "draft",
+   "revision": {
+    "version": 1,
+    "last_revised": "2026-12-05"
+   }
   }
  ]
 }

@@ -10467,6 +10467,231 @@
    "content_status": "draft",
    "schema_validation": "passed",
    "editor_note_ko": "AI 초안: 자동 형식 검사만 통과, 언어 교육자 검수 전. 단계 구분은 사이트 자체 기준이며 JLPT 공식 목록이 아님."
+  },
+  {
+   "id": "JP-N2-49",
+   "day_index": 49,
+   "week_index": 7,
+   "level": "N2",
+   "unit_id": "N2-W07",
+   "lesson_type": "checkpoint",
+   "title_ko": "7주 점검: 마을 축제 준비 모임",
+   "objective_ko": "N2 일곱째 주 문형(〜に限らず・〜あげく(に)・〜にしても/〜にしろ・〜ものだ・〜とはいえ)을 축제 준비 이야기 속에서 종합 점검한다.",
+   "estimated_minutes": 15,
+   "prerequisite_lesson_ids": [
+    "JP-N2-48"
+   ],
+   "explanation_ko": "7주 차에 배운 〜に限{かぎ}らず(~뿐 아니라), 〜あげく(に)(~한 끝에), 〜にしても・〜にしろ(~라고 해도, ~든 ~든), 〜ものだ(감탄·회상·도리), 〜とはいえ(~라고는 하지만)를 마을 축제 준비 이야기에서 한 번에 점검합니다. 〜あげく 뒤에는 좋지 않은 결과가 오고, 〜ものだ는 た형이면 회상, 사전형이면 도리를 나타내는 경우가 많습니다. 〜とはいえ는 앞의 사실을 인정한 뒤 예상과 다른 내용을 잇습니다.",
+   "usage_notes": [
+    "〜に限{かぎ}らず: 명사 + に限らず、〜も/にも.",
+    "〜あげく: 동사 た형 / 명사 + の + あげく — 뒤에는 나쁜 결과.",
+    "〜にしても・〜にしろ: 〜にしろ〜にしろ 는 ‘~든 ~든’.",
+    "〜ものだ: た형 = 회상, 사전형 = 도리·일반적 생각.",
+    "〜とはいえ: 앞을 인정하고 예상과 다른 판단."
+   ],
+   "common_mistakes": [
+    "悩{なや}んだあげく、いい結果{けっか}になった(X) → 悩{なや}んだ末{すえ}に、いい結果{けっか}になった(O)",
+    "毎年{まいとし}来{く}るものだ(X: 회상) → 毎年{まいとし}来{き}たものだ(O)"
+   ],
+   "new_items": [
+    {
+     "kind": "word",
+     "text": "祭{まつ}り",
+     "reading_kana": "まつり",
+     "reading_romanized": "matsuri",
+     "meaning_ko": "축제",
+     "part_of_speech": "명사",
+     "id": "w-JP-N2-49-01"
+    },
+    {
+     "kind": "word",
+     "text": "準備{じゅんび}",
+     "reading_kana": "じゅんび",
+     "reading_romanized": "junbi",
+     "meaning_ko": "준비",
+     "part_of_speech": "명사・する동사",
+     "id": "w-JP-N2-49-02"
+    },
+    {
+     "kind": "word",
+     "text": "担当{たんとう}",
+     "reading_kana": "たんとう",
+     "reading_romanized": "tantou",
+     "meaning_ko": "담당",
+     "part_of_speech": "명사・する동사",
+     "id": "w-JP-N2-49-03"
+    },
+    {
+     "kind": "word",
+     "text": "予算{よさん}",
+     "reading_kana": "よさん",
+     "reading_romanized": "yosan",
+     "meaning_ko": "예산",
+     "part_of_speech": "명사",
+     "id": "w-JP-N2-49-04"
+    },
+    {
+     "kind": "word",
+     "text": "反省{はんせい}",
+     "reading_kana": "はんせい",
+     "reading_romanized": "hansei",
+     "meaning_ko": "반성",
+     "part_of_speech": "명사・する동사",
+     "id": "w-JP-N2-49-05"
+    },
+    {
+     "kind": "word",
+     "text": "地域{ちいき}",
+     "reading_kana": "ちいき",
+     "reading_romanized": "chiiki",
+     "meaning_ko": "지역",
+     "part_of_speech": "명사",
+     "id": "w-JP-N2-49-06"
+    }
+   ],
+   "examples": [
+    {
+     "japanese": "祭{まつ}りは、地域{ちいき}の人{ひと}に限{かぎ}らず、他{ほか}の町{まち}からの客{きゃく}にも人気{にんき}がある。",
+     "meaning_ko": "축제는 지역 주민뿐 아니라 다른 동네에서 오는 손님에게도 인기가 있다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "担当{たんとう}を何度{なんど}も変{か}えたあげく、準備{じゅんび}が間{ま}に合{あ}わなかった。",
+     "meaning_ko": "담당을 몇 번이나 바꾼 끝에 준비가 늦어졌다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "予算{よさん}が少{すく}ないにしても、工夫{くふう}すればできることはある。",
+     "meaning_ko": "예산이 적다고 해도 궁리하면 할 수 있는 일은 있다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "参加{さんか}するにしろしないにしろ、連絡{れんらく}はしてほしい。",
+     "meaning_ko": "참가하든 안 하든 연락은 해 주었으면 한다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "子供{こども}の頃{ころ}は、毎年{まいとし}この祭{まつ}りを楽{たの}しみにしたものだ。",
+     "meaning_ko": "어릴 적에는 해마다 이 축제를 기대하곤 했다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "見{み}ない間{あいだ}に、町{まち}もずいぶん変{か}わったものだ。",
+     "meaning_ko": "못 보던 사이에 동네도 꽤 변했구나.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "約束{やくそく}したことは、守{まも}るものだ。",
+     "meaning_ko": "약속한 것은 지키는 법이다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "十二月{じゅうにがつ}とはいえ、今日{きょう}はあまり寒{さむ}くない。",
+     "meaning_ko": "12월이라고는 하지만 오늘은 그다지 춥지 않다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "準備{じゅんび}が大変{たいへん}だったとはいえ、終{お}わってみれば楽{たの}しい思{おも}い出{で}だ。",
+     "meaning_ko": "준비가 힘들었다고는 하지만 끝나고 보면 즐거운 추억이다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "反省{はんせい}の会{かい}は、担当{たんとう}の人{ひと}に限{かぎ}らず、誰{だれ}でも意見{いけん}を言{い}える。",
+     "meaning_ko": "반성회는 담당자뿐 아니라 누구나 의견을 말할 수 있다.",
+     "explanation_ko": ""
+    }
+   ],
+   "exercises": [
+    {
+     "type": "single_choice",
+     "prompt_ko": "「地域の人に限らず、他の町の客にも人気がある」의 뜻으로 알맞은 것은?",
+     "options": [
+      "지역 주민뿐 아니라 다른 동네 손님에게도 인기가 있다",
+      "지역 주민에게만 인기가 있다",
+      "지역 주민에게는 인기가 없다",
+      "다른 동네 손님 때문에 인기가 떨어졌다"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "〜に限らず 는 ‘~뿐 아니라’로 범위를 넓힙니다.",
+     "id": "JP-N2-49-Q1"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "（　）に 入る ものを 選んで ください。 担当を何度も変えた（　）、準備が間に合わなかった。",
+     "options": [
+      "あげく",
+      "にしろ",
+      "ものだ",
+      "に限らず"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "오래 이어진 일 끝의 좋지 않은 결과이므로 た형 + あげく 입니다.",
+     "id": "JP-N2-49-Q2"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "（　）に 入る ものを 選んで ください。 十二月（　）、今日はあまり寒くない。",
+     "options": [
+      "とはいえ",
+      "あげく",
+      "ものだ",
+      "にしろ"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "앞의 사실을 인정한 뒤 예상과 다른 내용을 잇는 とはいえ 입니다.",
+     "id": "JP-N2-49-Q3"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "（　）に 入る ものを 選んで ください。 子供の頃は、毎年この祭りを楽しみにした（　）。",
+     "options": [
+      "ものだ",
+      "あげく",
+      "とはいえ",
+      "に限らず"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "과거의 습관을 회상하는 た형 + ものだ 입니다.",
+     "id": "JP-N2-49-Q4"
+    },
+    {
+     "type": "typing",
+     "prompt_ko": "「祭り」의 읽기를 로마자로 입력하세요.",
+     "answer_text": "matsuri",
+     "accepted_answers": [
+      "matsuri"
+     ],
+     "explanation_ko": "祭り = まつり(matsuri), ‘축제’입니다.",
+     "id": "JP-N2-49-Q5"
+    },
+    {
+     "type": "typing",
+     "prompt_ko": "「準備」의 읽기를 로마자로 입력하세요.",
+     "answer_text": "junbi",
+     "accepted_answers": [
+      "junbi",
+      "jumbi",
+      "zyunbi",
+      "zyumbi"
+     ],
+     "explanation_ko": "準備 = じゅんび(junbi), ‘준비’입니다.",
+     "id": "JP-N2-49-Q6"
+    }
+   ],
+   "review_offsets_days": [
+    1,
+    3,
+    7,
+    14,
+    30
+   ],
+   "source_refs": [
+    "JLPT_LEVELS",
+    "TADOKU"
+   ],
+   "content_status": "draft",
+   "schema_validation": "passed",
+   "editor_note_ko": "AI 초안: 자동 형식 검사만 통과, 언어 교육자 검수 전. 단계 구분은 사이트 자체 기준이며 JLPT 공식 목록이 아님."
   }
  ]
 }

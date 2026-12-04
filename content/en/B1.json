@@ -8335,6 +8335,205 @@
     "version": 1,
     "last_revised": "2026-12-04"
    }
+  },
+  {
+   "id": "B1-044",
+   "level": "B1",
+   "track": "general",
+   "day": 44,
+   "title_ko": "be used to / get used to + -ing: 익숙한 것과 익숙해지는 것",
+   "objective_ko": "be used to -ing(익숙하다)와 get used to -ing(익숙해지다)를, 과거의 습관을 말하는 used to + 동사원형과 구별해 쓴다.",
+   "reference_sources": [
+    {
+     "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2",
+     "publisher": "British Council",
+     "supports": "문법 학습 주제",
+     "checked_at": "2026-12-05"
+    }
+   ],
+   "grammar": {
+    "explanation_ko": "be used to + -ing / 명사는 '~에 익숙하다'(이미 익숙한 상태)입니다: I'm used to getting up early. get used to + -ing / 명사는 '~에 익숙해지다'(익숙해지는 과정)입니다: You'll get used to the noise. 과거를 말할 때는 was/were used to(익숙했다), got used to(익숙해졌다)를 씁니다. to 뒤에는 동명사(-ing)나 명사가 옵니다. 앞에서 배운 used to + 동사원형(예전에는 ~했다)과는 다른 표현입니다: I used to live in Busan.",
+    "common_mistake_ko": "I'm used to get up early.(X) → I'm used to getting up early. / I'm use to the noise.(X) → I'm used to the noise. / I used to getting up early.(X) → 예전에 했던 일이면 I used to get up early., 지금 익숙하면 I'm used to getting up early."
+   },
+   "vocabulary": [
+    {
+     "word": "routine",
+     "part_of_speech": "명사",
+     "meaning_ko": "일상, 반복되는 일과",
+     "example_en": "My morning routine is simple.",
+     "example_ko": "내 아침 일과는 간단해요."
+    },
+    {
+     "word": "adapt",
+     "part_of_speech": "동사",
+     "meaning_ko": "적응하다",
+     "example_en": "It took her a month to adapt to the new school.",
+     "example_ko": "그녀가 새 학교에 적응하는 데 한 달이 걸렸어요."
+    },
+    {
+     "word": "climate",
+     "part_of_speech": "명사",
+     "meaning_ko": "기후",
+     "example_en": "The climate here is hot and humid.",
+     "example_ko": "이곳의 기후는 덥고 습해요."
+    },
+    {
+     "word": "gradually",
+     "part_of_speech": "부사",
+     "meaning_ko": "서서히, 점차",
+     "example_en": "The weather gradually got warmer.",
+     "example_ko": "날씨가 서서히 따뜻해졌어요."
+    },
+    {
+     "word": "unusual",
+     "part_of_speech": "형용사",
+     "meaning_ko": "평소와 다른, 특이한",
+     "example_en": "It felt unusual to eat dinner so early.",
+     "example_ko": "저녁을 그렇게 일찍 먹는 게 낯설게 느껴졌어요."
+    },
+    {
+     "word": "accent",
+     "part_of_speech": "명사",
+     "meaning_ko": "억양, 말씨",
+     "example_en": "I'm not used to her accent yet.",
+     "example_ko": "나는 아직 그녀의 억양에 익숙하지 않아요."
+    }
+   ],
+   "examples": [
+    {
+     "en": "I'm used to getting up at six.",
+     "ko": "나는 6시에 일어나는 데 익숙해요."
+    },
+    {
+     "en": "She is used to living in a big city.",
+     "ko": "그녀는 대도시에서 사는 데 익숙해요."
+    },
+    {
+     "en": "I'm not used to the cold weather yet.",
+     "ko": "나는 아직 추운 날씨에 익숙하지 않아요."
+    },
+    {
+     "en": "Don't worry. You'll get used to the noise soon.",
+     "ko": "걱정 마세요. 곧 소음에 익숙해질 거예요."
+    },
+    {
+     "en": "It took me a few weeks to get used to my new job.",
+     "ko": "새 직장에 익숙해지는 데 몇 주가 걸렸어요."
+    },
+    {
+     "en": "Tom has lived in Japan for five years. He is used to using chopsticks.",
+     "ko": "톰은 일본에서 5년째 살고 있어요. 그는 젓가락을 쓰는 데 익숙해요."
+    },
+    {
+     "en": "When I moved here, I wasn't used to the climate.",
+     "ko": "이곳으로 이사 왔을 때 나는 기후에 익숙하지 않았어요."
+    },
+    {
+     "en": "My grandfather used to smoke, but he stopped ten years ago.",
+     "ko": "할아버지는 예전에 담배를 피우셨지만 10년 전에 끊으셨어요."
+    },
+    {
+     "en": "Are you used to eating dinner late?",
+     "ko": "저녁을 늦게 먹는 데 익숙해요?"
+    },
+    {
+     "en": "We gradually got used to the new routine.",
+     "ko": "우리는 새 일과에 서서히 익숙해졌어요."
+    }
+   ],
+   "questions": [
+    {
+     "type": "single_choice",
+     "stem": "She is used to ___ in a big city.",
+     "choices": [
+      "live",
+      "living",
+      "lived",
+      "lives"
+     ],
+     "answer_index": 1,
+     "explanation_ko": "be used to 뒤에는 동명사(-ing)가 옵니다: She is used to living in a big city.",
+     "error_tag": "used-to-gerund",
+     "id": "B1-044-Q1"
+    },
+    {
+     "type": "single_choice",
+     "stem": "My grandfather ___ smoke, but he stopped ten years ago.",
+     "choices": [
+      "used to",
+      "is used to",
+      "gets used to",
+      "is getting used to"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "'예전에는 ~했다'는 과거의 습관은 used to + 동사원형입니다. 나머지는 뒤에 -ing 가 와야 합니다.",
+     "error_tag": "used-to-habit",
+     "id": "B1-044-Q2"
+    },
+    {
+     "type": "single_choice",
+     "stem": "Tom has lived in Japan for five years. He ___ using chopsticks.",
+     "choices": [
+      "is used to",
+      "used to",
+      "uses to",
+      "is use to"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "지금 익숙한 상태는 be used to + -ing 입니다.",
+     "error_tag": "be-used-to",
+     "id": "B1-044-Q3"
+    },
+    {
+     "type": "single_choice",
+     "stem": "Which sentence is correct?",
+     "choices": [
+      "I'm not used to wake up early.",
+      "I'm not used to waking up early.",
+      "I'm not use to waking up early.",
+      "I'm not used to woke up early."
+     ],
+     "answer_index": 1,
+     "explanation_ko": "be used to 뒤에는 -ing 형태를 쓰고, used 는 과거분사 형태(-ed)입니다.",
+     "error_tag": "used-to-form",
+     "id": "B1-044-Q4"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 알맞은 한 단어를 쓰세요: Don't worry. You'll ___ used to the noise soon. (익숙해지다, g 로 시작)",
+     "answer_text": "get",
+     "accepted_answers": [
+      "get"
+     ],
+     "explanation_ko": "익숙해지는 과정은 get used to 입니다.",
+     "error_tag": "get-used-to",
+     "id": "B1-044-Q5"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 알맞은 한 단어를 쓰세요: I'm used to ___ up at six. (get 을 알맞은 형태로)",
+     "answer_text": "getting",
+     "accepted_answers": [
+      "getting"
+     ],
+     "explanation_ko": "be used to 뒤에는 동명사를 씁니다: getting.",
+     "error_tag": "used-to-typing",
+     "id": "B1-044-Q6"
+    }
+   ],
+   "output_task": {
+    "prompt_ko": "요즘 익숙하지 않은 것 하나와 익숙해진 것 하나를 be used to / get used to 를 써서 두 문장으로 써 보세요.",
+    "example_answer_en": "I'm not used to waking up early yet. I got used to cooking for myself last year.",
+    "note_ko": "예시 정답만 가능한 것은 아닙니다."
+   },
+   "publish_date": "2026-12-05",
+   "estimated_minutes": 15,
+   "content_kind": "original_practice",
+   "review_status": "draft",
+   "revision": {
+    "version": 1,
+    "last_revised": "2026-12-05"
+   }
   }
  ]
 }

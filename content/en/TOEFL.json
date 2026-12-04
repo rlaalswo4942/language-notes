@@ -8185,6 +8185,201 @@
     "version": 1,
     "last_revised": "2026-12-04"
    }
+  },
+  {
+   "id": "TOEFL-043",
+   "level": "TOEFL",
+   "track": "toefl",
+   "day": 43,
+   "title_ko": "TOEFL 2026 Write for an Academic Discussion 4: 대안을 제시하고 although 로 양보하며 의견 쓰기",
+   "objective_ko": "토론 글쓰기에서 동료 의견을 인정(although)한 뒤 내 대안을 제시하고 이유·예시로 뒷받침하는 구성을 익힌다.",
+   "reference_sources": [
+    {
+     "url": "https://www.ets.org/content/ets-org/language-master/ko/home/toefl/test-takers/ibt/about/content.html",
+     "publisher": "ETS",
+     "supports": "2026 형식 유형명",
+     "checked_at": "2026-12-05"
+    }
+   ],
+   "grammar": {
+    "explanation_ko": "Write for an Academic Discussion(2026-01-21 이후 TOEFL iBT 유형명을 쓴 비공식 자체 연습이며 점수를 예측하지 않습니다)에서는 교수의 질문과 동료 두 명의 의견을 읽고 내 생각을 씁니다. ① 양보: Although Ben has a good point, ... 처럼 although 절은 상대 의견을 인정하고, 주절(콤마 뒤)에 내 주장을 씁니다. ② 대안 제시: Instead of ...ing, we should ... / A better idea is to ... 로 다른 방법을 말합니다. ③ 이유: because 또는 This would help ... 로 이유를 쓰고, For example, ... 로 예를 듭니다. 구성은 '입장(1문장) → 이유 → 예 → 마무리' 순서입니다.",
+    "common_mistake_ko": "Although 와 but 을 한 문장에 함께 쓴다(Although ..., but ... 은 어색함) → 둘 중 하나만 씁니다. / 상대 이름만 되풀이하고 내 생각을 쓰지 않는다 → 새로운 이유나 예를 더합니다. / Instead of 뒤에 동사원형을 쓴다 → Instead of ...ing 처럼 동명사나 명사를 씁니다."
+   },
+   "vocabulary": [
+    {
+     "word": "alternative",
+     "part_of_speech": "명사",
+     "meaning_ko": "대안, 대체 방안",
+     "example_en": "A bike share is an alternative to buying a car.",
+     "example_ko": "자전거 공유는 차를 사는 것의 대안이에요."
+    },
+    {
+     "word": "benefit",
+     "part_of_speech": "명사",
+     "meaning_ko": "이점, 혜택",
+     "example_en": "The main benefit of the plan is lower cost.",
+     "example_ko": "그 계획의 주된 이점은 낮은 비용이에요."
+    },
+    {
+     "word": "convince",
+     "part_of_speech": "동사",
+     "meaning_ko": "설득하다, 확신시키다",
+     "example_en": "Her example convinced me to change my mind.",
+     "example_ko": "그녀의 예가 나를 설득해 생각을 바꾸게 했어요."
+    },
+    {
+     "word": "opinion",
+     "part_of_speech": "명사",
+     "meaning_ko": "의견",
+     "example_en": "I respect your opinion, but I see it differently.",
+     "example_ko": "당신의 의견을 존중하지만 저는 다르게 봐요."
+    },
+    {
+     "word": "support",
+     "part_of_speech": "동사",
+     "meaning_ko": "뒷받침하다, 지지하다",
+     "example_en": "A clear example can support your idea.",
+     "example_ko": "분명한 예는 당신의 생각을 뒷받침할 수 있어요."
+    },
+    {
+     "word": "require",
+     "part_of_speech": "동사",
+     "meaning_ko": "요구하다, 필요로 하다",
+     "example_en": "The course requires a short weekly report.",
+     "example_ko": "그 수업은 매주 짧은 보고서를 요구해요."
+    }
+   ],
+   "examples": [
+    {
+     "en": "Although Ben has a good point, I think a different plan would work better.",
+     "ko": "벤의 말에도 일리가 있지만, 저는 다른 계획이 더 잘 맞을 거라고 생각해요."
+    },
+    {
+     "en": "Instead of banning phones, schools should teach students when to use them.",
+     "ko": "휴대폰을 금지하는 대신 학교는 학생들에게 언제 쓸지를 가르쳐야 해요."
+    },
+    {
+     "en": "A better idea is to offer short online lessons after class.",
+     "ko": "더 나은 생각은 수업 후에 짧은 온라인 강의를 제공하는 거예요."
+    },
+    {
+     "en": "I agree with Mia that cost matters, but there is another factor.",
+     "ko": "비용이 중요하다는 미아의 말에 동의하지만, 또 다른 요소가 있어요."
+    },
+    {
+     "en": "This would help students because they could review at their own speed.",
+     "ko": "이렇게 하면 학생들이 자기 속도로 복습할 수 있어서 도움이 될 거예요."
+    },
+    {
+     "en": "For example, a student who misses a class can watch the video later.",
+     "ko": "예를 들어, 수업에 빠진 학생은 나중에 영상을 볼 수 있어요."
+    },
+    {
+     "en": "In my opinion, the main benefit is flexibility.",
+     "ko": "제 의견으로는 주된 이점은 유연성이에요."
+    },
+    {
+     "en": "Although the idea is popular, it requires a lot of time.",
+     "ko": "그 아이디어는 인기가 있지만 시간이 많이 필요해요."
+    },
+    {
+     "en": "For these reasons, I believe the alternative is the better choice.",
+     "ko": "이런 이유로 저는 그 대안이 더 나은 선택이라고 생각해요."
+    }
+   ],
+   "questions": [
+    {
+     "type": "single_choice",
+     "stem": "빈칸에 알맞은 말은? '___ Ben has a good point, I disagree with his plan.'",
+     "choices": [
+      "Although",
+      "Because",
+      "Instead",
+      "Therefore"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "뒤에 콤마와 반대 내용이 이어지므로 양보의 Although 가 알맞습니다. Because 는 이유, Instead 는 단독 부사이고 Therefore 는 결과를 나타냅니다.",
+     "error_tag": "concession",
+     "id": "TOEFL-043-Q1"
+    },
+    {
+     "type": "single_choice",
+     "stem": "대안을 제시하는 문장으로 가장 알맞은 것은?",
+     "choices": [
+      "Instead of cutting the program, the school should make it shorter.",
+      "Instead of cut the program, the school should make it shorter.",
+      "Instead cutting the program, the school should make it shorter.",
+      "Instead of to cut the program, the school should make it shorter."
+     ],
+     "answer_index": 0,
+     "explanation_ko": "Instead of 뒤에는 명사나 동명사(cutting)를 씁니다. 나머지는 형태가 틀립니다.",
+     "error_tag": "alternative-gerund",
+     "id": "TOEFL-043-Q2"
+    },
+    {
+     "type": "single_choice",
+     "stem": "교수: Should universities require all students to take a public speaking class? 동료 Ben: Yes, it builds confidence. 다음 중 Ben 의 의견을 인정하면서 내 입장을 쓴 문장은?",
+     "choices": [
+      "Although public speaking builds confidence, I think it should be optional because schedules are already full.",
+      "Public speaking is a class that has a teacher.",
+      "Ben is a student, and he wrote an answer.",
+      "I do not know what public speaking is."
+     ],
+     "answer_index": 0,
+     "explanation_ko": "although 로 상대 의견(자신감)을 인정하고, 주절에서 내 입장과 이유(선택 과목, 이미 꽉 찬 일정)를 씁니다.",
+     "error_tag": "concession-stance",
+     "id": "TOEFL-043-Q3"
+    },
+    {
+     "type": "single_choice",
+     "stem": "'For example, a student who misses class can watch the video later.' 이 문장의 역할은?",
+     "choices": [
+      "앞의 주장을 뒷받침하는 예",
+      "새로운 질문",
+      "글의 마무리 인사",
+      "상대 의견에 대한 반박 거절"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "For example 뒤는 앞 주장의 구체적 예입니다.",
+     "error_tag": "example-role",
+     "id": "TOEFL-043-Q4"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 알맞은 한 단어를 쓰세요: 'A better idea ___ to offer short online lessons.' (be 동사, 3인칭 단수 현재)",
+     "answer_text": "is",
+     "accepted_answers": [
+      "is"
+     ],
+     "explanation_ko": "A better idea 는 3인칭 단수이므로 is 입니다.",
+     "error_tag": "be-verb",
+     "id": "TOEFL-043-Q5"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 알맞은 한 단어를 쓰세요: 'Instead of ___ the room, we should use the library.' (book 의 -ing 형)",
+     "answer_text": "booking",
+     "accepted_answers": [
+      "booking"
+     ],
+     "explanation_ko": "Instead of 뒤에는 동명사 booking 을 씁니다.",
+     "error_tag": "gerund-typing",
+     "id": "TOEFL-043-Q6"
+    }
+   ],
+   "output_task": {
+    "prompt_ko": "'대학은 모든 학생에게 운동 수업을 요구해야 할까?'에 대해 although 로 양보하고 이유를 더해 영어 두 문장으로 입장을 써 보세요.",
+    "example_answer_en": "Although exercise is healthy, I think universities should not require it for everyone. Students can choose activities that fit their own schedules and interests.",
+    "note_ko": "예시 정답만 가능한 것은 아닙니다."
+   },
+   "publish_date": "2026-12-05",
+   "estimated_minutes": 15,
+   "content_kind": "original_practice",
+   "review_status": "draft",
+   "revision": {
+    "version": 1,
+    "last_revised": "2026-12-05"
+   }
   }
  ]
 }

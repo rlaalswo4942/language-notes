@@ -10754,6 +10754,224 @@
    "content_status": "draft",
    "schema_validation": "passed",
    "editor_note_ko": "AI 초안: 자동 형식 검사만 통과, 언어 교육자 검수 전. 단계 구분은 사이트 자체 기준이며 JLPT 공식 목록이 아님."
+  },
+  {
+   "id": "JP-N5-50",
+   "day_index": 50,
+   "week_index": 8,
+   "level": "N5",
+   "unit_id": "N5-W08",
+   "lesson_type": "new",
+   "title_ko": "〜て います: 지금 ~하고 있다 (진행)",
+   "objective_ko": "동사 て형 + います 로 지금 하고 있는 동작을 말하고 묻는다.",
+   "estimated_minutes": 15,
+   "prerequisite_lesson_ids": [
+    "JP-N5-49"
+   ],
+   "explanation_ko": "동사 て형에 います 를 붙이면 지금 진행 중인 동작을 나타냅니다: 本{ほん}を 読{よ}んで います(책을 읽고 있어요). 묻는 말은 何{なに}を して いますか(뭐 하고 있어요?) 입니다. て형 만드는 법은 47일차와 같습니다: 〜みます → 〜んで(読{よ}みます → 読{よ}んで), 〜きます → 〜いて(書{か}きます → 書{か}いて, 聞{き}きます → 聞{き}いて), 〜います → 〜って(使{つか}います → 使{つか}って), 〜します → 〜して(話{はな}します → 話{はな}して). 부정은 〜て いません, 과거에 하고 있던 동작은 〜て いました 입니다. 이 과에서는 ‘지금 하고 있는 동작’만 다룹니다.",
+   "usage_notes": [
+    "동사 て형 + います: 지금 하고 있는 동작.",
+    "何{なに}を して いますか: 지금 뭐 하고 있는지 묻는다.",
+    "て형과 います 사이는 띄어 쓴다 (초급 교재식).",
+    "〜みます → 〜んで, 〜きます → 〜いて, 〜います → 〜って, 〜します → 〜して."
+   ],
+   "common_mistakes": [
+    "本{ほん}を 読{よ}みて います(X) → 読{よ}んで います(O) — み로 끝나는 동사는 〜んで",
+    "手紙{てがみ}を 書{か}きて います(X) → 書{か}いて います(O) — き로 끝나는 동사는 〜いて",
+    "今{いま} 本{ほん}を 読{よ}みます(X: 지금 진행 중이라는 뜻이 약함) → 今{いま} 本{ほん}を 読{よ}んで います(O)"
+   ],
+   "new_items": [
+    {
+     "kind": "word",
+     "text": "読{よ}みます",
+     "reading_kana": "よみます",
+     "reading_romanized": "yomimasu",
+     "meaning_ko": "읽다",
+     "part_of_speech": "동사",
+     "id": "w-JP-N5-50-01"
+    },
+    {
+     "kind": "word",
+     "text": "書{か}きます",
+     "reading_kana": "かきます",
+     "reading_romanized": "kakimasu",
+     "meaning_ko": "쓰다",
+     "part_of_speech": "동사",
+     "id": "w-JP-N5-50-02"
+    },
+    {
+     "kind": "word",
+     "text": "話{はな}します",
+     "reading_kana": "はなします",
+     "reading_romanized": "hanashimasu",
+     "meaning_ko": "이야기하다, 말하다",
+     "part_of_speech": "동사",
+     "id": "w-JP-N5-50-03"
+    },
+    {
+     "kind": "word",
+     "text": "聞{き}きます",
+     "reading_kana": "ききます",
+     "reading_romanized": "kikimasu",
+     "meaning_ko": "듣다, 묻다",
+     "part_of_speech": "동사",
+     "id": "w-JP-N5-50-04"
+    },
+    {
+     "kind": "word",
+     "text": "使{つか}います",
+     "reading_kana": "つかいます",
+     "reading_romanized": "tsukaimasu",
+     "meaning_ko": "사용하다",
+     "part_of_speech": "동사",
+     "id": "w-JP-N5-50-05"
+    },
+    {
+     "kind": "word",
+     "text": "日本語{にほんご}",
+     "reading_kana": "にほんご",
+     "reading_romanized": "nihongo",
+     "meaning_ko": "일본어",
+     "part_of_speech": "명사",
+     "id": "w-JP-N5-50-06"
+    }
+   ],
+   "examples": [
+    {
+     "japanese": "今{いま} 本{ほん}を 読{よ}んで います。",
+     "meaning_ko": "지금 책을 읽고 있어요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "田中{たなか}さんは 手紙{てがみ}を 書{か}いて います。",
+     "meaning_ko": "다나카 씨는 편지를 쓰고 있어요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "「今{いま} 何{なに}を して いますか。」「音楽{おんがく}を 聞{き}いて います。」",
+     "meaning_ko": "“지금 뭐 하고 있어요?” “음악을 듣고 있어요.”",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "友達{ともだち}と 日本語{にほんご}で 話{はな}して います。",
+     "meaning_ko": "친구와 일본어로 이야기하고 있어요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "妹{いもうと}は 部屋{へや}で 勉強{べんきょう}して います。",
+     "meaning_ko": "여동생은 방에서 공부하고 있어요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "先生{せんせい}は 今{いま} 電話{でんわ}を 使{つか}って います。",
+     "meaning_ko": "선생님은 지금 전화를 사용하고 있어요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "「山田{やまだ}さんは どこに いますか。」「図書館{としょかん}で 本{ほん}を 読{よ}んで います。」",
+     "meaning_ko": "“야마다 씨는 어디에 있어요?” “도서관에서 책을 읽고 있어요.”",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "雨{あめ}が 降{ふ}って います。傘{かさ}を 持{も}って 行{い}きましょう。",
+     "meaning_ko": "비가 오고 있어요. 우산을 들고 갑시다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "今{いま} ごはんを 食{た}べて いますから、あとで 電話{でんわ}して ください。",
+     "meaning_ko": "지금 밥을 먹고 있으니까 나중에 전화해 주세요.",
+     "explanation_ko": ""
+    }
+   ],
+   "exercises": [
+    {
+     "type": "single_choice",
+     "prompt_ko": "「本{ほん}を 読{よ}んで います」의 뜻으로 알맞은 것은?",
+     "options": [
+      "책을 읽고 있어요",
+      "책을 읽었어요",
+      "책을 읽고 싶어요",
+      "책을 읽지 않아요"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "て형 + います 는 지금 하고 있는 동작을 나타냅니다.",
+     "id": "JP-N5-50-Q1"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「田中{たなか}さんは 手紙{てがみ}を（　）います。」 (편지를 쓰고 있어요) ( )에 알맞은 말은?",
+     "options": [
+      "書{か}いて",
+      "書{か}きて",
+      "書{か}って",
+      "書{か}んで"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "書きます 의 て형은 書いて 입니다 (〜きます → 〜いて).",
+     "id": "JP-N5-50-Q2"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「友達{ともだち}は 今{いま} 音楽{おんがく}を（　）。」 (듣고 있어요) ( )에 알맞은 말은?",
+     "options": [
+      "聞{き}いて います",
+      "聞{き}きました",
+      "聞{き}きたいです",
+      "聞{き}きません"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "지금 듣고 있는 중이므로 て형 + います 를 씁니다.",
+     "id": "JP-N5-50-Q3"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「今{いま} 何{なに}を して いますか。」에 대한 대답으로 알맞은 것은?",
+     "options": [
+      "手紙{てがみ}を 書{か}いて います",
+      "手紙{てがみ}を 書{か}きました",
+      "手紙{てがみ}を 書{か}きたいです",
+      "手紙{てがみ}を 書{か}いて ください"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "지금 하는 일을 묻는 질문이므로 〜て います 로 답합니다.",
+     "id": "JP-N5-50-Q4"
+    },
+    {
+     "type": "typing",
+     "prompt_ko": "「読{よ}みます」의 て형을 로마자로 입력하세요.",
+     "answer_text": "yonde",
+     "accepted_answers": [
+      "yonde"
+     ],
+     "explanation_ko": "読みます → 読んで(yonde). 〜みます 는 〜んで 가 됩니다.",
+     "id": "JP-N5-50-Q5"
+    },
+    {
+     "type": "typing",
+     "prompt_ko": "「使{つか}います」의 て형을 로마자로 입력하세요.",
+     "answer_text": "tsukatte",
+     "accepted_answers": [
+      "tsukatte",
+      "tukatte"
+     ],
+     "explanation_ko": "使います → 使って(tsukatte). 〜います 는 〜って 가 됩니다.",
+     "id": "JP-N5-50-Q6"
+    }
+   ],
+   "review_offsets_days": [
+    1,
+    3,
+    7,
+    14,
+    30
+   ],
+   "source_refs": [
+    "JF_IRODORI",
+    "JLPT_LEVELS"
+   ],
+   "content_status": "draft",
+   "schema_validation": "passed",
+   "editor_note_ko": "AI 초안: 자동 형식 검사만 통과, 언어 교육자 검수 전. 단계 구분은 사이트 자체 기준이며 JLPT 공식 목록이 아님."
   }
  ]
 }

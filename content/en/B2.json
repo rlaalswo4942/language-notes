@@ -9466,6 +9466,209 @@
     "version": 1,
     "last_revised": "2026-12-04"
    }
+  },
+  {
+   "id": "B2-049",
+   "level": "B2",
+   "track": "general",
+   "day": 49,
+   "title_ko": "7주 복습: 비교 강조·동사 + 전치사 + 동명사·동격 that 절·so/not 대용·needn't have·should have",
+   "objective_ko": "B2 43~48일차(비교 강조와 배수 표현, 동사 + 전치사 + 동명사, 동격 that 절, I think so / I hope not, needn't have, should have)를 섞어 다시 확인한다.",
+   "reference_sources": [
+    {
+     "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2",
+     "publisher": "British Council",
+     "supports": "문법 학습 주제",
+     "checked_at": "2026-12-05"
+    }
+   ],
+   "grammar": {
+    "explanation_ko": "이번 주 여섯 가지를 복습합니다. ① 비교 강조·배수: much / far / slightly + 비교급, by far the + 최상급, twice as ... as. (B2-043) ② 동사 + 목적어 + 전치사 + 동명사: accuse ... of -ing / blame ... for -ing / prevent ... from -ing. (B2-044) ③ 동격 that 절: the fact / the news / the possibility that + 절. (B2-045) ④ so / not 로 앞 절 대신하기: I think so. / I hope not. (B2-046) ⑤ needn't have + 과거분사: 할 필요가 없었는데 했다. (B2-047) ⑥ should have / shouldn't have + 과거분사: 과거에 대한 후회·비판. (B2-048)",
+    "common_mistake_ko": "very faster than(X) → far faster than(O) / twice as heavy than(X) → twice as heavy as(O) / prevent us to leave(X) → prevent us from leaving(O) / I should of checked(X) → I should have checked(O) / I hope so not(X) → I hope not(O)"
+   },
+   "vocabulary": [
+    {
+     "word": "shortage",
+     "part_of_speech": "명사",
+     "meaning_ko": "부족",
+     "example_en": "There is a shortage of nurses in the region.",
+     "example_ko": "그 지역은 간호사가 부족해요."
+    },
+    {
+     "word": "reluctant",
+     "part_of_speech": "형용사",
+     "meaning_ko": "내키지 않는",
+     "example_en": "He was reluctant to admit his mistake.",
+     "example_ko": "그는 자기 실수를 인정하기를 꺼렸어요."
+    },
+    {
+     "word": "deadline",
+     "part_of_speech": "명사",
+     "meaning_ko": "마감 기한",
+     "example_en": "We missed the deadline by two days.",
+     "example_ko": "우리는 마감 기한을 이틀 넘겼어요."
+    },
+    {
+     "word": "hesitate",
+     "part_of_speech": "동사",
+     "meaning_ko": "망설이다",
+     "example_en": "Don't hesitate to ask me for help.",
+     "example_ko": "망설이지 말고 도움을 청하세요."
+    },
+    {
+     "word": "apology",
+     "part_of_speech": "명사",
+     "meaning_ko": "사과",
+     "example_en": "She sent an apology for being late.",
+     "example_ko": "그녀는 늦은 것에 대해 사과를 보냈어요."
+    },
+    {
+     "word": "remarkable",
+     "part_of_speech": "형용사",
+     "meaning_ko": "놀라운, 주목할 만한",
+     "example_en": "The team made remarkable progress.",
+     "example_ko": "그 팀은 놀라운 진전을 이뤘어요."
+    }
+   ],
+   "examples": [
+    {
+     "en": "This laptop is far lighter than my old one.",
+     "ko": "이 노트북은 제 예전 것보다 훨씬 가벼워요."
+    },
+    {
+     "en": "Her score was only slightly higher than mine.",
+     "ko": "그녀의 점수는 제 점수보다 아주 약간만 높았어요."
+    },
+    {
+     "en": "The first book is twice as long as the second.",
+     "ko": "첫 번째 책은 두 번째 책보다 두 배 길어요."
+    },
+    {
+     "en": "The manager accused him of leaking the plan.",
+     "ko": "관리자는 그가 계획을 유출했다고 비난했어요."
+    },
+    {
+     "en": "The heavy snow prevented us from leaving the village.",
+     "ko": "폭설 때문에 우리는 마을을 떠날 수 없었어요."
+    },
+    {
+     "en": "The fact that he apologised surprised everyone.",
+     "ko": "그가 사과했다는 사실이 모두를 놀라게 했어요."
+    },
+    {
+     "en": "Will it rain tomorrow? — I hope not.",
+     "ko": "내일 비가 올까요? — 안 오길 바라요."
+    },
+    {
+     "en": "Is the shop open on Sundays? — I think so.",
+     "ko": "그 가게는 일요일에 열어요? — 그런 것 같아요."
+    },
+    {
+     "en": "You needn't have brought food; we had plenty.",
+     "ko": "음식을 가져올 필요 없었는데요. 충분히 있었어요."
+    },
+    {
+     "en": "I should have checked the schedule before booking.",
+     "ko": "예약하기 전에 일정을 확인했어야 했는데."
+    },
+    {
+     "en": "He shouldn't have ignored the warning.",
+     "ko": "그는 경고를 무시하지 말았어야 했어요."
+    }
+   ],
+   "questions": [
+    {
+     "type": "single_choice",
+     "stem": "This route is ___ faster than the old one. (훨씬 더)",
+     "choices": [
+      "far",
+      "very",
+      "so",
+      "more"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "비교급 앞에서 차이를 강조할 때는 far / much 를 씁니다. very 는 비교급을 꾸미지 못합니다.",
+     "error_tag": "comparative-intensifier",
+     "id": "B2-049-Q1"
+    },
+    {
+     "type": "single_choice",
+     "stem": "The doctor blamed the heavy traffic ___ the delay.",
+     "choices": [
+      "for",
+      "from",
+      "of",
+      "to"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "blame A for B 는 ‘B 를 A 탓으로 돌리다’입니다. 여기서는 교통 체증을 지연의 원인으로 탓하는 문장입니다. (B2-044)",
+     "error_tag": "verb-prep",
+     "id": "B2-049-Q2"
+    },
+    {
+     "type": "single_choice",
+     "stem": "The news ___ the company would close made everyone sad.",
+     "choices": [
+      "that",
+      "what",
+      "which of",
+      "whether of"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "the news that + 절 은 내용을 밝히는 동격 that 절입니다. (B2-045)",
+     "error_tag": "appositive-that",
+     "id": "B2-049-Q3"
+    },
+    {
+     "type": "single_choice",
+     "stem": "You ___ have written the whole report; a summary was enough.",
+     "choices": [
+      "needn't",
+      "shouldn't",
+      "mustn't",
+      "can't"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "needn't have + 과거분사 는 ‘할 필요가 없었는데 했다’는 뜻입니다. (B2-047)",
+     "error_tag": "needn't-have",
+     "id": "B2-049-Q4"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 알맞은 한 단어를 쓰세요: This phone is twice as expensive ___ that one.",
+     "answer_text": "as",
+     "accepted_answers": [
+      "as"
+     ],
+     "explanation_ko": "배수 표현은 twice as + 원급 + as 입니다.",
+     "error_tag": "multiples",
+     "id": "B2-049-Q5"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 알맞은 한 단어를 쓰세요: You were rude to her. You should ___ apologised. (사과했어야 했다)",
+     "answer_text": "have",
+     "accepted_answers": [
+      "have"
+     ],
+     "explanation_ko": "should have + 과거분사 로 하지 않은 일에 대한 후회·비판을 말합니다.",
+     "error_tag": "should-have",
+     "id": "B2-049-Q6"
+    }
+   ],
+   "output_task": {
+    "prompt_ko": "과거에 하지 않아서 후회되는 일(should have)과, 비교 강조 표현(far / much / slightly)을 쓴 문장을 하나씩 써 보세요.",
+    "example_answer_en": "I should have started earlier. This year was far busier than last year.",
+    "note_ko": "예시 정답만 가능한 것은 아닙니다."
+   },
+   "publish_date": "2026-12-05",
+   "estimated_minutes": 15,
+   "content_kind": "original_practice",
+   "review_status": "draft",
+   "revision": {
+    "version": 1,
+    "last_revised": "2026-12-05"
+   }
   }
  ]
 }

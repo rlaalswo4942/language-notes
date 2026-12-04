@@ -8210,6 +8210,201 @@
     "version": 1,
     "last_revised": "2026-12-04"
    }
+  },
+  {
+   "id": "TOEIC-043",
+   "level": "TOEIC",
+   "track": "toeic",
+   "day": 43,
+   "title_ko": "TOEIC Part 5: 조건 접속사 unless / in case / as long as / provided that / whether",
+   "objective_ko": "빈칸 뒤에 절이 올 때 문장의 뜻을 보고 조건·가정을 나타내는 접속사를 고른다.",
+   "reference_sources": [
+    {
+     "url": "https://www.ets.org/toeic/about/listening-reading.html",
+     "publisher": "ETS",
+     "supports": "공식 시험 형식",
+     "checked_at": "2026-12-05"
+    }
+   ],
+   "grammar": {
+    "explanation_ko": "TOEIC L&R Part 5(비공식 자체 연습이며 ETS 문항이 아닙니다)에서는 빈칸 뒤에 〈주어 + 동사〉 절이 오면 접속사를 고르는 문제가 나옵니다. unless 는 '~하지 않는 한(if ... not)', in case 는 '~할 경우에 대비해', as long as / provided that 은 '~하기만 하면(조건)', whether 는 '~인지 아닌지'(know, ask, decide 뒤 명사절)를 뜻합니다. 같은 자리의 despite·because of·instead of 는 전치사라 명사만 받으므로 절 앞에는 쓰지 못합니다. 문장의 뜻(조건인지, 대비인지, 여부인지)을 먼저 보고 고르세요. 점수 예측과는 무관합니다.",
+    "common_mistake_ko": "Unless you don't call, ... (X) → Unless you call, ... (unless 자체에 부정 뜻이 있음) / Please tell us unless you can come.(X) → whether you can come. / Despite it rains.(X) → 절 앞에는 although 나 접속사를 씀."
+   },
+   "vocabulary": [
+    {
+     "word": "unless",
+     "part_of_speech": "접속사",
+     "meaning_ko": "~하지 않는 한",
+     "example_en": "We cannot start unless the manager approves the plan.",
+     "example_ko": "관리자가 계획을 승인하지 않는 한 시작할 수 없어요."
+    },
+    {
+     "word": "in case",
+     "part_of_speech": "접속사",
+     "meaning_ko": "~할 경우에 대비해",
+     "example_en": "Bring a jacket in case it gets cold.",
+     "example_ko": "추워질 경우에 대비해 재킷을 가져오세요."
+    },
+    {
+     "word": "as long as",
+     "part_of_speech": "접속사",
+     "meaning_ko": "~하기만 하면, ~하는 한",
+     "example_en": "You may park here as long as you have a permit.",
+     "example_ko": "허가증이 있기만 하면 여기에 주차해도 돼요."
+    },
+    {
+     "word": "provided that",
+     "part_of_speech": "접속사",
+     "meaning_ko": "~라는 조건으로",
+     "example_en": "Refunds are given provided that the receipt is attached.",
+     "example_ko": "영수증이 첨부된다는 조건으로 환불해 드려요."
+    },
+    {
+     "word": "whether",
+     "part_of_speech": "접속사",
+     "meaning_ko": "~인지 아닌지",
+     "example_en": "Please tell us whether you can attend.",
+     "example_ko": "참석할 수 있는지 알려 주세요."
+    },
+    {
+     "word": "otherwise",
+     "part_of_speech": "부사",
+     "meaning_ko": "그렇지 않으면",
+     "example_en": "Submit the form today; otherwise, it will be late.",
+     "example_ko": "오늘 양식을 제출하세요. 그렇지 않으면 늦어질 거예요."
+    }
+   ],
+   "examples": [
+    {
+     "en": "Unless you register by Friday, you cannot join the workshop.",
+     "ko": "금요일까지 등록하지 않으면 워크숍에 참가할 수 없습니다."
+    },
+    {
+     "en": "Please keep your receipt in case you need to return the item.",
+     "ko": "물건을 반품해야 할 경우에 대비해 영수증을 보관해 주세요."
+    },
+    {
+     "en": "Employees may work from home as long as they finish their tasks on time.",
+     "ko": "직원들은 업무를 제시간에 끝내기만 하면 재택근무를 할 수 있습니다."
+    },
+    {
+     "en": "We will extend the deadline provided that the client agrees.",
+     "ko": "고객이 동의한다는 조건으로 기한을 연장하겠습니다."
+    },
+    {
+     "en": "The committee has not decided whether the office will move.",
+     "ko": "위원회는 사무실이 이전할지 아닐지 아직 결정하지 않았습니다."
+    },
+    {
+     "en": "Please arrive early; otherwise, you may miss the opening speech.",
+     "ko": "일찍 도착해 주세요. 그렇지 않으면 개회 연설을 놓칠 수 있습니다."
+    },
+    {
+     "en": "Take an extra copy in case the printer breaks down.",
+     "ko": "프린터가 고장 날 경우에 대비해 여분의 사본을 가져가세요."
+    },
+    {
+     "en": "Unless the weather improves, the outdoor event will be canceled.",
+     "ko": "날씨가 나아지지 않는 한 야외 행사는 취소될 것입니다."
+    },
+    {
+     "en": "Let me know whether you prefer a morning or an afternoon session.",
+     "ko": "오전 세션과 오후 세션 중 어느 쪽을 선호하는지 알려 주세요."
+    }
+   ],
+   "questions": [
+    {
+     "type": "single_choice",
+     "stem": "___ you submit the form before Friday, your request cannot be processed.",
+     "choices": [
+      "Unless",
+      "Because of",
+      "Despite",
+      "Instead of"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "뒤에 절이 오고 '제출하지 않는 한'이라는 조건이므로 Unless 입니다. 나머지 셋은 전치사(구)라 절을 받지 못합니다.",
+     "error_tag": "unless",
+     "id": "TOEIC-043-Q1"
+    },
+    {
+     "type": "single_choice",
+     "stem": "Please bring an umbrella ___ it rains during the outdoor event.",
+     "choices": [
+      "in case",
+      "in case of",
+      "despite",
+      "owing to"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "절(it rains)을 받는 접속사 in case 가 알맞습니다. in case of / despite / owing to 는 명사를 받는 전치사(구)입니다.",
+     "error_tag": "in-case",
+     "id": "TOEIC-043-Q2"
+    },
+    {
+     "type": "single_choice",
+     "stem": "Employees may work from home ___ they finish their tasks on time.",
+     "choices": [
+      "as long as",
+      "in spite of",
+      "as well as",
+      "instead of"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "'업무를 끝내기만 하면'이라는 조건이므로 as long as 입니다. 나머지는 절을 이끌지 못합니다.",
+     "error_tag": "as-long-as",
+     "id": "TOEIC-043-Q3"
+    },
+    {
+     "type": "single_choice",
+     "stem": "Please let us know ___ you can attend the seminar.",
+     "choices": [
+      "whether",
+      "unless",
+      "despite",
+      "regardless"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "let us know 뒤에는 '~인지 아닌지'를 뜻하는 명사절 whether 가 옵니다.",
+     "error_tag": "whether",
+     "id": "TOEIC-043-Q4"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 알맞은 단어를 쓰세요: ___ the manager approves the budget, we cannot start the project. (~하지 않는 한)",
+     "answer_text": "unless",
+     "accepted_answers": [
+      "unless"
+     ],
+     "explanation_ko": "'승인하지 않는 한'은 unless 입니다.",
+     "error_tag": "unless-typing",
+     "id": "TOEIC-043-Q5"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 알맞은 단어를 쓰세요: Take a jacket in ___ it gets cold. (경우)",
+     "answer_text": "case",
+     "accepted_answers": [
+      "case"
+     ],
+     "explanation_ko": "'~할 경우에 대비해'는 in case 입니다.",
+     "error_tag": "in-case-typing",
+     "id": "TOEIC-043-Q6"
+    }
+   ],
+   "output_task": {
+    "prompt_ko": "unless 와 in case 를 하나씩 써서 문장 두 개를 써 보세요.",
+    "example_answer_en": "Unless you call, I will not come. Take a map in case you get lost.",
+    "note_ko": "예시 정답만 가능한 것은 아닙니다."
+   },
+   "publish_date": "2026-12-05",
+   "estimated_minutes": 15,
+   "content_kind": "original_practice",
+   "review_status": "draft",
+   "revision": {
+    "version": 1,
+    "last_revised": "2026-12-05"
+   }
   }
  ]
 }

@@ -10530,6 +10530,235 @@
    "content_status": "draft",
    "schema_validation": "passed",
    "editor_note_ko": "AI 초안: 자동 형식 검사만 통과, 언어 교육자 검수 전. 단계 구분은 사이트 자체 기준이며 JLPT 공식 목록이 아님."
+  },
+  {
+   "id": "JP-N4-49",
+   "day_index": 49,
+   "week_index": 7,
+   "level": "N4",
+   "unit_id": "N4-W07",
+   "lesson_type": "checkpoint",
+   "title_ko": "7주 점검: 친구의 생일 파티 이야기",
+   "objective_ko": "N4 일곱째 주 문형(意向形・〜(よ)うと 思います・〜て ほしい・〜たり〜たり・受身形)을 생일 파티 이야기 속에서 종합 점검한다.",
+   "estimated_minutes": 15,
+   "prerequisite_lesson_ids": [
+    "JP-N4-48"
+   ],
+   "explanation_ko": "7주 차에 배운 意向形(~하자·~해야지), 〜(よ)うと 思{おも}います(~하려고 해요), 〜て ほしい(~해 주었으면 좋겠다), 〜たり〜たりします(~하기도 하고 ~하기도 해요), 受身形(~당하다·~받다)를 친구의 생일 파티 이야기에서 한 번에 점검합니다. 의지는 作{つく}ろうと 思{おも}います, 상대에게 바라는 것은 弟{おとうと}に 手伝{てつだ}って ほしいです, 예를 드는 나열은 買{か}ったり、選{えら}んだり します, 남에게 받은 행동은 友{とも}だちに 招待{しょうたい}されました 처럼 행동한 사람에 に 를 붙입니다. 6주 차의 〜と 言{い}いました, 何{なに}も + 부정도 함께 나옵니다.",
+   "usage_notes": [
+    "意向形: 1그룹은 어미를 お단 + う (行{い}く → 行{い}こう), 2그룹은 る → よう.",
+    "〜(よ)うと 思{おも}います: 말하는 사람의 의지·계획.",
+    "〜に 〜て ほしいです / 〜ないで ほしいです: 상대에게 바라는 것.",
+    "〜たり、〜たり します: 예를 드는 나열 / 수동에서 행동한 사람은 〜に."
+   ],
+   "common_mistakes": [
+    "行{い}くうと 思{おも}います(X) → 行{い}こうと 思{おも}います(O)",
+    "友{とも}だちを 招待{しょうたい}されました(X: 초대받았다) → 友{とも}だちに 招待{しょうたい}されました(O)",
+    "遅{おく}れなくて ほしいです(X) → 遅{おく}れないで ほしいです(O)"
+   ],
+   "new_items": [
+    {
+     "kind": "word",
+     "text": "誕生日{たんじょうび}",
+     "reading_kana": "たんじょうび",
+     "reading_romanized": "tanjoubi",
+     "meaning_ko": "생일",
+     "part_of_speech": "명사",
+     "id": "w-JP-N4-49-01"
+    },
+    {
+     "kind": "word",
+     "text": "準備{じゅんび}",
+     "reading_kana": "じゅんび",
+     "reading_romanized": "junbi",
+     "meaning_ko": "준비",
+     "part_of_speech": "명사・する동사",
+     "id": "w-JP-N4-49-02"
+    },
+    {
+     "kind": "word",
+     "text": "料理{りょうり}",
+     "reading_kana": "りょうり",
+     "reading_romanized": "ryouri",
+     "meaning_ko": "요리",
+     "part_of_speech": "명사・する동사",
+     "id": "w-JP-N4-49-03"
+    },
+    {
+     "kind": "word",
+     "text": "手伝{てつだ}う",
+     "reading_kana": "てつだう",
+     "reading_romanized": "tetsudau",
+     "meaning_ko": "돕다",
+     "part_of_speech": "동사",
+     "id": "w-JP-N4-49-04"
+    },
+    {
+     "kind": "word",
+     "text": "招待{しょうたい}",
+     "reading_kana": "しょうたい",
+     "reading_romanized": "shoutai",
+     "meaning_ko": "초대",
+     "part_of_speech": "명사・する동사",
+     "id": "w-JP-N4-49-05"
+    },
+    {
+     "kind": "word",
+     "text": "贈{おく}り物{もの}",
+     "reading_kana": "おくりもの",
+     "reading_romanized": "okurimono",
+     "meaning_ko": "선물",
+     "part_of_speech": "명사",
+     "id": "w-JP-N4-49-06"
+    }
+   ],
+   "examples": [
+    {
+     "japanese": "来週{らいしゅう}の 土曜日{どようび}は 友{とも}だちの 誕生日{たんじょうび}です。",
+     "meaning_ko": "다음 주 토요일은 친구의 생일이에요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "友{とも}だちに 誕生日{たんじょうび}の パーティーに 招待{しょうたい}されました。",
+     "meaning_ko": "친구에게 생일 파티에 초대받았어요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "友{とも}だちは 「六時{ろくじ}に 来{き}て ください」と 言{い}いました。",
+     "meaning_ko": "친구는 “6시에 와 주세요”라고 말했어요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "私{わたし}は 料理{りょうり}を 作{つく}ろうと 思{おも}います。",
+     "meaning_ko": "저는 요리를 만들려고 해요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "弟{おとうと}に 準備{じゅんび}を 手伝{てつだ}って ほしいです。",
+     "meaning_ko": "동생이 준비를 도와주었으면 좋겠어요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "買{か}い物{もの}では ケーキを 買{か}ったり、花{はな}を 選{えら}んだり します。",
+     "meaning_ko": "쇼핑에서는 케이크를 사기도 하고 꽃을 고르기도 해요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "一緒{いっしょ}に 贈{おく}り物{もの}を 買{か}いに 行{い}こう。",
+     "meaning_ko": "같이 선물을 사러 가야지.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "昨日{きのう}は 母{はは}に 料理{りょうり}を 頼{たの}まれました。",
+     "meaning_ko": "어제는 어머니께 요리를 부탁받았어요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "今日{きょう}は 何{なに}も 準備{じゅんび}して いません。",
+     "meaning_ko": "오늘은 아무것도 준비하지 않았어요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "遅{おく}れないで ほしいと 友{とも}だちは 言{い}いました。",
+     "meaning_ko": "늦지 않았으면 좋겠다고 친구는 말했어요.",
+     "explanation_ko": ""
+    }
+   ],
+   "exercises": [
+    {
+     "type": "single_choice",
+     "prompt_ko": "「一緒に 買い物に（　）。」 ( )에 알맞은 말은? (같이 쇼핑하러 가야지)",
+     "options": [
+      "行こう",
+      "行く",
+      "行った",
+      "行って"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "‘~하자·~해야지’라는 의지는 意向形 行{い}こう 입니다.",
+     "id": "JP-N4-49-Q1"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「友だちには 遅れないで ほしいです」의 뜻으로 알맞은 것은?",
+     "options": [
+      "친구가 늦지 않았으면 좋겠어요",
+      "친구는 늦지 않으려고 해요",
+      "친구는 늦지 않았어요",
+      "친구가 늦는다고 들었어요"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "〜ないで ほしいです 는 상대가 ~하지 않았으면 좋겠다는 바람입니다.",
+     "id": "JP-N4-49-Q2"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「友だちに 招待されました」의 뜻으로 알맞은 것은?",
+     "options": [
+      "친구에게 초대받았어요",
+      "친구를 초대했어요",
+      "친구가 초대받았어요",
+      "친구와 함께 초대하려고 해요"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "招待{しょうたい}されました 는 受身形으로 ‘초대받았다’이고, 초대한 사람은 に(友だちに)로 나타냅니다.",
+     "id": "JP-N4-49-Q3"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「ケーキを 買ったり、花を 選んだり します」의 뜻으로 알맞은 것은?",
+     "options": [
+      "케이크를 사기도 하고 꽃을 고르기도 해요",
+      "케이크를 사고 나서 꽃을 골랐어요",
+      "케이크도 꽃도 사지 않아요",
+      "꽃을 고르기 전에 케이크를 사요"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "〜たり、〜たり します 는 하는 일을 예로 들어 나열하는 말입니다.",
+     "id": "JP-N4-49-Q4"
+    },
+    {
+     "type": "typing",
+     "prompt_ko": "「誕生日」의 읽기를 로마자로 입력하세요.",
+     "answer_text": "tanjoubi",
+     "accepted_answers": [
+      "tanjoubi",
+      "tanjobi",
+      "tanzyoubi",
+      "tanzyobi",
+      "tanjyoubi",
+      "tanjyobi"
+     ],
+     "explanation_ko": "誕生日 는 たんじょうび(tanjoubi)입니다.",
+     "id": "JP-N4-49-Q5"
+    },
+    {
+     "type": "typing",
+     "prompt_ko": "「準備」의 읽기를 로마자로 입력하세요.",
+     "answer_text": "junbi",
+     "accepted_answers": [
+      "junbi",
+      "zyunbi",
+      "jyunbi"
+     ],
+     "explanation_ko": "準備 는 じゅんび(junbi)입니다.",
+     "id": "JP-N4-49-Q6"
+    }
+   ],
+   "review_offsets_days": [
+    1,
+    3,
+    7,
+    14,
+    30
+   ],
+   "source_refs": [
+    "JF_IRODORI",
+    "JLPT_LEVELS"
+   ],
+   "content_status": "draft",
+   "schema_validation": "passed",
+   "editor_note_ko": "AI 초안: 자동 형식 검사만 통과, 언어 교육자 검수 전. 단계 구분은 사이트 자체 기준이며 JLPT 공식 목록이 아님."
   }
  ]
 }
