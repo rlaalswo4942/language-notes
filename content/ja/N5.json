@@ -10972,6 +10972,223 @@
    "content_status": "draft",
    "schema_validation": "passed",
    "editor_note_ko": "AI 초안: 자동 형식 검사만 통과, 언어 교육자 검수 전. 단계 구분은 사이트 자체 기준이며 JLPT 공식 목록이 아님."
+  },
+  {
+   "id": "JP-N5-51",
+   "day_index": 51,
+   "week_index": 8,
+   "level": "N5",
+   "unit_id": "N5-W08",
+   "lesson_type": "new",
+   "title_ko": "〜に 住{す}んで います・〜で 働{はたら}いて います: 사는 곳과 일하는 곳",
+   "objective_ko": "〜に 住んで います 와 〜で 働いて います 로 사는 곳과 일하는 곳을 말하고 묻는다.",
+   "estimated_minutes": 15,
+   "prerequisite_lesson_ids": [
+    "JP-N5-50"
+   ],
+   "explanation_ko": "50일차에서 배운 〜て います 로 지금 계속되고 있는 상태도 말할 수 있습니다. 사는 곳은 〜に 住{す}んで います(~에 살고 있어요), 일하는 곳은 〜で 働{はたら}いて います(~에서 일하고 있어요) 입니다. 장소에 붙는 조사가 다릅니다: 사는 곳에는 に, 일하는 장소에는 で 를 씁니다. 묻는 말은 どこに 住{す}んで いますか(어디에 살고 있어요?), どこで 働{はたら}いて いますか(어디에서 일하고 있어요?) 입니다. て형은 住{す}みます → 住{す}んで(〜みます → 〜んで), 働{はたら}きます → 働{はたら}いて(〜きます → 〜いて) 입니다. 현재 사는 곳을 말할 때는 보통 住{す}みます 가 아니라 住{す}んで います 를 씁니다.",
+   "usage_notes": [
+    "〜に 住{す}んで います: 사는 곳 (장소에 に).",
+    "〜で 働{はたら}いて います: 일하는 곳 (장소에 で).",
+    "どこに 住{す}んで いますか / どこで 働{はたら}いて いますか: 사는 곳·일하는 곳 묻기.",
+    "住{す}みます → 住{す}んで, 働{はたら}きます → 働{はたら}いて."
+   ],
+   "common_mistakes": [
+    "東京{とうきょう}で 住{す}んで います(X) → 東京{とうきょう}に 住{す}んで います(O) — 사는 곳에는 に",
+    "銀行{ぎんこう}に 働{はたら}いて います(X) → 銀行{ぎんこう}で 働{はたら}いて います(O) — 일하는 장소에는 で",
+    "住{す}みて います(X) → 住{す}んで います(O) — み로 끝나는 동사는 〜んで"
+   ],
+   "new_items": [
+    {
+     "kind": "word",
+     "text": "住{す}みます",
+     "reading_kana": "すみます",
+     "reading_romanized": "sumimasu",
+     "meaning_ko": "살다",
+     "part_of_speech": "동사",
+     "id": "w-JP-N5-51-01"
+    },
+    {
+     "kind": "word",
+     "text": "働{はたら}きます",
+     "reading_kana": "はたらきます",
+     "reading_romanized": "hatarakimasu",
+     "meaning_ko": "일하다",
+     "part_of_speech": "동사",
+     "id": "w-JP-N5-51-02"
+    },
+    {
+     "kind": "word",
+     "text": "家族{かぞく}",
+     "reading_kana": "かぞく",
+     "reading_romanized": "kazoku",
+     "meaning_ko": "가족",
+     "part_of_speech": "명사",
+     "id": "w-JP-N5-51-03"
+    },
+    {
+     "kind": "word",
+     "text": "兄{あに}",
+     "reading_kana": "あに",
+     "reading_romanized": "ani",
+     "meaning_ko": "형, 오빠 (자기 가족)",
+     "part_of_speech": "명사",
+     "id": "w-JP-N5-51-04"
+    },
+    {
+     "kind": "word",
+     "text": "姉{あね}",
+     "reading_kana": "あね",
+     "reading_romanized": "ane",
+     "meaning_ko": "누나, 언니 (자기 가족)",
+     "part_of_speech": "명사",
+     "id": "w-JP-N5-51-05"
+    },
+    {
+     "kind": "word",
+     "text": "大阪{おおさか}",
+     "reading_kana": "おおさか",
+     "reading_romanized": "oosaka",
+     "meaning_ko": "오사카",
+     "part_of_speech": "명사",
+     "id": "w-JP-N5-51-06"
+    }
+   ],
+   "examples": [
+    {
+     "japanese": "私{わたし}は 東京{とうきょう}に 住{す}んで います。",
+     "meaning_ko": "저는 도쿄에 살고 있어요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "田中{たなか}さんは 銀行{ぎんこう}で 働{はたら}いて います。",
+     "meaning_ko": "다나카 씨는 은행에서 일하고 있어요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "「どこに 住{す}んで いますか。」「駅{えき}の 近{ちか}くに 住{す}んで います。」",
+     "meaning_ko": "“어디에 살고 있어요?” “역 근처에 살고 있어요.”",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "兄{あに}は 大{おお}きい 会社{かいしゃ}で 働{はたら}いて います。",
+     "meaning_ko": "형은 큰 회사에서 일하고 있어요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "「どこで 働{はたら}いて いますか。」「病院{びょういん}で 働{はたら}いて います。」",
+     "meaning_ko": "“어디에서 일하고 있어요?” “병원에서 일하고 있어요.”",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "家族{かぞく}は 大阪{おおさか}に 住{す}んで います。",
+     "meaning_ko": "가족은 오사카에 살고 있어요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "私{わたし}は 小{ちい}さい 町{まち}に 住{す}んで います。",
+     "meaning_ko": "저는 작은 마을에 살고 있어요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "姉{あね}は 学校{がっこう}で 働{はたら}いて います。",
+     "meaning_ko": "누나(언니)는 학교에서 일하고 있어요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "山田{やまだ}さんは 大阪{おおさか}に 住{す}んで いて、会社{かいしゃ}で 働{はたら}いて います。",
+     "meaning_ko": "야마다 씨는 오사카에 살고 있고 회사에서 일하고 있어요.",
+     "explanation_ko": ""
+    }
+   ],
+   "exercises": [
+    {
+     "type": "single_choice",
+     "prompt_ko": "「東京{とうきょう}に 住{す}んで います」의 뜻으로 알맞은 것은?",
+     "options": [
+      "도쿄에 살고 있어요",
+      "도쿄에서 일하고 있어요",
+      "도쿄에 갔어요",
+      "도쿄에 살고 싶어요"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "住んで います 는 ‘살고 있다’입니다. 일하는 것이라면 働いて います 입니다.",
+     "id": "JP-N5-51-Q1"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「田中{たなか}さんは 銀行{ぎんこう}（　）働{はたら}いて います。」 ( )에 알맞은 말은?",
+     "options": [
+      "で",
+      "に",
+      "を",
+      "へ"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "일하는 장소에는 조사 で 를 씁니다.",
+     "id": "JP-N5-51-Q2"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「私{わたし}は 大阪{おおさか}（　）住{す}んで います。」 ( )에 알맞은 말은?",
+     "options": [
+      "に",
+      "で",
+      "を",
+      "が"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "사는 곳에는 조사 に 를 씁니다.",
+     "id": "JP-N5-51-Q3"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「どこで 働{はたら}いて いますか。」에 대한 대답으로 알맞은 것은?",
+     "options": [
+      "病院{びょういん}で 働{はたら}いて います",
+      "病院{びょういん}に 住{す}んで います",
+      "病院{びょういん}を 働{はたら}いて います",
+      "病院{びょういん}へ 住{す}んで います"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "일하는 곳을 묻고 있으므로 〜で 働いて います 로 답합니다.",
+     "id": "JP-N5-51-Q4"
+    },
+    {
+     "type": "typing",
+     "prompt_ko": "「住{す}みます」의 て형을 로마자로 입력하세요.",
+     "answer_text": "sunde",
+     "accepted_answers": [
+      "sunde"
+     ],
+     "explanation_ko": "住みます → 住んで(sunde). 〜みます 는 〜んで 가 됩니다.",
+     "id": "JP-N5-51-Q5"
+    },
+    {
+     "type": "typing",
+     "prompt_ko": "「働{はたら}きます」의 て형을 로마자로 입력하세요.",
+     "answer_text": "hataraite",
+     "accepted_answers": [
+      "hataraite"
+     ],
+     "explanation_ko": "働きます → 働いて(hataraite). 〜きます 는 〜いて 가 됩니다.",
+     "id": "JP-N5-51-Q6"
+    }
+   ],
+   "review_offsets_days": [
+    1,
+    3,
+    7,
+    14,
+    30
+   ],
+   "source_refs": [
+    "JF_IRODORI",
+    "JLPT_LEVELS"
+   ],
+   "content_status": "draft",
+   "schema_validation": "passed",
+   "editor_note_ko": "AI 초안: 자동 형식 검사만 통과, 언어 교육자 검수 전. 단계 구분은 사이트 자체 기준이며 JLPT 공식 목록이 아님."
   }
  ]
 }

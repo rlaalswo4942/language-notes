@@ -10759,6 +10759,223 @@
    "content_status": "draft",
    "schema_validation": "passed",
    "editor_note_ko": "AI 초안: 자동 형식 검사만 통과, 언어 교육자 검수 전. 단계 구분은 사이트 자체 기준이며 JLPT 공식 목록이 아님."
+  },
+  {
+   "id": "JP-N4-50",
+   "day_index": 50,
+   "week_index": 8,
+   "level": "N4",
+   "unit_id": "N4-W08",
+   "lesson_type": "new",
+   "title_ko": "〜ても: 비록 ~해도 (역접의 가정)",
+   "objective_ko": "동사·형용사·명사에 〜ても 를 붙여 ‘~해도, ~이라도’라는 역접 조건을 말한다.",
+   "estimated_minutes": 15,
+   "prerequisite_lesson_ids": [
+    "JP-N4-49"
+   ],
+   "explanation_ko": "〜ても 는 ‘비록 ~해도, ~이라도’라는 뜻으로, 앞의 조건이 있어도 뒤의 결과는 달라지지 않음을 나타냅니다. 동사는 て형 + も: 雨{あめ}が 降{ふ}っても、行{い}きます(비가 와도 갑니다). い형용사는 〜くても: 高{たか}くても、買{か}います. な형용사·명사는 〜でも: 日曜日{にちようび}でも、働{はたら}きます. 부정은 〜なくても(~하지 않아도)입니다. 何度{なんど}も・いくら 와 함께 쓰면 ‘아무리 ~해도’라는 뜻이 됩니다: いくら 食{た}べても、太{ふと}りません. 〜ても いいです(허가)와 형태는 같지만, 뒤에 いいです 가 없으면 역접의 의미입니다.",
+   "usage_notes": [
+    "동사: て형 + も (読{よ}んでも, 食{た}べても).",
+    "い형용사: 〜くても / な형용사·명사: 〜でも.",
+    "いくら・何度{なんど}も + 〜ても: 아무리 ~해도.",
+    "뒤에는 앞의 조건과 상관없는 결과·의지가 온다."
+   ],
+   "common_mistakes": [
+    "高{たか}いても(X) → 高{たか}くても(O) — い형용사는 い를 く로",
+    "日曜日{にちようび}ても(X) → 日曜日{にちようび}でも(O) — 명사는 でも",
+    "雨{あめ}が 降{ふ}っても、行{い}きません(△: 뜻이 어색함) → 雨{あめ}が 降{ふ}っても、行{い}きます(O) — 조건과 상관없는 결과"
+   ],
+   "new_items": [
+    {
+     "kind": "word",
+     "text": "疲{つか}れます",
+     "reading_kana": "つかれます",
+     "reading_romanized": "tsukaremasu",
+     "meaning_ko": "피곤하다, 지치다",
+     "part_of_speech": "동사",
+     "id": "w-JP-N4-50-01"
+    },
+    {
+     "kind": "word",
+     "text": "太{ふと}ります",
+     "reading_kana": "ふとります",
+     "reading_romanized": "futorimasu",
+     "meaning_ko": "살이 찌다",
+     "part_of_speech": "동사",
+     "id": "w-JP-N4-50-02"
+    },
+    {
+     "kind": "word",
+     "text": "意味{いみ}",
+     "reading_kana": "いみ",
+     "reading_romanized": "imi",
+     "meaning_ko": "의미, 뜻",
+     "part_of_speech": "명사",
+     "id": "w-JP-N4-50-03"
+    },
+    {
+     "kind": "word",
+     "text": "何度{なんど}も",
+     "reading_kana": "なんども",
+     "reading_romanized": "nandomo",
+     "meaning_ko": "몇 번이나",
+     "part_of_speech": "부사",
+     "id": "w-JP-N4-50-04"
+    },
+    {
+     "kind": "word",
+     "text": "日記{にっき}",
+     "reading_kana": "にっき",
+     "reading_romanized": "nikki",
+     "meaning_ko": "일기",
+     "part_of_speech": "명사",
+     "id": "w-JP-N4-50-05"
+    },
+    {
+     "kind": "word",
+     "text": "怠{なま}ける",
+     "reading_kana": "なまける",
+     "reading_romanized": "namakeru",
+     "meaning_ko": "게으름 피우다",
+     "part_of_speech": "동사",
+     "id": "w-JP-N4-50-06"
+    }
+   ],
+   "examples": [
+    {
+     "japanese": "雨{あめ}が 降{ふ}っても、散歩{さんぽ}に 行{い}きます。",
+     "meaning_ko": "비가 와도 산책하러 가요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "高{たか}くても、この かばんを 買{か}いたいです。",
+     "meaning_ko": "비싸도 이 가방을 사고 싶어요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "疲{つか}れても、毎日{まいにち} 日記{にっき}を 書{か}きます。",
+     "meaning_ko": "피곤해도 매일 일기를 써요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "いくら 食{た}べても、太{ふと}りません。",
+     "meaning_ko": "아무리 먹어도 살이 찌지 않아요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "日曜日{にちようび}でも、会社{かいしゃ}に 行{い}きます。",
+     "meaning_ko": "일요일이라도 회사에 가요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "「明日{あした}は 雨{あめ}でも、試合{しあい}が ありますか。」「はい、あります。」",
+     "meaning_ko": "“내일은 비가 와도 경기가 있어요?” “네, 있어요.”",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "簡単{かんたん}でも、毎日{まいにち} 練習{れんしゅう}しなければ なりません。",
+     "meaning_ko": "간단해도 매일 연습해야 해요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "何度{なんど}も 聞{き}いても、意味{いみ}が 分{わ}かりません。",
+     "meaning_ko": "몇 번이나 들어도 의미를 모르겠어요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "眠{ねむ}くても、今日{きょう}は 宿題{しゅくだい}を しなければ なりません。",
+     "meaning_ko": "졸려도 오늘은 숙제를 해야 해요.",
+     "explanation_ko": ""
+    }
+   ],
+   "exercises": [
+    {
+     "type": "single_choice",
+     "prompt_ko": "「雨{あめ}が 降{ふ}っても、行{い}きます」의 뜻으로 알맞은 것은?",
+     "options": [
+      "비가 와도 갑니다",
+      "비가 오면 가지 않습니다",
+      "비가 와서 갔습니다",
+      "비가 그칠 때까지 갑니다"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "〜ても 는 조건과 상관없이 뒤의 일이 일어남을 나타냅니다.",
+     "id": "JP-N4-50-Q1"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「高{たか}く（　）、買{か}います。」 (비싸도 사요) ( )에 알맞은 말은?",
+     "options": [
+      "ても",
+      "ては",
+      "たら",
+      "ながら"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "い형용사의 역접 조건은 〜くても 입니다.",
+     "id": "JP-N4-50-Q2"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「日曜日{にちようび}（　）、働{はたら}きます。」 (일요일이라도 일해요) ( )에 알맞은 말은?",
+     "options": [
+      "でも",
+      "ても",
+      "くても",
+      "にも"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "명사에는 〜でも 를 씁니다.",
+     "id": "JP-N4-50-Q3"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「眠{ねむ}くても、今日{きょう}は 宿題{しゅくだい}を（　）。」 (졸려도 오늘은 숙제를 해야 해요) ( )에 알맞은 말은?",
+     "options": [
+      "しなければ なりません",
+      "しても いいです",
+      "しなくても いいです",
+      "しないで ください"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "졸려도 해야 한다는 뜻이므로 しなければ なりません 입니다.",
+     "id": "JP-N4-50-Q4"
+    },
+    {
+     "type": "typing",
+     "prompt_ko": "「読{よ}みます」에 も 를 붙인 〜ても 형태(読んでも)를 로마자로 입력하세요.",
+     "answer_text": "yondemo",
+     "accepted_answers": [
+      "yondemo"
+     ],
+     "explanation_ko": "読みます → 読んで → 読んでも(yondemo).",
+     "id": "JP-N4-50-Q5"
+    },
+    {
+     "type": "typing",
+     "prompt_ko": "「高{たか}い」의 〜ても 형태(高くても)를 로마자로 입력하세요.",
+     "answer_text": "takakutemo",
+     "accepted_answers": [
+      "takakutemo"
+     ],
+     "explanation_ko": "高い → 高くても(takakutemo). い형용사는 い를 く로 바꿉니다.",
+     "id": "JP-N4-50-Q6"
+    }
+   ],
+   "review_offsets_days": [
+    1,
+    3,
+    7,
+    14,
+    30
+   ],
+   "source_refs": [
+    "JF_IRODORI",
+    "JLPT_LEVELS"
+   ],
+   "content_status": "draft",
+   "schema_validation": "passed",
+   "editor_note_ko": "AI 초안: 자동 형식 검사만 통과, 언어 교육자 검수 전. 단계 구분은 사이트 자체 기준이며 JLPT 공식 목록이 아님."
   }
  ]
 }

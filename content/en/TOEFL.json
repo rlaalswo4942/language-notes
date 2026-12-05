@@ -8380,6 +8380,204 @@
     "version": 1,
     "last_revised": "2026-12-05"
    }
+  },
+  {
+   "id": "TOEFL-044",
+   "level": "TOEFL",
+   "track": "toefl",
+   "day": 44,
+   "title_ko": "TOEFL 2026 Read in Daily Life 4: 수업 일정표에서 시간·비용·취소 조건 찾기",
+   "objective_ko": "일정표와 안내문에서 요일·시간·장소·비용을 찾고, If fewer than ... 같은 조건 문장을 정확히 해석한다.",
+   "reference_sources": [
+    {
+     "url": "https://www.ets.org/content/ets-org/language-master/ko/home/toefl/test-takers/ibt/about/content.html",
+     "publisher": "ETS",
+     "supports": "2026 형식 유형명",
+     "checked_at": "2026-12-06"
+    }
+   ],
+   "grammar": {
+    "explanation_ko": "Read in Daily Life는 2026-01-21 이후 TOEFL iBT Reading에 포함된 유형명입니다(비공식 자체 연습이며 점수를 예측하지 않습니다). 일정표·안내문은 ① 항목별 줄(요일, 시간, 장소, 비용)을 먼저 훑고 ② 질문의 키워드와 같은 줄을 찾고 ③ 아래쪽 조건 문장(마감, 취소, 할인)을 따로 읽는 순서로 풉니다. 조건 문장에서 fewer than six 는 '6명 미만', 즉 5명 이하라는 뜻입니다. residents 와 non-residents 처럼 대상에 따라 값이 다른 경우도 있으므로 질문이 누구를 묻는지 확인합니다. twice a week 는 요일이 두 개인 줄을 찾습니다.",
+    "common_mistake_ko": "fewer than six 를 '6명 이상'으로 읽는 실수 → 6명 미만입니다. / free for residents 를 보고 모든 사람이 무료라고 생각하는 실수 → non-residents 는 달러를 냅니다. / Registration closes(신청 마감, December 15)와 Classes begin(수업 시작, January 5)의 날짜를 섞는 실수."
+   },
+   "vocabulary": [
+    {
+     "word": "pottery",
+     "part_of_speech": "명사",
+     "meaning_ko": "도예",
+     "example_en": "I want to try pottery this winter.",
+     "example_ko": "나는 이번 겨울에 도예를 해 보고 싶어요."
+    },
+    {
+     "word": "discount",
+     "part_of_speech": "명사",
+     "meaning_ko": "할인",
+     "example_en": "Students get a 10% discount on a second class.",
+     "example_ko": "두 번째 수업은 10% 할인돼요."
+    },
+    {
+     "word": "weekday",
+     "part_of_speech": "명사",
+     "meaning_ko": "평일",
+     "example_en": "Classes meet on weekdays only.",
+     "example_ko": "수업은 평일에만 있어요."
+    },
+    {
+     "word": "payment",
+     "part_of_speech": "명사",
+     "meaning_ko": "지불, 납부",
+     "example_en": "Payment is due before the first class.",
+     "example_ko": "납부는 첫 수업 전까지 해야 해요."
+    },
+    {
+     "word": "materials",
+     "part_of_speech": "명사",
+     "meaning_ko": "재료, 자료",
+     "example_en": "All materials are included in the fee.",
+     "example_ko": "모든 재료는 수강료에 포함돼요."
+    },
+    {
+     "word": "beginner",
+     "part_of_speech": "명사",
+     "meaning_ko": "초보자",
+     "example_en": "The pottery class is open to beginners.",
+     "example_ko": "도예 수업은 초보자도 들을 수 있어요."
+    }
+   ],
+   "examples": [
+    {
+     "en": "Registration closes on December 15.",
+     "ko": "신청은 12월 15일에 마감돼요."
+    },
+    {
+     "en": "Classes begin the week of January 5.",
+     "ko": "수업은 1월 5일이 있는 주에 시작해요."
+    },
+    {
+     "en": "The yoga class meets twice a week.",
+     "ko": "요가 수업은 일주일에 두 번 열려요."
+    },
+    {
+     "en": "Computer Basics is free for residents.",
+     "ko": "컴퓨터 기초는 주민에게 무료예요."
+    },
+    {
+     "en": "Non-residents pay $20 per month for Computer Basics.",
+     "ko": "주민이 아닌 사람은 컴퓨터 기초에 한 달에 20달러를 내요."
+    },
+    {
+     "en": "All materials for the painting class are included in the fee.",
+     "ko": "그림 수업의 모든 재료는 수강료에 포함돼요."
+    },
+    {
+     "en": "If fewer than six people register, the class will be canceled.",
+     "ko": "등록자가 6명 미만이면 그 수업은 취소돼요."
+    },
+    {
+     "en": "All fees will be refunded if a class is canceled.",
+     "ko": "수업이 취소되면 모든 요금이 환불돼요."
+    },
+    {
+     "en": "Students who register for two classes receive a discount.",
+     "ko": "두 수업에 등록한 학생은 할인을 받아요."
+    }
+   ],
+   "questions": [
+    {
+     "type": "single_choice",
+     "stem": "Riverside Community Center — Winter Class Schedule\nPottery: Mondays, 6:00–8:00 p.m., Room 12, $45 per month\nYoga: Tuesdays and Thursdays, 7:30–8:30 a.m., Gym, $30 per month\nComputer Basics: Wednesdays, 10:00–11:30 a.m., Room 4, free for residents, $20 per month for non-residents\nPainting: Saturdays, 1:00–3:00 p.m., Room 8, $40 per month (all materials are included)\n\nRegistration closes on December 15. Classes begin the week of January 5. If fewer than six people register for a class, that class will be canceled and all fees will be refunded. Students who register for two classes receive a 10% discount on the second class.\n\nWhat is the purpose of this notice?",
+     "choices": [
+      "To give information about classes at a community center",
+      "To announce a new building",
+      "To advertise a job",
+      "To ask for donations"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "일정표와 등록 안내로 지역 센터의 수업 정보를 알리는 글입니다.",
+     "error_tag": "daily-purpose",
+     "id": "TOEFL-044-Q1"
+    },
+    {
+     "type": "single_choice",
+     "stem": "Riverside Community Center — Winter Class Schedule\nPottery: Mondays, 6:00–8:00 p.m., Room 12, $45 per month\nYoga: Tuesdays and Thursdays, 7:30–8:30 a.m., Gym, $30 per month\nComputer Basics: Wednesdays, 10:00–11:30 a.m., Room 4, free for residents, $20 per month for non-residents\nPainting: Saturdays, 1:00–3:00 p.m., Room 8, $40 per month (all materials are included)\n\nRegistration closes on December 15. Classes begin the week of January 5. If fewer than six people register for a class, that class will be canceled and all fees will be refunded. Students who register for two classes receive a 10% discount on the second class.\n\nWhich class meets twice a week?",
+     "choices": [
+      "Yoga",
+      "Pottery",
+      "Computer Basics",
+      "Painting"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "Yoga 만 Tuesdays and Thursdays 로 요일이 두 개입니다.",
+     "error_tag": "schedule-detail",
+     "id": "TOEFL-044-Q2"
+    },
+    {
+     "type": "single_choice",
+     "stem": "Riverside Community Center — Winter Class Schedule\nPottery: Mondays, 6:00–8:00 p.m., Room 12, $45 per month\nYoga: Tuesdays and Thursdays, 7:30–8:30 a.m., Gym, $30 per month\nComputer Basics: Wednesdays, 10:00–11:30 a.m., Room 4, free for residents, $20 per month for non-residents\nPainting: Saturdays, 1:00–3:00 p.m., Room 8, $40 per month (all materials are included)\n\nRegistration closes on December 15. Classes begin the week of January 5. If fewer than six people register for a class, that class will be canceled and all fees will be refunded. Students who register for two classes receive a 10% discount on the second class.\n\nHow much does a non-resident pay for Computer Basics?",
+     "choices": [
+      "$20 per month",
+      "$0",
+      "$30 per month",
+      "$40 per month"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "free for residents 는 주민에게 무료이고, non-residents 는 $20 per month 입니다.",
+     "error_tag": "condition-detail",
+     "id": "TOEFL-044-Q3"
+    },
+    {
+     "type": "single_choice",
+     "stem": "Riverside Community Center — Winter Class Schedule\nPottery: Mondays, 6:00–8:00 p.m., Room 12, $45 per month\nYoga: Tuesdays and Thursdays, 7:30–8:30 a.m., Gym, $30 per month\nComputer Basics: Wednesdays, 10:00–11:30 a.m., Room 4, free for residents, $20 per month for non-residents\nPainting: Saturdays, 1:00–3:00 p.m., Room 8, $40 per month (all materials are included)\n\nRegistration closes on December 15. Classes begin the week of January 5. If fewer than six people register for a class, that class will be canceled and all fees will be refunded. Students who register for two classes receive a 10% discount on the second class.\n\nWhat will happen if only four people register for Pottery?",
+     "choices": [
+      "The class will be canceled.",
+      "The class will move to Saturday.",
+      "The fee will double.",
+      "The class will start one week late."
+     ],
+     "answer_index": 0,
+     "explanation_ko": "fewer than six(6명 미만)이면 취소되고 요금은 환불됩니다. 4명은 6명 미만입니다.",
+     "error_tag": "condition-inference",
+     "id": "TOEFL-044-Q4"
+    },
+    {
+     "type": "typing",
+     "stem": "Riverside Community Center — Winter Class Schedule\nPottery: Mondays, 6:00–8:00 p.m., Room 12, $45 per month\nYoga: Tuesdays and Thursdays, 7:30–8:30 a.m., Gym, $30 per month\nComputer Basics: Wednesdays, 10:00–11:30 a.m., Room 4, free for residents, $20 per month for non-residents\nPainting: Saturdays, 1:00–3:00 p.m., Room 8, $40 per month (all materials are included)\n\nRegistration closes on December 15. Classes begin the week of January 5. If fewer than six people register for a class, that class will be canceled and all fees will be refunded. Students who register for two classes receive a 10% discount on the second class.\n\nRegistration closes on December ___. (숫자만 쓰세요)",
+     "answer_text": "15",
+     "accepted_answers": [
+      "15",
+      "fifteen"
+     ],
+     "explanation_ko": "Registration closes on December 15 라고 나옵니다. 1월 5일은 수업 시작일입니다.",
+     "error_tag": "detail-typing",
+     "id": "TOEFL-044-Q5"
+    },
+    {
+     "type": "typing",
+     "stem": "Riverside Community Center — Winter Class Schedule\nPottery: Mondays, 6:00–8:00 p.m., Room 12, $45 per month\nYoga: Tuesdays and Thursdays, 7:30–8:30 a.m., Gym, $30 per month\nComputer Basics: Wednesdays, 10:00–11:30 a.m., Room 4, free for residents, $20 per month for non-residents\nPainting: Saturdays, 1:00–3:00 p.m., Room 8, $40 per month (all materials are included)\n\nRegistration closes on December 15. Classes begin the week of January 5. If fewer than six people register for a class, that class will be canceled and all fees will be refunded. Students who register for two classes receive a 10% discount on the second class.\n\nIn which room is the Painting class held? (숫자만 쓰세요)",
+     "answer_text": "8",
+     "accepted_answers": [
+      "8",
+      "eight",
+      "room 8"
+     ],
+     "explanation_ko": "Painting: Saturdays, 1:00–3:00 p.m., Room 8 입니다.",
+     "error_tag": "detail-typing",
+     "id": "TOEFL-044-Q6"
+    }
+   ],
+   "output_task": {
+    "prompt_ko": "다니고 싶은 수업 하나를 정해 요일·시간·이유를 영어 두 문장으로 써 보세요.",
+    "example_answer_en": "I want to take the painting class on Saturdays at 1:00 p.m. Painting helps me relax after a busy week.",
+    "note_ko": "예시 정답만 가능한 것은 아닙니다."
+   },
+   "publish_date": "2026-12-06",
+   "estimated_minutes": 15,
+   "content_kind": "original_practice",
+   "review_status": "draft",
+   "revision": {
+    "version": 1,
+    "last_revised": "2026-12-06"
+   }
   }
  ]
 }

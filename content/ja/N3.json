@@ -10733,6 +10733,228 @@
    "content_status": "draft",
    "schema_validation": "passed",
    "editor_note_ko": "AI 초안: 자동 형식 검사만 통과, 언어 교육자 검수 전. 단계 구분은 사이트 자체 기준이며 JLPT 공식 목록이 아님."
+  },
+  {
+   "id": "JP-N3-50",
+   "day_index": 50,
+   "week_index": 8,
+   "level": "N3",
+   "unit_id": "N3-W08",
+   "lesson_type": "new",
+   "title_ko": "〜ばよかった・〜なければよかった: 후회 말하기",
+   "objective_ko": "〜ばよかった 와 〜なければよかった 로 하지 않은 일·한 일에 대한 후회를 말한다.",
+   "estimated_minutes": 15,
+   "prerequisite_lesson_ids": [
+    "JP-N3-49"
+   ],
+   "explanation_ko": "〜ばよかった 는 동사의 ば형에 붙어 ‘~했으면 좋았을 텐데, ~할걸’처럼 하지 않은 일을 후회하는 말입니다: 傘{かさ}を持{も}って行{い}けばよかった。 반대로 이미 한 일을 후회할 때는 부정형을 씁니다: あんなに食{た}べなければよかった(그렇게 먹지 말걸). ば형은 する → すれば, 行{い}く → 行{い}けば, 食{た}べる → 食{た}べれば 처럼 만들고, 부정은 〜なければ 입니다. 〜ておけばよかった(해 둘걸)도 자주 씁니다: 事前{じぜん}に予約{よやく}しておけばよかった。 문장 끝에 のに 를 붙이면 아쉬움이 더 강해집니다: もう少{すこ}し勉強{べんきょう}しておけばよかったのに。 앞으로의 일에는 쓰지 않고, 이미 지난 일에 대한 후회에 씁니다.",
+   "usage_notes": [
+    "동사 ば형 + よかった: 하지 않은 일에 대한 후회 (~할걸).",
+    "동사 ない형 + なければよかった: 한 일에 대한 후회 (~하지 말걸).",
+    "〜ておけばよかった: 미리 해 둘걸.",
+    "〜ばよかったのに: 아쉬움을 더 강하게 나타낸다."
+   ],
+   "common_mistakes": [
+    "傘{かさ}を持{も}って行{い}くばよかった(X) → 傘{かさ}を持{も}って行{い}けばよかった(O) — ば형은 行けば",
+    "食{た}べないばよかった(X) → 食{た}べなければよかった(O) — 부정은 〜なければ",
+    "明日{あした}は早{はや}く起{お}きればよかった(△) → 昨日{きのう}早{はや}く寝{ね}ればよかった(O) — 후회는 이미 지난 일에 대해 말한다"
+   ],
+   "new_items": [
+    {
+     "kind": "word",
+     "text": "後悔{こうかい}",
+     "reading_kana": "こうかい",
+     "reading_romanized": "koukai",
+     "meaning_ko": "후회",
+     "part_of_speech": "명사・する동사",
+     "id": "w-JP-N3-50-01"
+    },
+    {
+     "kind": "word",
+     "text": "事前{じぜん}に",
+     "reading_kana": "じぜんに",
+     "reading_romanized": "jizenni",
+     "meaning_ko": "사전에, 미리",
+     "part_of_speech": "부사",
+     "id": "w-JP-N3-50-02"
+    },
+    {
+     "kind": "word",
+     "text": "見落{みお}とす",
+     "reading_kana": "みおとす",
+     "reading_romanized": "miotosu",
+     "meaning_ko": "못 보고 지나치다",
+     "part_of_speech": "동사",
+     "id": "w-JP-N3-50-03"
+    },
+    {
+     "kind": "word",
+     "text": "うっかり",
+     "reading_kana": "うっかり",
+     "reading_romanized": "ukkari",
+     "meaning_ko": "깜빡, 무심코",
+     "part_of_speech": "부사",
+     "id": "w-JP-N3-50-04"
+    },
+    {
+     "kind": "word",
+     "text": "忠告{ちゅうこく}",
+     "reading_kana": "ちゅうこく",
+     "reading_romanized": "chuukoku",
+     "meaning_ko": "충고",
+     "part_of_speech": "명사・する동사",
+     "id": "w-JP-N3-50-05"
+    },
+    {
+     "kind": "word",
+     "text": "やり直{なお}す",
+     "reading_kana": "やりなおす",
+     "reading_romanized": "yarinaosu",
+     "meaning_ko": "다시 하다",
+     "part_of_speech": "동사",
+     "id": "w-JP-N3-50-06"
+    }
+   ],
+   "examples": [
+    {
+     "japanese": "もっと早{はや}く出{で}かければよかった。",
+     "meaning_ko": "좀 더 일찍 나갈걸.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "傘{かさ}を持{も}って行{い}けばよかった。",
+     "meaning_ko": "우산을 가지고 갈걸.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "昨日{きのう}、夜更{よふ}かしをしなければよかった。",
+     "meaning_ko": "어제 밤샘하지 말걸.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "あの店{みせ}で買{か}わなければよかった。無駄{むだ}なお金{かね}を使{つか}ってしまった。",
+     "meaning_ko": "저 가게에서 사지 말걸. 쓸데없는 돈을 써 버렸다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "事前{じぜん}に予約{よやく}しておけばよかった。",
+     "meaning_ko": "미리 예약해 둘걸.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "先生{せんせい}に相談{そうだん}すればよかったと後悔{こうかい}している。",
+     "meaning_ko": "선생님께 상담할걸 하고 후회하고 있다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "もう少{すこ}し勉強{べんきょう}しておけばよかったのに。",
+     "meaning_ko": "좀 더 공부해 둘 것을.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "あんなに食{た}べなければよかった。おなかが痛{いた}い。",
+     "meaning_ko": "그렇게 많이 먹지 말걸. 배가 아프다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "駅{えき}で地図{ちず}を確認{かくにん}すればよかった。",
+     "meaning_ko": "역에서 지도를 확인할걸.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "失敗{しっぱい}したくなかったので、もっと準備{じゅんび}しておけばよかった。",
+     "meaning_ko": "실패하고 싶지 않았기 때문에 더 준비해 둘걸 그랬다.",
+     "explanation_ko": ""
+    }
+   ],
+   "exercises": [
+    {
+     "type": "single_choice",
+     "prompt_ko": "「傘{かさ}を持{も}って行{い}けばよかった」의 뜻으로 알맞은 것은?",
+     "options": [
+      "우산을 가져갈걸 (후회)",
+      "우산을 가져가서 다행이다",
+      "우산을 가져가면 안 된다",
+      "우산을 가져갈 필요는 없다"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "〜ばよかった 는 하지 않은 일에 대한 후회를 나타냅니다.",
+     "id": "JP-N3-50-Q1"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「あんなに食{た}べ（　）よかった。」 (그렇게 먹지 말걸) ( )에 알맞은 말은?",
+     "options": [
+      "なければ",
+      "れば",
+      "ないと",
+      "なくても"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "한 일을 후회할 때는 〜なければよかった 를 씁니다.",
+     "id": "JP-N3-50-Q2"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「事前{じぜん}に予約{よやく}し（　）おけばよかった。」 ( )에 알맞은 말은?",
+     "options": [
+      "て",
+      "る",
+      "た",
+      "れば"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "〜ておけばよかった(미리 해 둘걸)는 て형 + おけば 입니다.",
+     "id": "JP-N3-50-Q3"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "후회를 나타내는 문장은 어느 것인가요?",
+     "options": [
+      "もっと早{はや}く起{お}きればよかった。",
+      "もっと早{はや}く起{お}きるはずだった。",
+      "もっと早{はや}く起{お}きたばかりだ。",
+      "もっと早{はや}く起{お}きるべきではない。"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "〜ばよかった 가 ‘~할걸’이라는 후회입니다. 나머지는 예정·막 ~함·금지의 뜻입니다.",
+     "id": "JP-N3-50-Q4"
+    },
+    {
+     "type": "typing",
+     "prompt_ko": "「する」의 ば형(すれば)을 로마자로 입력하세요.",
+     "answer_text": "sureba",
+     "accepted_answers": [
+      "sureba"
+     ],
+     "explanation_ko": "する → すれば(sureba).",
+     "id": "JP-N3-50-Q5"
+    },
+    {
+     "type": "typing",
+     "prompt_ko": "「行{い}く」의 ば형(行けば)을 로마자로 입력하세요.",
+     "answer_text": "ikeba",
+     "accepted_answers": [
+      "ikeba"
+     ],
+     "explanation_ko": "行く → 行けば(ikeba). 1그룹 동사는 어미를 え단으로 바꾸고 ば를 붙입니다.",
+     "id": "JP-N3-50-Q6"
+    }
+   ],
+   "review_offsets_days": [
+    1,
+    3,
+    7,
+    14,
+    30
+   ],
+   "source_refs": [
+    "JLPT_LEVELS",
+    "TADOKU"
+   ],
+   "content_status": "draft",
+   "schema_validation": "passed",
+   "editor_note_ko": "AI 초안: 자동 형식 검사만 통과, 언어 교육자 검수 전. 단계 구분은 사이트 자체 기준이며 JLPT 공식 목록이 아님."
   }
  ]
 }

@@ -8405,6 +8405,204 @@
     "version": 1,
     "last_revised": "2026-12-05"
    }
+  },
+  {
+   "id": "TOEIC-044",
+   "level": "TOEIC",
+   "track": "toeic",
+   "day": 44,
+   "title_ko": "TOEIC Part 7: 온라인 후기(review)와 업주 답변에서 만족·불만 사항 찾기",
+   "objective_ko": "후기에서 좋았던 점·불만 사항·요청을 구별하고, 업주 답변에서 해결책과 날짜를 찾는다.",
+   "reference_sources": [
+    {
+     "url": "https://www.ets.org/toeic/about/listening-reading.html",
+     "publisher": "ETS",
+     "supports": "공식 시험 형식",
+     "checked_at": "2026-12-06"
+    }
+   ],
+   "grammar": {
+    "explanation_ko": "TOEIC L&R Part 7에는 고객 후기나 온라인 게시글이 나올 수 있습니다(비공식 자체 연습이며 ETS 문항이 아닙니다). 읽는 순서는 ① 평점·작성자·방문 날짜 확인 ② 좋았던 점(friendly, wonderful, reasonable)과 불만(However, but 뒤)을 구별 ③ 작성자의 바람(I hope ...) ④ 업주 답변에서 해결책과 시점(from next Monday)을 찾기입니다. however 나 but 뒤에 중요한 정보가 오는 경우가 많습니다. 질문의 키워드(why, how many minutes, which floor)를 먼저 읽고 지문에서 같은 말이나 바꿔 쓴 말을 찾으면 시간을 아낄 수 있습니다. 점수 예측과는 무관합니다.",
+    "common_mistake_ko": "후기 앞부분의 칭찬(friendly staff)만 보고 전체가 만족이라고 판단하는 실수 → However 뒤의 불만을 확인합니다. / 작성자의 말과 업주의 말을 섞는 실수 → 'Reply from the owner' 이후는 업주의 말입니다. / 숫자 질문에서 almost 40 minutes 를 5 minutes(커피가 나온 시간)와 혼동하는 실수."
+   },
+   "vocabulary": [
+    {
+     "word": "tip",
+     "part_of_speech": "명사",
+     "meaning_ko": "팁",
+     "example_en": "We left a small tip for the server.",
+     "example_ko": "우리는 종업원에게 약간의 팁을 남겼어요."
+    },
+    {
+     "word": "upstairs",
+     "part_of_speech": "부사",
+     "meaning_ko": "위층에",
+     "example_en": "Our table was upstairs, near the window.",
+     "example_ko": "우리 테이블은 위층 창가 쪽에 있었어요."
+    },
+    {
+     "word": "atmosphere",
+     "part_of_speech": "명사",
+     "meaning_ko": "분위기",
+     "example_en": "The café has a relaxing atmosphere.",
+     "example_ko": "그 카페는 편안한 분위기예요."
+    },
+    {
+     "word": "hire",
+     "part_of_speech": "동사",
+     "meaning_ko": "고용하다",
+     "example_en": "We have hired two new cooks.",
+     "example_ko": "우리는 새 요리사 두 명을 고용했어요."
+    },
+    {
+     "word": "portion",
+     "part_of_speech": "명사",
+     "meaning_ko": "1인분, 양",
+     "example_en": "The portions were small.",
+     "example_ko": "음식 양이 적었어요."
+    },
+    {
+     "word": "rating",
+     "part_of_speech": "명사",
+     "meaning_ko": "평점",
+     "example_en": "The café has a rating of four stars.",
+     "example_ko": "그 카페의 평점은 별 네 개예요."
+    }
+   ],
+   "examples": [
+    {
+     "en": "Thank you for your feedback.",
+     "ko": "의견 주셔서 감사합니다."
+    },
+    {
+     "en": "The prices were reasonable.",
+     "ko": "가격은 적당했어요."
+    },
+    {
+     "en": "The kitchen was short of staff.",
+     "ko": "주방에 일손이 부족했어요."
+    },
+    {
+     "en": "We waited almost 40 minutes for our food.",
+     "ko": "우리는 음식을 거의 40분 기다렸어요."
+    },
+    {
+     "en": "I would not choose this place until the service improves.",
+     "ko": "서비스가 나아지기 전까지는 이곳을 고르지 않겠어요."
+    },
+    {
+     "en": "We have hired two new cooks.",
+     "ko": "우리는 새 요리사 두 명을 고용했어요."
+    },
+    {
+     "en": "Please visit us again. Your next coffee is on us.",
+     "ko": "또 방문해 주세요. 다음 커피는 저희가 드립니다."
+    },
+    {
+     "en": "The staff were friendly and our coffee arrived quickly.",
+     "ko": "직원들은 친절했고 커피도 빨리 나왔어요."
+    },
+    {
+     "en": "The reviewer gave the café three out of five stars.",
+     "ko": "후기 작성자는 카페에 5점 만점에 3점을 줬어요."
+    }
+   ],
+   "questions": [
+    {
+     "type": "single_choice",
+     "stem": "Customer Review — Harbor View Café\nPosted by: Daniel Kim | Rating: 3 out of 5 stars\n\nI visited Harbor View Café last Saturday with two colleagues. The café is on the second floor of the Marina Building and has a wonderful view of the river. The staff were friendly, and our coffee arrived within five minutes. However, the sandwiches were cold, and we waited almost 40 minutes for them because the kitchen was short of staff. The prices were reasonable, but I would not choose this place for a business lunch until the service improves. I hope the café hires more kitchen staff soon.\n\nReply from the owner: Thank you for your feedback, Mr. Kim. We have hired two new cooks, and the kitchen will be fully staffed from next Monday. Please visit us again. Your next coffee is on us.\n\nWhat is the main purpose of the review?",
+     "choices": [
+      "To describe an experience at a café",
+      "To announce a new menu",
+      "To apply for a job",
+      "To request a refund"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "작성자가 카페를 방문한 경험(좋았던 점과 아쉬운 점)을 설명하는 후기입니다.",
+     "error_tag": "review-purpose",
+     "id": "TOEIC-044-Q1"
+    },
+    {
+     "type": "single_choice",
+     "stem": "Customer Review — Harbor View Café\nPosted by: Daniel Kim | Rating: 3 out of 5 stars\n\nI visited Harbor View Café last Saturday with two colleagues. The café is on the second floor of the Marina Building and has a wonderful view of the river. The staff were friendly, and our coffee arrived within five minutes. However, the sandwiches were cold, and we waited almost 40 minutes for them because the kitchen was short of staff. The prices were reasonable, but I would not choose this place for a business lunch until the service improves. I hope the café hires more kitchen staff soon.\n\nReply from the owner: Thank you for your feedback, Mr. Kim. We have hired two new cooks, and the kitchen will be fully staffed from next Monday. Please visit us again. Your next coffee is on us.\n\nWhat did Mr. Kim like about the café?",
+     "choices": [
+      "The view of the river",
+      "The speed of the sandwich service",
+      "The warm sandwiches",
+      "The quiet atmosphere"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "wonderful view of the river 라고 했습니다. 샌드위치는 차갑고 40분 걸렸으며, 조용한 분위기는 언급되지 않았습니다.",
+     "error_tag": "review-positive",
+     "id": "TOEIC-044-Q2"
+    },
+    {
+     "type": "single_choice",
+     "stem": "Customer Review — Harbor View Café\nPosted by: Daniel Kim | Rating: 3 out of 5 stars\n\nI visited Harbor View Café last Saturday with two colleagues. The café is on the second floor of the Marina Building and has a wonderful view of the river. The staff were friendly, and our coffee arrived within five minutes. However, the sandwiches were cold, and we waited almost 40 minutes for them because the kitchen was short of staff. The prices were reasonable, but I would not choose this place for a business lunch until the service improves. I hope the café hires more kitchen staff soon.\n\nReply from the owner: Thank you for your feedback, Mr. Kim. We have hired two new cooks, and the kitchen will be fully staffed from next Monday. Please visit us again. Your next coffee is on us.\n\nWhy did the sandwiches take so long?",
+     "choices": [
+      "The kitchen did not have enough staff.",
+      "The café was closed for repairs.",
+      "The coffee machine was broken.",
+      "The order was lost."
+     ],
+     "answer_index": 0,
+     "explanation_ko": "the kitchen was short of staff 가 이유입니다.",
+     "error_tag": "review-reason",
+     "id": "TOEIC-044-Q3"
+    },
+    {
+     "type": "single_choice",
+     "stem": "Customer Review — Harbor View Café\nPosted by: Daniel Kim | Rating: 3 out of 5 stars\n\nI visited Harbor View Café last Saturday with two colleagues. The café is on the second floor of the Marina Building and has a wonderful view of the river. The staff were friendly, and our coffee arrived within five minutes. However, the sandwiches were cold, and we waited almost 40 minutes for them because the kitchen was short of staff. The prices were reasonable, but I would not choose this place for a business lunch until the service improves. I hope the café hires more kitchen staff soon.\n\nReply from the owner: Thank you for your feedback, Mr. Kim. We have hired two new cooks, and the kitchen will be fully staffed from next Monday. Please visit us again. Your next coffee is on us.\n\nAccording to the owner, what will happen next Monday?",
+     "choices": [
+      "The kitchen will have its full staff.",
+      "The café will close for repairs.",
+      "The prices will be lowered.",
+      "A second café will open."
+     ],
+     "answer_index": 0,
+     "explanation_ko": "the kitchen will be fully staffed from next Monday 라고 했습니다.",
+     "error_tag": "owner-reply",
+     "id": "TOEIC-044-Q4"
+    },
+    {
+     "type": "typing",
+     "stem": "Customer Review — Harbor View Café\nPosted by: Daniel Kim | Rating: 3 out of 5 stars\n\nI visited Harbor View Café last Saturday with two colleagues. The café is on the second floor of the Marina Building and has a wonderful view of the river. The staff were friendly, and our coffee arrived within five minutes. However, the sandwiches were cold, and we waited almost 40 minutes for them because the kitchen was short of staff. The prices were reasonable, but I would not choose this place for a business lunch until the service improves. I hope the café hires more kitchen staff soon.\n\nReply from the owner: Thank you for your feedback, Mr. Kim. We have hired two new cooks, and the kitchen will be fully staffed from next Monday. Please visit us again. Your next coffee is on us.\n\nHow many minutes did Mr. Kim wait for the sandwiches? (숫자, almost 40 minutes)",
+     "answer_text": "40",
+     "accepted_answers": [
+      "40",
+      "forty"
+     ],
+     "explanation_ko": "we waited almost 40 minutes for them 이라고 나옵니다. 5분은 커피가 나온 시간입니다.",
+     "error_tag": "detail-typing",
+     "id": "TOEIC-044-Q5"
+    },
+    {
+     "type": "typing",
+     "stem": "Customer Review — Harbor View Café\nPosted by: Daniel Kim | Rating: 3 out of 5 stars\n\nI visited Harbor View Café last Saturday with two colleagues. The café is on the second floor of the Marina Building and has a wonderful view of the river. The staff were friendly, and our coffee arrived within five minutes. However, the sandwiches were cold, and we waited almost 40 minutes for them because the kitchen was short of staff. The prices were reasonable, but I would not choose this place for a business lunch until the service improves. I hope the café hires more kitchen staff soon.\n\nReply from the owner: Thank you for your feedback, Mr. Kim. We have hired two new cooks, and the kitchen will be fully staffed from next Monday. Please visit us again. Your next coffee is on us.\n\nOn which floor is the café? (영어 서수 한 단어)",
+     "answer_text": "second",
+     "accepted_answers": [
+      "second",
+      "2nd",
+      "second floor"
+     ],
+     "explanation_ko": "on the second floor of the Marina Building 이라고 나옵니다.",
+     "error_tag": "detail-typing",
+     "id": "TOEIC-044-Q6"
+    }
+   ],
+   "output_task": {
+    "prompt_ko": "카페나 식당에서 좋았던 점 한 가지와 아쉬운 점 한 가지를 However 로 이어 영어 두 문장으로 써 보세요.",
+    "example_answer_en": "The staff were friendly. However, we waited a long time for our food.",
+    "note_ko": "예시 정답만 가능한 것은 아닙니다."
+   },
+   "publish_date": "2026-12-06",
+   "estimated_minutes": 15,
+   "content_kind": "original_practice",
+   "review_status": "draft",
+   "revision": {
+    "version": 1,
+    "last_revised": "2026-12-06"
+   }
   }
  ]
 }

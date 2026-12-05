@@ -9669,6 +9669,205 @@
     "version": 1,
     "last_revised": "2026-12-05"
    }
+  },
+  {
+   "id": "B2-050",
+   "level": "B2",
+   "track": "general",
+   "day": 50,
+   "title_ko": "seem / appear + to부정사: ~인 것 같다, ~했던 것 같다",
+   "objective_ko": "seem / appear to + 동사원형 / to be -ing / to have + 과거분사 와 It seems that ... 으로 인상과 추측을 말한다.",
+   "reference_sources": [
+    {
+     "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2",
+     "publisher": "British Council",
+     "supports": "문법 학습 주제",
+     "checked_at": "2026-12-06"
+    }
+   ],
+   "grammar": {
+    "explanation_ko": "seem 과 appear 는 '~인 것 같다, ~처럼 보인다'는 인상·추측을 나타냅니다. ① 주어 + seem / appear + to + 동사원형: She seems to know the answer. ② 진행 중인 일: The students appear to be enjoying the lecture. ③ 이미 일어난 일: He seems to have forgotten our appointment. (to have + 과거분사) ④ It seems / appears that + 절: It seems that the train has been delayed. ⑤ There seems / appears to be + 명사: There seems to be a mistake in the report. 부정은 seem 앞에 doesn't 를 둡니다: He doesn't seem to understand. 형용사도 바로 이어집니다: She seems tired. appear 는 seem 보다 조금 격식 있게 들립니다.",
+    "common_mistake_ko": "She seems knowing the answer.(X) → She seems to know the answer. / He seems to forgot the meeting.(X) → He seems to have forgotten the meeting. / It seems that he to be late.(X) → It seems that he is late. / She doesn't seems to like it.(X) → She doesn't seem to like it."
+   },
+   "vocabulary": [
+    {
+     "word": "misunderstand",
+     "part_of_speech": "동사",
+     "meaning_ko": "오해하다",
+     "example_en": "They seem to have misunderstood the instructions.",
+     "example_ko": "그들은 지시 사항을 오해한 것 같아요."
+    },
+    {
+     "word": "absence",
+     "part_of_speech": "명사",
+     "meaning_ko": "결석, 부재",
+     "example_en": "His absence from the meeting was noticed.",
+     "example_ko": "그가 회의에 없었던 것이 눈에 띄었어요."
+    },
+    {
+     "word": "discouraged",
+     "part_of_speech": "형용사",
+     "meaning_ko": "낙담한",
+     "example_en": "She seems discouraged after the interview.",
+     "example_ko": "그녀는 면접 뒤에 낙담한 것 같아요."
+    },
+    {
+     "word": "sincere",
+     "part_of_speech": "형용사",
+     "meaning_ko": "진심 어린",
+     "example_en": "His apology seemed sincere.",
+     "example_ko": "그의 사과는 진심처럼 보였어요."
+    },
+    {
+     "word": "mislead",
+     "part_of_speech": "동사",
+     "meaning_ko": "오해하게 만들다",
+     "example_en": "The title may mislead readers.",
+     "example_ko": "제목이 독자를 오해하게 만들 수 있어요."
+    },
+    {
+     "word": "unexpectedly",
+     "part_of_speech": "부사",
+     "meaning_ko": "예상치 못하게",
+     "example_en": "The meeting ended unexpectedly early.",
+     "example_ko": "회의가 예상보다 일찍 끝났어요."
+    }
+   ],
+   "examples": [
+    {
+     "en": "She seems to know the answer.",
+     "ko": "그녀는 답을 아는 것 같아요."
+    },
+    {
+     "en": "He seems to have forgotten our appointment.",
+     "ko": "그는 우리 약속을 잊은 것 같아요."
+    },
+    {
+     "en": "The students appear to be enjoying the lecture.",
+     "ko": "학생들은 강의를 즐기고 있는 것 같아요."
+    },
+    {
+     "en": "It seems that the train has been delayed.",
+     "ko": "기차가 지연된 것 같아요."
+    },
+    {
+     "en": "There seems to be a mistake in the report.",
+     "ko": "보고서에 실수가 있는 것 같아요."
+    },
+    {
+     "en": "He doesn't seem to understand how serious the problem is.",
+     "ko": "그는 문제가 얼마나 심각한지 이해하지 못하는 것 같아요."
+    },
+    {
+     "en": "The manager appears to have overlooked the error.",
+     "ko": "관리자는 그 오류를 놓친 것 같아요."
+    },
+    {
+     "en": "They seem to have misunderstood the instructions.",
+     "ko": "그들은 지시 사항을 오해한 것 같아요."
+    },
+    {
+     "en": "It appears that nobody noticed the change.",
+     "ko": "아무도 그 변화를 알아차리지 못한 것 같아요."
+    },
+    {
+     "en": "His apology seemed sincere, so she accepted it.",
+     "ko": "그의 사과는 진심처럼 보여서 그녀는 받아들였어요."
+    }
+   ],
+   "questions": [
+    {
+     "type": "single_choice",
+     "stem": "He seems ___ the meeting. (이미 잊은 것 같다)",
+     "choices": [
+      "to have forgotten",
+      "to forget",
+      "forgetting",
+      "have forgotten"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "이미 일어난 일에 대한 추측은 seem to have + 과거분사 입니다.",
+     "error_tag": "seem-perfect",
+     "id": "B2-050-Q1"
+    },
+    {
+     "type": "single_choice",
+     "stem": "___ seems to be a problem with the printer.",
+     "choices": [
+      "There",
+      "It",
+      "This",
+      "That"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "'~이 있는 것 같다'는 There seems to be + 명사 입니다.",
+     "error_tag": "there-seems",
+     "id": "B2-050-Q2"
+    },
+    {
+     "type": "single_choice",
+     "stem": "올바른 문장은?",
+     "choices": [
+      "She doesn't seem to like the idea.",
+      "She doesn't seems to like the idea.",
+      "She not seem to like the idea.",
+      "She doesn't seem liking the idea."
+     ],
+     "answer_index": 0,
+     "explanation_ko": "부정문은 doesn't seem to + 동사원형 입니다. doesn't 뒤의 seem 에는 -s 가 붙지 않습니다.",
+     "error_tag": "seem-negative",
+     "id": "B2-050-Q3"
+    },
+    {
+     "type": "single_choice",
+     "stem": "It appears ___ the store has closed down.",
+     "choices": [
+      "that",
+      "to",
+      "for",
+      "of"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "It appears that + 절 구조입니다.",
+     "error_tag": "it-appears-that",
+     "id": "B2-050-Q4"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 알맞은 한 단어를 쓰세요: The children seem to ___ enjoying the party.",
+     "answer_text": "be",
+     "accepted_answers": [
+      "be"
+     ],
+     "explanation_ko": "진행 중인 일은 seem to be + -ing 입니다.",
+     "error_tag": "seem-progressive",
+     "id": "B2-050-Q5"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 알맞은 한 단어를 쓰세요: He seems to ___ left already. (완료)",
+     "answer_text": "have",
+     "accepted_answers": [
+      "have"
+     ],
+     "explanation_ko": "이미 떠난 것 같다는 seem to have + 과거분사 입니다.",
+     "error_tag": "seem-perfect-typing",
+     "id": "B2-050-Q6"
+    }
+   ],
+   "output_task": {
+    "prompt_ko": "seem / appear to 를 써서 지금 상황에 대한 추측 문장 하나와 이미 일어난 일에 대한 추측 문장 하나를 써 보세요.",
+    "example_answer_en": "My neighbor seems to be moving out. The shop appears to have closed last week.",
+    "note_ko": "예시 정답만 가능한 것은 아닙니다."
+   },
+   "publish_date": "2026-12-06",
+   "estimated_minutes": 15,
+   "content_kind": "original_practice",
+   "review_status": "draft",
+   "revision": {
+    "version": 1,
+    "last_revised": "2026-12-06"
+   }
   }
  ]
 }

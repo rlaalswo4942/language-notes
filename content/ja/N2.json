@@ -10692,6 +10692,229 @@
    "content_status": "draft",
    "schema_validation": "passed",
    "editor_note_ko": "AI 초안: 자동 형식 검사만 통과, 언어 교육자 검수 전. 단계 구분은 사이트 자체 기준이며 JLPT 공식 목록이 아님."
+  },
+  {
+   "id": "JP-N2-50",
+   "day_index": 50,
+   "week_index": 8,
+   "level": "N2",
+   "unit_id": "N2-W08",
+   "lesson_type": "new",
+   "title_ko": "〜を通{つう}じて・〜を通{とお}して: ~을 통해, ~동안 내내",
+   "objective_ko": "〜を通じて・〜を通して 로 수단·매개(~을 통해)와 기간 전체(~동안 내내)를 말한다.",
+   "estimated_minutes": 15,
+   "prerequisite_lesson_ids": [
+    "JP-N2-49"
+   ],
+   "explanation_ko": "〜を通{つう}じて・〜を通{とお}して 는 두 가지로 쓰입니다. ① 수단·매개: ‘~을 통해서’. 友人{ゆうじん}を通{つう}じて彼{かれ}と知{し}り合{あ}った(친구를 통해 그와 알게 되었다), インターネットを通{つう}じて交流{こうりゅう}できる. ② 기간·범위 전체: ‘~동안 내내, ~을 통틀어’. 一年{いちねん}を通{つう}じて温暖{おんだん}だ(일 년 내내 온난하다), 四季{しき}を通{つう}じて花{はな}が楽{たの}しめる. 앞에는 명사가 오고, 기간을 말할 때는 一年・四季・生涯{しょうがい} 같은 시간·범위의 말을 씁니다. 뜻이 비슷한 〜に限{かぎ}らず(범위 확장)나 〜に応{おう}じて(~에 따라)와 구별합니다.",
+   "usage_notes": [
+    "명사 + を通じて・を通して: 수단·매개 ‘~을 통해’.",
+    "기간·범위의 명사 + を通じて: ‘~동안 내내’.",
+    "通{とお}して 는 수단·경험을 말할 때, 通{つう}じて 는 기간·범위를 말할 때 자주 쓰인다.",
+    "〜に限{かぎ}らず・〜に応{おう}じて 와 뜻이 다르다."
+   ],
+   "common_mistakes": [
+    "友人{ゆうじん}に通{つう}じて知{し}り合{あ}った(X) → 友人{ゆうじん}を通{つう}じて知{し}り合{あ}った(O) — 조사는 を",
+    "一年{いちねん}にわたって(O) / 一年{いちねん}を通{つう}じて(O) — 기간 전체를 나타낼 때 둘 다 가능하지만 に応じて 는 쓸 수 없다",
+    "通訳{つうやく}を通{とお}すて話{はな}した(X) → 通訳{つうやく}を通{とお}して話{はな}した(O) — 형태에 주의"
+   ],
+   "new_items": [
+    {
+     "kind": "word",
+     "text": "仲介{ちゅうかい}",
+     "reading_kana": "ちゅうかい",
+     "reading_romanized": "chuukai",
+     "meaning_ko": "중개",
+     "part_of_speech": "명사・する동사",
+     "id": "w-JP-N2-50-01"
+    },
+    {
+     "kind": "word",
+     "text": "気候{きこう}",
+     "reading_kana": "きこう",
+     "reading_romanized": "kikou",
+     "meaning_ko": "기후",
+     "part_of_speech": "명사",
+     "id": "w-JP-N2-50-02"
+    },
+    {
+     "kind": "word",
+     "text": "通訳{つうやく}",
+     "reading_kana": "つうやく",
+     "reading_romanized": "tsuuyaku",
+     "meaning_ko": "통역",
+     "part_of_speech": "명사・する동사",
+     "id": "w-JP-N2-50-03"
+    },
+    {
+     "kind": "word",
+     "text": "四季{しき}",
+     "reading_kana": "しき",
+     "reading_romanized": "shiki",
+     "meaning_ko": "사계절",
+     "part_of_speech": "명사",
+     "id": "w-JP-N2-50-04"
+    },
+    {
+     "kind": "word",
+     "text": "様々{さまざま}",
+     "reading_kana": "さまざま",
+     "reading_romanized": "samazama",
+     "meaning_ko": "여러 가지, 다양함",
+     "part_of_speech": "な형용사・명사",
+     "id": "w-JP-N2-50-05"
+    },
+    {
+     "kind": "word",
+     "text": "媒体{ばいたい}",
+     "reading_kana": "ばいたい",
+     "reading_romanized": "baitai",
+     "meaning_ko": "매체",
+     "part_of_speech": "명사",
+     "id": "w-JP-N2-50-06"
+    }
+   ],
+   "examples": [
+    {
+     "japanese": "友人{ゆうじん}を通{つう}じて、彼{かれ}と知{し}り合{あ}った。",
+     "meaning_ko": "친구를 통해 그와 알게 되었다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "インターネットを通{つう}じて、世界中{せかいじゅう}の人{ひと}と交流{こうりゅう}できる。",
+     "meaning_ko": "인터넷을 통해 전 세계 사람들과 교류할 수 있다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "この地域{ちいき}は一年{いちねん}を通{つう}じて温暖{おんだん}な気候{きこう}だ。",
+     "meaning_ko": "이 지역은 일 년 내내 온난한 기후다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "通訳{つうやく}を通{とお}して、外国人{がいこくじん}と話{はな}した。",
+     "meaning_ko": "통역을 통해 외국인과 이야기했다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "長年{ながねん}の経験{けいけん}を通{とお}して、仕事{しごと}の大切{たいせつ}さを学{まな}んだ。",
+     "meaning_ko": "오랜 경험을 통해 일의 중요함을 배웠다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "新聞{しんぶん}を通{つう}じて、地域{ちいき}の情報{じょうほう}を得{え}ている。",
+     "meaning_ko": "신문을 통해 지역 정보를 얻고 있다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "この公園{こうえん}では、四季{しき}を通{つう}じて様々{さまざま}な花{はな}が楽{たの}しめる。",
+     "meaning_ko": "이 공원에서는 사계절 내내 다양한 꽃을 즐길 수 있다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "留学{りゅうがく}を通{つう}じて、自分{じぶん}の考{かんが}えが広{ひろ}がった。",
+     "meaning_ko": "유학을 통해 자신의 생각이 넓어졌다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "彼{かれ}は活動{かつどう}を通{つう}じて、多{おお}くの仲間{なかま}を得{え}た。",
+     "meaning_ko": "그는 활동을 통해 많은 동료를 얻었다.",
+     "explanation_ko": ""
+    }
+   ],
+   "exercises": [
+    {
+     "type": "single_choice",
+     "prompt_ko": "「友人{ゆうじん}（　）、彼{かれ}と知{し}り合{あ}った。」 ( )에 알맞은 말은?",
+     "options": [
+      "を通{つう}じて",
+      "に対{たい}して",
+      "をめぐって",
+      "に応{おう}じて"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "‘친구를 통해(매개) 알게 되었다’는 뜻이므로 を通じて 입니다.",
+     "id": "JP-N2-50-Q1"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「この地域{ちいき}は一年{いちねん}（　）温暖{おんだん}な気候{きこう}だ。」 (일 년 내내) ( )에 알맞은 말은?",
+     "options": [
+      "を通{つう}じて",
+      "をめぐって",
+      "に反{はん}して",
+      "に際{さい}して"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "기간 전체를 나타낼 때는 〜を通じて 를 씁니다.",
+     "id": "JP-N2-50-Q2"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「インターネットを通{つう}じて、世界中{せかいじゅう}の人{ひと}と交流{こうりゅう}できる」의 뜻으로 알맞은 것은?",
+     "options": [
+      "인터넷을 통해 전 세계 사람들과 교류할 수 있다",
+      "인터넷을 둘러싸고 전 세계 사람들이 다툰다",
+      "인터넷과 달리 전 세계 사람들과 교류할 수 없다",
+      "인터넷에 불과하여 교류할 수 있다"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "〜を通じて 는 수단·매개를 나타냅니다.",
+     "id": "JP-N2-50-Q3"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "〜を通じて 가 ‘기간 내내’의 뜻으로 쓰인 문장은?",
+     "options": [
+      "四季{しき}を通{つう}じて花{はな}が楽{たの}しめる。",
+      "友人{ゆうじん}を通{つう}じて知{し}り合{あ}った。",
+      "メールを通{つう}じて連絡{れんらく}した。",
+      "通訳{つうやく}を通{つう}じて話{はな}した。"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "四季(사계절)는 기간 전체이므로 ‘사계절 내내’의 뜻입니다. 나머지는 매개·수단입니다.",
+     "id": "JP-N2-50-Q4"
+    },
+    {
+     "type": "typing",
+     "prompt_ko": "「通{つう}じて」를 로마자로 입력하세요.",
+     "answer_text": "tsuujite",
+     "accepted_answers": [
+      "tsuujite",
+      "tuujite",
+      "tsujite",
+      "tujite",
+      "tsuuzite"
+     ],
+     "explanation_ko": "通じて → tsuujite.",
+     "id": "JP-N2-50-Q5"
+    },
+    {
+     "type": "typing",
+     "prompt_ko": "「通{とお}して」를 로마자로 입력하세요.",
+     "answer_text": "tooshite",
+     "accepted_answers": [
+      "tooshite",
+      "toushite",
+      "toshite"
+     ],
+     "explanation_ko": "通して → tooshite.",
+     "id": "JP-N2-50-Q6"
+    }
+   ],
+   "review_offsets_days": [
+    1,
+    3,
+    7,
+    14,
+    30
+   ],
+   "source_refs": [
+    "JLPT_LEVELS",
+    "TADOKU"
+   ],
+   "content_status": "draft",
+   "schema_validation": "passed",
+   "editor_note_ko": "AI 초안: 자동 형식 검사만 통과, 언어 교육자 검수 전. 단계 구분은 사이트 자체 기준이며 JLPT 공식 목록이 아님."
   }
  ]
 }

@@ -9891,6 +9891,205 @@
     "version": 1,
     "last_revised": "2026-12-05"
    }
+  },
+  {
+   "id": "A1-051",
+   "level": "A1",
+   "track": "foundation",
+   "day": 51,
+   "title_ko": "play / go -ing: 운동과 취미 말하기",
+   "objective_ko": "공놀이·경기는 play + 운동, 활동은 go + -ing 로 말하고, Do you play ...? / Do you go ...ing? 로 묻는다.",
+   "reference_sources": [
+    {
+     "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2",
+     "publisher": "British Council",
+     "supports": "문법 학습 주제",
+     "checked_at": "2026-12-06"
+    }
+   ],
+   "grammar": {
+    "explanation_ko": "운동과 취미는 동사가 정해져 있습니다. ① 공을 쓰는 경기는 play + 운동 이름: I play tennis. / They play basketball. (the 나 to 를 넣지 않습니다.) ② 이동하면서 하는 활동은 go + -ing: I go swimming. / We go hiking. / She goes cycling. ③ 묻는 말은 do / does 를 씁니다: Do you play tennis? — Yes, I do. / Does she go fishing? — No, she doesn't. ④ 얼마나 자주 하는지는 How often do you go hiking? — Once a month. 처럼 묻고 답합니다. 3인칭 단수 현재는 plays / goes 입니다. 권유할 때는 Let's go swimming. 처럼 씁니다.",
+    "common_mistake_ko": "I play to tennis.(X) → I play tennis. / I go swim.(X) → I go swimming. / She go hiking.(X) → She goes hiking. / Do you go to hiking?(X) → Do you go hiking?"
+   },
+   "vocabulary": [
+    {
+     "word": "tennis",
+     "part_of_speech": "명사",
+     "meaning_ko": "테니스",
+     "example_en": "I play tennis on Saturdays.",
+     "example_ko": "나는 토요일마다 테니스를 쳐요."
+    },
+    {
+     "word": "hiking",
+     "part_of_speech": "명사",
+     "meaning_ko": "하이킹, 산행",
+     "example_en": "We go hiking in autumn.",
+     "example_ko": "우리는 가을에 하이킹을 가요."
+    },
+    {
+     "word": "cycling",
+     "part_of_speech": "명사",
+     "meaning_ko": "자전거 타기",
+     "example_en": "My father goes cycling every morning.",
+     "example_ko": "아버지는 매일 아침 자전거를 타러 가세요."
+    },
+    {
+     "word": "basketball",
+     "part_of_speech": "명사",
+     "meaning_ko": "농구",
+     "example_en": "They play basketball after school.",
+     "example_ko": "그들은 방과 후에 농구를 해요."
+    },
+    {
+     "word": "fishing",
+     "part_of_speech": "명사",
+     "meaning_ko": "낚시",
+     "example_en": "Do you go fishing in summer?",
+     "example_ko": "여름에 낚시하러 가요?"
+    },
+    {
+     "word": "team",
+     "part_of_speech": "명사",
+     "meaning_ko": "팀",
+     "example_en": "Our team plays on Sunday.",
+     "example_ko": "우리 팀은 일요일에 경기를 해요."
+    }
+   ],
+   "examples": [
+    {
+     "en": "I play tennis on Saturdays.",
+     "ko": "나는 토요일마다 테니스를 쳐요."
+    },
+    {
+     "en": "She goes swimming every Sunday.",
+     "ko": "그녀는 일요일마다 수영하러 가요."
+    },
+    {
+     "en": "They play basketball after school.",
+     "ko": "그들은 방과 후에 농구를 해요."
+    },
+    {
+     "en": "We go hiking in the mountains in autumn.",
+     "ko": "우리는 가을에 산으로 하이킹을 가요."
+    },
+    {
+     "en": "Do you play tennis? — No, I don't. I go cycling.",
+     "ko": "테니스 쳐요? — 아니요. 자전거를 타러 가요."
+    },
+    {
+     "en": "How often do you go fishing? — Once a month.",
+     "ko": "얼마나 자주 낚시하러 가요? — 한 달에 한 번요."
+    },
+    {
+     "en": "My brother doesn't play basketball. He plays soccer.",
+     "ko": "내 남동생은 농구를 하지 않아요. 축구를 해요."
+    },
+    {
+     "en": "Does she go hiking? — Yes, she does.",
+     "ko": "그녀는 하이킹을 가요? — 네, 가요."
+    },
+    {
+     "en": "Let's go swimming this afternoon.",
+     "ko": "오늘 오후에 수영하러 가요."
+    },
+    {
+     "en": "Our team plays tennis on Sunday morning.",
+     "ko": "우리 팀은 일요일 아침에 테니스를 쳐요."
+    }
+   ],
+   "questions": [
+    {
+     "type": "single_choice",
+     "stem": "I ___ tennis on Saturdays.",
+     "choices": [
+      "play",
+      "go",
+      "do",
+      "am"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "공놀이·경기에는 play 를 씁니다: I play tennis.",
+     "error_tag": "play-sport",
+     "id": "A1-051-Q1"
+    },
+    {
+     "type": "single_choice",
+     "stem": "She ___ swimming every Sunday.",
+     "choices": [
+      "goes",
+      "go",
+      "plays",
+      "going"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "활동은 go + -ing 이고, 주어 She 에는 goes 를 씁니다.",
+     "error_tag": "go-ing",
+     "id": "A1-051-Q2"
+    },
+    {
+     "type": "single_choice",
+     "stem": "올바른 문장은?",
+     "choices": [
+      "We go hiking in autumn.",
+      "We go to hiking in autumn.",
+      "We play hiking in autumn.",
+      "We go hike in autumn."
+     ],
+     "answer_index": 0,
+     "explanation_ko": "활동은 go + -ing 입니다: go hiking. 사이에 to 를 넣지 않습니다.",
+     "error_tag": "go-ing",
+     "id": "A1-051-Q3"
+    },
+    {
+     "type": "single_choice",
+     "stem": "'Do you go swimming?' 에 알맞은 대답은?",
+     "choices": [
+      "Yes, I do.",
+      "Yes, I go.",
+      "Yes, I am.",
+      "Yes, I play."
+     ],
+     "answer_index": 0,
+     "explanation_ko": "do 로 묻는 질문에는 do 로 짧게 답합니다: Yes, I do.",
+     "error_tag": "short-answer",
+     "id": "A1-051-Q4"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 알맞은 한 단어를 쓰세요: My brother ___ basketball after school. (play, 3인칭 단수)",
+     "answer_text": "plays",
+     "accepted_answers": [
+      "plays"
+     ],
+     "explanation_ko": "주어 My brother 는 3인칭 단수이므로 plays 입니다.",
+     "error_tag": "third-person",
+     "id": "A1-051-Q5"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 알맞은 한 단어를 쓰세요: Let's go ___ this afternoon. (swim → -ing 형)",
+     "answer_text": "swimming",
+     "accepted_answers": [
+      "swimming"
+     ],
+     "explanation_ko": "go + -ing 형태이므로 swimming 입니다. (m 을 겹쳐 씁니다.)",
+     "error_tag": "go-ing-typing",
+     "id": "A1-051-Q6"
+    }
+   ],
+   "output_task": {
+    "prompt_ko": "좋아하는 운동이나 취미 두 가지를 play 와 go -ing 를 하나씩 써서 두 문장으로 써 보세요.",
+    "example_answer_en": "I play tennis on Saturdays. I go cycling on Sundays.",
+    "note_ko": "예시 정답만 가능한 것은 아닙니다."
+   },
+   "publish_date": "2026-12-06",
+   "estimated_minutes": 15,
+   "content_kind": "original_practice",
+   "review_status": "draft",
+   "revision": {
+    "version": 1,
+    "last_revised": "2026-12-06"
+   }
   }
  ]
 }

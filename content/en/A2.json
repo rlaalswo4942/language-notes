@@ -9666,6 +9666,206 @@
     "version": 1,
     "last_revised": "2026-12-05"
    }
+  },
+  {
+   "id": "A2-050",
+   "level": "A2",
+   "track": "general",
+   "day": 50,
+   "title_ko": "동명사 주어: Swimming is good for you / It's + 형용사 + to ...",
+   "objective_ko": "-ing 형을 문장의 주어로 쓰고, It's + 형용사 + to + 동사원형 으로 같은 뜻을 말한다.",
+   "reference_sources": [
+    {
+     "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2",
+     "publisher": "British Council",
+     "supports": "문법 학습 주제",
+     "checked_at": "2026-12-06"
+    }
+   ],
+   "grammar": {
+    "explanation_ko": "동사에 -ing 를 붙인 동명사는 '~하는 것'이라는 뜻의 명사처럼 문장의 주어가 될 수 있습니다: Swimming is good for your health. 동명사 주어는 하나의 행위이므로 단수로 받아 is / takes / helps 를 씁니다: Learning English takes time. 같은 뜻을 It's + 형용사 + to + 동사원형 으로도 말할 수 있습니다: It's good to swim every day. / It's difficult to wake up early in winter. 비교에도 쓸 수 있습니다: Walking is cheaper than taking a taxi. 동사원형만 주어로 쓸 수는 없으므로 Swim is good (X) 처럼 말하지 않습니다.",
+    "common_mistake_ko": "Swim is good for you.(X) → Swimming is good for you. / Learning English are fun.(X) → Learning English is fun. / It's difficult getting up early. 는 일상에서 쓰이지만 이 과에서는 It's + 형용사 + to + 동사원형 으로 연습합니다. / Reading books is fun 에서 books 가 복수라고 are 를 쓰지 않습니다: 주어는 Reading 입니다."
+   },
+   "vocabulary": [
+    {
+     "word": "relax",
+     "part_of_speech": "동사",
+     "meaning_ko": "쉬다, 긴장을 풀다",
+     "example_en": "Reading before bed helps me relax.",
+     "example_ko": "자기 전에 책을 읽는 것은 내가 긴장을 푸는 데 도움이 돼요."
+    },
+    {
+     "word": "useful",
+     "part_of_speech": "형용사",
+     "meaning_ko": "유용한",
+     "example_en": "Learning new words is useful.",
+     "example_ko": "새 단어를 배우는 것은 유용해요."
+    },
+    {
+     "word": "difficult",
+     "part_of_speech": "형용사",
+     "meaning_ko": "어려운",
+     "example_en": "It's difficult to wake up early in winter.",
+     "example_ko": "겨울에 일찍 일어나는 것은 어려워요."
+    },
+    {
+     "word": "dangerous",
+     "part_of_speech": "형용사",
+     "meaning_ko": "위험한",
+     "example_en": "Swimming alone in the sea is dangerous.",
+     "example_ko": "바다에서 혼자 수영하는 것은 위험해요."
+    },
+    {
+     "word": "pleasant",
+     "part_of_speech": "형용사",
+     "meaning_ko": "즐거운, 기분 좋은",
+     "example_en": "Walking by the river is pleasant.",
+     "example_ko": "강가를 걷는 것은 기분 좋아요."
+    },
+    {
+     "word": "tiring",
+     "part_of_speech": "형용사",
+     "meaning_ko": "피곤하게 하는",
+     "example_en": "Climbing stairs all day is tiring.",
+     "example_ko": "하루 종일 계단을 오르는 것은 힘들어요."
+    }
+   ],
+   "examples": [
+    {
+     "en": "Swimming is good for your health.",
+     "ko": "수영하는 것은 건강에 좋아요."
+    },
+    {
+     "en": "Learning English takes time.",
+     "ko": "영어를 배우는 것은 시간이 걸려요."
+    },
+    {
+     "en": "Reading before bed helps me relax.",
+     "ko": "자기 전에 책을 읽는 것은 내가 긴장을 푸는 데 도움이 돼요."
+    },
+    {
+     "en": "Walking to work is cheaper than taking the bus.",
+     "ko": "걸어서 출근하는 것은 버스를 타는 것보다 싸요."
+    },
+    {
+     "en": "Eating breakfast is a good habit.",
+     "ko": "아침을 먹는 것은 좋은 습관이에요."
+    },
+    {
+     "en": "It's good to exercise every day.",
+     "ko": "매일 운동하는 것은 좋아요."
+    },
+    {
+     "en": "It's difficult to wake up early in winter.",
+     "ko": "겨울에 일찍 일어나는 것은 어려워요."
+    },
+    {
+     "en": "Is speaking in front of people difficult for you?",
+     "ko": "사람들 앞에서 말하는 것이 당신에게는 어려워요?"
+    },
+    {
+     "en": "Cooking at home is cheaper than eating out.",
+     "ko": "집에서 요리하는 것은 외식하는 것보다 싸요."
+    },
+    {
+     "en": "Climbing stairs all day is tiring.",
+     "ko": "하루 종일 계단을 오르는 것은 힘들어요."
+    }
+   ],
+   "questions": [
+    {
+     "type": "single_choice",
+     "stem": "___ every day is good for your health.",
+     "choices": [
+      "Exercising",
+      "Exercise",
+      "To exercising",
+      "Exercised"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "'매일 운동하는 것'은 동명사 Exercising 이 주어가 됩니다.",
+     "error_tag": "gerund-subject",
+     "id": "A2-050-Q1"
+    },
+    {
+     "type": "single_choice",
+     "stem": "Learning English ___ time.",
+     "choices": [
+      "takes",
+      "take",
+      "taking",
+      "to take"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "동명사 주어는 단수로 받으므로 takes 입니다.",
+     "error_tag": "subject-verb",
+     "id": "A2-050-Q2"
+    },
+    {
+     "type": "single_choice",
+     "stem": "올바른 문장은?",
+     "choices": [
+      "Reading books is fun.",
+      "Read books is fun.",
+      "Reading books are fun.",
+      "Reads books is fun."
+     ],
+     "answer_index": 0,
+     "explanation_ko": "주어는 Reading 이고 단수이므로 is 입니다. books 때문에 are 를 쓰지 않습니다.",
+     "error_tag": "gerund-subject",
+     "id": "A2-050-Q3"
+    },
+    {
+     "type": "single_choice",
+     "stem": "It's important ___ water every day.",
+     "choices": [
+      "to drink",
+      "drinks",
+      "drank",
+      "drunk"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "It's + 형용사 + to + 동사원형 구조입니다: It's important to drink water.",
+     "error_tag": "it-to",
+     "id": "A2-050-Q4"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 알맞은 한 단어를 쓰세요: Swimming ___ good for you. (be 동사)",
+     "answer_text": "is",
+     "accepted_answers": [
+      "is"
+     ],
+     "explanation_ko": "동명사 주어는 단수이므로 is 입니다.",
+     "error_tag": "be-typing",
+     "id": "A2-050-Q5"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 알맞은 한 단어를 쓰세요: ___ breakfast is a good habit. (eat → -ing 형)",
+     "answer_text": "Eating",
+     "accepted_answers": [
+      "eating",
+      "Eating"
+     ],
+     "explanation_ko": "'아침을 먹는 것'이므로 Eating 이 주어가 됩니다.",
+     "error_tag": "gerund-typing",
+     "id": "A2-050-Q6"
+    }
+   ],
+   "output_task": {
+    "prompt_ko": "동명사를 주어로 쓴 문장 하나와 It's + 형용사 + to ... 문장 하나를 써 보세요.",
+    "example_answer_en": "Walking is good for my health. It's difficult to get up early on Mondays.",
+    "note_ko": "예시 정답만 가능한 것은 아닙니다."
+   },
+   "publish_date": "2026-12-06",
+   "estimated_minutes": 15,
+   "content_kind": "original_practice",
+   "review_status": "draft",
+   "revision": {
+    "version": 1,
+    "last_revised": "2026-12-06"
+   }
   }
  ]
 }
