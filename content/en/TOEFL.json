@@ -8578,6 +8578,202 @@
     "version": 1,
     "last_revised": "2026-12-06"
    }
+  },
+  {
+   "id": "TOEFL-045",
+   "level": "TOEFL",
+   "track": "toefl",
+   "day": 45,
+   "title_ko": "TOEFL 2026 Write an Email 5: 도움에 감사하고 추가 질문하기",
+   "objective_ko": "감사 인사로 시작해 구체적인 추가 질문과 마무리 인사를 갖춘 짧은 이메일을 쓴다.",
+   "reference_sources": [
+    {
+     "url": "https://www.ets.org/content/ets-org/language-master/ko/home/toefl/test-takers/ibt/about/content.html",
+     "publisher": "ETS",
+     "supports": "2026 형식 유형명",
+     "checked_at": "2026-12-07"
+    }
+   ],
+   "grammar": {
+    "explanation_ko": "Write an Email은 2026-01-21 이후 TOEFL iBT Writing에 포함된 유형명입니다(비공식 자체 연습이며 점수를 예측하지 않습니다). 도움을 받은 뒤 쓰는 이메일은 ① 인사: Dear Professor Lee, ② 감사: Thank you for meeting with me yesterday. ③ 추가 질문: I have one more question about the final report. Could you clarify when it is due? ④ 마무리: Thank you again for your help. / Best regards, 순서로 씁니다. 질문은 한 문장에 하나만 담고, 정중한 요청은 Could you ...? 를 씁니다. 감사의 이유는 for + 명사 / -ing 로 구체적으로 적습니다. I want to know ...(X) 처럼 직접적인 말투는 피합니다.",
+    "common_mistake_ko": "Thank you for help me.(X) → Thank you for helping me. / I want you tell me the date.(X) → Could you tell me the date? / Thank you for your helping.(X) → Thank you for your help. / 질문 두세 개를 한 문장에 몰아 쓰는 실수 → 질문마다 문장을 나눕니다."
+   },
+   "vocabulary": [
+    {
+     "word": "gratitude",
+     "part_of_speech": "명사",
+     "meaning_ko": "감사",
+     "example_en": "I would like to express my gratitude for your advice.",
+     "example_ko": "조언에 감사드리고 싶어요."
+    },
+    {
+     "word": "elaborate",
+     "part_of_speech": "동사",
+     "meaning_ko": "자세히 설명하다",
+     "example_en": "Could you elaborate on the second step?",
+     "example_ko": "두 번째 단계를 자세히 설명해 주실 수 있나요?"
+    },
+    {
+     "word": "prompt",
+     "part_of_speech": "형용사",
+     "meaning_ko": "신속한",
+     "example_en": "Thank you for your prompt reply.",
+     "example_ko": "빠른 답변 감사합니다."
+    },
+    {
+     "word": "concise",
+     "part_of_speech": "형용사",
+     "meaning_ko": "간결한",
+     "example_en": "Please keep your email short and concise.",
+     "example_ko": "이메일은 짧고 간결하게 쓰세요."
+    },
+    {
+     "word": "attachment",
+     "part_of_speech": "명사",
+     "meaning_ko": "첨부 파일",
+     "example_en": "I have sent the form as an attachment.",
+     "example_ko": "양식을 첨부 파일로 보냈어요."
+    },
+    {
+     "word": "courtesy",
+     "part_of_speech": "명사",
+     "meaning_ko": "예의, 호의",
+     "example_en": "As a courtesy, please reply by Friday.",
+     "example_ko": "예의상 금요일까지 답장해 주세요."
+    }
+   ],
+   "examples": [
+    {
+     "en": "Thank you for meeting with me yesterday.",
+     "ko": "어제 저와 만나 주셔서 감사합니다."
+    },
+    {
+     "en": "I would like to express my gratitude for your advice.",
+     "ko": "조언에 감사드리고 싶습니다."
+    },
+    {
+     "en": "I have one more question about the final report.",
+     "ko": "최종 보고서에 대해 질문이 하나 더 있습니다."
+    },
+    {
+     "en": "Could you clarify when it is due?",
+     "ko": "언제까지인지 알려 주실 수 있나요?"
+    },
+    {
+     "en": "Could you elaborate on the second step?",
+     "ko": "두 번째 단계를 자세히 설명해 주실 수 있나요?"
+    },
+    {
+     "en": "Thank you for your prompt reply.",
+     "ko": "빠른 답변 감사합니다."
+    },
+    {
+     "en": "I have sent the form as an attachment.",
+     "ko": "양식을 첨부 파일로 보냈습니다."
+    },
+    {
+     "en": "Thank you again for your help.",
+     "ko": "다시 한번 도와주셔서 감사합니다."
+    },
+    {
+     "en": "I look forward to hearing from you.",
+     "ko": "답장 기다리겠습니다."
+    }
+   ],
+   "questions": [
+    {
+     "type": "single_choice",
+     "stem": "교수님이 과제 상담을 해 주신 뒤 보내는 이메일의 감사 문장으로 가장 알맞은 것은?",
+     "choices": [
+      "Thank you for meeting with me about my assignment.",
+      "I want you to give me the answer.",
+      "Why did you not answer earlier?",
+      "You must reply today."
+     ],
+     "answer_index": 0,
+     "explanation_ko": "구체적인 이유를 밝힌 정중한 감사 문장입니다.",
+     "error_tag": "email-thanks",
+     "id": "TOEFL-045-Q1"
+    },
+    {
+     "type": "single_choice",
+     "stem": "추가 질문을 정중하게 하는 문장은?",
+     "choices": [
+      "Could you clarify when the report is due?",
+      "Tell me when the report is due.",
+      "I want to know the date now.",
+      "When is it, answer me."
+     ],
+     "answer_index": 0,
+     "explanation_ko": "Could you ...? 는 정중한 요청 표현입니다.",
+     "error_tag": "email-question",
+     "id": "TOEFL-045-Q2"
+    },
+    {
+     "type": "single_choice",
+     "stem": "마무리 인사로 가장 알맞은 것은?",
+     "choices": [
+      "Thank you again for your help. Best regards, Mina",
+      "Bye bye, answer fast",
+      "See you, I am waiting for answer",
+      "Thanks, do it quickly"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "감사 한 번 더 + Best regards 가 격식 있는 마무리입니다.",
+     "error_tag": "email-closing",
+     "id": "TOEFL-045-Q3"
+    },
+    {
+     "type": "single_choice",
+     "stem": "올바른 문장은?",
+     "choices": [
+      "Thank you for helping me with my schedule.",
+      "Thank you for help me with my schedule.",
+      "Thank you for to help me with my schedule.",
+      "Thank you for helped me with my schedule."
+     ],
+     "answer_index": 0,
+     "explanation_ko": "for 뒤에는 -ing 또는 명사가 옵니다: for helping.",
+     "error_tag": "email-gerund",
+     "id": "TOEFL-045-Q4"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 한 단어를 쓰세요: Thank you for your prompt ___. (답변)",
+     "answer_text": "reply",
+     "accepted_answers": [
+      "reply",
+      "response"
+     ],
+     "explanation_ko": "prompt reply(신속한 답변)입니다. response 도 가능합니다.",
+     "error_tag": "email-collocation",
+     "id": "TOEFL-045-Q5"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 한 단어를 쓰세요: I look forward to ___ from you. (hear -ing 형)",
+     "answer_text": "hearing",
+     "accepted_answers": [
+      "hearing"
+     ],
+     "explanation_ko": "look forward to 뒤에는 -ing 가 옵니다.",
+     "error_tag": "email-closing-typing",
+     "id": "TOEFL-045-Q6"
+    }
+   ],
+   "output_task": {
+    "prompt_ko": "교수님께 도움에 감사하고 질문 하나를 하는 이메일 본문을 세 문장으로 써 보세요.",
+    "example_answer_en": "Dear Professor Lee, Thank you for meeting with me yesterday. Could you clarify when the final report is due? Thank you again for your help. Best regards, Mina",
+    "note_ko": "예시 정답만 가능한 것은 아닙니다."
+   },
+   "publish_date": "2026-12-07",
+   "estimated_minutes": 15,
+   "content_kind": "original_practice",
+   "review_status": "draft",
+   "revision": {
+    "version": 1,
+    "last_revised": "2026-12-07"
+   }
   }
  ]
 }

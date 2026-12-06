@@ -9868,6 +9868,205 @@
     "version": 1,
     "last_revised": "2026-12-06"
    }
+  },
+  {
+   "id": "B2-051",
+   "level": "B2",
+   "track": "general",
+   "day": 51,
+   "title_ko": "even if / only if / in case / otherwise: 조건과 대비를 구별하기",
+   "objective_ko": "even if, only if, in case, otherwise / or else 의 뜻과 쓰임을 구별해 조건과 대비를 정확히 표현한다.",
+   "reference_sources": [
+    {
+     "url": "https://learnenglish.britishcouncil.org/grammar/b1-b2",
+     "publisher": "British Council",
+     "supports": "문법 학습 주제",
+     "checked_at": "2026-12-07"
+    }
+   ],
+   "grammar": {
+    "explanation_ko": "① even if = 설령 ~라도(조건이 사실이어도 결과가 같음): I'll go for a walk even if it rains. ② only if = ~일 때만: You can use the room only if you book it. 문장 앞에 오면 주절이 도치됩니다: Only if you have a ticket can you enter. ③ in case = ~할 경우에 대비해(조건이 아니라 대비): Take a jacket in case it gets cold. 미래는 현재시제로 씁니다(in case it will rain 는 오류). ④ otherwise / or else = 그렇지 않으면: Leave now. Otherwise, you'll miss the train. / Hurry up, or else we'll be late. ⑤ even though 는 이미 사실인 일에 쓰고, even if 는 사실 여부와 상관없는 가정에 씁니다.",
+    "common_mistake_ko": "I'll take an umbrella in case it will rain.(X) → in case it rains. / Take a jacket if case it's cold.(X) → in case. / You can enter only if you will have a ticket.(X) → only if you have a ticket. / Leave now, otherwise you miss the train.(X) → otherwise you will miss the train."
+   },
+   "vocabulary": [
+    {
+     "word": "backup",
+     "part_of_speech": "명사",
+     "meaning_ko": "예비, 백업",
+     "example_en": "Save a backup of the file in case the computer crashes.",
+     "example_ko": "컴퓨터가 고장 날 때를 대비해 파일 백업을 저장하세요."
+    },
+    {
+     "word": "insurance",
+     "part_of_speech": "명사",
+     "meaning_ko": "보험",
+     "example_en": "Travel insurance covers cancelled flights.",
+     "example_ko": "여행자 보험은 취소된 항공편을 보장해요."
+    },
+    {
+     "word": "stranded",
+     "part_of_speech": "형용사",
+     "meaning_ko": "오도 가도 못하는",
+     "example_en": "Many passengers were stranded at the airport.",
+     "example_ko": "많은 승객이 공항에서 발이 묶였어요."
+    },
+    {
+     "word": "emergency",
+     "part_of_speech": "명사",
+     "meaning_ko": "비상 상황",
+     "example_en": "Keep some cash for an emergency.",
+     "example_ko": "비상시를 위해 현금을 조금 챙겨 두세요."
+    },
+    {
+     "word": "hardship",
+     "part_of_speech": "명사",
+     "meaning_ko": "어려움, 곤란",
+     "example_en": "The storm caused hardship for many travelers.",
+     "example_ko": "폭풍은 많은 여행자에게 곤란을 안겼어요."
+    },
+    {
+     "word": "unavoidable",
+     "part_of_speech": "형용사",
+     "meaning_ko": "피할 수 없는",
+     "example_en": "The accident was unavoidable.",
+     "example_ko": "그 사고는 피할 수 없었어요."
+    }
+   ],
+   "examples": [
+    {
+     "en": "I'll go for a walk even if it rains.",
+     "ko": "비가 오더라도 산책하러 갈 거예요."
+    },
+    {
+     "en": "You can use the room only if you book it in advance.",
+     "ko": "미리 예약해야만 그 방을 쓸 수 있어요."
+    },
+    {
+     "en": "Only if you have a ticket can you enter the hall.",
+     "ko": "표가 있을 때만 홀에 들어갈 수 있어요."
+    },
+    {
+     "en": "Take a jacket in case it gets cold.",
+     "ko": "추워질 때를 대비해 재킷을 가져가세요."
+    },
+    {
+     "en": "Save the file in case the computer crashes.",
+     "ko": "컴퓨터가 고장 날 때를 대비해 파일을 저장하세요."
+    },
+    {
+     "en": "Please arrive early. Otherwise, you may miss the opening.",
+     "ko": "일찍 도착하세요. 그렇지 않으면 개회를 놓칠 수 있어요."
+    },
+    {
+     "en": "Hurry up, or else we'll be late.",
+     "ko": "서둘러, 안 그러면 늦을 거야."
+    },
+    {
+     "en": "Even if you are tired, you should finish the report.",
+     "ko": "피곤하더라도 보고서는 끝내야 해요."
+    },
+    {
+     "en": "I'll call you in case I need help.",
+     "ko": "도움이 필요할 때를 대비해 전화할게요."
+    },
+    {
+     "en": "The schedule is flexible if you give notice.",
+     "ko": "미리 알려 주면 일정은 융통성 있게 바꿀 수 있어요."
+    }
+   ],
+   "questions": [
+    {
+     "type": "single_choice",
+     "stem": "Our team will win the game ___ we play badly, because we are much stronger.",
+     "choices": [
+      "even if",
+      "in case",
+      "only if",
+      "otherwise"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "우리가 더 강하므로 ‘설령 못해도’ 이긴다는 뜻의 even if 입니다.",
+     "error_tag": "even-if",
+     "id": "B2-051-Q1"
+    },
+    {
+     "type": "single_choice",
+     "stem": "Take a map with you ___ your phone stops working. (만일을 대비해)",
+     "choices": [
+      "in case",
+      "even if",
+      "only if",
+      "even though"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "조건이 아니라 만일을 대비하는 뜻은 in case 입니다.",
+     "error_tag": "in-case",
+     "id": "B2-051-Q2"
+    },
+    {
+     "type": "single_choice",
+     "stem": "Leave now. ___, you'll miss the last train.",
+     "choices": [
+      "Otherwise",
+      "Even if",
+      "In case",
+      "Only if"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "‘그렇지 않으면’은 Otherwise 입니다.",
+     "error_tag": "otherwise",
+     "id": "B2-051-Q3"
+    },
+    {
+     "type": "single_choice",
+     "stem": "올바른 문장은?",
+     "choices": [
+      "I'll take an umbrella in case it rains.",
+      "I'll take an umbrella in case it will rain.",
+      "I'll take an umbrella in case of it rains.",
+      "I'll take an umbrella in case rain will."
+     ],
+     "answer_index": 0,
+     "explanation_ko": "in case 절에서 미래는 현재시제로 씁니다.",
+     "error_tag": "in-case-tense",
+     "id": "B2-051-Q4"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 한 단어를 쓰세요: You can borrow the camera ___ if you return it tomorrow. (~일 때만)",
+     "answer_text": "only",
+     "accepted_answers": [
+      "only"
+     ],
+     "explanation_ko": "‘~일 때만’ 이라는 조건은 only if 입니다.",
+     "error_tag": "only-if",
+     "id": "B2-051-Q5"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 한 단어를 쓰세요: Hurry up, ___ else we'll miss the bus.",
+     "answer_text": "or",
+     "accepted_answers": [
+      "or"
+     ],
+     "explanation_ko": "or else = 그렇지 않으면.",
+     "error_tag": "or-else",
+     "id": "B2-051-Q6"
+    }
+   ],
+   "output_task": {
+    "prompt_ko": "in case 와 even if 를 하나씩 써서 두 문장으로 말해 보세요.",
+    "example_answer_en": "I'll bring a charger in case my phone dies. I'll finish the book even if it takes all night.",
+    "note_ko": "예시 정답만 가능한 것은 아닙니다."
+   },
+   "publish_date": "2026-12-07",
+   "estimated_minutes": 15,
+   "content_kind": "original_practice",
+   "review_status": "draft",
+   "revision": {
+    "version": 1,
+    "last_revised": "2026-12-07"
+   }
   }
  ]
 }

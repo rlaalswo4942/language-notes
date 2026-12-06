@@ -11189,6 +11189,224 @@
    "content_status": "draft",
    "schema_validation": "passed",
    "editor_note_ko": "AI 초안: 자동 형식 검사만 통과, 언어 교육자 검수 전. 단계 구분은 사이트 자체 기준이며 JLPT 공식 목록이 아님."
+  },
+  {
+   "id": "JP-N5-52",
+   "day_index": 52,
+   "week_index": 8,
+   "level": "N5",
+   "unit_id": "N5-W08",
+   "lesson_type": "new",
+   "title_ko": "〜を 知{し}って います・〜を 着{き}て います: 모습과 상태 말하기",
+   "objective_ko": "〜て います 로 알고 있음·결혼한 상태·입은 모습처럼 지금 계속되는 상태를 말한다.",
+   "estimated_minutes": 15,
+   "prerequisite_lesson_ids": [
+    "JP-N5-51"
+   ],
+   "explanation_ko": "50일차의 〜て います 는 지금 하고 있는 동작뿐 아니라 어떤 일의 결과가 이어지는 상태도 나타냅니다. 知{し}って います(알고 있다), 結婚{けっこん}して います(결혼한 상태이다), 持{も}って います(가지고 있다·들고 있다), 着{き}て います(입고 있다), 眼鏡{めがね}を かけて います(안경을 쓰고 있다), 帽子{ぼうし}を かぶって います(모자를 쓰고 있다). 입는 동사는 물건에 따라 달라집니다: 옷은 着{き}ます, 안경은 かけます, 모자는 かぶります. て형은 知{し}ります → 知{し}って, 持{も}ちます → 持{も}って, 着{き}ます → 着{き}て, かぶります → かぶって, かけます → かけて, 結婚{けっこん}します → 結婚{けっこん}して 입니다. 「〜を 知{し}って いますか」에 ‘아니요’라고 답할 때는 知{し}って いません 이 아니라 知{し}りません 이라고 합니다.",
+   "usage_notes": [
+    "〜を 知{し}って います: ~을 알고 있다 / 부정 대답은 知{し}りません.",
+    "結婚{けっこん}して います: 결혼한 상태. 아직이면 結婚{けっこん}して いません.",
+    "옷은 着{き}て います, 안경은 かけて います, 모자는 かぶって います.",
+    "〜ります → 〜って (知{し}ります → 知{し}って)."
+   ],
+   "common_mistakes": [
+    "「いいえ、知{し}って いません。」(X) → 「いいえ、知{し}りません。」(O)",
+    "眼鏡{めがね}を 着{き}て います(X) → 眼鏡{めがね}を かけて います(O)",
+    "帽子{ぼうし}を かけて います(X) → 帽子{ぼうし}を かぶって います(O)"
+   ],
+   "new_items": [
+    {
+     "kind": "word",
+     "text": "知{し}ります",
+     "reading_kana": "しります",
+     "reading_romanized": "shirimasu",
+     "meaning_ko": "알다",
+     "part_of_speech": "동사",
+     "id": "w-JP-N5-52-01"
+    },
+    {
+     "kind": "word",
+     "text": "持{も}ちます",
+     "reading_kana": "もちます",
+     "reading_romanized": "mochimasu",
+     "meaning_ko": "가지다, 들다",
+     "part_of_speech": "동사",
+     "id": "w-JP-N5-52-02"
+    },
+    {
+     "kind": "word",
+     "text": "着{き}ます",
+     "reading_kana": "きます",
+     "reading_romanized": "kimasu",
+     "meaning_ko": "(옷을) 입다",
+     "part_of_speech": "동사",
+     "id": "w-JP-N5-52-03"
+    },
+    {
+     "kind": "word",
+     "text": "かぶります",
+     "reading_kana": "かぶります",
+     "reading_romanized": "kaburimasu",
+     "meaning_ko": "(모자를) 쓰다",
+     "part_of_speech": "동사",
+     "id": "w-JP-N5-52-04"
+    },
+    {
+     "kind": "word",
+     "text": "かけます",
+     "reading_kana": "かけます",
+     "reading_romanized": "kakemasu",
+     "meaning_ko": "(안경을) 쓰다",
+     "part_of_speech": "동사",
+     "id": "w-JP-N5-52-05"
+    },
+    {
+     "kind": "word",
+     "text": "結婚{けっこん}します",
+     "reading_kana": "けっこんします",
+     "reading_romanized": "kekkon shimasu",
+     "meaning_ko": "결혼하다",
+     "part_of_speech": "동사",
+     "id": "w-JP-N5-52-06"
+    }
+   ],
+   "examples": [
+    {
+     "japanese": "田中{たなか}さんを 知{し}って いますか。",
+     "meaning_ko": "다나카 씨를 알아요?",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "はい、知{し}って います。",
+     "meaning_ko": "네, 알아요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "いいえ、知{し}りません。",
+     "meaning_ko": "아니요, 몰라요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "山田{やまだ}さんは 結婚{けっこん}して います。",
+     "meaning_ko": "야마다 씨는 결혼했어요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "兄{あに}は まだ 結婚{けっこん}して いません。",
+     "meaning_ko": "형은 아직 결혼하지 않았어요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "先生{せんせい}は 本{ほん}を 持{も}って います。",
+     "meaning_ko": "선생님은 책을 들고 있어요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "あの 人{ひと}は 赤{あか}い セーターを 着{き}て います。",
+     "meaning_ko": "저 사람은 빨간 스웨터를 입고 있어요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "山田{やまだ}さんは 眼鏡{めがね}を かけて います。",
+     "meaning_ko": "야마다 씨는 안경을 쓰고 있어요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "あの 子{こ}は 白{しろ}い 帽子{ぼうし}を かぶって います。",
+     "meaning_ko": "저 아이는 하얀 모자를 쓰고 있어요.",
+     "explanation_ko": ""
+    }
+   ],
+   "exercises": [
+    {
+     "type": "single_choice",
+     "prompt_ko": "「結婚{けっこん}して います」의 뜻으로 알맞은 것은?",
+     "options": [
+      "결혼한 상태예요",
+      "결혼할 거예요",
+      "결혼하고 싶어요",
+      "결혼 안 했어요"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "〜て います 는 결과가 이어지는 상태를 나타냅니다. 결혼한 상태라는 뜻입니다.",
+     "id": "JP-N5-52-Q1"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「山田{やまだ}さんは 眼鏡{めがね}を（　）います。」 ( )에 알맞은 말은?",
+     "options": [
+      "かけて",
+      "着{き}て",
+      "かぶって",
+      "飲{の}んで"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "안경을 쓸 때는 かけます 를 써서 かけて います 가 됩니다.",
+     "id": "JP-N5-52-Q2"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「あの 子{こ}は 帽子{ぼうし}を（　）います。」 ( )에 알맞은 말은?",
+     "options": [
+      "かぶって",
+      "着{き}て",
+      "飲{の}んで",
+      "書{か}いて"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "모자를 쓸 때는 かぶります 를 써서 かぶって います 가 됩니다.",
+     "id": "JP-N5-52-Q3"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「田中{たなか}さんを 知{し}って いますか。」에 ‘아니요’라고 답할 때 알맞은 것은?",
+     "options": [
+      "いいえ、知{し}りません。",
+      "いいえ、知{し}って いません。",
+      "いいえ、知{し}って います。",
+      "いいえ、知{し}りて います。"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "‘모른다’는 知{し}りません 이라고 합니다.",
+     "id": "JP-N5-52-Q4"
+    },
+    {
+     "type": "typing",
+     "prompt_ko": "「知{し}ります」의 て형을 로마자로 입력하세요.",
+     "answer_text": "shitte",
+     "accepted_answers": [
+      "shitte",
+      "sitte"
+     ],
+     "explanation_ko": "知ります → 知って(shitte). 〜ります 는 〜って 가 됩니다.",
+     "id": "JP-N5-52-Q5"
+    },
+    {
+     "type": "typing",
+     "prompt_ko": "「着{き}ます」의 て형을 로마자로 입력하세요.",
+     "answer_text": "kite",
+     "accepted_answers": [
+      "kite"
+     ],
+     "explanation_ko": "着ます → 着て(kite). ます를 떼고 て를 붙입니다.",
+     "id": "JP-N5-52-Q6"
+    }
+   ],
+   "review_offsets_days": [
+    1,
+    3,
+    7,
+    14,
+    30
+   ],
+   "source_refs": [
+    "JF_IRODORI",
+    "JLPT_LEVELS"
+   ],
+   "content_status": "draft",
+   "schema_validation": "passed",
+   "editor_note_ko": "AI 초안: 자동 형식 검사만 통과, 언어 교육자 검수 전. 단계 구분은 사이트 자체 기준이며 JLPT 공식 목록이 아님."
   }
  ]
 }

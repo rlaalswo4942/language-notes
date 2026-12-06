@@ -8733,6 +8733,205 @@
     "version": 1,
     "last_revised": "2026-12-06"
    }
+  },
+  {
+   "id": "B1-046",
+   "level": "B1",
+   "track": "general",
+   "day": 46,
+   "title_ko": "another / other / others / the other / the others: 나머지와 다른 것 말하기",
+   "objective_ko": "another, other(s), the other(s) 를 수와 범위에 따라 구별해 쓴다.",
+   "reference_sources": [
+    {
+     "url": "https://learnenglish.britishcouncil.org/grammar/intermediate-to-upper-intermediate",
+     "publisher": "British Council",
+     "supports": "문법 학습 주제",
+     "checked_at": "2026-12-07"
+    }
+   ],
+   "grammar": {
+    "explanation_ko": "① another = an + other, 단수 가산명사 하나 더 / 다른 하나: another cup, another idea. ② other + 복수 명사: other people, other ideas. ③ the other + 단수: 둘 중 나머지 하나 — I have two sisters. One is a doctor, and the other is a teacher. ④ others = 막연한 다른 것들(복수 대명사): Some like tea, and others like coffee. ⑤ the others = 나머지 전부(정해진 범위): Three friends came. The others stayed home. other 는 대명사로 혼자 쓰지 않고, 대명사로 쓰려면 others 로 -s 를 붙입니다. 명사와 함께 쓸 때는 other 에 -s 를 붙이지 않습니다: other books(O), others books(X).",
+    "common_mistake_ko": "Can I have other cup of tea?(X) → another cup. / Do you have another questions?(X) → any other questions. / I have two cars. One is red, the another is blue.(X) → the other. / The others book is on the table.(X) → The other book."
+   },
+   "vocabulary": [
+    {
+     "word": "couple",
+     "part_of_speech": "명사",
+     "meaning_ko": "두 사람, 한 쌍",
+     "example_en": "A couple of students arrived late.",
+     "example_ko": "학생 두세 명이 늦게 도착했어요."
+    },
+    {
+     "word": "fellow",
+     "part_of_speech": "형용사",
+     "meaning_ko": "동료의, 같은 처지의",
+     "example_en": "I talked to a fellow student after class.",
+     "example_ko": "나는 수업 후에 같은 반 학생과 이야기했어요."
+    },
+    {
+     "word": "various",
+     "part_of_speech": "형용사",
+     "meaning_ko": "다양한",
+     "example_en": "The shop sells various kinds of tea.",
+     "example_ko": "그 가게는 여러 종류의 차를 팔아요."
+    },
+    {
+     "word": "leftover",
+     "part_of_speech": "명사",
+     "meaning_ko": "남은 음식",
+     "example_en": "We ate the leftovers for lunch.",
+     "example_ko": "우리는 남은 음식으로 점심을 먹었어요."
+    },
+    {
+     "word": "pile",
+     "part_of_speech": "명사",
+     "meaning_ko": "더미",
+     "example_en": "There is a pile of books on the desk.",
+     "example_ko": "책상 위에 책 더미가 있어요."
+    },
+    {
+     "word": "stack",
+     "part_of_speech": "명사",
+     "meaning_ko": "쌓은 더미",
+     "example_en": "There is a stack of papers on the desk.",
+     "example_ko": "책상 위에 서류 더미가 있어요."
+    }
+   ],
+   "examples": [
+    {
+     "en": "Can I have another cup of tea?",
+     "ko": "차 한 잔 더 마실 수 있을까요?"
+    },
+    {
+     "en": "Do you have any other questions?",
+     "ko": "다른 질문 있으세요?"
+    },
+    {
+     "en": "I have two sisters. One is a doctor, and the other is a teacher.",
+     "ko": "나는 여동생이 둘 있어요. 한 명은 의사이고, 다른 한 명은 교사예요."
+    },
+    {
+     "en": "Some students walk to school. Others take the bus.",
+     "ko": "어떤 학생들은 걸어서 학교에 가요. 다른 학생들은 버스를 타요."
+    },
+    {
+     "en": "Three of my friends came. The others stayed home.",
+     "ko": "내 친구 셋은 왔고, 나머지는 집에 있었어요."
+    },
+    {
+     "en": "One hand holds the cup, and the other holds the plate.",
+     "ko": "한 손은 컵을, 다른 손은 접시를 들고 있어요."
+    },
+    {
+     "en": "This bag is too small. Can you show me another one?",
+     "ko": "이 가방은 너무 작아요. 다른 걸 보여 주실래요?"
+    },
+    {
+     "en": "Some people like winter, and others prefer summer.",
+     "ko": "겨울을 좋아하는 사람도 있고 여름을 더 좋아하는 사람도 있어요."
+    },
+    {
+     "en": "The shop sells various kinds of tea.",
+     "ko": "그 가게는 여러 종류의 차를 팔아요."
+    },
+    {
+     "en": "We ate the leftovers for lunch.",
+     "ko": "우리는 남은 음식으로 점심을 먹었어요."
+    }
+   ],
+   "questions": [
+    {
+     "type": "single_choice",
+     "stem": "Would you like ___ cup of coffee?",
+     "choices": [
+      "another",
+      "other",
+      "others",
+      "the others"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "단수 명사 cup 앞에서 ‘하나 더’는 another 입니다.",
+     "error_tag": "another",
+     "id": "B1-046-Q1"
+    },
+    {
+     "type": "single_choice",
+     "stem": "I have two brothers. One lives in Busan, and ___ lives in Seoul.",
+     "choices": [
+      "the other",
+      "another",
+      "others",
+      "other"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "둘 중 나머지 하나는 the other 입니다.",
+     "error_tag": "the-other",
+     "id": "B1-046-Q2"
+    },
+    {
+     "type": "single_choice",
+     "stem": "Some students study in the library. ___ study at home.",
+     "choices": [
+      "Others",
+      "Another",
+      "The other",
+      "Other"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "막연한 다른 사람들은 대명사 Others 입니다.",
+     "error_tag": "others",
+     "id": "B1-046-Q3"
+    },
+    {
+     "type": "single_choice",
+     "stem": "올바른 문장은?",
+     "choices": [
+      "Do you have any other questions?",
+      "Do you have any another questions?",
+      "Do you have any others question?",
+      "Do you have any the other questions?"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "복수 명사 questions 앞에는 other 를 씁니다.",
+     "error_tag": "other-plural",
+     "id": "B1-046-Q4"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 한 단어를 쓰세요: Ten people came. Four are teachers, and the ___ are students.",
+     "answer_text": "others",
+     "accepted_answers": [
+      "others"
+     ],
+     "explanation_ko": "정해진 범위의 나머지 전부는 the others 입니다.",
+     "error_tag": "the-others",
+     "id": "B1-046-Q5"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 한 단어를 쓰세요: Would you like ___ piece of cake? (하나 더)",
+     "answer_text": "another",
+     "accepted_answers": [
+      "another"
+     ],
+     "explanation_ko": "단수 명사 piece 앞에서 ‘하나 더’는 another 입니다.",
+     "error_tag": "another-typing",
+     "id": "B1-046-Q6"
+    }
+   ],
+   "output_task": {
+    "prompt_ko": "another 와 the other 를 하나씩 넣어 두 문장을 써 보세요.",
+    "example_answer_en": "Can I have another cookie? I have two pens. One is blue, and the other is black.",
+    "note_ko": "예시 정답만 가능한 것은 아닙니다."
+   },
+   "publish_date": "2026-12-07",
+   "estimated_minutes": 15,
+   "content_kind": "original_practice",
+   "review_status": "draft",
+   "revision": {
+    "version": 1,
+    "last_revised": "2026-12-07"
+   }
   }
  ]
 }

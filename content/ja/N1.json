@@ -10879,6 +10879,223 @@
    "content_status": "draft",
    "schema_validation": "passed",
    "editor_note_ko": "AI 초안: 자동 형식 검사만 통과, 언어 교육자 검수 전. 단계 구분은 사이트 자체 기준이며 JLPT 공식 목록이 아님."
+  },
+  {
+   "id": "JP-N1-51",
+   "day_index": 51,
+   "week_index": 8,
+   "level": "N1",
+   "unit_id": "N1-W08",
+   "lesson_type": "new",
+   "title_ko": "〜もさることながら: ~도 물론이지만",
+   "objective_ko": "〜もさることながら 로 앞의 것을 인정하면서 뒤의 것도 못지않게 (또는 더) 두드러진다고 말한다.",
+   "estimated_minutes": 15,
+   "prerequisite_lesson_ids": [
+    "JP-N1-50"
+   ],
+   "explanation_ko": "〜もさることながら 는 ‘~도 물론 그렇지만, (그에 못지않게) ~도’라는 뜻입니다. 앞의 사항 A를 당연히 중요하다고 인정하면서, 뒤의 사항 B를 더 강조하는 표현입니다: この店{みせ}は味{あじ}もさることながら、雰囲気{ふんいき}も素晴{すば}らしい。 A에는 명사가 오고, A와 B는 같은 방향의 평가(좋은 것끼리 또는 나쁜 것끼리)여야 합니다. 뒤에는 〜も 가 따라오는 경우가 많습니다. 문어적이고 격식 있는 말투이며, 앞서 배운 〜にとどまらず(범위가 넓어짐)나 〜のみならず(A뿐 아니라 B도)와 비교하면 A를 인정하는 뉘앙스가 있고 B에 무게가 실립니다.",
+   "usage_notes": [
+    "명사 + もさることながら、〜も: A도 물론이지만 B도.",
+    "A를 인정하고 B를 더 강조하는 뉘앙스.",
+    "A와 B는 같은 방향의 평가여야 한다.",
+    "문어적이고 격식 있는 표현."
+   ],
+   "common_mistakes": [
+    "脚本{きゃくほん}もさることながら、演技{えんぎ}は まったく 評価{ひょうか}されなかった(X) → 脚本{きゃくほん}もさることながら、演技{えんぎ}も 高{たか}く 評価{ひょうか}された(O)",
+    "味{あじ}もさることながら、昨日{きのう}雨{あめ}が降{ふ}った(X) — A와 B가 같은 대상의 평가여야 함",
+    "食{た}べるもさることながら(X) → 味{あじ}もさることながら(O) — 앞에는 명사가 온다"
+   ],
+   "new_items": [
+    {
+     "kind": "word",
+     "text": "外観{がいかん}",
+     "reading_kana": "がいかん",
+     "reading_romanized": "gaikan",
+     "meaning_ko": "외관",
+     "part_of_speech": "명사",
+     "id": "w-JP-N1-51-01"
+    },
+    {
+     "kind": "word",
+     "text": "人柄{ひとがら}",
+     "reading_kana": "ひとがら",
+     "reading_romanized": "hitogara",
+     "meaning_ko": "인품",
+     "part_of_speech": "명사",
+     "id": "w-JP-N1-51-02"
+    },
+    {
+     "kind": "word",
+     "text": "見栄{みば}え",
+     "reading_kana": "みばえ",
+     "reading_romanized": "mibae",
+     "meaning_ko": "겉보기, 보기 좋은 모양",
+     "part_of_speech": "명사",
+     "id": "w-JP-N1-51-03"
+    },
+    {
+     "kind": "word",
+     "text": "風格{ふうかく}",
+     "reading_kana": "ふうかく",
+     "reading_romanized": "fuukaku",
+     "meaning_ko": "풍격, 품위",
+     "part_of_speech": "명사",
+     "id": "w-JP-N1-51-04"
+    },
+    {
+     "kind": "word",
+     "text": "脚本{きゃくほん}",
+     "reading_kana": "きゃくほん",
+     "reading_romanized": "kyakuhon",
+     "meaning_ko": "각본",
+     "part_of_speech": "명사",
+     "id": "w-JP-N1-51-05"
+    },
+    {
+     "kind": "word",
+     "text": "立地{りっち}",
+     "reading_kana": "りっち",
+     "reading_romanized": "ritchi",
+     "meaning_ko": "입지",
+     "part_of_speech": "명사",
+     "id": "w-JP-N1-51-06"
+    }
+   ],
+   "examples": [
+    {
+     "japanese": "この店{みせ}は味{あじ}もさることながら、雰囲気{ふんいき}も素晴{すば}らしい。",
+     "meaning_ko": "이 가게는 맛도 물론이지만 분위기도 훌륭하다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "彼{かれ}の成功{せいこう}は才能{さいのう}もさることながら、努力{どりょく}によるところが大{おお}きい。",
+     "meaning_ko": "그의 성공은 재능도 물론이지만 노력에 의한 바가 크다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "この映画{えいが}は脚本{きゃくほん}もさることながら、俳優{はいゆう}たちの演技{えんぎ}も見事{みごと}だ。",
+     "meaning_ko": "이 영화는 각본도 물론이지만 배우들의 연기도 훌륭하다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "新{あたら}しい製品{せいひん}は性能{せいのう}もさることながら、見栄{みば}えも高{たか}く評価{ひょうか}されている。",
+     "meaning_ko": "신제품은 성능도 물론이지만 겉모양도 높이 평가받고 있다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "彼女{かのじょ}は実力{じつりょく}もさることながら、人柄{ひとがら}も多{おお}くの人{ひと}に愛{あい}されている。",
+     "meaning_ko": "그녀는 실력도 물론이지만 인품도 많은 사람에게 사랑받고 있다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "この旅館{りょかん}は料理{りょうり}もさることながら、おもてなしの心{こころ}が忘{わす}れられない。",
+     "meaning_ko": "이 여관은 요리도 물론이지만 환대하는 마음이 잊히지 않는다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "そのホテルは立地{りっち}もさることながら、サービスの質{しつ}も高{たか}く評価{ひょうか}されている。",
+     "meaning_ko": "그 호텔은 입지도 물론이지만 서비스의 질도 높이 평가받고 있다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "試合{しあい}の結果{けっか}もさることながら、選手{せんしゅ}たちの姿勢{しせい}に心{こころ}を打{う}たれた。",
+     "meaning_ko": "시합 결과도 물론이지만 선수들의 자세에 마음을 울렸다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "この絵{え}は技術{ぎじゅつ}もさることながら、色使{いろづか}いも独特{どくとく}だ。",
+     "meaning_ko": "이 그림은 기술도 물론이지만 색 사용도 독특하다.",
+     "explanation_ko": ""
+    }
+   ],
+   "exercises": [
+    {
+     "type": "single_choice",
+     "prompt_ko": "「この店{みせ}は味{あじ}（　）、雰囲気{ふんいき}も素晴{すば}らしい。」 ( )에 알맞은 말은?",
+     "options": [
+      "もさることながら",
+      "をものともせず",
+      "にひきかえ",
+      "とあれば"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "맛을 인정하면서 분위기도 훌륭하다고 더하므로 〜もさることながら 입니다.",
+     "id": "JP-N1-51-Q1"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「〜もさることながら」의 뜻으로 알맞은 것은?",
+     "options": [
+      "~도 물론이지만 (뒤의 것도)",
+      "~와는 대조적으로",
+      "~을 아랑곳하지 않고",
+      "~할 수밖에 없다"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "〜もさることながら 는 앞을 인정하면서 뒤를 더하거나 강조합니다.",
+     "id": "JP-N1-51-Q2"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "〜もさることながら 의 쓰임이 올바른 문장은?",
+     "options": [
+      "この映画{えいが}は脚本{きゃくほん}もさることながら、演技{えんぎ}も見事{みごと}だ。",
+      "この映画{えいが}は脚本{きゃくほん}もさることながら、演技{えんぎ}はまったく評価{ひょうか}されなかった。",
+      "この映画{えいが}は脚本{きゃくほん}もさることながら、昨日{きのう}は雨{あめ}だった。",
+      "この映画{えいが}は脚本{きゃくほん}もさることながら、見{み}る人{ひと}がいない。"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "A와 B가 같은 방향의 평가(脚本도 演技도 훌륭하다)여야 합니다.",
+     "id": "JP-N1-51-Q3"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「彼女{かのじょ}は実力{じつりょく}（　）、人柄{ひとがら}も多{おお}くの人{ひと}に愛{あい}されている。」 ( )에 알맞은 말은?",
+     "options": [
+      "もさることながら",
+      "をよそに",
+      "ならいざ知{し}らず",
+      "はおろか"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "실력을 인정하면서 인품도 더하므로 もさることながら 입니다. 〜はおろか 는 뒤에 부정이 옵니다.",
+     "id": "JP-N1-51-Q4"
+    },
+    {
+     "type": "typing",
+     "prompt_ko": "「人柄{ひとがら}」를 로마자로 입력하세요.",
+     "answer_text": "hitogara",
+     "accepted_answers": [
+      "hitogara"
+     ],
+     "explanation_ko": "人柄 → hitogara.",
+     "id": "JP-N1-51-Q5"
+    },
+    {
+     "type": "typing",
+     "prompt_ko": "「脚本{きゃくほん}」을 로마자로 입력하세요.",
+     "answer_text": "kyakuhon",
+     "accepted_answers": [
+      "kyakuhon"
+     ],
+     "explanation_ko": "脚本 → kyakuhon.",
+     "id": "JP-N1-51-Q6"
+    }
+   ],
+   "review_offsets_days": [
+    1,
+    3,
+    7,
+    14,
+    30
+   ],
+   "source_refs": [
+    "JLPT_LEVELS",
+    "JLPT_FORMAT"
+   ],
+   "content_status": "draft",
+   "schema_validation": "passed",
+   "editor_note_ko": "AI 초안: 자동 형식 검사만 통과, 언어 교육자 검수 전. 단계 구분은 사이트 자체 기준이며 JLPT 공식 목록이 아님."
   }
  ]
 }

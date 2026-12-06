@@ -10976,6 +10976,224 @@
    "content_status": "draft",
    "schema_validation": "passed",
    "editor_note_ko": "AI 초안: 자동 형식 검사만 통과, 언어 교육자 검수 전. 단계 구분은 사이트 자체 기준이며 JLPT 공식 목록이 아님."
+  },
+  {
+   "id": "JP-N4-51",
+   "day_index": 51,
+   "week_index": 8,
+   "level": "N4",
+   "unit_id": "N4-W08",
+   "lesson_type": "new",
+   "title_ko": "〜までに: ~까지는 (기한)",
+   "objective_ko": "〜までに 로 어떤 일을 끝내야 하는 기한을 말하고, 계속되는 기간을 나타내는 〜まで 와 구별한다.",
+   "estimated_minutes": 15,
+   "prerequisite_lesson_ids": [
+    "JP-N4-50"
+   ],
+   "explanation_ko": "〜までに 는 ‘~까지는’처럼 그때가 되기 전에 한 번 끝내야 하는 기한을 나타냅니다. 명사 + までに / 동사 사전형 + までに: 金曜日{きんようび}までに 提出{ていしゅつ}して ください(금요일까지는 제출해 주세요). 반면 〜まで 는 그때까지 동작이나 상태가 계속되는 기간입니다: 夜{よる}十二時{じゅうにじ}まで 勉強{べんきょう}しました(밤 12시까지 계속 공부했어요). 〜までに 뒤에는 提出{ていしゅつ}します・着{つ}きます・返{かえ}します・間{ま}に 合{あ}います 처럼 한 번에 끝나는 동작이 오고, 〜まで 뒤에는 待{ま}ちます・勉強{べんきょう}します 처럼 계속되는 동작이 옵니다. 〜までに 는 사용 시점을 명확히 해야 하는 약속이나 마감 이야기에 자주 씁니다.",
+   "usage_notes": [
+    "時間・日付 + までに + 한 번에 끝나는 동작: 기한.",
+    "時間・日付 + まで + 계속되는 동작: 그때까지 쭉.",
+    "動詞{どうし} 사전형 + までに: 授業{じゅぎょう}が 始{はじ}まるまでに ~",
+    "〜までに + 間{ま}に 合{あ}います: 시간에 맞다."
+   ],
+   "common_mistakes": [
+    "三時{さんじ}までに ここで 待{ま}って います(X) → 三時{さんじ}まで ここで 待{ま}って います(O) — 계속되는 동작에는 まで",
+    "金曜日{きんようび}まで 提出{ていしゅつ}して ください(X) → 金曜日{きんようび}までに 提出{ていしゅつ}して ください(O) — 기한에는 までに",
+    "明日{あした}までに ずっと 勉強{べんきょう}して います(X) — までに 뒤에는 계속되는 동작을 쓰지 않는다"
+   ],
+   "new_items": [
+    {
+     "kind": "word",
+     "text": "提出{ていしゅつ}します",
+     "reading_kana": "ていしゅつします",
+     "reading_romanized": "teishutsu shimasu",
+     "meaning_ko": "제출하다",
+     "part_of_speech": "동사",
+     "id": "w-JP-N4-51-01"
+    },
+    {
+     "kind": "word",
+     "text": "返{かえ}します",
+     "reading_kana": "かえします",
+     "reading_romanized": "kaeshimasu",
+     "meaning_ko": "돌려주다",
+     "part_of_speech": "동사",
+     "id": "w-JP-N4-51-02"
+    },
+    {
+     "kind": "word",
+     "text": "間{ま}に 合{あ}います",
+     "reading_kana": "まにあいます",
+     "reading_romanized": "maniaimasu",
+     "meaning_ko": "시간에 맞다",
+     "part_of_speech": "동사",
+     "id": "w-JP-N4-51-03"
+    },
+    {
+     "kind": "word",
+     "text": "申{もう}し 込{こ}みます",
+     "reading_kana": "もうしこみます",
+     "reading_romanized": "moushikomimasu",
+     "meaning_ko": "신청하다",
+     "part_of_speech": "동사",
+     "id": "w-JP-N4-51-04"
+    },
+    {
+     "kind": "word",
+     "text": "届{とど}けます",
+     "reading_kana": "とどけます",
+     "reading_romanized": "todokemasu",
+     "meaning_ko": "전해 주다, 배달하다",
+     "part_of_speech": "동사",
+     "id": "w-JP-N4-51-05"
+    },
+    {
+     "kind": "word",
+     "text": "遅{おく}れます",
+     "reading_kana": "おくれます",
+     "reading_romanized": "okuremasu",
+     "meaning_ko": "늦다",
+     "part_of_speech": "동사",
+     "id": "w-JP-N4-51-06"
+    }
+   ],
+   "examples": [
+    {
+     "japanese": "レポートは 金曜日{きんようび}までに 提出{ていしゅつ}して ください。",
+     "meaning_ko": "리포트는 금요일까지는 제출해 주세요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "明日{あした}までに この 本{ほん}を 返{かえ}します。",
+     "meaning_ko": "내일까지는 이 책을 돌려줄게요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "五時{ごじ}までに 駅{えき}に 着{つ}いて ください。",
+     "meaning_ko": "5시까지는 역에 도착해 주세요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "来週{らいしゅう}の 月曜日{げつようび}までに 申{もう}し 込{こ}んで ください。",
+     "meaning_ko": "다음 주 월요일까지는 신청해 주세요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "授業{じゅぎょう}が 始{はじ}まるまでに 教室{きょうしつ}に 入{はい}って ください。",
+     "meaning_ko": "수업이 시작하기 전까지는 교실에 들어가 주세요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "八時{はちじ}までに 家{いえ}を 出{で}れば、電車{でんしゃ}に 間{ま}に 合{あ}います。",
+     "meaning_ko": "8시까지 집을 나서면 전철 시간에 맞아요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "荷物{にもつ}は 今日{きょう}までに 届{とど}けます。",
+     "meaning_ko": "짐은 오늘까지는 전해 드릴게요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "夜{よる}十二時{じゅうにじ}まで 勉強{べんきょう}しました。",
+     "meaning_ko": "밤 12시까지 계속 공부했어요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "ここで 三時{さんじ}まで 待{ま}って います。",
+     "meaning_ko": "여기서 3시까지 계속 기다리고 있어요.",
+     "explanation_ko": ""
+    }
+   ],
+   "exercises": [
+    {
+     "type": "single_choice",
+     "prompt_ko": "「レポートは 金曜日{きんようび}（　）提出{ていしゅつ}して ください。」 ( )에 알맞은 말은?",
+     "options": [
+      "までに",
+      "まで",
+      "ごろ",
+      "から"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "금요일 전에 한 번 제출하면 되는 기한이므로 〜までに 입니다.",
+     "id": "JP-N4-51-Q1"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「夜{よる}十二時{じゅうにじ}（　）勉強{べんきょう}しました。」 ( )에 알맞은 말은?",
+     "options": [
+      "まで",
+      "までに",
+      "に",
+      "で"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "12시까지 계속 공부한 기간이므로 〜まで 입니다.",
+     "id": "JP-N4-51-Q2"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「〜までに」의 뜻으로 알맞은 것은?",
+     "options": [
+      "~까지는 (기한)",
+      "~까지 계속",
+      "~부터",
+      "~쯤"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "〜までに 는 그때가 되기 전에 끝내야 하는 기한을 나타냅니다.",
+     "id": "JP-N4-51-Q3"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "올바른 문장은?",
+     "options": [
+      "明日{あした}までに 本{ほん}を 返{かえ}します。",
+      "明日{あした}までに ここで ずっと 待{ま}って います。",
+      "明日{あした}までに ずっと 勉強{べんきょう}して います。",
+      "明日{あした}までに 毎日{まいにち} 歩{ある}いて います。"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "〜までに 뒤에는 한 번에 끝나는 동작이 옵니다. 나머지는 계속되는 동작이라 〜まで 를 써야 합니다.",
+     "id": "JP-N4-51-Q4"
+    },
+    {
+     "type": "typing",
+     "prompt_ko": "「までに」를 로마자로 입력하세요.",
+     "answer_text": "madeni",
+     "accepted_answers": [
+      "madeni"
+     ],
+     "explanation_ko": "までに → madeni.",
+     "id": "JP-N4-51-Q5"
+    },
+    {
+     "type": "typing",
+     "prompt_ko": "「返{かえ}します」를 로마자로 입력하세요.",
+     "answer_text": "kaeshimasu",
+     "accepted_answers": [
+      "kaeshimasu",
+      "kaesimasu"
+     ],
+     "explanation_ko": "返します → kaeshimasu.",
+     "id": "JP-N4-51-Q6"
+    }
+   ],
+   "review_offsets_days": [
+    1,
+    3,
+    7,
+    14,
+    30
+   ],
+   "source_refs": [
+    "JF_IRODORI",
+    "JLPT_LEVELS"
+   ],
+   "content_status": "draft",
+   "schema_validation": "passed",
+   "editor_note_ko": "AI 초안: 자동 형식 검사만 통과, 언어 교육자 검수 전. 단계 구분은 사이트 자체 기준이며 JLPT 공식 목록이 아님."
   }
  ]
 }

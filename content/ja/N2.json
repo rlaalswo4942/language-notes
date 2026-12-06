@@ -10915,6 +10915,223 @@
    "content_status": "draft",
    "schema_validation": "passed",
    "editor_note_ko": "AI 초안: 자동 형식 검사만 통과, 언어 교육자 검수 전. 단계 구분은 사이트 자체 기준이며 JLPT 공식 목록이 아님."
+  },
+  {
+   "id": "JP-N2-51",
+   "day_index": 51,
+   "week_index": 8,
+   "level": "N2",
+   "unit_id": "N2-W08",
+   "lesson_type": "new",
+   "title_ko": "〜に先立{さきだ}って・〜に先立{さきだ}ち: ~에 앞서",
+   "objective_ko": "〜に先立{さきだ}って 로 큰 일이나 행사 전에 먼저 하는 일을 격식 있게 말한다.",
+   "estimated_minutes": 15,
+   "prerequisite_lesson_ids": [
+    "JP-N2-50"
+   ],
+   "explanation_ko": "〜に先立{さきだ}って(〜に先立{さきだ}ち)는 ‘~에 앞서, ~하기 전에’라는 뜻으로, 어떤 일을 시작하기 전에 미리 하는 준비나 절차를 말합니다. 명사 또는 동사 사전형 + の 에 붙습니다: 開会{かいかい}に先立{さきだ}って、市長{しちょう}から挨拶{あいさつ}があった。 / 契約{けいやく}を結{むす}ぶのに先立{さきだ}って、内容{ないよう}を確認{かくにん}した。 앞에는 開会{かいかい}・発売{はつばい}・工事{こうじ}・式典{しきてん} 같은 공식적이거나 비중 있는 행사·일이 오고, 뒤에는 挨拶{あいさつ}・説明{せつめい}・準備{じゅんび}처럼 그 전에 이루어지는 행동이 옵니다. 일상적인 순서(ごはんの前{まえ}に 手{て}を 洗{あら}う)에는 쓰지 않고 前{まえ}に 를 씁니다. 문어적이고 격식 있는 표현입니다.",
+   "usage_notes": [
+    "명사・동사 사전형 + の + に先立{さきだ}って: ~에 앞서.",
+    "뒤에는 사전에 하는 준비·절차·인사가 온다.",
+    "격식 있고 문어적이며, 일상적인 순서에는 前{まえ}に 를 쓴다.",
+    "〜に先立{さきだ}ち 는 문장을 이어 가는 형태."
+   ],
+   "common_mistakes": [
+    "ごはんに先立{さきだ}って 手{て}を 洗{あら}った(X) → ごはんの前{まえ}に 手{て}を 洗{あら}った(O)",
+    "工事{こうじ}に先立{さきだ}って、工事{こうじ}が 終{お}わった(X) → 工事{こうじ}に先立{さきだ}って、住民{じゅうみん}に 説明{せつめい}した(O)",
+    "工事{こうじ}に先立{さきだ}って、先週{せんしゅう}から 工事{こうじ}を 始{はじ}めた(X) — 앞서 하는 일은 본 일보다 앞이어야 함"
+   ],
+   "new_items": [
+    {
+     "kind": "word",
+     "text": "開会{かいかい}",
+     "reading_kana": "かいかい",
+     "reading_romanized": "kaikai",
+     "meaning_ko": "개회",
+     "part_of_speech": "명사・する동사",
+     "id": "w-JP-N2-51-01"
+    },
+    {
+     "kind": "word",
+     "text": "式典{しきてん}",
+     "reading_kana": "しきてん",
+     "reading_romanized": "shikiten",
+     "meaning_ko": "식전, 기념식",
+     "part_of_speech": "명사",
+     "id": "w-JP-N2-51-02"
+    },
+    {
+     "kind": "word",
+     "text": "発売{はつばい}",
+     "reading_kana": "はつばい",
+     "reading_romanized": "hatsubai",
+     "meaning_ko": "발매",
+     "part_of_speech": "명사・する동사",
+     "id": "w-JP-N2-51-03"
+    },
+    {
+     "kind": "word",
+     "text": "着工{ちゃっこう}",
+     "reading_kana": "ちゃっこう",
+     "reading_romanized": "chakkou",
+     "meaning_ko": "착공",
+     "part_of_speech": "명사・する동사",
+     "id": "w-JP-N2-51-04"
+    },
+    {
+     "kind": "word",
+     "text": "工事{こうじ}",
+     "reading_kana": "こうじ",
+     "reading_romanized": "kouji",
+     "meaning_ko": "공사",
+     "part_of_speech": "명사",
+     "id": "w-JP-N2-51-05"
+    },
+    {
+     "kind": "word",
+     "text": "試写会{ししゃかい}",
+     "reading_kana": "ししゃかい",
+     "reading_romanized": "shishakai",
+     "meaning_ko": "시사회",
+     "part_of_speech": "명사",
+     "id": "w-JP-N2-51-06"
+    }
+   ],
+   "examples": [
+    {
+     "japanese": "開会{かいかい}に先立{さきだ}って、市長{しちょう}から挨拶{あいさつ}があった。",
+     "meaning_ko": "개회에 앞서 시장의 인사말이 있었다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "新商品{しんしょうひん}の発売{はつばい}に先立{さきだ}ち、記者会見{きしゃかいけん}が開{ひら}かれた。",
+     "meaning_ko": "신상품 발매에 앞서 기자회견이 열렸다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "工事{こうじ}に先立{さきだ}って、近所{きんじょ}の住民{じゅうみん}に説明{せつめい}をした。",
+     "meaning_ko": "공사에 앞서 이웃 주민에게 설명을 했다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "試験{しけん}に先立{さきだ}って、注意事項{ちゅういじこう}が説明{せつめい}された。",
+     "meaning_ko": "시험에 앞서 주의 사항이 설명되었다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "契約{けいやく}を結{むす}ぶのに先立{さきだ}って、内容{ないよう}をもう一度{いちど}確認{かくにん}した。",
+     "meaning_ko": "계약을 맺기에 앞서 내용을 한 번 더 확인했다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "式典{しきてん}に先立{さきだ}ち、来賓{らいひん}の紹介{しょうかい}が行{おこな}われた。",
+     "meaning_ko": "식전에 앞서 내빈 소개가 이루어졌다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "出発{しゅっぱつ}に先立{さきだ}って、荷物{にもつ}をもう一度{いちど}チェックした。",
+     "meaning_ko": "출발에 앞서 짐을 한 번 더 점검했다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "店{みせ}のオープンに先立{さきだ}って、試食会{ししょくかい}が開{ひら}かれた。",
+     "meaning_ko": "가게 개점에 앞서 시식회가 열렸다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "映画{えいが}の公開{こうかい}に先立{さきだ}ち、試写会{ししゃかい}が行{おこな}われた。",
+     "meaning_ko": "영화 공개에 앞서 시사회가 열렸다.",
+     "explanation_ko": ""
+    }
+   ],
+   "exercises": [
+    {
+     "type": "single_choice",
+     "prompt_ko": "「開会{かいかい}（　）、市長{しちょう}から挨拶{あいさつ}があった。」 ( )에 알맞은 말은?",
+     "options": [
+      "に先立{さきだ}って",
+      "を通{つう}じて",
+      "に沿{そ}って",
+      "に反{はん}して"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "개회 전에 인사가 있었다는 뜻이므로 〜に先立{さきだ}って 입니다.",
+     "id": "JP-N2-51-Q1"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「〜に先立{さきだ}って」의 뜻으로 알맞은 것은?",
+     "options": [
+      "~에 앞서",
+      "~에도 불구하고",
+      "~을 통해",
+      "~에 따라서"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "〜に先立{さきだ}って 는 어떤 일에 앞서 미리 하는 일을 나타냅니다.",
+     "id": "JP-N2-51-Q2"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "올바른 문장은?",
+     "options": [
+      "工事{こうじ}に先立{さきだ}って、近所{きんじょ}の住民{じゅうみん}に説明{せつめい}をした。",
+      "工事{こうじ}に先立{さきだ}って、工事{こうじ}が終{お}わった。",
+      "工事{こうじ}に先立{さきだ}って、先週{せんしゅう}工事{こうじ}を始{はじ}めた。",
+      "工事{こうじ}に先立{さきだ}って、毎日{まいにち}工事{こうじ}をしている。"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "본 일(공사)보다 앞서 하는 준비(주민 설명)가 와야 합니다.",
+     "id": "JP-N2-51-Q3"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「新商品{しんしょうひん}の発売{はつばい}（　）、記者会見{きしゃかいけん}が開{ひら}かれた。」 ( )에 알맞은 말은?",
+     "options": [
+      "に先立{さきだ}ち",
+      "に至{いた}るまで",
+      "にもかかわらず",
+      "をめぐって"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "발매 전에 기자회견이 열렸으므로 〜に先立{さきだ}ち 입니다.",
+     "id": "JP-N2-51-Q4"
+    },
+    {
+     "type": "typing",
+     "prompt_ko": "「開会{かいかい}」를 로마자로 입력하세요.",
+     "answer_text": "kaikai",
+     "accepted_answers": [
+      "kaikai"
+     ],
+     "explanation_ko": "開会 → kaikai.",
+     "id": "JP-N2-51-Q5"
+    },
+    {
+     "type": "typing",
+     "prompt_ko": "「先立{さきだ}って」를 로마자로 입력하세요.",
+     "answer_text": "sakidatte",
+     "accepted_answers": [
+      "sakidatte"
+     ],
+     "explanation_ko": "先立って → sakidatte.",
+     "id": "JP-N2-51-Q6"
+    }
+   ],
+   "review_offsets_days": [
+    1,
+    3,
+    7,
+    14,
+    30
+   ],
+   "source_refs": [
+    "JLPT_LEVELS",
+    "TADOKU"
+   ],
+   "content_status": "draft",
+   "schema_validation": "passed",
+   "editor_note_ko": "AI 초안: 자동 형식 검사만 통과, 언어 교육자 검수 전. 단계 구분은 사이트 자체 기준이며 JLPT 공식 목록이 아님."
   }
  ]
 }

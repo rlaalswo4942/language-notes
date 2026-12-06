@@ -9866,6 +9866,201 @@
     "version": 1,
     "last_revised": "2026-12-06"
    }
+  },
+  {
+   "id": "A2-051",
+   "level": "A2",
+   "track": "general",
+   "day": 51,
+   "title_ko": "형용사 + to부정사: I'm glad to see you / sorry to hear that",
+   "objective_ko": "감정을 나타내는 형용사 뒤에 to + 동사원형을 붙여 그 감정의 이유를 말한다.",
+   "reference_sources": [
+    {
+     "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2",
+     "publisher": "British Council",
+     "supports": "문법 학습 주제",
+     "checked_at": "2026-12-07"
+    }
+   ],
+   "grammar": {
+    "explanation_ko": "be + 형용사 + to + 동사원형 은 ‘~해서 (그런 기분이다)’처럼 감정의 이유를 말합니다. I'm glad to see you.(너를 만나서 기뻐요.) / She was surprised to hear the news.(그녀는 소식을 듣고 놀랐어요.) / We are happy to help you.(기꺼이 도와 드려요.) 자주 쓰는 형용사는 glad, happy, surprised, delighted, relieved, thrilled, sorry 입니다. 안부·인사에서는 I'm sorry to hear that.(그 얘기를 들으니 안됐어요.) / Nice to meet you. 처럼 굳어진 표현이 많습니다. to 뒤에는 항상 동사원형이 오고, 이유를 말하는 것이므로 -ing 로 바꾸지 않습니다. ready to + 동사원형(~할 준비가 된), lucky to + 동사원형(~해서 운이 좋은)도 같은 모양입니다.",
+    "common_mistake_ko": "I'm glad see you.(X) → I'm glad to see you. / I'm happy to helping you.(X) → I'm happy to help you. / She was surprised hear the news.(X) → She was surprised to hear the news. / I'm sorry for hear that.(X) → I'm sorry to hear that."
+   },
+   "vocabulary": [
+    {
+     "word": "glad",
+     "part_of_speech": "형용사",
+     "meaning_ko": "기쁜",
+     "example_en": "I'm glad to see you again.",
+     "example_ko": "다시 만나서 기뻐요."
+    },
+    {
+     "word": "surprised",
+     "part_of_speech": "형용사",
+     "meaning_ko": "놀란",
+     "example_en": "She was surprised to hear the news.",
+     "example_ko": "그녀는 그 소식을 듣고 놀랐어요."
+    },
+    {
+     "word": "delighted",
+     "part_of_speech": "형용사",
+     "meaning_ko": "아주 기쁜",
+     "example_en": "I was delighted to receive your letter.",
+     "example_ko": "당신의 편지를 받아서 아주 기뻤어요."
+    },
+    {
+     "word": "lucky",
+     "part_of_speech": "형용사",
+     "meaning_ko": "운이 좋은",
+     "example_en": "He was lucky to find a seat.",
+     "example_ko": "그는 운 좋게 자리를 찾았어요."
+    },
+    {
+     "word": "relieved",
+     "part_of_speech": "형용사",
+     "meaning_ko": "안도하는",
+     "example_en": "We were relieved to hear that everyone was safe.",
+     "example_ko": "우리는 모두 무사하다는 말을 듣고 안도했어요."
+    },
+    {
+     "word": "thrilled",
+     "part_of_speech": "형용사",
+     "meaning_ko": "몹시 신이 난",
+     "example_en": "The children were thrilled to see the circus.",
+     "example_ko": "아이들은 서커스를 보고 몹시 신이 났어요."
+    }
+   ],
+   "examples": [
+    {
+     "en": "I'm glad to see you again.",
+     "ko": "다시 만나서 기뻐요."
+    },
+    {
+     "en": "She was surprised to hear the news.",
+     "ko": "그녀는 그 소식을 듣고 놀랐어요."
+    },
+    {
+     "en": "We are happy to help you.",
+     "ko": "기꺼이 도와 드릴게요."
+    },
+    {
+     "en": "I'm sorry to hear that you are sick.",
+     "ko": "아프시다니 안됐네요."
+    },
+    {
+     "en": "He was lucky to find a seat.",
+     "ko": "그는 운 좋게 자리를 찾았어요."
+    },
+    {
+     "en": "They are ready to leave.",
+     "ko": "그들은 떠날 준비가 됐어요."
+    },
+    {
+     "en": "I was delighted to receive your letter.",
+     "ko": "당신의 편지를 받아서 아주 기뻤어요."
+    },
+    {
+     "en": "We were relieved to hear that everyone was safe.",
+     "ko": "우리는 모두 무사하다는 말을 듣고 안도했어요."
+    },
+    {
+     "en": "The children were thrilled to see the circus.",
+     "ko": "아이들은 서커스를 보고 몹시 신이 났어요."
+    }
+   ],
+   "questions": [
+    {
+     "type": "single_choice",
+     "stem": "I'm ___ to meet you.",
+     "choices": [
+      "glad",
+      "gladly",
+      "gladness",
+      "glads"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "be동사 뒤 to 앞에는 형용사 glad 가 옵니다.",
+     "error_tag": "adj-to",
+     "id": "A2-051-Q1"
+    },
+    {
+     "type": "single_choice",
+     "stem": "She was surprised ___ the good news.",
+     "choices": [
+      "to hear",
+      "hear",
+      "hears",
+      "heard to"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "감정 형용사 뒤에는 to + 동사원형: to hear.",
+     "error_tag": "adj-to-base",
+     "id": "A2-051-Q2"
+    },
+    {
+     "type": "single_choice",
+     "stem": "올바른 문장은?",
+     "choices": [
+      "I'm happy to help you.",
+      "I'm happy help you.",
+      "I'm happy for help you.",
+      "I'm happy to helping you."
+     ],
+     "answer_index": 0,
+     "explanation_ko": "happy to + 동사원형 입니다.",
+     "error_tag": "adj-to-base",
+     "id": "A2-051-Q3"
+    },
+    {
+     "type": "single_choice",
+     "stem": "'I failed the test.' — 'I'm ___ to hear that.'",
+     "choices": [
+      "sorry",
+      "sorrow",
+      "sorrily",
+      "sorrier"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "I'm sorry to hear that. 은 상대의 안 좋은 소식에 쓰는 표현입니다.",
+     "error_tag": "sorry-to-hear",
+     "id": "A2-051-Q4"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 알맞은 두 단어를 쓰세요: We were glad ___ you at the party. (see)",
+     "answer_text": "to see",
+     "accepted_answers": [
+      "to see"
+     ],
+     "explanation_ko": "glad 뒤에는 to + 동사원형: to see.",
+     "error_tag": "adj-to-typing",
+     "id": "A2-051-Q5"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 알맞은 두 단어를 쓰세요: They are ready ___ now. (leave)",
+     "answer_text": "to leave",
+     "accepted_answers": [
+      "to leave"
+     ],
+     "explanation_ko": "ready to + 동사원형: to leave.",
+     "error_tag": "ready-to-typing",
+     "id": "A2-051-Q6"
+    }
+   ],
+   "output_task": {
+    "prompt_ko": "glad to 또는 surprised to 로 오늘 있었던 일을 한 문장으로 써 보세요.",
+    "example_answer_en": "I was glad to see my friend today.",
+    "note_ko": "예시 정답만 가능한 것은 아닙니다."
+   },
+   "publish_date": "2026-12-07",
+   "estimated_minutes": 15,
+   "content_kind": "original_practice",
+   "review_status": "draft",
+   "revision": {
+    "version": 1,
+    "last_revised": "2026-12-07"
+   }
   }
  ]
 }

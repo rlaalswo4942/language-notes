@@ -10955,6 +10955,224 @@
    "content_status": "draft",
    "schema_validation": "passed",
    "editor_note_ko": "AI 초안: 자동 형식 검사만 통과, 언어 교육자 검수 전. 단계 구분은 사이트 자체 기준이며 JLPT 공식 목록이 아님."
+  },
+  {
+   "id": "JP-N3-51",
+   "day_index": 51,
+   "week_index": 8,
+   "level": "N3",
+   "unit_id": "N3-W08",
+   "lesson_type": "new",
+   "title_ko": "〜ことだ・〜ないことだ: 충고하기",
+   "objective_ko": "〜ことだ・〜ないことだ 로 바람직한 방법을 충고하듯 말한다.",
+   "estimated_minutes": 15,
+   "prerequisite_lesson_ids": [
+    "JP-N3-50"
+   ],
+   "explanation_ko": "〜ことだ 는 동사 사전형·ない형에 붙어 ‘~하는 것이 좋다, ~해야 한다’라는 충고나 조언을 나타냅니다. 문제를 해결하거나 목표를 이루기 위한 바람직한 방법을 상대에게 알려 주는 말투입니다: 日本語{にほんご}が上手{じょうず}になりたければ、毎日{まいにち}話{はな}すことだ。 부정 충고는 〜ないことだ: 夜遅{よるおそ}くまでスマホを見{み}ないことだ。 앞에 ‘~면·~려면’ 같은 조건이나 목표가 오는 경우가 많습니다. 〜たほうがいい 보다 단정적으로 들려서 보통 손윗사람이 아랫사람에게, 또는 일반적인 교훈을 말할 때 쓰며, 과거형(〜たことだ)이나 의문문에는 쓰지 않습니다. 또 ‘大切{たいせつ}なのは続{つづ}けることだ’처럼 명사절 + だ 인 문장과는 다릅니다.",
+   "usage_notes": [
+    "V 사전형・V ない형 + ことだ: ~하는 것이 좋다 (충고).",
+    "조건・목표(〜たければ・〜には) + ことだ 가 자주 이어진다.",
+    "과거형・의문문에는 쓰지 않는다.",
+    "〜たほうがいい 보다 단정적이다."
+   ],
+   "common_mistakes": [
+    "早{はや}く寝{ね}たことだ(X) → 早{はや}く寝{ね}ることだ(O) — 충고에는 과거형을 쓰지 않음",
+    "勉強{べんきょう}しているのことだ(X) → 勉強{べんきょう}することだ(O)",
+    "윗사람에게 직접 충고할 때는 〜ことだ 가 단정적이므로 쓰지 않는 것이 자연스럽다"
+   ],
+   "new_items": [
+    {
+     "kind": "word",
+     "text": "日頃{ひごろ}",
+     "reading_kana": "ひごろ",
+     "reading_romanized": "higoro",
+     "meaning_ko": "평소",
+     "part_of_speech": "명사",
+     "id": "w-JP-N3-51-01"
+    },
+    {
+     "kind": "word",
+     "text": "積{つ}み重{かさ}ねる",
+     "reading_kana": "つみかさねる",
+     "reading_romanized": "tsumikasaneru",
+     "meaning_ko": "쌓아 올리다, 거듭하다",
+     "part_of_speech": "동사",
+     "id": "w-JP-N3-51-02"
+    },
+    {
+     "kind": "word",
+     "text": "慎重{しんちょう}",
+     "reading_kana": "しんちょう",
+     "reading_romanized": "shinchou",
+     "meaning_ko": "신중함",
+     "part_of_speech": "な형용사・명사",
+     "id": "w-JP-N3-51-03"
+    },
+    {
+     "kind": "word",
+     "text": "基礎{きそ}",
+     "reading_kana": "きそ",
+     "reading_romanized": "kiso",
+     "meaning_ko": "기초",
+     "part_of_speech": "명사",
+     "id": "w-JP-N3-51-04"
+    },
+    {
+     "kind": "word",
+     "text": "欠{か}かす",
+     "reading_kana": "かかす",
+     "reading_romanized": "kakasu",
+     "meaning_ko": "거르다, 빠뜨리다",
+     "part_of_speech": "동사",
+     "id": "w-JP-N3-51-05"
+    },
+    {
+     "kind": "word",
+     "text": "規則正{きそくただ}しい",
+     "reading_kana": "きそくただしい",
+     "reading_romanized": "kisokutadashii",
+     "meaning_ko": "규칙적이다",
+     "part_of_speech": "い형용사",
+     "id": "w-JP-N3-51-06"
+    }
+   ],
+   "examples": [
+    {
+     "japanese": "試験{しけん}に合格{ごうかく}したいなら、毎日{まいにち}こつこつ勉強{べんきょう}することだ。",
+     "meaning_ko": "시험에 합격하고 싶다면 매일 꾸준히 공부하는 것이 좋다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "健康{けんこう}のためには、規則正{きそくただ}しい生活{せいかつ}を送{おく}ることだ。",
+     "meaning_ko": "건강을 위해서는 규칙적인 생활을 하는 것이 좋다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "風邪{かぜ}をひいたら、無理{むり}をせずに早{はや}く寝{ね}ることだ。",
+     "meaning_ko": "감기에 걸리면 무리하지 말고 일찍 자는 것이 좋다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "失敗{しっぱい}を恐{おそ}れず、まず挑戦{ちょうせん}してみることだ。",
+     "meaning_ko": "실패를 두려워하지 말고 먼저 도전해 보는 것이 좋다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "日本語{にほんご}が上手{じょうず}になりたければ、毎日{まいにち}少{すこ}しずつでも話{はな}すことだ。",
+     "meaning_ko": "일본어를 잘하고 싶다면 매일 조금씩이라도 말하는 것이 좋다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "夜遅{よるおそ}くまでスマホを見{み}ないことだ。",
+     "meaning_ko": "밤늦게까지 스마트폰을 보지 않는 것이 좋다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "基礎{きそ}を固{かた}めるには、簡単{かんたん}な問題{もんだい}を繰{く}り返{かえ}すことだ。",
+     "meaning_ko": "기초를 다지려면 쉬운 문제를 반복하는 것이 좋다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "日頃{ひごろ}の努力{どりょく}を積{つ}み重{かさ}ねることだ。",
+     "meaning_ko": "평소의 노력을 쌓아 가는 것이 좋다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "お金{かね}を借{か}りるときは、慎重{しんちょう}に考{かんが}えることだ。",
+     "meaning_ko": "돈을 빌릴 때는 신중하게 생각하는 것이 좋다.",
+     "explanation_ko": ""
+    }
+   ],
+   "exercises": [
+    {
+     "type": "single_choice",
+     "prompt_ko": "「日本語{にほんご}が上手{じょうず}になりたければ、毎日{まいにち}話{はな}す（　）。」 ( )에 알맞은 말은?",
+     "options": [
+      "ことだ",
+      "ところだ",
+      "はずだ",
+      "ばかりだ"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "목표를 이루는 방법을 충고하는 말이므로 〜ことだ 입니다.",
+     "id": "JP-N3-51-Q1"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「〜ことだ」(충고)의 뜻으로 알맞은 것은?",
+     "options": [
+      "~하는 것이 좋다",
+      "~했을 텐데",
+      "~일 리가 없다",
+      "~할 뻔했다"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "〜ことだ 는 바람직한 방법을 알려 주는 충고 표현입니다.",
+     "id": "JP-N3-51-Q2"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「夜遅{よるおそ}くまでスマホを（　）ことだ。」 ( )에 알맞은 형태는?",
+     "options": [
+      "見{み}ない",
+      "見{み}なかった",
+      "見{み}ている",
+      "見{み}て"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "부정 충고는 ない형 + ことだ 입니다.",
+     "id": "JP-N3-51-Q3"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "올바른 문장은?",
+     "options": [
+      "風邪{かぜ}をひいたら、無理{むり}をせずに早{はや}く寝{ね}ることだ。",
+      "風邪{かぜ}をひいたら、無理{むり}をせずに早{はや}く寝{ね}ることでした。",
+      "風邪{かぜ}をひいたら、無理{むり}をせずに早{はや}く寝{ね}たことだ。",
+      "風邪{かぜ}をひいたら、無理{むり}をせずに早{はや}く寝{ね}ているのことだ。"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "충고의 ことだ 는 사전형에 붙고 과거형·の를 끼우지 않습니다.",
+     "id": "JP-N3-51-Q4"
+    },
+    {
+     "type": "typing",
+     "prompt_ko": "「ことだ」를 로마자로 입력하세요.",
+     "answer_text": "kotoda",
+     "accepted_answers": [
+      "kotoda",
+      "koto da"
+     ],
+     "explanation_ko": "ことだ → koto da.",
+     "id": "JP-N3-51-Q5"
+    },
+    {
+     "type": "typing",
+     "prompt_ko": "「基礎{きそ}」를 로마자로 입력하세요.",
+     "answer_text": "kiso",
+     "accepted_answers": [
+      "kiso"
+     ],
+     "explanation_ko": "基礎 → kiso.",
+     "id": "JP-N3-51-Q6"
+    }
+   ],
+   "review_offsets_days": [
+    1,
+    3,
+    7,
+    14,
+    30
+   ],
+   "source_refs": [
+    "JLPT_LEVELS",
+    "TADOKU"
+   ],
+   "content_status": "draft",
+   "schema_validation": "passed",
+   "editor_note_ko": "AI 초안: 자동 형식 검사만 통과, 언어 교육자 검수 전. 단계 구분은 사이트 자체 기준이며 JLPT 공식 목록이 아님."
   }
  ]
 }
