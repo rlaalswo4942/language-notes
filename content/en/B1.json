@@ -8932,6 +8932,201 @@
     "version": 1,
     "last_revised": "2026-12-07"
    }
+  },
+  {
+   "id": "B1-047",
+   "level": "B1",
+   "track": "general",
+   "day": 47,
+   "title_ko": "be supposed to: ~하기로 되어 있다, ~해야 한다",
+   "objective_ko": "규칙·예정·기대를 be supposed to 로 말하고, 과거형으로 실제와 다른 일을 나타낸다.",
+   "reference_sources": [
+    {
+     "url": "https://learnenglish.britishcouncil.org/grammar/intermediate-to-upper-intermediate",
+     "publisher": "British Council",
+     "supports": "문법 학습 주제",
+     "checked_at": "2026-12-08"
+    }
+   ],
+   "grammar": {
+    "explanation_ko": "be supposed to + 동사원형은 '(규칙·약속·계획상) ~하기로 되어 있다, ~해야 한다'는 뜻입니다. ① 규칙·기대: You're supposed to wear a helmet. ② 예정: The meeting is supposed to start at ten. ③ 부정은 '~해서는 안 된다': We're not supposed to use phones in class. ④ 과거형 was / were supposed to 는 '~하기로 되어 있었는데 (실제로는 하지 않았다)': I was supposed to call her, but I forgot. ⑤ 예보·소문: It's supposed to rain tomorrow. 모양은 be + supposed(과거분사) + to 이므로 be동사를 빼먹지 않습니다.",
+    "common_mistake_ko": "He supposed to come at six.(X) → He is supposed to come at six. / We are suppose to wait here.(X) → We are supposed to wait here. / I was supposed to calling her.(X) → I was supposed to call her. / We don't supposed to park here.(X) → We aren't supposed to park here."
+   },
+   "vocabulary": [
+    {
+     "word": "helmet",
+     "part_of_speech": "명사",
+     "meaning_ko": "헬멧",
+     "example_en": "You're supposed to wear a helmet on this bike path.",
+     "example_ko": "이 자전거 도로에서는 헬멧을 써야 해요."
+    },
+    {
+     "word": "forecast",
+     "part_of_speech": "명사",
+     "meaning_ko": "예보",
+     "example_en": "The weather forecast says it's supposed to rain tomorrow.",
+     "example_ko": "일기예보에 따르면 내일 비가 올 거래요."
+    },
+    {
+     "word": "instruction",
+     "part_of_speech": "명사",
+     "meaning_ko": "설명, 지시",
+     "example_en": "Are we supposed to read the instruction first?",
+     "example_ko": "먼저 설명서를 읽어야 하나요?"
+    },
+    {
+     "word": "permission",
+     "part_of_speech": "명사",
+     "meaning_ko": "허락",
+     "example_en": "You're not supposed to enter without permission.",
+     "example_ko": "허락 없이 들어가면 안 돼요."
+    },
+    {
+     "word": "reception",
+     "part_of_speech": "명사",
+     "meaning_ko": "접수처",
+     "example_en": "Visitors are supposed to check in at reception.",
+     "example_ko": "방문객은 접수처에서 확인을 받아야 해요."
+    },
+    {
+     "word": "laundry",
+     "part_of_speech": "명사",
+     "meaning_ko": "빨래",
+     "example_en": "I'm supposed to do the laundry today.",
+     "example_ko": "오늘 빨래를 하기로 되어 있어요."
+    }
+   ],
+   "examples": [
+    {
+     "en": "You're supposed to wear a helmet on this bike path.",
+     "ko": "이 자전거 도로에서는 헬멧을 써야 해요."
+    },
+    {
+     "en": "The meeting is supposed to start at ten.",
+     "ko": "회의는 10시에 시작하기로 되어 있어요."
+    },
+    {
+     "en": "We're not supposed to use our phones in class.",
+     "ko": "수업 중에는 휴대폰을 쓰면 안 돼요."
+    },
+    {
+     "en": "I was supposed to call my aunt, but I forgot.",
+     "ko": "이모에게 전화하기로 했는데 잊어버렸어요."
+    },
+    {
+     "en": "It's supposed to rain tomorrow.",
+     "ko": "내일 비가 올 거래요(예보로는)."
+    },
+    {
+     "en": "Are we supposed to read the instructions first?",
+     "ko": "먼저 설명서를 읽어야 하나요?"
+    },
+    {
+     "en": "Visitors are supposed to check in at reception.",
+     "ko": "방문객은 접수처에서 확인을 받아야 해요."
+    },
+    {
+     "en": "He wasn't supposed to leave early.",
+     "ko": "그는 일찍 가면 안 되는 거였어요."
+    },
+    {
+     "en": "The package was supposed to arrive on Monday.",
+     "ko": "소포는 월요일에 도착하기로 되어 있었어요."
+    }
+   ],
+   "questions": [
+    {
+     "type": "single_choice",
+     "stem": "You ___ to park here. It's a no-parking zone.",
+     "choices": [
+      "aren't supposed",
+      "don't supposed",
+      "aren't suppose",
+      "not supposed"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "'~해서는 안 된다'는 aren't supposed to 입니다. be동사와 과거분사 supposed 가 필요합니다.",
+     "error_tag": "supposed-neg",
+     "id": "B1-047-Q1"
+    },
+    {
+     "type": "single_choice",
+     "stem": "'I was supposed to send the email, but I didn't.' 의 뜻은?",
+     "choices": [
+      "이메일을 보내기로 되어 있었는데 보내지 않았다",
+      "이메일을 보냈다",
+      "이메일을 보내서는 안 된다",
+      "이메일을 보낼 것이다"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "was supposed to 는 계획이었지만 실제로는 하지 않았음을 나타냅니다.",
+     "error_tag": "supposed-past",
+     "id": "B1-047-Q2"
+    },
+    {
+     "type": "single_choice",
+     "stem": "Class is ___ to begin at nine.",
+     "choices": [
+      "supposed",
+      "suppose",
+      "supposing",
+      "supposes"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "is supposed to 의 형태입니다.",
+     "error_tag": "supposed-form",
+     "id": "B1-047-Q3"
+    },
+    {
+     "type": "single_choice",
+     "stem": "'일기예보상 내일 비가 온다'를 나타내는 문장은?",
+     "choices": [
+      "It is supposed to rain tomorrow.",
+      "It supposes to rain tomorrow.",
+      "It is suppose to rain tomorrow.",
+      "It supposed to rain tomorrow."
+     ],
+     "answer_index": 0,
+     "explanation_ko": "예보·소문은 is supposed to + 동사원형 입니다.",
+     "error_tag": "supposed-forecast",
+     "id": "B1-047-Q4"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 알맞은 한 단어를 쓰세요: The train is ___ to leave at 6:30.",
+     "answer_text": "supposed",
+     "accepted_answers": [
+      "supposed"
+     ],
+     "explanation_ko": "is supposed to + 동사원형: 6시 30분에 출발하기로 되어 있다.",
+     "error_tag": "supposed-typing",
+     "id": "B1-047-Q5"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 알맞은 한 단어를 쓰세요 (과거): I ___ supposed to call Ben, but I forgot.",
+     "answer_text": "was",
+     "accepted_answers": [
+      "was"
+     ],
+     "explanation_ko": "주어가 I 이고 과거이므로 was supposed to 입니다.",
+     "error_tag": "supposed-was-typing",
+     "id": "B1-047-Q6"
+    }
+   ],
+   "output_task": {
+    "prompt_ko": "학교나 직장의 규칙 하나(be supposed to)와 계획대로 되지 않은 일 하나(was supposed to)를 써 보세요.",
+    "example_answer_en": "We are supposed to arrive before nine. I was supposed to finish the report, but I was too tired.",
+    "note_ko": "예시 정답만 가능한 것은 아닙니다."
+   },
+   "publish_date": "2026-12-08",
+   "estimated_minutes": 15,
+   "content_kind": "original_practice",
+   "review_status": "draft",
+   "revision": {
+    "version": 1,
+    "last_revised": "2026-12-08"
+   }
   }
  ]
 }

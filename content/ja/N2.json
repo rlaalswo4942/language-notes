@@ -11132,6 +11132,230 @@
    "content_status": "draft",
    "schema_validation": "passed",
    "editor_note_ko": "AI 초안: 자동 형식 검사만 통과, 언어 교육자 검수 전. 단계 구분은 사이트 자체 기준이며 JLPT 공식 목록이 아님."
+  },
+  {
+   "id": "JP-N2-52",
+   "day_index": 52,
+   "week_index": 8,
+   "level": "N2",
+   "unit_id": "N2-W08",
+   "lesson_type": "new",
+   "title_ko": "〜に加{くわ}えて・〜に加{くわ}え: ~에 더하여, ~뿐 아니라",
+   "objective_ko": "〜に加{くわ}えて 로 앞의 사항에 다른 사항을 더해 말한다.",
+   "estimated_minutes": 15,
+   "prerequisite_lesson_ids": [
+    "JP-N2-51"
+   ],
+   "explanation_ko": "〜に加{くわ}えて(문어체에서는 〜に加{くわ}え)는 ‘~에 더하여, ~뿐 아니라 ~도’라는 뜻으로, 이미 있는 것에 다른 것이 더해질 때 씁니다. 앞에는 명사 또는 동사의 보통형 + こと 가 오고, 뒤에는 〜も 같은 추가 내용이 이어집니다: 交通費{こうつうひ}に加{くわ}えて、宿泊費{しゅくはくひ}も会社{かいしゃ}が負担{ふたん}する。 동사 앞에는 こと 를 넣습니다: 仕事{しごと}が忙{いそが}しいことに加{くわ}えて、家族{かぞく}の病気{びょうき}も重{かさ}なった。 비슷한 〜うえに 보다 딱딱한 글에 어울리며, 앞뒤가 모두 좋은 일이거나 모두 나쁜 일인 경우가 많습니다. 〜に比{くら}べて(비교)나 〜に対{たい}して(대상)와는 뜻이 다릅니다.",
+   "usage_notes": [
+    "N + に加{くわ}えて(加{くわ}え): ~에 더하여.",
+    "V 보통형 + こと + に加{くわ}えて.",
+    "뒤에 〜も・〜まで 같은 추가 표현이 자주 온다.",
+    "앞뒤가 같은 방향(좋은 일끼리, 나쁜 일끼리)의 내용이다."
+   ],
+   "common_mistakes": [
+    "仕事{しごと}が忙{いそが}しいに加{くわ}えて(X) → 仕事{しごと}が忙{いそが}しいことに加{くわ}えて(O) — 동사·형용사 문장에는 こと",
+    "雨{あめ}に加{くわ}えて、風{かぜ}が弱{よわ}くなった(X) → 風{かぜ}も強{つよ}くなった(O) — 같은 방향의 내용을 더한다",
+    "交通費{こうつうひ}に加{くわ}えて 대신 交通費{こうつうひ}に比{くら}べて 를 쓰면 ‘비교’가 되어 뜻이 달라진다"
+   ],
+   "new_items": [
+    {
+     "kind": "word",
+     "text": "加{くわ}える",
+     "reading_kana": "くわえる",
+     "reading_romanized": "kuwaeru",
+     "meaning_ko": "더하다",
+     "part_of_speech": "동사",
+     "id": "w-JP-N2-52-01"
+    },
+    {
+     "kind": "word",
+     "text": "費用{ひよう}",
+     "reading_kana": "ひよう",
+     "reading_romanized": "hiyou",
+     "meaning_ko": "비용",
+     "part_of_speech": "명사",
+     "id": "w-JP-N2-52-02"
+    },
+    {
+     "kind": "word",
+     "text": "手数料{てすうりょう}",
+     "reading_kana": "てすうりょう",
+     "reading_romanized": "tesuuryou",
+     "meaning_ko": "수수료",
+     "part_of_speech": "명사",
+     "id": "w-JP-N2-52-03"
+    },
+    {
+     "kind": "word",
+     "text": "送料{そうりょう}",
+     "reading_kana": "そうりょう",
+     "reading_romanized": "souryou",
+     "meaning_ko": "배송료",
+     "part_of_speech": "명사",
+     "id": "w-JP-N2-52-04"
+    },
+    {
+     "kind": "word",
+     "text": "割引{わりびき}",
+     "reading_kana": "わりびき",
+     "reading_romanized": "waribiki",
+     "meaning_ko": "할인",
+     "part_of_speech": "명사",
+     "id": "w-JP-N2-52-05"
+    },
+    {
+     "kind": "word",
+     "text": "特典{とくてん}",
+     "reading_kana": "とくてん",
+     "reading_romanized": "tokuten",
+     "meaning_ko": "특전, 혜택",
+     "part_of_speech": "명사",
+     "id": "w-JP-N2-52-06"
+    }
+   ],
+   "examples": [
+    {
+     "japanese": "交通費{こうつうひ}に加{くわ}えて、宿泊費{しゅくはくひ}も会社{かいしゃ}が負担{ふたん}する。",
+     "meaning_ko": "교통비에 더해 숙박비도 회사가 부담한다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "商品代金{しょうひんだいきん}に加{くわ}えて、送料{そうりょう}もかかります。",
+     "meaning_ko": "상품 대금에 더해 배송료도 듭니다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "雨{あめ}に加{くわ}えて風{かぜ}も強{つよ}くなってきた。",
+     "meaning_ko": "비에 더해 바람도 세졌다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "基本料金{きほんりょうきん}に加{くわ}え、手数料{てすうりょう}が必要{ひつよう}です。",
+     "meaning_ko": "기본요금에 더해 수수료가 필요합니다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "新規{しんき}会員{かいいん}には、割引{わりびき}に加{くわ}えて特典{とくてん}も用意{ようい}されている。",
+     "meaning_ko": "신규 회원에게는 할인에 더해 특전도 마련되어 있다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "仕事{しごと}が忙{いそが}しいことに加{くわ}えて、家族{かぞく}の病気{びょうき}も重{かさ}なり、大変{たいへん}な一年{いちねん}だった。",
+     "meaning_ko": "일이 바쁜 데다 가족의 병까지 겹쳐 힘든 한 해였다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "彼女{かのじょ}は、英語{えいご}に加{くわ}えて中国語{ちゅうごくご}も話{はな}せる。",
+     "meaning_ko": "그녀는 영어에 더해 중국어도 말할 수 있다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "この店{みせ}は、味{あじ}に加{くわ}えて、雰囲気{ふんいき}も評判{ひょうばん}がいい。",
+     "meaning_ko": "이 가게는 맛에 더해 분위기도 평판이 좋다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "騒音{そうおん}に加{くわ}えて、においの問題{もんだい}も住民{じゅうみん}の悩{なや}みになっている。",
+     "meaning_ko": "소음에 더해 냄새 문제도 주민들의 고민이 되고 있다.",
+     "explanation_ko": ""
+    }
+   ],
+   "exercises": [
+    {
+     "type": "single_choice",
+     "prompt_ko": "「交通費{こうつうひ}（　）、宿泊費{しゅくはくひ}も会社{かいしゃ}が負担{ふたん}する。」 ( )에 알맞은 말은?",
+     "options": [
+      "に加{くわ}えて",
+      "に比{くら}べて",
+      "にかけて",
+      "に対{たい}して"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "교통비에 숙박비를 더하는 문장이므로 〜に加{くわ}えて 입니다.",
+     "id": "JP-N2-52-Q1"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「雨{あめ}に加{くわ}えて 風{かぜ}も 強{つよ}くなった」의 뜻으로 알맞은 것은?",
+     "options": [
+      "비에 더해 바람도 세졌다",
+      "비 때문에 바람이 약해졌다",
+      "비가 오기 전에 바람이 세졌다",
+      "비 대신 바람이 세졌다"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "〜に加{くわ}えて 는 ‘~에 더하여’입니다.",
+     "id": "JP-N2-52-Q2"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「仕事{しごと}が忙{いそが}しい（　）に加{くわ}えて、家族{かぞく}の病気{びょうき}も重{かさ}なった。」 ( )에 알맞은 말은?",
+     "options": [
+      "こと",
+      "もの",
+      "ところ",
+      "とき"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "문장 형태가 앞에 올 때는 〜ことに加{くわ}えて 입니다.",
+     "id": "JP-N2-52-Q3"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「A に加{くわ}えて B も」와 가장 가까운 뜻은?",
+     "options": [
+      "A だけでなく B も",
+      "A の かわりに B",
+      "A と ちがって B",
+      "A によって B"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "A에 B를 더한다는 뜻이므로 ‘A뿐 아니라 B도’와 같습니다.",
+     "id": "JP-N2-52-Q4"
+    },
+    {
+     "type": "typing",
+     "prompt_ko": "「手数料{てすうりょう}」를 로마자로 입력하세요.",
+     "answer_text": "tesuuryou",
+     "accepted_answers": [
+      "tesuuryou",
+      "tesuuryo",
+      "tesuryo",
+      "tesuryou"
+     ],
+     "explanation_ko": "手数料 → てすうりょう(tesuuryou).",
+     "id": "JP-N2-52-Q5"
+    },
+    {
+     "type": "typing",
+     "prompt_ko": "「送料{そうりょう}」를 로마자로 입력하세요.",
+     "answer_text": "souryou",
+     "accepted_answers": [
+      "souryou",
+      "souryo",
+      "sooryoo",
+      "soryo",
+      "soryou"
+     ],
+     "explanation_ko": "送料 → そうりょう(souryou).",
+     "id": "JP-N2-52-Q6"
+    }
+   ],
+   "review_offsets_days": [
+    1,
+    3,
+    7,
+    14,
+    30
+   ],
+   "source_refs": [
+    "JLPT_LEVELS",
+    "TADOKU"
+   ],
+   "content_status": "draft",
+   "schema_validation": "passed",
+   "editor_note_ko": "AI 초안: 자동 형식 검사만 통과, 언어 교육자 검수 전. 단계 구분은 사이트 자체 기준이며 JLPT 공식 목록이 아님."
   }
  ]
 }

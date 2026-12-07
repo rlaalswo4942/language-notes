@@ -11194,6 +11194,223 @@
    "content_status": "draft",
    "schema_validation": "passed",
    "editor_note_ko": "AI 초안: 자동 형식 검사만 통과, 언어 교육자 검수 전. 단계 구분은 사이트 자체 기준이며 JLPT 공식 목록이 아님."
+  },
+  {
+   "id": "JP-N4-52",
+   "day_index": 52,
+   "week_index": 8,
+   "level": "N4",
+   "unit_id": "N4-W08",
+   "lesson_type": "new",
+   "title_ko": "〜ように 言{い}います・頼{たの}みます: 남에게 ~하라고 말하다·부탁하다",
+   "objective_ko": "〜ように 言{い}います・頼{たの}みます・注意{ちゅうい}します 로 상대에게 한 말이나 부탁을 간접적으로 전한다.",
+   "estimated_minutes": 15,
+   "prerequisite_lesson_ids": [
+    "JP-N4-51"
+   ],
+   "explanation_ko": "어떤 사람에게 ‘~하라고 말했다·부탁했다·주의를 주었다’고 전할 때는 동사 사전형·ない형 + ように 言{い}います・頼{たの}みます・注意{ちゅうい}します 를 씁니다. 직접 말한 「静{しず}かに して ください」를 간접적으로 바꾸면 先生{せんせい}は 学生{がくせい}に 静{しず}かに するように 言{い}いました 가 됩니다. 말을 듣는 상대에는 に 를 붙입니다. 하지 말라는 내용은 ない형 + ように 입니다: 医者{いしゃ}は 私{わたし}に たばこを 吸{す}わないように 言{い}いました。 받는 쪽에서 말하면 受身形(言{い}われました)를 쓸 수 있습니다: 医者{いしゃ}に 薬{くすり}を 飲{の}むように 言{い}われました。 앞의 〜と 言{い}いました 는 말한 그대로를 전하고, 〜ように 言{い}いました 는 지시·부탁의 내용만 전한다는 점이 다릅니다.",
+   "usage_notes": [
+    "상대 + に + V 사전형 + ように 言{い}います: ~하라고 말하다.",
+    "V ない형 + ように 言{い}います: ~하지 말라고 말하다.",
+    "頼{たの}みます(부탁하다)・注意{ちゅうい}します(주의를 주다)도 같은 형태로 쓴다.",
+    "받는 쪽 표현: 〜ように 言{い}われました."
+   ],
+   "common_mistakes": [
+    "先生{せんせい}は 学生{がくせい}を 静{しず}かに するように 言{い}いました(X) → 学生{がくせい}に(O) — 말을 듣는 상대에는 に",
+    "医者{いしゃ}は 私{わたし}に たばこを 吸{す}うない ように 言{い}いました(X) → 吸{す}わない ように(O)",
+    "早{はや}く 寝{ね}ますように 言{い}いました(X) → 早{はや}く 寝{ね}るように 言{い}いました(O) — 사전형을 쓴다"
+   ],
+   "new_items": [
+    {
+     "kind": "word",
+     "text": "注意{ちゅうい}します",
+     "reading_kana": "ちゅういします",
+     "reading_romanized": "chuui shimasu",
+     "meaning_ko": "주의하다, 주의를 주다",
+     "part_of_speech": "동사",
+     "id": "w-JP-N4-52-01"
+    },
+    {
+     "kind": "word",
+     "text": "頼{たの}みます",
+     "reading_kana": "たのみます",
+     "reading_romanized": "tanomimasu",
+     "meaning_ko": "부탁하다",
+     "part_of_speech": "동사",
+     "id": "w-JP-N4-52-02"
+    },
+    {
+     "kind": "word",
+     "text": "連絡{れんらく}します",
+     "reading_kana": "れんらくします",
+     "reading_romanized": "renraku shimasu",
+     "meaning_ko": "연락하다",
+     "part_of_speech": "동사",
+     "id": "w-JP-N4-52-03"
+    },
+    {
+     "kind": "word",
+     "text": "遅刻{ちこく}します",
+     "reading_kana": "ちこくします",
+     "reading_romanized": "chikoku shimasu",
+     "meaning_ko": "지각하다",
+     "part_of_speech": "동사",
+     "id": "w-JP-N4-52-04"
+    },
+    {
+     "kind": "word",
+     "text": "守{まも}ります",
+     "reading_kana": "まもります",
+     "reading_romanized": "mamorimasu",
+     "meaning_ko": "지키다",
+     "part_of_speech": "동사",
+     "id": "w-JP-N4-52-05"
+    },
+    {
+     "kind": "word",
+     "text": "吸{す}います",
+     "reading_kana": "すいます",
+     "reading_romanized": "suimasu",
+     "meaning_ko": "(담배를) 피우다, 들이마시다",
+     "part_of_speech": "동사",
+     "id": "w-JP-N4-52-06"
+    }
+   ],
+   "examples": [
+    {
+     "japanese": "先生{せんせい}は 学生{がくせい}に 静{しず}かに するように 言{い}いました。",
+     "meaning_ko": "선생님은 학생들에게 조용히 하라고 말했어요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "母{はは}は 私{わたし}に 早{はや}く 寝{ね}るように 言{い}いました。",
+     "meaning_ko": "어머니는 나에게 일찍 자라고 말했어요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "医者{いしゃ}は 私{わたし}に たばこを 吸{す}わないように 言{い}いました。",
+     "meaning_ko": "의사는 나에게 담배를 피우지 말라고 말했어요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "友達{ともだち}に 窓{まど}を 閉{し}めるように 頼{たの}みました。",
+     "meaning_ko": "친구에게 창문을 닫아 달라고 부탁했어요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "山田{やまだ}さんに 明日{あした}までに 連絡{れんらく}するように 頼{たの}みました。",
+     "meaning_ko": "야마다 씨에게 내일까지 연락해 달라고 부탁했어요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "先生{せんせい}は 私{わたし}に 遅刻{ちこく}しないように 注意{ちゅうい}しました。",
+     "meaning_ko": "선생님은 나에게 지각하지 않도록 주의를 주었어요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "部長{ぶちょう}は 社員{しゃいん}に 約束{やくそく}を 守{まも}るように 言{い}いました。",
+     "meaning_ko": "부장은 사원들에게 약속을 지키라고 말했어요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "私{わたし}は 医者{いしゃ}に 薬{くすり}を 飲{の}むように 言{い}われました。",
+     "meaning_ko": "나는 의사에게 약을 먹으라는 말을 들었어요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "友達{ともだち}に 傘{かさ}を 忘{わす}れないように 言{い}いました。",
+     "meaning_ko": "친구에게 우산을 잊지 말라고 말했어요.",
+     "explanation_ko": ""
+    }
+   ],
+   "exercises": [
+    {
+     "type": "single_choice",
+     "prompt_ko": "「先生{せんせい}は 学生{がくせい}に 静{しず}かに する（　）言{い}いました。」 ( )에 알맞은 말은?",
+     "options": [
+      "ように",
+      "ために",
+      "ながら",
+      "そうに"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "지시·부탁의 내용을 전할 때는 〜ように 言{い}いました 를 씁니다.",
+     "id": "JP-N4-52-Q1"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「早{はや}く 寝{ね}るように 言{い}いました」의 뜻으로 알맞은 것은?",
+     "options": [
+      "일찍 자라고 말했어요",
+      "일찍 잤다고 말했어요",
+      "일찍 자고 싶다고 말했어요",
+      "일찍 자도 된다고 말했어요"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "〜ように 言{い}いました 는 ‘~하라고 말했다’입니다.",
+     "id": "JP-N4-52-Q2"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「遅刻{ちこく}（　）ように 注意{ちゅうい}しました。」 ( )에 ‘지각하지 않도록’이 되게 알맞은 말은?",
+     "options": [
+      "しない",
+      "します",
+      "した",
+      "して"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "하지 말라는 내용은 ない형 + ように 입니다.",
+     "id": "JP-N4-52-Q3"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「友達{ともだち}に 窓{まど}を 閉{し}めるように（　）。」 ( )에 ‘부탁했어요’에 해당하는 말은?",
+     "options": [
+      "頼{たの}みました",
+      "聞{き}きました",
+      "習{なら}いました",
+      "食{た}べました"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "부탁하는 내용을 전할 때는 頼{たの}みます 를 씁니다.",
+     "id": "JP-N4-52-Q4"
+    },
+    {
+     "type": "typing",
+     "prompt_ko": "「頼{たの}みます」를 로마자로 입력하세요.",
+     "answer_text": "tanomimasu",
+     "accepted_answers": [
+      "tanomimasu"
+     ],
+     "explanation_ko": "頼みます → tanomimasu.",
+     "id": "JP-N4-52-Q5"
+    },
+    {
+     "type": "typing",
+     "prompt_ko": "「守{まも}ります」를 로마자로 입력하세요.",
+     "answer_text": "mamorimasu",
+     "accepted_answers": [
+      "mamorimasu"
+     ],
+     "explanation_ko": "守ります → mamorimasu.",
+     "id": "JP-N4-52-Q6"
+    }
+   ],
+   "review_offsets_days": [
+    1,
+    3,
+    7,
+    14,
+    30
+   ],
+   "source_refs": [
+    "JF_IRODORI",
+    "JLPT_LEVELS"
+   ],
+   "content_status": "draft",
+   "schema_validation": "passed",
+   "editor_note_ko": "AI 초안: 자동 형식 검사만 통과, 언어 교육자 검수 전. 단계 구분은 사이트 자체 기준이며 JLPT 공식 목록이 아님."
   }
  ]
 }

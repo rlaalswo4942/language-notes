@@ -10067,6 +10067,202 @@
     "version": 1,
     "last_revised": "2026-12-07"
    }
+  },
+  {
+   "id": "B2-052",
+   "level": "B2",
+   "track": "general",
+   "day": 52,
+   "title_ko": "now that / since / as: 이유를 나타내는 접속사 구별하기",
+   "objective_ko": "because 와 now that · since · as 가 이유를 말하는 방식의 차이를 알고 알맞게 고른다.",
+   "reference_sources": [
+    {
+     "url": "https://learnenglish.britishcouncil.org/grammar/b1-b2",
+     "publisher": "British Council",
+     "supports": "문법 학습 주제",
+     "checked_at": "2026-12-08"
+    }
+   ],
+   "grammar": {
+    "explanation_ko": "이유 접속사는 느낌이 다릅니다. ① because: 상대가 모르는 새 이유를 알려 줄 때. Why 질문에는 because 로 답합니다. ② since / as: 상대도 아는 이유나 가벼운 이유를 문장 앞에 놓을 때 — Since you're here, could you help me? / As it was getting late, we took a taxi. ③ now that: '이제 ~이니'라는, 상황이 막 바뀐 이유 — Now that the exams are over, we can relax. 현재나 현재완료와 함께 씁니다. 주의: since 는 '~한 이후로'라는 시간 뜻도 있어 문맥으로 판단합니다(Since I moved here, I have made friends). since / as / now that 절은 주절 없이 단독 답으로 쓰지 않습니다.",
+    "common_mistake_ko": "Why were you late? — Since the bus broke down.(X) → Because the bus broke down. / Now that I will finish, I can join you.(X) → Now that I have finished, I can join you. / Now the exams are over, ...(X, 구어체에서만 that 생략) → Now that the exams are over, ... / As + 이유절은 시간의 as(~하는 동안)와 혼동하지 않도록 문맥을 확인합니다."
+   },
+   "vocabulary": [
+    {
+     "word": "commute",
+     "part_of_speech": "동사",
+     "meaning_ko": "통근하다",
+     "example_en": "Many people commute by subway.",
+     "example_ko": "많은 사람이 지하철로 통근해요."
+    },
+    {
+     "word": "relieved",
+     "part_of_speech": "형용사",
+     "meaning_ko": "안도한",
+     "example_en": "I feel relieved now that the deadline has passed.",
+     "example_ko": "마감이 지나서 이제 안심이 돼요."
+    },
+    {
+     "word": "flexible",
+     "part_of_speech": "형용사",
+     "meaning_ko": "유연한",
+     "example_en": "Since the schedule is flexible, you can change the time.",
+     "example_ko": "일정이 유연하니 시간을 바꿀 수 있어요."
+    },
+    {
+     "word": "workload",
+     "part_of_speech": "명사",
+     "meaning_ko": "업무량",
+     "example_en": "The workload is heavy this month.",
+     "example_ko": "이번 달은 업무량이 많아요."
+    },
+    {
+     "word": "temporary",
+     "part_of_speech": "형용사",
+     "meaning_ko": "임시의",
+     "example_en": "The company hired a temporary worker.",
+     "example_ko": "회사는 임시 직원을 고용했어요."
+    },
+    {
+     "word": "reschedule",
+     "part_of_speech": "동사",
+     "meaning_ko": "일정을 다시 잡다",
+     "example_en": "Could we reschedule the meeting for Friday?",
+     "example_ko": "회의를 금요일로 다시 잡을 수 있을까요?"
+    }
+   ],
+   "examples": [
+    {
+     "en": "Now that the exams are over, we can finally relax.",
+     "ko": "시험이 끝났으니 이제 마침내 쉴 수 있어요."
+    },
+    {
+     "en": "Since you're already here, could you help me with this box?",
+     "ko": "이미 여기 왔으니 이 상자 좀 도와줄래요?"
+    },
+    {
+     "en": "As it was getting late, we decided to take a taxi.",
+     "ko": "늦어지고 있어서 택시를 타기로 했어요."
+    },
+    {
+     "en": "Now that she has moved to Busan, we rarely meet.",
+     "ko": "그녀가 부산으로 이사했으니 우리는 거의 만나지 못해요."
+    },
+    {
+     "en": "Since the road was closed, we had to take another route.",
+     "ko": "도로가 막혀서 다른 길로 가야 했어요."
+    },
+    {
+     "en": "I feel relieved now that the deadline has passed.",
+     "ko": "마감이 지나서 이제 안심이 돼요."
+    },
+    {
+     "en": "As the workload is heavy, the manager hired a temporary worker.",
+     "ko": "업무량이 많아서 매니저는 임시 직원을 고용했어요."
+    },
+    {
+     "en": "Now that remote work is common, many people commute less.",
+     "ko": "재택근무가 흔해져서 많은 사람이 출퇴근을 덜 해요."
+    },
+    {
+     "en": "Since the schedule is flexible, you can reschedule the meeting.",
+     "ko": "일정이 유연하니 회의를 다시 잡아도 돼요."
+    }
+   ],
+   "questions": [
+    {
+     "type": "single_choice",
+     "stem": "___ the rain has stopped, we can go out.",
+     "choices": [
+      "Now that",
+      "Even though",
+      "Unless",
+      "So that"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "상황이 바뀐 이유를 말하는 '이제 ~이니'는 Now that 입니다.",
+     "error_tag": "now-that",
+     "id": "B2-052-Q1"
+    },
+    {
+     "type": "single_choice",
+     "stem": "'Why were you late?' 에 알맞은 대답은?",
+     "choices": [
+      "Because the bus broke down.",
+      "Since the bus broke down.",
+      "As the bus broke down.",
+      "Now that the bus broke down."
+     ],
+     "answer_index": 0,
+     "explanation_ko": "Why 질문에 대한 직접적인 대답은 because 로 합니다. 나머지는 주절이 필요한 부사절입니다.",
+     "error_tag": "because-answer",
+     "id": "B2-052-Q2"
+    },
+    {
+     "type": "single_choice",
+     "stem": "___ it is raining, I'll take the car. (상대도 아는 이유)",
+     "choices": [
+      "Since",
+      "Unless",
+      "Although",
+      "While"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "서로 아는 이유는 Since(또는 As)로 앞에 놓습니다.",
+     "error_tag": "since-reason",
+     "id": "B2-052-Q3"
+    },
+    {
+     "type": "single_choice",
+     "stem": "'Since I moved here, I have made many friends.' 에서 since 의 뜻은?",
+     "choices": [
+      "~한 이후로",
+      "~때문에",
+      "~에도 불구하고",
+      "~하는 동안"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "현재완료와 함께 쓰인 since + 과거 시점은 '~한 이후로'입니다.",
+     "error_tag": "since-time",
+     "id": "B2-052-Q4"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 알맞은 한 단어를 쓰세요: ___ that you are eighteen, you can vote.",
+     "answer_text": "Now",
+     "accepted_answers": [
+      "now"
+     ],
+     "explanation_ko": "'이제 ~이니'는 Now that 입니다.",
+     "error_tag": "now-that-typing",
+     "id": "B2-052-Q5"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 알맞은 한 단어를 쓰세요(as 또는 since 가능): ___ it was getting dark, we turned on the lights.",
+     "answer_text": "as",
+     "accepted_answers": [
+      "as",
+      "since"
+     ],
+     "explanation_ko": "어두워지고 있다는 가벼운 이유이므로 As 나 Since 를 쓸 수 있습니다.",
+     "error_tag": "as-reason-typing",
+     "id": "B2-052-Q6"
+    }
+   ],
+   "output_task": {
+    "prompt_ko": "Now that 으로 시작하는 문장 하나와 Since 로 이유를 말하는 문장 하나를 써 보세요.",
+    "example_answer_en": "Now that I have a car, I don't take the bus. Since it was raining, we stayed home.",
+    "note_ko": "예시 정답만 가능한 것은 아닙니다."
+   },
+   "publish_date": "2026-12-08",
+   "estimated_minutes": 15,
+   "content_kind": "original_practice",
+   "review_status": "draft",
+   "revision": {
+    "version": 1,
+    "last_revised": "2026-12-08"
+   }
   }
  ]
 }

@@ -11096,6 +11096,230 @@
    "content_status": "draft",
    "schema_validation": "passed",
    "editor_note_ko": "AI 초안: 자동 형식 검사만 통과, 언어 교육자 검수 전. 단계 구분은 사이트 자체 기준이며 JLPT 공식 목록이 아님."
+  },
+  {
+   "id": "JP-N1-52",
+   "day_index": 52,
+   "week_index": 8,
+   "level": "N1",
+   "unit_id": "N1-W08",
+   "lesson_type": "new",
+   "title_ko": "〜といったらない: ~하기 짝이 없다, 이루 말할 수 없다",
+   "objective_ko": "〜といったらない 로 감정이나 상태가 이루 말할 수 없을 만큼 대단함을 표현한다.",
+   "estimated_minutes": 15,
+   "prerequisite_lesson_ids": [
+    "JP-N1-51"
+   ],
+   "explanation_ko": "〜といったらない(과거: 〜といったらなかった)는 ‘~하기 짝이 없다, 얼마나 ~한지 모른다’라는 뜻으로, 어떤 일의 정도가 보통이 아님을 감정을 담아 말합니다. い형용사의 사전형에 붙고(悔{くや}しいといったらなかった), な형용사는 〜なことといったらない 형태로도 씁니다(元気{げんき}なことといったらなかった). 명사화한 형태(慌{あわ}ただしさといったらない)도 쓰입니다. 좋은 일에도 나쁜 일에도 쓰지만 불만·놀람을 나타내는 문맥이 많습니다. 〜極{きわ}まりない 가 객관적인 평가에 가까운 반면 〜といったらない 는 말하는 사람의 감정이 강하게 드러나고, 구어에서는 〜といったらありゃしない 라고도 합니다.",
+   "usage_notes": [
+    "い형용사 사전형 + といったらない(なかった).",
+    "な형용사: 〜なことといったらない / 명사화: 〜さといったらない.",
+    "좋은 일·나쁜 일 모두 정도가 극단적임을 나타낸다.",
+    "문장 끝은 ない・なかった 로 끝난다(구어: ありゃしない)."
+   ],
+   "common_mistakes": [
+    "うるさいですといったらない(X) → うるさいといったらない(O) — 보통형에 붙는다",
+    "嬉{うれ}しいといったらありました(X) → 嬉{うれ}しいといったらなかった(O)",
+    "悔{くや}しいくといったらない(X) → 悔{くや}しいといったらない(O)"
+   ],
+   "new_items": [
+    {
+     "kind": "word",
+     "text": "煩{わずら}わしい",
+     "reading_kana": "わずらわしい",
+     "reading_romanized": "wazurawashii",
+     "meaning_ko": "번거롭다, 성가시다",
+     "part_of_speech": "い형용사",
+     "id": "w-JP-N1-52-01"
+    },
+    {
+     "kind": "word",
+     "text": "慌{あわ}ただしい",
+     "reading_kana": "あわただしい",
+     "reading_romanized": "awatadashii",
+     "meaning_ko": "분주하다, 어수선하다",
+     "part_of_speech": "い형용사",
+     "id": "w-JP-N1-52-02"
+    },
+    {
+     "kind": "word",
+     "text": "腹立{はらだ}たしい",
+     "reading_kana": "はらだたしい",
+     "reading_romanized": "haradatashii",
+     "meaning_ko": "화가 나다, 분하다",
+     "part_of_speech": "い형용사",
+     "id": "w-JP-N1-52-03"
+    },
+    {
+     "kind": "word",
+     "text": "痛々{いたいた}しい",
+     "reading_kana": "いたいたしい",
+     "reading_romanized": "itaitashii",
+     "meaning_ko": "보기에 안쓰럽다",
+     "part_of_speech": "い형용사",
+     "id": "w-JP-N1-52-04"
+    },
+    {
+     "kind": "word",
+     "text": "嘆{なげ}かわしい",
+     "reading_kana": "なげかわしい",
+     "reading_romanized": "nagekawashii",
+     "meaning_ko": "한탄스럽다",
+     "part_of_speech": "い형용사",
+     "id": "w-JP-N1-52-05"
+    },
+    {
+     "kind": "word",
+     "text": "悔{くや}しい",
+     "reading_kana": "くやしい",
+     "reading_romanized": "kuyashii",
+     "meaning_ko": "분하다, 아쉽다",
+     "part_of_speech": "い형용사",
+     "id": "w-JP-N1-52-06"
+    }
+   ],
+   "examples": [
+    {
+     "japanese": "試合{しあい}に負{ま}けたのが悔{くや}しいといったらなかった。",
+     "meaning_ko": "경기에서 진 것이 분하기 짝이 없었다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "年末{ねんまつ}の駅{えき}の慌{あわ}ただしさといったらない。",
+     "meaning_ko": "연말의 역은 분주하기 짝이 없다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "約束{やくそく}を破{やぶ}られて、腹立{はらだ}たしいといったらなかった。",
+     "meaning_ko": "약속을 어겨서 화가 나서 견딜 수 없었다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "深夜{しんや}の工事{こうじ}の音{おと}がうるさいといったらない。",
+     "meaning_ko": "한밤중 공사 소리가 시끄럽기 짝이 없다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "あの店{みせ}の料理{りょうり}は、おいしいといったらない。",
+     "meaning_ko": "그 가게 요리는 맛있기 짝이 없다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "事故{じこ}で足{あし}を折{お}った彼{かれ}の姿{すがた}は、痛々{いたいた}しいといったらなかった。",
+     "meaning_ko": "사고로 다리를 다친 그의 모습은 안쓰럽기 짝이 없었다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "若者{わかもの}が本{ほん}を読{よ}まなくなったとは、嘆{なげ}かわしいといったらない。",
+     "meaning_ko": "젊은이들이 책을 읽지 않게 되었다니 한탄스럽기 짝이 없다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "久{ひさ}しぶりに会{あ}った友人{ゆうじん}は、元気{げんき}なことといったらなかった。",
+     "meaning_ko": "오랜만에 만난 친구는 얼마나 건강했는지 모른다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "手続{てつづ}きの煩{わずら}わしいといったらない。",
+     "meaning_ko": "수속이 번거롭기 짝이 없다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "試験{しけん}に合格{ごうかく}した時{とき}は、嬉{うれ}しいといったらなかった。",
+     "meaning_ko": "시험에 합격했을 때는 기쁘기 짝이 없었다.",
+     "explanation_ko": ""
+    }
+   ],
+   "exercises": [
+    {
+     "type": "single_choice",
+     "prompt_ko": "「あの店{みせ}の料理{りょうり}は おいしい（　）。」 ( )에 알맞은 말은?",
+     "options": [
+      "といったらない",
+      "というよりない",
+      "とばかりない",
+      "というほどない"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "정도가 대단함을 나타내는 표현은 〜といったらない 입니다.",
+     "id": "JP-N1-52-Q1"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「嬉{うれ}しいといったらなかった」의 뜻으로 알맞은 것은?",
+     "options": [
+      "이루 말할 수 없이 기뻤다",
+      "전혀 기쁘지 않았다",
+      "기뻐할 필요는 없었다",
+      "기쁜 것은 아니었다"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "〜といったらなかった 는 ‘~하기 짝이 없었다’입니다.",
+     "id": "JP-N1-52-Q2"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「約束{やくそく}を 破{やぶ}られて、腹立{はらだ}たしいといったら（　）。」 ( )에 알맞은 말은?",
+     "options": [
+      "なかった",
+      "あった",
+      "できた",
+      "いった"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "문장은 〜といったらなかった 로 끝납니다.",
+     "id": "JP-N1-52-Q3"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「事故{じこ}で 足{あし}を 折{お}った 彼{かれ}の 姿{すがた}は、（　）といったらなかった。」 ( )에 알맞은 말은?",
+     "options": [
+      "痛々{いたいた}しい",
+      "痛々{いたいた}しく",
+      "痛々{いたいた}しくて",
+      "痛々{いたいた}しかった"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "い형용사의 사전형 + といったらない 입니다.",
+     "id": "JP-N1-52-Q4"
+    },
+    {
+     "type": "typing",
+     "prompt_ko": "「嘆{なげ}かわしい」를 로마자로 입력하세요.",
+     "answer_text": "nagekawashii",
+     "accepted_answers": [
+      "nagekawashii",
+      "nagekawasii"
+     ],
+     "explanation_ko": "嘆かわしい → なげかわしい(nagekawashii).",
+     "id": "JP-N1-52-Q5"
+    },
+    {
+     "type": "typing",
+     "prompt_ko": "「慌{あわ}ただしい」를 로마자로 입력하세요.",
+     "answer_text": "awatadashii",
+     "accepted_answers": [
+      "awatadashii",
+      "awatadasii"
+     ],
+     "explanation_ko": "慌ただしい → あわただしい(awatadashii).",
+     "id": "JP-N1-52-Q6"
+    }
+   ],
+   "review_offsets_days": [
+    1,
+    3,
+    7,
+    14,
+    30
+   ],
+   "source_refs": [
+    "JLPT_LEVELS",
+    "JLPT_FORMAT"
+   ],
+   "content_status": "draft",
+   "schema_validation": "passed",
+   "editor_note_ko": "AI 초안: 자동 형식 검사만 통과, 언어 교육자 검수 전. 단계 구분은 사이트 자체 기준이며 JLPT 공식 목록이 아님."
   }
  ]
 }

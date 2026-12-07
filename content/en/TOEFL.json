@@ -8774,6 +8774,201 @@
     "version": 1,
     "last_revised": "2026-12-07"
    }
+  },
+  {
+   "id": "TOEFL-046",
+   "level": "TOEFL",
+   "track": "toefl",
+   "day": 46,
+   "title_ko": "TOEFL 2026 Listen and Choose a Response 4: 초대 거절·확인 질문·조언 요청에 알맞은 응답 고르기",
+   "objective_ko": "초대를 정중히 거절하는 말, 확인 질문에 대한 답, 조언을 구하는 질문에 대한 답을 고른다.",
+   "reference_sources": [
+    {
+     "url": "https://www.ets.org/content/ets-org/language-master/ko/home/toefl/test-takers/ibt/about/content.html",
+     "publisher": "ETS",
+     "supports": "2026 형식 유형명",
+     "checked_at": "2026-12-08"
+    }
+   ],
+   "grammar": {
+    "explanation_ko": "Listen and Choose a Response는 2026-01-21 이후 TOEFL iBT Listening에 포함된 유형명입니다(비공식 자체 연습이며 점수를 예측하지 않습니다). 들은 말에 가장 자연스럽게 이어지는 응답을 고릅니다. ① 초대: 거절은 I'd love to, but ... 처럼 이유를 덧붙입니다. ② 확인 질문(Did you ...?): Yes/No + 짧은 근거로 답합니다. ③ 조언 요청(What would you recommend ...?): I'd suggest ... 로 답합니다. ④ 가능한 시간 질문: Unfortunately, ... is unavailable, but ... works. 풀이는 질문의 종류를 먼저 알아채고, 질문과 상관없는 단어만 겹치는 보기를 지우는 순서입니다. 이 연습은 글로 제시하지만 실제 시험에서는 음성으로 듣습니다.",
+    "common_mistake_ko": "질문과 같은 단어만 들어 있는 보기를 고르는 실수 / Would you like to join us?에 Yes, it was delicious.(X, 시제·내용이 맞지 않음) / 거절할 때 No. 만 말하고 이유나 대안을 빼는 것 / I'd suggest to start(X) → I'd suggest starting 또는 I'd suggest that you start"
+   },
+   "vocabulary": [
+    {
+     "word": "decline",
+     "part_of_speech": "동사",
+     "meaning_ko": "정중히 거절하다",
+     "example_en": "I had to decline the invitation.",
+     "example_ko": "나는 초대를 정중히 거절해야 했어요."
+    },
+    {
+     "word": "confirm",
+     "part_of_speech": "동사",
+     "meaning_ko": "확인하다",
+     "example_en": "Could you confirm my appointment for Friday?",
+     "example_ko": "금요일 예약을 확인해 주시겠어요?"
+    },
+    {
+     "word": "recommend",
+     "part_of_speech": "동사",
+     "meaning_ko": "추천하다",
+     "example_en": "What would you recommend for a beginner?",
+     "example_ko": "초보자에게는 무엇을 추천하시나요?"
+    },
+    {
+     "word": "alternative",
+     "part_of_speech": "명사",
+     "meaning_ko": "대안",
+     "example_en": "Is there an alternative to this book?",
+     "example_ko": "이 책을 대신할 다른 책이 있나요?"
+    },
+    {
+     "word": "appreciate",
+     "part_of_speech": "동사",
+     "meaning_ko": "고마워하다",
+     "example_en": "I appreciate your quick answer.",
+     "example_ko": "빠른 답변에 감사드립니다."
+    },
+    {
+     "word": "unavailable",
+     "part_of_speech": "형용사",
+     "meaning_ko": "시간이 안 되는, 이용할 수 없는",
+     "example_en": "Tuesday is unavailable, but Thursday is open.",
+     "example_ko": "화요일은 안 되지만 목요일은 괜찮아요."
+    }
+   ],
+   "examples": [
+    {
+     "en": "A: Would you like to join our study group? B: I'd love to, but I have a class then.",
+     "ko": "A: 우리 스터디 그룹에 함께할래요? B: 그러고 싶지만 그때 수업이 있어요."
+    },
+    {
+     "en": "A: Did you submit the form? B: Yes, I turned it in this morning.",
+     "ko": "A: 양식을 제출했나요? B: 네, 오늘 아침에 냈어요."
+    },
+    {
+     "en": "A: What would you recommend for a first-year student? B: I'd suggest starting with the introductory course.",
+     "ko": "A: 1학년 학생에게는 무엇을 추천하세요? B: 입문 과목부터 시작하시길 권해요."
+    },
+    {
+     "en": "A: Could you confirm my appointment for Friday? B: Sure, it's set for ten o'clock.",
+     "ko": "A: 금요일 예약을 확인해 주시겠어요? B: 네, 10시로 잡혀 있어요."
+    },
+    {
+     "en": "A: Do you have any other time slots? B: Unfortunately, Tuesday is unavailable, but Thursday is open.",
+     "ko": "A: 다른 시간대가 있나요? B: 아쉽지만 화요일은 안 되고 목요일은 비어 있어요."
+    },
+    {
+     "en": "A: Would you like another copy? B: No, thank you. One is enough.",
+     "ko": "A: 한 부 더 드릴까요? B: 아니요, 괜찮아요. 한 부면 충분해요."
+    },
+    {
+     "en": "A: I'm not sure which room it is. B: It's on the second floor, room 204.",
+     "ko": "A: 어느 방인지 잘 모르겠어요. B: 2층 204호예요."
+    },
+    {
+     "en": "A: Should I bring my laptop? B: That would be helpful, yes.",
+     "ko": "A: 노트북을 가져가야 할까요? B: 가져오면 도움이 되겠네요."
+    },
+    {
+     "en": "A: Is there an alternative to this book? B: You could borrow the e-book from the library.",
+     "ko": "A: 이 책 말고 다른 대안이 있나요? B: 도서관에서 전자책을 빌릴 수 있어요."
+    }
+   ],
+   "questions": [
+    {
+     "type": "single_choice",
+     "stem": "Would you like to join us for dinner tonight?",
+     "choices": [
+      "I'd love to, but I have to finish my report.",
+      "Yes, it was delicious.",
+      "I joined last year.",
+      "At seven o'clock yesterday."
+     ],
+     "answer_index": 0,
+     "explanation_ko": "초대에는 이유를 덧붙인 정중한 거절이 자연스럽습니다.",
+     "error_tag": "response-decline",
+     "id": "TOEFL-046-Q1"
+    },
+    {
+     "type": "single_choice",
+     "stem": "Did you confirm the reservation?",
+     "choices": [
+      "Yes, I called them this morning.",
+      "It was a very good restaurant.",
+      "The reservation is for two.",
+      "I like Italian food."
+     ],
+     "answer_index": 0,
+     "explanation_ko": "확인 여부를 묻는 질문에는 Yes + 근거가 맞습니다.",
+     "error_tag": "response-confirm",
+     "id": "TOEFL-046-Q2"
+    },
+    {
+     "type": "single_choice",
+     "stem": "What would you recommend for a beginner?",
+     "choices": [
+      "I'd suggest the introductory course.",
+      "Yes, I'm a beginner.",
+      "The course ended last week.",
+      "It is on the third floor."
+     ],
+     "answer_index": 0,
+     "explanation_ko": "조언을 구하는 질문에는 I'd suggest ... 로 답합니다.",
+     "error_tag": "response-recommend",
+     "id": "TOEFL-046-Q3"
+    },
+    {
+     "type": "single_choice",
+     "stem": "Do you have an alternative time on Friday?",
+     "choices": [
+      "Unfortunately, Friday is unavailable, but Thursday works.",
+      "The clock is on the wall.",
+      "I usually work on Fridays.",
+      "It starts at the library."
+     ],
+     "answer_index": 0,
+     "explanation_ko": "가능한 시간을 묻는 질문에 불가 사유와 대안 시간을 말한 응답이 알맞습니다.",
+     "error_tag": "response-alternative",
+     "id": "TOEFL-046-Q4"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 알맞은 한 단어를 쓰세요: Would you like another copy? — No, thank you. One is ___.",
+     "answer_text": "enough",
+     "accepted_answers": [
+      "enough"
+     ],
+     "explanation_ko": "한 부면 충분하다는 One is enough. 입니다.",
+     "error_tag": "response-typing-enough",
+     "id": "TOEFL-046-Q5"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 알맞은 한 단어를 쓰세요(과거형): Did you submit the form? — Yes, I ___ it in this morning.",
+     "answer_text": "turned",
+     "accepted_answers": [
+      "turned"
+     ],
+     "explanation_ko": "turn in 은 '제출하다'이고 과거형은 turned in 입니다.",
+     "error_tag": "response-typing-turned",
+     "id": "TOEFL-046-Q6"
+    }
+   ],
+   "output_task": {
+    "prompt_ko": "스터디 그룹 초대를 정중히 거절하는 응답을 이유를 넣어 한두 문장으로 써 보세요.",
+    "example_answer_en": "Thank you for inviting me. I'd love to join, but I have a class at that time.",
+    "note_ko": "예시 정답만 가능한 것은 아닙니다."
+   },
+   "publish_date": "2026-12-08",
+   "estimated_minutes": 15,
+   "content_kind": "original_practice",
+   "review_status": "draft",
+   "revision": {
+    "version": 1,
+    "last_revised": "2026-12-08"
+   }
   }
  ]
 }

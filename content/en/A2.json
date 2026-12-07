@@ -10061,6 +10061,202 @@
     "version": 1,
     "last_revised": "2026-12-07"
    }
+  },
+  {
+   "id": "A2-052",
+   "level": "A2",
+   "track": "general",
+   "day": 52,
+   "title_ko": "made of / made from / used for: 물건의 재료와 쓰임 말하기",
+   "objective_ko": "물건이 무엇으로 만들어졌고 무엇에 쓰이는지 made of / made from / used for 로 묻고 답한다.",
+   "reference_sources": [
+    {
+     "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2",
+     "publisher": "British Council",
+     "supports": "문법 학습 주제",
+     "checked_at": "2026-12-08"
+    }
+   ],
+   "grammar": {
+    "explanation_ko": "물건을 설명할 때는 재료와 쓰임을 말합니다. ① be made of + 재료: 재료의 모습이 그대로 남아 있을 때 — This table is made of wood. ② be made from + 재료: 만드는 과정에서 재료가 바뀔 때 — Paper is made from wood. ③ be made in + 장소: 어디서 만들었는지 — These shoes are made in Italy. ④ be used for + 명사 / -ing: 쓰임 — A knife is used for cutting food. 질문은 What is it made of? / What is it used for? 입니다. for 뒤의 동사는 -ing 로 바꿉니다.",
+    "common_mistake_ko": "This table is made by wood.(X) → This table is made of wood. / A key is used for open doors.(X) → A key is used for opening doors. / What is it made for?(X, 재료를 묻는 말) → What is it made of? / Paper is made of from wood.(X) → Paper is made from wood."
+   },
+   "vocabulary": [
+    {
+     "word": "wood",
+     "part_of_speech": "명사",
+     "meaning_ko": "나무(재료)",
+     "example_en": "This table is made of wood.",
+     "example_ko": "이 탁자는 나무로 만들어졌어요."
+    },
+    {
+     "word": "metal",
+     "part_of_speech": "명사",
+     "meaning_ko": "금속",
+     "example_en": "The key is made of metal.",
+     "example_ko": "열쇠는 금속으로 만들어졌어요."
+    },
+    {
+     "word": "plastic",
+     "part_of_speech": "명사",
+     "meaning_ko": "플라스틱",
+     "example_en": "This bottle is made of plastic.",
+     "example_ko": "이 병은 플라스틱으로 만들어졌어요."
+    },
+    {
+     "word": "leather",
+     "part_of_speech": "명사",
+     "meaning_ko": "가죽",
+     "example_en": "My bag is made of leather.",
+     "example_ko": "내 가방은 가죽으로 만들어졌어요."
+    },
+    {
+     "word": "wool",
+     "part_of_speech": "명사",
+     "meaning_ko": "양모, 털실",
+     "example_en": "This sweater is made of wool.",
+     "example_ko": "이 스웨터는 양모로 만들어졌어요."
+    },
+    {
+     "word": "cotton",
+     "part_of_speech": "명사",
+     "meaning_ko": "면",
+     "example_en": "My shirt is made of cotton.",
+     "example_ko": "내 셔츠는 면으로 만들어졌어요."
+    }
+   ],
+   "examples": [
+    {
+     "en": "This table is made of wood.",
+     "ko": "이 탁자는 나무로 만들어졌어요."
+    },
+    {
+     "en": "My bag is made of leather.",
+     "ko": "내 가방은 가죽으로 만들어졌어요."
+    },
+    {
+     "en": "Paper is made from wood.",
+     "ko": "종이는 나무로 만들어요."
+    },
+    {
+     "en": "This sweater is made of wool.",
+     "ko": "이 스웨터는 양모로 만들어졌어요."
+    },
+    {
+     "en": "What is this spoon made of?",
+     "ko": "이 숟가락은 무엇으로 만들어졌어요?"
+    },
+    {
+     "en": "A knife is used for cutting food.",
+     "ko": "칼은 음식을 자르는 데 쓰여요."
+    },
+    {
+     "en": "What is a key used for?",
+     "ko": "열쇠는 무엇에 쓰여요?"
+    },
+    {
+     "en": "These shoes are made in Italy.",
+     "ko": "이 신발은 이탈리아에서 만들어졌어요."
+    },
+    {
+     "en": "My shirt is made of cotton.",
+     "ko": "내 셔츠는 면으로 만들어졌어요."
+    }
+   ],
+   "questions": [
+    {
+     "type": "single_choice",
+     "stem": "This chair is ___ metal.",
+     "choices": [
+      "made of",
+      "made in",
+      "used for",
+      "made to"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "재료를 말할 때는 be made of 를 씁니다.",
+     "error_tag": "made-of",
+     "id": "A2-052-Q1"
+    },
+    {
+     "type": "single_choice",
+     "stem": "Paper is made ___ wood. (만드는 과정에서 재료가 바뀜)",
+     "choices": [
+      "from",
+      "for",
+      "at",
+      "by"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "재료가 다른 것으로 바뀌면 made from 을 씁니다.",
+     "error_tag": "made-from",
+     "id": "A2-052-Q2"
+    },
+    {
+     "type": "single_choice",
+     "stem": "A pen is used ___ writing.",
+     "choices": [
+      "for",
+      "of",
+      "from",
+      "in"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "쓰임은 used for + -ing 입니다.",
+     "error_tag": "used-for",
+     "id": "A2-052-Q3"
+    },
+    {
+     "type": "single_choice",
+     "stem": "'It is made of plastic.' 이라는 대답에 알맞은 질문은?",
+     "choices": [
+      "What is it made of?",
+      "What is it used for?",
+      "Where is it made?",
+      "Who made it?"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "재료를 묻는 질문은 What is it made of? 입니다.",
+     "error_tag": "made-question",
+     "id": "A2-052-Q4"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 알맞은 한 단어를 쓰세요: A key is used ___ opening doors.",
+     "answer_text": "for",
+     "accepted_answers": [
+      "for"
+     ],
+     "explanation_ko": "쓰임을 말할 때는 used for + -ing 입니다.",
+     "error_tag": "used-for-typing",
+     "id": "A2-052-Q5"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 알맞은 한 단어를 쓰세요: My jacket is made ___ leather. (of 또는 from 모두 가능)",
+     "answer_text": "of",
+     "accepted_answers": [
+      "of",
+      "from"
+     ],
+     "explanation_ko": "가죽 재킷은 재료가 그대로 보이므로 of 가 자연스럽고, from 도 쓸 수 있습니다.",
+     "error_tag": "made-of-typing",
+     "id": "A2-052-Q6"
+    }
+   ],
+   "output_task": {
+    "prompt_ko": "주변 물건 하나를 골라 재료(made of)와 쓰임(used for)을 한 문장씩 써 보세요.",
+    "example_answer_en": "My desk is made of wood. A desk is used for studying.",
+    "note_ko": "예시 정답만 가능한 것은 아닙니다."
+   },
+   "publish_date": "2026-12-08",
+   "estimated_minutes": 15,
+   "content_kind": "original_practice",
+   "review_status": "draft",
+   "revision": {
+    "version": 1,
+    "last_revised": "2026-12-08"
+   }
   }
  ]
 }

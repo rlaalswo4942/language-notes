@@ -8798,6 +8798,201 @@
     "version": 1,
     "last_revised": "2026-12-07"
    }
+  },
+  {
+   "id": "TOEIC-046",
+   "level": "TOEIC",
+   "track": "toeic",
+   "day": 46,
+   "title_ko": "TOEIC Part 5: 명사 + 전치사 짝 increase in / demand for / reason for / access to / reply to / solution to",
+   "objective_ko": "명사 뒤에 붙는 전치사 짝을 알고 Part 5 빈칸에서 알맞은 전치사를 고른다.",
+   "reference_sources": [
+    {
+     "url": "https://www.ets.org/toeic/about/listening-reading.html",
+     "publisher": "ETS",
+     "supports": "공식 시험 형식",
+     "checked_at": "2026-12-08"
+    }
+   ],
+   "grammar": {
+    "explanation_ko": "TOEIC L&R Part 5에서는 명사와 짝을 이루는 전치사가 자주 나옵니다(비공식 자체 연습이며 ETS 문항이 아닙니다). 자주 나오는 짝: an increase in sales(매출 증가) / a decrease in costs / demand for + 명사(~에 대한 수요) / the reason for + 명사(~의 이유) / access to + 명사(~에 대한 접근) / a reply to + 명사(~에 대한 답) / a solution to + 문제(~의 해결책) / a need for + 명사. 풀이 순서는 ① 빈칸 바로 앞 명사를 확인 ② 그 명사와 외워 둔 짝 찾기 ③ 뜻이 비슷해 보이는 전치사(of, about)를 지우기입니다. 점수 예측과는 무관합니다.",
+    "common_mistake_ko": "an increase of sales(X) → an increase in sales / demand to electric cars(X) → demand for electric cars / access for the files(X, 파일에 접근) → access to the files / a reply of my email(X) → a reply to my email / a solution of the problem(X) → a solution to the problem"
+   },
+   "vocabulary": [
+    {
+     "word": "increase",
+     "part_of_speech": "명사",
+     "meaning_ko": "증가",
+     "example_en": "There was an increase in sales last month.",
+     "example_ko": "지난달에 매출이 늘었어요."
+    },
+    {
+     "word": "demand",
+     "part_of_speech": "명사",
+     "meaning_ko": "수요",
+     "example_en": "The demand for electric cars is growing.",
+     "example_ko": "전기차 수요가 늘고 있어요."
+    },
+    {
+     "word": "reason",
+     "part_of_speech": "명사",
+     "meaning_ko": "이유",
+     "example_en": "What is the reason for the delay?",
+     "example_ko": "지연 이유가 무엇인가요?"
+    },
+    {
+     "word": "access",
+     "part_of_speech": "명사",
+     "meaning_ko": "접근(권한)",
+     "example_en": "Employees have access to the shared files.",
+     "example_ko": "직원들은 공유 파일에 접근할 수 있어요."
+    },
+    {
+     "word": "reply",
+     "part_of_speech": "명사",
+     "meaning_ko": "답장, 응답",
+     "example_en": "We have not received a reply to our request.",
+     "example_ko": "우리 요청에 대한 답을 받지 못했어요."
+    },
+    {
+     "word": "solution",
+     "part_of_speech": "명사",
+     "meaning_ko": "해결책",
+     "example_en": "The team is looking for a solution to the problem.",
+     "example_ko": "팀은 그 문제의 해결책을 찾고 있어요."
+    }
+   ],
+   "examples": [
+    {
+     "en": "There was an increase in sales last month.",
+     "ko": "지난달에 매출이 늘었어요."
+    },
+    {
+     "en": "The demand for electric cars is growing.",
+     "ko": "전기차 수요가 늘고 있어요."
+    },
+    {
+     "en": "What is the reason for the delay?",
+     "ko": "지연 이유가 무엇인가요?"
+    },
+    {
+     "en": "Employees have access to the shared files.",
+     "ko": "직원들은 공유 파일에 접근할 수 있어요."
+    },
+    {
+     "en": "We have not received a reply to our request.",
+     "ko": "우리 요청에 대한 답을 받지 못했어요."
+    },
+    {
+     "en": "The team is looking for a solution to the problem.",
+     "ko": "팀은 그 문제의 해결책을 찾고 있어요."
+    },
+    {
+     "en": "A decrease in costs helped the company.",
+     "ko": "비용 감소가 회사에 도움이 되었어요."
+    },
+    {
+     "en": "There is a growing need for skilled workers.",
+     "ko": "숙련된 직원에 대한 필요가 커지고 있어요."
+    },
+    {
+     "en": "Thank you for your reply to my email.",
+     "ko": "제 이메일에 답해 주셔서 감사합니다."
+    }
+   ],
+   "questions": [
+    {
+     "type": "single_choice",
+     "stem": "There has been a sharp increase ___ online orders.",
+     "choices": [
+      "in",
+      "for",
+      "to",
+      "at"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "'~의 증가'는 increase in 입니다.",
+     "error_tag": "noun-prep-increase",
+     "id": "TOEIC-046-Q1"
+    },
+    {
+     "type": "single_choice",
+     "stem": "The demand ___ fresh vegetables is high.",
+     "choices": [
+      "for",
+      "to",
+      "in",
+      "with"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "'~에 대한 수요'는 demand for 입니다.",
+     "error_tag": "noun-prep-demand",
+     "id": "TOEIC-046-Q2"
+    },
+    {
+     "type": "single_choice",
+     "stem": "Staff members now have access ___ the new database.",
+     "choices": [
+      "to",
+      "for",
+      "of",
+      "in"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "'~에 대한 접근'은 access to 입니다.",
+     "error_tag": "noun-prep-access",
+     "id": "TOEIC-046-Q3"
+    },
+    {
+     "type": "single_choice",
+     "stem": "The engineers found a solution ___ the printer problem.",
+     "choices": [
+      "to",
+      "at",
+      "on",
+      "by"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "'~의 해결책'은 solution to 입니다.",
+     "error_tag": "noun-prep-solution",
+     "id": "TOEIC-046-Q4"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 알맞은 한 단어를 쓰세요: Please explain the reason ___ the schedule change.",
+     "answer_text": "for",
+     "accepted_answers": [
+      "for"
+     ],
+     "explanation_ko": "'~의 이유'는 reason for 입니다.",
+     "error_tag": "noun-prep-reason-typing",
+     "id": "TOEIC-046-Q5"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 알맞은 한 단어를 쓰세요: Thank you for your quick reply ___ my message.",
+     "answer_text": "to",
+     "accepted_answers": [
+      "to"
+     ],
+     "explanation_ko": "'~에 대한 답'은 reply to 입니다.",
+     "error_tag": "noun-prep-reply-typing",
+     "id": "TOEIC-046-Q6"
+    }
+   ],
+   "output_task": {
+    "prompt_ko": "increase in 과 demand for 를 하나씩 넣어 업무 상황의 문장 두 개를 써 보세요.",
+    "example_answer_en": "There was an increase in online sales. The demand for our new product is growing.",
+    "note_ko": "예시 정답만 가능한 것은 아닙니다."
+   },
+   "publish_date": "2026-12-08",
+   "estimated_minutes": 15,
+   "content_kind": "original_practice",
+   "review_status": "draft",
+   "revision": {
+    "version": 1,
+    "last_revised": "2026-12-08"
+   }
   }
  ]
 }
