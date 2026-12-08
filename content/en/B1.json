@@ -9127,6 +9127,201 @@
     "version": 1,
     "last_revised": "2026-12-08"
    }
+  },
+  {
+   "id": "B1-048",
+   "level": "B1",
+   "track": "general",
+   "day": 48,
+   "title_ko": "-ed / -ing 형용사: bored / boring, surprised / surprising",
+   "objective_ko": "감정을 느끼는 사람에는 -ed 형용사를, 감정을 일으키는 사물·상황에는 -ing 형용사를 구별해 쓴다.",
+   "reference_sources": [
+    {
+     "url": "https://learnenglish.britishcouncil.org/grammar/intermediate-to-upper-intermediate",
+     "publisher": "British Council",
+     "supports": "문법 학습 주제",
+     "checked_at": "2026-12-09"
+    }
+   ],
+   "grammar": {
+    "explanation_ko": "감정을 나타내는 동사에서 나온 형용사는 두 가지입니다. ① -ed 형용사: 감정을 느끼는 사람의 상태 — I was bored. / She felt confused. ② -ing 형용사: 그런 감정을 일으키는 사물·사람·상황의 성질 — The film was boring. / The instructions were confusing. 같은 상황이라도 말하는 대상이 사람이면 -ed, 일이면 -ing 입니다: The news was surprising, so I was surprised. 감정의 이유를 덧붙일 때 -ed 뒤에는 전치사가 자주 옵니다: surprised at/by, disappointed with/in, annoyed with(사람)/at(일). 정도 부사는 very 를 써서 very tired, very tiring 처럼 말합니다.",
+    "common_mistake_ko": "The lesson was bored.(X) → The lesson was boring. / I am very boring about the news.(X, 내가 지루한 사람이 됨) → I am very bored with it. / She was surprising by the result.(X) → She was surprised by the result. / It was a confused map.(X) → It was a confusing map."
+   },
+   "vocabulary": [
+    {
+     "word": "surprising",
+     "part_of_speech": "형용사",
+     "meaning_ko": "놀라운",
+     "example_en": "The news was surprising.",
+     "example_ko": "그 소식은 놀라웠어요."
+    },
+    {
+     "word": "confused",
+     "part_of_speech": "형용사",
+     "meaning_ko": "혼란스러워하는",
+     "example_en": "I felt confused after the long meeting.",
+     "example_ko": "긴 회의 뒤에 나는 혼란스러웠어요."
+    },
+    {
+     "word": "annoying",
+     "part_of_speech": "형용사",
+     "meaning_ko": "짜증 나게 하는",
+     "example_en": "It is annoying when the bus is late.",
+     "example_ko": "버스가 늦으면 짜증 나요."
+    },
+    {
+     "word": "disappointed",
+     "part_of_speech": "형용사",
+     "meaning_ko": "실망한",
+     "example_en": "She was disappointed with her test result.",
+     "example_ko": "그녀는 시험 결과에 실망했어요."
+    },
+    {
+     "word": "exhausted",
+     "part_of_speech": "형용사",
+     "meaning_ko": "녹초가 된",
+     "example_en": "After the long run, I was exhausted.",
+     "example_ko": "긴 달리기 뒤에 나는 녹초가 됐어요."
+    },
+    {
+     "word": "exhausting",
+     "part_of_speech": "형용사",
+     "meaning_ko": "몹시 지치게 하는",
+     "example_en": "The hike was exhausting.",
+     "example_ko": "그 등산은 몹시 힘들었어요."
+    }
+   ],
+   "examples": [
+    {
+     "en": "The news was surprising.",
+     "ko": "그 소식은 놀라웠어요."
+    },
+    {
+     "en": "I was surprised by the news.",
+     "ko": "나는 그 소식에 놀랐어요."
+    },
+    {
+     "en": "The instructions were confusing, so I felt confused.",
+     "ko": "설명서가 헷갈리게 쓰여서 나는 혼란스러웠어요."
+    },
+    {
+     "en": "It is annoying when the bus is late.",
+     "ko": "버스가 늦으면 짜증 나요."
+    },
+    {
+     "en": "She was disappointed with her test result.",
+     "ko": "그녀는 시험 결과에 실망했어요."
+    },
+    {
+     "en": "The result was disappointing.",
+     "ko": "그 결과는 실망스러웠어요."
+    },
+    {
+     "en": "After the long run, I was exhausted.",
+     "ko": "긴 달리기 뒤에 나는 녹초가 됐어요."
+    },
+    {
+     "en": "The run was exhausting.",
+     "ko": "그 달리기는 몹시 힘들었어요."
+    },
+    {
+     "en": "The film was boring, and I was bored.",
+     "ko": "그 영화는 지루했고 나도 지루했어요."
+    }
+   ],
+   "questions": [
+    {
+     "type": "single_choice",
+     "stem": "The lesson was so ___ that I fell asleep.",
+     "choices": [
+      "boring",
+      "bored",
+      "bore",
+      "boredom"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "수업이 지루함을 일으키므로 -ing 형용사 boring 입니다.",
+     "error_tag": "ing-boring",
+     "id": "B1-048-Q1"
+    },
+    {
+     "type": "single_choice",
+     "stem": "I was very ___ with my test result.",
+     "choices": [
+      "disappointed",
+      "disappointing",
+      "disappoint",
+      "disappointment"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "결과에 실망한 사람의 감정이므로 disappointed 입니다.",
+     "error_tag": "ed-disappointed",
+     "id": "B1-048-Q2"
+    },
+    {
+     "type": "single_choice",
+     "stem": "The instructions were ___, so many students asked questions.",
+     "choices": [
+      "confusing",
+      "confused",
+      "confuse",
+      "confusion"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "설명서가 헷갈리게 만드는 성질이므로 confusing 입니다.",
+     "error_tag": "ing-confusing",
+     "id": "B1-048-Q3"
+    },
+    {
+     "type": "single_choice",
+     "stem": "He felt ___ after the long hike.",
+     "choices": [
+      "exhausted",
+      "exhausting",
+      "exhaust",
+      "exhaustion"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "등산 뒤에 느낀 상태이므로 exhausted 입니다.",
+     "error_tag": "ed-exhausted",
+     "id": "B1-048-Q4"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 알맞은 형태를 쓰세요: My sister was very ___ (annoy) when the bus was late.",
+     "answer_text": "annoyed",
+     "accepted_answers": [
+      "annoyed"
+     ],
+     "explanation_ko": "버스가 늦어 짜증을 느낀 사람은 annoyed 입니다.",
+     "error_tag": "ed-annoyed-typing",
+     "id": "B1-048-Q5"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 알맞은 형태를 쓰세요: The long hike was ___ (exhaust).",
+     "answer_text": "exhausting",
+     "accepted_answers": [
+      "exhausting"
+     ],
+     "explanation_ko": "등산이 지치게 만드는 성질이므로 exhausting 입니다.",
+     "error_tag": "ing-exhausting-typing",
+     "id": "B1-048-Q6"
+    }
+   ],
+   "output_task": {
+    "prompt_ko": "최근에 본 영화나 읽은 책을 -ing 형용사로 평가하고, 그때 내 기분을 -ed 형용사로 말하는 문장 두 개를 써 보세요.",
+    "example_answer_en": "The film was boring. I was bored.",
+    "note_ko": "예시 정답만 가능한 것은 아닙니다."
+   },
+   "publish_date": "2026-12-09",
+   "estimated_minutes": 15,
+   "content_kind": "original_practice",
+   "review_status": "draft",
+   "revision": {
+    "version": 1,
+    "last_revised": "2026-12-09"
+   }
   }
  ]
 }

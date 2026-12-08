@@ -10263,6 +10263,201 @@
     "version": 1,
     "last_revised": "2026-12-08"
    }
+  },
+  {
+   "id": "B2-053",
+   "level": "B2",
+   "track": "general",
+   "day": 53,
+   "title_ko": "명사화: decide → decision / improve → improvement / aware → awareness",
+   "objective_ko": "동사·형용사를 -ion, -ment, -ness, -ity, -ance, -al 명사로 바꿔 쓰고 글의 문장을 간결하게 만든다.",
+   "reference_sources": [
+    {
+     "url": "https://learnenglish.britishcouncil.org/grammar/b1-b2",
+     "publisher": "British Council",
+     "supports": "문법 학습 주제",
+     "checked_at": "2026-12-09"
+    }
+   ],
+   "grammar": {
+    "explanation_ko": "쓰기에서는 동사나 형용사를 명사로 바꾸면 문장이 간결해지고 격식 있게 읽힙니다. 자주 쓰는 어미: ① -ion: decide → decision ② -ment: improve → improvement, develop → development ③ -ness: aware → awareness ④ -ity: able → ability ⑤ -ance: perform → performance ⑥ -al: arrive → arrival, refuse → refusal. 예: We decided to move the office quickly. → The decision to move the office was made quickly. 명사로 바꾸면 an, the, 형용사(an important decision), of 구문(the arrival of the guests)과 함께 쓰입니다. 어미는 규칙이 아니라 단어마다 정해져 있으므로 사전으로 확인하며 익힙니다.",
+    "common_mistake_ko": "She made an important decide.(X) → decision / There is an improve in sales.(X) → an improvement in sales / People lack aware of the risks.(X) → awareness of the risks / Her able to speak three languages helped her.(X) → Her ability to speak three languages helped her."
+   },
+   "vocabulary": [
+    {
+     "word": "decision",
+     "part_of_speech": "명사",
+     "meaning_ko": "결정",
+     "example_en": "The company made a quick decision.",
+     "example_ko": "회사는 빠르게 결정을 내렸어요."
+    },
+    {
+     "word": "improvement",
+     "part_of_speech": "명사",
+     "meaning_ko": "향상, 개선",
+     "example_en": "There has been a steady improvement in customer satisfaction.",
+     "example_ko": "고객 만족도가 꾸준히 좋아졌어요."
+    },
+    {
+     "word": "awareness",
+     "part_of_speech": "명사",
+     "meaning_ko": "인식, 알고 있음",
+     "example_en": "Public awareness of climate change has grown.",
+     "example_ko": "기후 변화에 대한 대중의 인식이 커졌어요."
+    },
+    {
+     "word": "ability",
+     "part_of_speech": "명사",
+     "meaning_ko": "능력",
+     "example_en": "Her ability to stay calm helped the team.",
+     "example_ko": "침착함을 유지하는 그녀의 능력이 팀에 도움이 됐어요."
+    },
+    {
+     "word": "performance",
+     "part_of_speech": "명사",
+     "meaning_ko": "공연, 성과",
+     "example_en": "The actor's performance impressed the critics.",
+     "example_ko": "그 배우의 연기는 비평가들에게 깊은 인상을 줬어요."
+    },
+    {
+     "word": "arrival",
+     "part_of_speech": "명사",
+     "meaning_ko": "도착",
+     "example_en": "The arrival of the new manager changed the atmosphere.",
+     "example_ko": "새 매니저의 부임이 분위기를 바꿨어요."
+    }
+   ],
+   "examples": [
+    {
+     "en": "The company made a quick decision to move the office.",
+     "ko": "회사는 사무실을 옮기기로 빠르게 결정했어요."
+    },
+    {
+     "en": "There has been a steady improvement in customer satisfaction.",
+     "ko": "고객 만족도가 꾸준히 좋아졌어요."
+    },
+    {
+     "en": "Public awareness of climate change has grown.",
+     "ko": "기후 변화에 대한 대중의 인식이 커졌어요."
+    },
+    {
+     "en": "Her ability to stay calm helped the team.",
+     "ko": "침착함을 유지하는 그녀의 능력이 팀에 도움이 됐어요."
+    },
+    {
+     "en": "The actor's performance impressed the critics.",
+     "ko": "그 배우의 연기는 비평가들에게 깊은 인상을 줬어요."
+    },
+    {
+     "en": "The arrival of the new manager changed the atmosphere.",
+     "ko": "새 매니저의 부임이 분위기를 바꿨어요."
+    },
+    {
+     "en": "The development of new technology takes time.",
+     "ko": "새 기술의 개발에는 시간이 걸려요."
+    },
+    {
+     "en": "His failure to reply caused a delay.",
+     "ko": "그가 답하지 못한 것이 지연을 일으켰어요."
+    },
+    {
+     "en": "The refusal of the offer surprised everyone.",
+     "ko": "제안을 거절한 일은 모두를 놀라게 했어요."
+    }
+   ],
+   "questions": [
+    {
+     "type": "single_choice",
+     "stem": "She made an important ___ about her career.",
+     "choices": [
+      "decision",
+      "decide",
+      "decisive",
+      "deciding"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "an important 뒤에는 명사가 옵니다. decide 의 명사형은 decision 입니다.",
+     "error_tag": "nominal-decision",
+     "id": "B2-053-Q1"
+    },
+    {
+     "type": "single_choice",
+     "stem": "Teachers have noticed an ___ in students' reading skills.",
+     "choices": [
+      "improvement",
+      "improve",
+      "improving",
+      "improved"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "an 뒤에는 명사가 오고, improve 의 명사형은 improvement 입니다.",
+     "error_tag": "nominal-improvement",
+     "id": "B2-053-Q2"
+    },
+    {
+     "type": "single_choice",
+     "stem": "Many people lack ___ of the risks.",
+     "choices": [
+      "awareness",
+      "aware",
+      "awarely",
+      "awareing"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "lack 뒤에는 명사가 옵니다. aware 의 명사형은 awareness 입니다.",
+     "error_tag": "nominal-awareness",
+     "id": "B2-053-Q3"
+    },
+    {
+     "type": "single_choice",
+     "stem": "Her ___ to speak three languages helped her get the job.",
+     "choices": [
+      "ability",
+      "able",
+      "ably",
+      "enable"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "소유격 뒤에는 명사가 옵니다. able 의 명사형은 ability 입니다.",
+     "error_tag": "nominal-ability",
+     "id": "B2-053-Q4"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 알맞은 명사를 쓰세요: The ___ (arrive) of the guests was delayed by the rain.",
+     "answer_text": "arrival",
+     "accepted_answers": [
+      "arrival"
+     ],
+     "explanation_ko": "arrive 의 명사형은 arrival 입니다.",
+     "error_tag": "nominal-arrival-typing",
+     "id": "B2-053-Q5"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 알맞은 명사를 쓰세요: The band's ___ (perform) last night was excellent.",
+     "answer_text": "performance",
+     "accepted_answers": [
+      "performance"
+     ],
+     "explanation_ko": "perform 의 명사형은 performance 입니다.",
+     "error_tag": "nominal-performance-typing",
+     "id": "B2-053-Q6"
+    }
+   ],
+   "output_task": {
+    "prompt_ko": "We decided to start early. 를 decision 을 넣은 명사 구문 문장으로 바꿔 써 보세요.",
+    "example_answer_en": "The decision to start early was made yesterday.",
+    "note_ko": "예시 정답만 가능한 것은 아닙니다."
+   },
+   "publish_date": "2026-12-09",
+   "estimated_minutes": 15,
+   "content_kind": "original_practice",
+   "review_status": "draft",
+   "revision": {
+    "version": 1,
+    "last_revised": "2026-12-09"
+   }
   }
  ]
 }

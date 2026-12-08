@@ -10257,6 +10257,201 @@
     "version": 1,
     "last_revised": "2026-12-08"
    }
+  },
+  {
+   "id": "A2-053",
+   "level": "A2",
+   "track": "general",
+   "day": 53,
+   "title_ko": "else: Anything else? / What else? / somewhere else",
+   "objective_ko": "anything else, who else, somewhere else 처럼 else 를 알맞은 자리에 넣어 ‘그 밖의’ 사람·물건·장소를 말한다.",
+   "reference_sources": [
+    {
+     "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2",
+     "publisher": "British Council",
+     "supports": "문법 학습 주제",
+     "checked_at": "2026-12-09"
+    }
+   ],
+   "grammar": {
+    "explanation_ko": "else 는 ‘그 밖의, 다른’이라는 뜻으로 someone, anything, who, what, somewhere 같은 말 바로 뒤에 둡니다. Would you like anything else?(다른 것 더 필요하세요?) / What else do you need?(그 밖에 뭐가 필요해요?) / Who else is coming?(그 밖에 누가 와요?) / Let's go somewhere else.(다른 곳에 가요.) 사람 뒤에서 소유를 나타낼 때는 someone else's bag 처럼 else 뒤에 's 를 붙입니다. 장소 말 somewhere(어딘가에), anywhere(어디에도·어디든), nowhere(아무 데도 ~ 없는), everywhere(어디에나)는 앞에 to 를 붙이지 않습니다: I went somewhere. / Did you go anywhere? 부정문에서는 anywhere 를 쓰고, nowhere 는 이미 부정의 뜻이라 not 과 함께 쓰지 않습니다.",
+    "common_mistake_ko": "Anything other?(X, ‘더 필요한 것’은) → Anything else? / else anything(X) → anything else (else 는 뒤에) / I didn't go nowhere.(X) → I didn't go anywhere. 또는 I went nowhere. / I went to somewhere.(X) → I went somewhere."
+   },
+   "vocabulary": [
+    {
+     "word": "else",
+     "part_of_speech": "부사",
+     "meaning_ko": "그 밖의, 다른",
+     "example_en": "What else do you need?",
+     "example_ko": "그 밖에 뭐가 필요해요?"
+    },
+    {
+     "word": "somewhere",
+     "part_of_speech": "부사",
+     "meaning_ko": "어딘가(에)",
+     "example_en": "Let's go somewhere quiet.",
+     "example_ko": "어딘가 조용한 곳에 가요."
+    },
+    {
+     "word": "anywhere",
+     "part_of_speech": "부사",
+     "meaning_ko": "어디에도, 어디든",
+     "example_en": "I didn't go anywhere last Sunday.",
+     "example_ko": "나는 지난 일요일에 어디에도 가지 않았어요."
+    },
+    {
+     "word": "nowhere",
+     "part_of_speech": "부사",
+     "meaning_ko": "아무 데도 ~ 없다",
+     "example_en": "There is nowhere to sit.",
+     "example_ko": "앉을 곳이 없어요."
+    },
+    {
+     "word": "everywhere",
+     "part_of_speech": "부사",
+     "meaning_ko": "어디에나, 곳곳에",
+     "example_en": "I looked everywhere for my keys.",
+     "example_ko": "나는 열쇠를 찾으려고 곳곳을 봤어요."
+    },
+    {
+     "word": "anyone",
+     "part_of_speech": "대명사",
+     "meaning_ko": "누구든, 아무도(부정문)",
+     "example_en": "Does anyone know the answer?",
+     "example_ko": "누구 답을 아는 사람 있어요?"
+    }
+   ],
+   "examples": [
+    {
+     "en": "Would you like anything else?",
+     "ko": "다른 것 더 필요하세요?"
+    },
+    {
+     "en": "What else do you need?",
+     "ko": "그 밖에 뭐가 필요해요?"
+    },
+    {
+     "en": "This cafe is full. Let's go somewhere else.",
+     "ko": "이 카페는 꽉 찼어요. 다른 곳에 가요."
+    },
+    {
+     "en": "Did you go anywhere last weekend?",
+     "ko": "지난 주말에 어디 갔어요?"
+    },
+    {
+     "en": "I didn't go anywhere. I stayed at home.",
+     "ko": "어디에도 안 갔어요. 집에 있었어요."
+    },
+    {
+     "en": "The bus is full. There is nowhere to sit.",
+     "ko": "버스가 꽉 찼어요. 앉을 곳이 없어요."
+    },
+    {
+     "en": "I looked everywhere, but I can't find my phone.",
+     "ko": "곳곳을 찾아봤지만 내 휴대폰을 못 찾겠어요."
+    },
+    {
+     "en": "Someone else took my pen.",
+     "ko": "다른 누군가가 내 펜을 가져갔어요."
+    },
+    {
+     "en": "Who else is coming to the party?",
+     "ko": "파티에 그 밖에 누가 와요?"
+    }
+   ],
+   "questions": [
+    {
+     "type": "single_choice",
+     "stem": "Would you like ___ else?",
+     "choices": [
+      "anything",
+      "nothing",
+      "nowhere",
+      "everywhere"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "else 는 anything 뒤에 와서 ‘다른 것’이 됩니다: Would you like anything else?",
+     "error_tag": "else-anything",
+     "id": "A2-053-Q1"
+    },
+    {
+     "type": "single_choice",
+     "stem": "I didn't go ___ last Sunday.",
+     "choices": [
+      "anywhere",
+      "nowhere",
+      "anyone",
+      "something"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "부정문에서 ‘어디에도’는 anywhere 입니다. nowhere 는 not 과 함께 쓰지 않습니다.",
+     "error_tag": "anywhere-negative",
+     "id": "A2-053-Q2"
+    },
+    {
+     "type": "single_choice",
+     "stem": "This cafe is full. Let's go somewhere ___.",
+     "choices": [
+      "else",
+      "other",
+      "another",
+      "others"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "somewhere 뒤에는 else 를 씁니다: somewhere else(다른 곳).",
+     "error_tag": "else-somewhere",
+     "id": "A2-053-Q3"
+    },
+    {
+     "type": "single_choice",
+     "stem": "I looked ___, but I couldn't find my phone.",
+     "choices": [
+      "everywhere",
+      "nowhere",
+      "anyone",
+      "someone"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "‘곳곳을 찾아봤다’는 looked everywhere 입니다.",
+     "error_tag": "everywhere",
+     "id": "A2-053-Q4"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 알맞은 한 단어를 쓰세요: Who ___ is coming to the party?",
+     "answer_text": "else",
+     "accepted_answers": [
+      "else"
+     ],
+     "explanation_ko": "‘그 밖에 누가’는 Who else 입니다.",
+     "error_tag": "else-who-typing",
+     "id": "A2-053-Q5"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 알맞은 한 단어를 쓰세요: The bus is full. There is ___ to sit.",
+     "answer_text": "nowhere",
+     "accepted_answers": [
+      "nowhere"
+     ],
+     "explanation_ko": "‘앉을 곳이 없다’는 There is nowhere to sit. 입니다.",
+     "error_tag": "nowhere-typing",
+     "id": "A2-053-Q6"
+    }
+   ],
+   "output_task": {
+    "prompt_ko": "Would you like anything else? 에 답하는 문장과 What else do you need? 에 답하는 문장을 써 보세요.",
+    "example_answer_en": "No, thank you. That's all. I need some water.",
+    "note_ko": "예시 정답만 가능한 것은 아닙니다."
+   },
+   "publish_date": "2026-12-09",
+   "estimated_minutes": 15,
+   "content_kind": "original_practice",
+   "review_status": "draft",
+   "revision": {
+    "version": 1,
+    "last_revised": "2026-12-09"
+   }
   }
  ]
 }

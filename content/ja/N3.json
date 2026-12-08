@@ -11394,6 +11394,224 @@
    "content_status": "draft",
    "schema_validation": "passed",
    "editor_note_ko": "AI 초안: 자동 형식 검사만 통과, 언어 교육자 검수 전. 단계 구분은 사이트 자체 기준이며 JLPT 공식 목록이 아님."
+  },
+  {
+   "id": "JP-N3-53",
+   "day_index": 53,
+   "week_index": 8,
+   "level": "N3",
+   "unit_id": "N3-W08",
+   "lesson_type": "new",
+   "title_ko": "〜ことに(は): 감정을 먼저 말하고 사실 전하기",
+   "objective_ko": "驚{おどろ}いたことに・残念{ざんねん}なことに 처럼 감정·평가를 먼저 말한 뒤 일어난 사실을 이어 말한다.",
+   "estimated_minutes": 15,
+   "prerequisite_lesson_ids": [
+    "JP-N3-52"
+   ],
+   "explanation_ko": "〜ことに(は)는 말하는 사람의 감정이나 평가를 먼저 밝히고, 뒤에 그 감정을 일으킨 사실을 말하는 표현입니다. 「驚{おどろ}いたことに、犯人{はんにん}は子{こ}どもだった。」처럼 ‘놀랍게도 ~했다’는 뜻이 됩니다. 접속은 동사 た형(驚{おどろ}いた), い형용사(嬉{うれ}しい), な형용사 + な(残念{ざんねん}な, 不思議{ふしぎ}な)에 ことに 가 붙습니다. 쓸 수 있는 말은 驚{おどろ}く・困{こま}る・残念{ざんねん}・不思議{ふしぎ}・嬉{うれ}しい・ありがたい 등 감정을 나타내는 말에 한정됩니다. 뒤에는 실제로 일어난 일을 말하며, ことには 로 강조하기도 합니다.",
+   "usage_notes": [
+    "동사 た형 + ことに(は): 驚{おどろ}いたことに / 困{こま}ったことに.",
+    "い형용사 + ことに(は): 嬉{うれ}しいことに / ありがたいことに.",
+    "な형용사 + な + ことに(は): 残念{ざんねん}なことに / 不思議{ふしぎ}なことに.",
+    "감정을 나타내는 말에만 쓰며, 뒤에는 사실을 이어 말한다."
+   ],
+   "common_mistakes": [
+    "残念{ざんねん}ことに、雨{あめ}が降{ふ}った(X) → 残念{ざんねん}なことに、雨{あめ}が降{ふ}った(O) — な형용사는 な 가 필요",
+    "嬉{うれ}しいなことに、合格{ごうかく}した(X) → 嬉{うれ}しいことに、合格{ごうかく}した(O) — い형용사에는 な 를 붙이지 않는다",
+    "困{こま}ったことが、鍵{かぎ}をなくした(X) → 困{こま}ったことに、鍵{かぎ}をなくした(O)"
+   ],
+   "new_items": [
+    {
+     "kind": "word",
+     "text": "驚{おどろ}く",
+     "reading_kana": "おどろく",
+     "reading_romanized": "odoroku",
+     "meaning_ko": "놀라다",
+     "part_of_speech": "동사",
+     "id": "w-JP-N3-53-01"
+    },
+    {
+     "kind": "word",
+     "text": "不思議{ふしぎ}",
+     "reading_kana": "ふしぎ",
+     "reading_romanized": "fushigi",
+     "meaning_ko": "이상함, 신기함",
+     "part_of_speech": "な형용사",
+     "id": "w-JP-N3-53-02"
+    },
+    {
+     "kind": "word",
+     "text": "困{こま}る",
+     "reading_kana": "こまる",
+     "reading_romanized": "komaru",
+     "meaning_ko": "곤란하다",
+     "part_of_speech": "동사",
+     "id": "w-JP-N3-53-03"
+    },
+    {
+     "kind": "word",
+     "text": "残念{ざんねん}",
+     "reading_kana": "ざんねん",
+     "reading_romanized": "zannen",
+     "meaning_ko": "유감스러움, 아쉬움",
+     "part_of_speech": "な형용사",
+     "id": "w-JP-N3-53-04"
+    },
+    {
+     "kind": "word",
+     "text": "意外{いがい}",
+     "reading_kana": "いがい",
+     "reading_romanized": "igai",
+     "meaning_ko": "의외",
+     "part_of_speech": "な형용사",
+     "id": "w-JP-N3-53-05"
+    },
+    {
+     "kind": "word",
+     "text": "ありがたい",
+     "reading_kana": "ありがたい",
+     "reading_romanized": "arigatai",
+     "meaning_ko": "고맙다",
+     "part_of_speech": "い형용사",
+     "id": "w-JP-N3-53-06"
+    }
+   ],
+   "examples": [
+    {
+     "japanese": "驚{おどろ}いたことに、財布{さいふ}は交番{こうばん}に届{とど}けられていた。",
+     "meaning_ko": "놀랍게도 지갑은 파출소에 맡겨져 있었다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "残念{ざんねん}なことに、雨{あめ}で遠足{えんそく}が中止{ちゅうし}になった。",
+     "meaning_ko": "아쉽게도 비 때문에 소풍이 취소되었다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "不思議{ふしぎ}なことに、あの夜{よる}の出来事{できごと}を誰{だれ}も覚{おぼ}えていなかった。",
+     "meaning_ko": "신기하게도 그날 밤의 일을 아무도 기억하지 못했다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "ありがたいことに、近所{きんじょ}の人{ひと}が荷物{にもつ}を運{はこ}んでくれた。",
+     "meaning_ko": "고맙게도 이웃 사람이 짐을 옮겨 주었다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "困{こま}ったことに、電車{でんしゃ}が止{と}まってしまった。",
+     "meaning_ko": "곤란하게도 전철이 멈춰 버렸다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "意外{いがい}なことに、無口{むくち}な兄{あに}が司会{しかい}をすることになった。",
+     "meaning_ko": "의외로 말수가 적은 형이 사회를 보게 되었다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "驚{おどろ}いたことに、彼女{かのじょ}は三{さん}か国語{こくご}を話{はな}せるそうだ。",
+     "meaning_ko": "놀랍게도 그녀는 3개 국어를 할 수 있다고 한다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "嬉{うれ}しいことに、希望{きぼう}していた大学{だいがく}に合格{ごうかく}した。",
+     "meaning_ko": "기쁘게도 희망하던 대학에 합격했다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "不思議{ふしぎ}なことに、薬{くすり}を飲{の}んでいないのに熱{ねつ}が下{さ}がった。",
+     "meaning_ko": "신기하게도 약을 먹지 않았는데 열이 내렸다.",
+     "explanation_ko": ""
+    }
+   ],
+   "exercises": [
+    {
+     "type": "single_choice",
+     "prompt_ko": "「（　）ことに、なくした 財布{さいふ}が 見{み}つかった。」 ‘기쁘게도’가 되도록 알맞은 말은?",
+     "options": [
+      "嬉{うれ}しい",
+      "嬉{うれ}しく",
+      "嬉{うれ}しさ",
+      "嬉{うれ}しくて"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "い형용사는 そのまま 〜ことに 에 이어집니다.",
+     "id": "JP-N3-53-Q1"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「（　）ことに、旅行{りょこう}が 中止{ちゅうし}になった。」 ‘아쉽게도’가 되도록 알맞은 말은?",
+     "options": [
+      "残念{ざんねん}な",
+      "残念{ざんねん}の",
+      "残念{ざんねん}",
+      "残念{ざんねん}だ"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "な형용사는 な 를 붙여 残念{ざんねん}なことに 가 됩니다.",
+     "id": "JP-N3-53-Q2"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「不思議{ふしぎ}なことに、薬{くすり}を 飲{の}まなくても 治{なお}った」의 뜻으로 알맞은 것은?",
+     "options": [
+      "신기하게도 약을 먹지 않아도 나았다",
+      "신기한 약을 먹었더니 나았다",
+      "약을 먹으면 나을 것이다",
+      "약이 없어서 나을 수 없었다"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "〜ことに 는 감정·평가를 먼저 말하는 표현이므로 ‘신기하게도’입니다.",
+     "id": "JP-N3-53-Q3"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「困{こま}った（　）、鍵{かぎ}を なくして しまった。」 ( )에 알맞은 말은?",
+     "options": [
+      "ことに",
+      "ことが",
+      "ことを",
+      "ことは"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "‘곤란하게도’는 困{こま}ったことに 입니다.",
+     "id": "JP-N3-53-Q4"
+    },
+    {
+     "type": "typing",
+     "prompt_ko": "「驚{おどろ}く」를 로마자로 입력하세요.",
+     "answer_text": "odoroku",
+     "accepted_answers": [
+      "odoroku"
+     ],
+     "explanation_ko": "驚く → おどろく(odoroku).",
+     "id": "JP-N3-53-Q5"
+    },
+    {
+     "type": "typing",
+     "prompt_ko": "「残念{ざんねん}」을 로마자로 입력하세요.",
+     "answer_text": "zannen",
+     "accepted_answers": [
+      "zannen",
+      "zannenn"
+     ],
+     "explanation_ko": "残念 → ざんねん(zannen).",
+     "id": "JP-N3-53-Q6"
+    }
+   ],
+   "review_offsets_days": [
+    1,
+    3,
+    7,
+    14,
+    30
+   ],
+   "source_refs": [
+    "JLPT_LEVELS",
+    "TADOKU"
+   ],
+   "content_status": "draft",
+   "schema_validation": "passed",
+   "editor_note_ko": "AI 초안: 자동 형식 검사만 통과, 언어 교육자 검수 전. 단계 구분은 사이트 자체 기준이며 JLPT 공식 목록이 아님."
   }
  ]
 }

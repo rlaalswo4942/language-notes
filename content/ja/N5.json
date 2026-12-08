@@ -11625,6 +11625,223 @@
    "content_status": "draft",
    "schema_validation": "passed",
    "editor_note_ko": "AI 초안: 자동 형식 검사만 통과, 언어 교육자 검수 전. 단계 구분은 사이트 자체 기준이며 JLPT 공식 목록이 아님."
+  },
+  {
+   "id": "JP-N5-54",
+   "day_index": 54,
+   "week_index": 8,
+   "level": "N5",
+   "unit_id": "N5-W08",
+   "lesson_type": "new",
+   "title_ko": "〜でしょう: 추측해서 말하기",
+   "objective_ko": "명사·형용사·동사 사전형 + でしょう 로 날씨나 사람의 행동을 추측해 말하고, 〜でしょうか 로 묻는다.",
+   "estimated_minutes": 15,
+   "prerequisite_lesson_ids": [
+    "JP-N5-53"
+   ],
+   "explanation_ko": "〜でしょう 는 말하는 사람이 ‘~일 거예요, ~겠지요’라고 추측할 때 씁니다. 명사와 な형용사는 そのまま 붙입니다: 明日{あした}は 晴{は}れでしょう。 静{しず}かでしょう。 い형용사는 사전형에 붙입니다: 寒{さむ}いでしょう。 동사는 사전형에 붙입니다: 雨{あめ}が 降{ふ}るでしょう。 ます를 쓰지 않고 사전형을 씁니다. 〜でしょうか 는 ‘~일까요?’라고 묻거나 추측합니다. たぶん 은 ‘아마’, きっと 는 ‘틀림없이, 분명’이라는 뜻으로 きっと 가 확신이 더 강합니다. 날씨예보에서 자주 씁니다.",
+   "usage_notes": [
+    "명사·な형용사 + でしょう: 晴{は}れでしょう / 静{しず}かでしょう.",
+    "い형용사·동사 사전형 + でしょう: 寒{さむ}いでしょう / 降{ふ}るでしょう.",
+    "たぶん〜でしょう(아마) / きっと〜でしょう(분명, 확신이 더 강함).",
+    "〜でしょうか: ~일까요?"
+   ],
+   "common_mistakes": [
+    "雨{あめ}が 降{ふ}りますでしょう(X) → 雨{あめ}が 降{ふ}るでしょう(O) — ます형 뒤에 붙이지 않는다",
+    "静{しず}かなでしょう(X) → 静{しず}かでしょう(O) — な형용사는 な 없이 붙인다",
+    "明日{あした}は 晴{は}れますでしょう(X) → 明日{あした}は 晴{は}れでしょう(O)"
+   ],
+   "new_items": [
+    {
+     "kind": "word",
+     "text": "たぶん",
+     "reading_kana": "たぶん",
+     "reading_romanized": "tabun",
+     "meaning_ko": "아마",
+     "part_of_speech": "부사",
+     "id": "w-JP-N5-54-01"
+    },
+    {
+     "kind": "word",
+     "text": "きっと",
+     "reading_kana": "きっと",
+     "reading_romanized": "kitto",
+     "meaning_ko": "틀림없이, 분명",
+     "part_of_speech": "부사",
+     "id": "w-JP-N5-54-02"
+    },
+    {
+     "kind": "word",
+     "text": "晴{は}れ",
+     "reading_kana": "はれ",
+     "reading_romanized": "hare",
+     "meaning_ko": "맑음",
+     "part_of_speech": "명사",
+     "id": "w-JP-N5-54-03"
+    },
+    {
+     "kind": "word",
+     "text": "曇{くも}り",
+     "reading_kana": "くもり",
+     "reading_romanized": "kumori",
+     "meaning_ko": "흐림",
+     "part_of_speech": "명사",
+     "id": "w-JP-N5-54-04"
+    },
+    {
+     "kind": "word",
+     "text": "風{かぜ}",
+     "reading_kana": "かぜ",
+     "reading_romanized": "kaze",
+     "meaning_ko": "바람",
+     "part_of_speech": "명사",
+     "id": "w-JP-N5-54-05"
+    },
+    {
+     "kind": "word",
+     "text": "強{つよ}い",
+     "reading_kana": "つよい",
+     "reading_romanized": "tsuyoi",
+     "meaning_ko": "강하다, 세다",
+     "part_of_speech": "い형용사",
+     "id": "w-JP-N5-54-06"
+    }
+   ],
+   "examples": [
+    {
+     "japanese": "明日{あした}は 晴{は}れでしょう。",
+     "meaning_ko": "내일은 맑겠지요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "午後{ごご}は 曇{くも}りでしょう。",
+     "meaning_ko": "오후는 흐리겠지요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "今夜{こんや}は 風{かぜ}が 強{つよ}いでしょう。",
+     "meaning_ko": "오늘 밤은 바람이 세겠지요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "明日{あした}は 雨{あめ}が 降{ふ}るでしょう。",
+     "meaning_ko": "내일은 비가 오겠지요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "たぶん 田中{たなか}さんは 来{く}るでしょう。",
+     "meaning_ko": "아마 다나카 씨는 올 거예요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "きっと この 本{ほん}は 面白{おもしろ}いでしょう。",
+     "meaning_ko": "분명 이 책은 재미있을 거예요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "あの 店{みせ}は 日曜日{にちようび}は 休{やす}みでしょう。",
+     "meaning_ko": "저 가게는 일요일은 쉴 거예요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "明日{あした}は 雨{あめ}が 降{ふ}るでしょうか。",
+     "meaning_ko": "내일은 비가 올까요?",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "はい、たぶん 降{ふ}るでしょう。",
+     "meaning_ko": "네, 아마 올 거예요.",
+     "explanation_ko": ""
+    }
+   ],
+   "exercises": [
+    {
+     "type": "single_choice",
+     "prompt_ko": "「あしたは 雨{あめ}が 降{ふ}る（　）。」 ( )에 ‘~겠지요’라는 추측의 뜻이 되도록 알맞은 말은?",
+     "options": [
+      "でしょう",
+      "でした",
+      "ませんか",
+      "ましょう"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "추측을 나타내는 말은 〜でしょう 입니다.",
+     "id": "JP-N5-54-Q1"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「降{ふ}るでしょう」의 뜻으로 알맞은 것은?",
+     "options": [
+      "내릴 거예요(추측)",
+      "내렸어요",
+      "내리고 있어요",
+      "내리게 해 주세요"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "〜でしょう 는 추측이므로 ‘~일 거예요’입니다.",
+     "id": "JP-N5-54-Q2"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「明日{あした}は 晴{は}れ（　）。」 ( )에 알맞은 말은?",
+     "options": [
+      "でしょう",
+      "ますでしょう",
+      "なでしょう",
+      "いでしょう"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "晴{は}れ 는 명사이므로 そのまま でしょう 가 붙습니다.",
+     "id": "JP-N5-54-Q3"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「たぶん」과 「きっと」 중 ‘분명히’라는 확신이 더 강한 말은?",
+     "options": [
+      "きっと",
+      "たぶん",
+      "あまり",
+      "ぜんぜん"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "きっと 는 ‘틀림없이’, たぶん 은 ‘아마’입니다.",
+     "id": "JP-N5-54-Q4"
+    },
+    {
+     "type": "typing",
+     "prompt_ko": "「曇{くも}り」를 로마자로 입력하세요.",
+     "answer_text": "kumori",
+     "accepted_answers": [
+      "kumori"
+     ],
+     "explanation_ko": "曇り → くもり(kumori).",
+     "id": "JP-N5-54-Q5"
+    },
+    {
+     "type": "typing",
+     "prompt_ko": "「風{かぜ}」를 로마자로 입력하세요.",
+     "answer_text": "kaze",
+     "accepted_answers": [
+      "kaze"
+     ],
+     "explanation_ko": "風 → かぜ(kaze).",
+     "id": "JP-N5-54-Q6"
+    }
+   ],
+   "review_offsets_days": [
+    1,
+    3,
+    7,
+    14,
+    30
+   ],
+   "source_refs": [
+    "JF_IRODORI",
+    "JLPT_LEVELS"
+   ],
+   "content_status": "draft",
+   "schema_validation": "passed",
+   "editor_note_ko": "AI 초안: 자동 형식 검사만 통과, 언어 교육자 검수 전. 단계 구분은 사이트 자체 기준이며 JLPT 공식 목록이 아님."
   }
  ]
 }

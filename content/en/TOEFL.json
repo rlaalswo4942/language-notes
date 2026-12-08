@@ -8969,6 +8969,203 @@
     "version": 1,
     "last_revised": "2026-12-08"
    }
+  },
+  {
+   "id": "TOEFL-047",
+   "level": "TOEFL",
+   "track": "toefl",
+   "day": 47,
+   "title_ko": "TOEFL 2026 Build a Sentence 4: 수동태와 조동사가 들어간 문장의 어순",
+   "objective_ko": "be + 과거분사, 조동사 + be + 과거분사, has been + 과거분사 문장을 알맞은 어순으로 배열한다.",
+   "reference_sources": [
+    {
+     "url": "https://www.ets.org/content/ets-org/language-master/ko/home/toefl/test-takers/ibt/about/content.html",
+     "publisher": "ETS",
+     "supports": "2026 형식 유형명",
+     "checked_at": "2026-12-09"
+    }
+   ],
+   "grammar": {
+    "explanation_ko": "Build a Sentence는 2026-01-21 이후 TOEFL iBT Writing에 포함된 유형명입니다(비공식 자체 연습이며 점수를 예측하지 않습니다). 이번에는 수동태가 들어간 문장의 어순을 확인합니다. ① 기본 수동태: 주어 + be동사 + 과거분사 — The results were announced on Monday. ② 조동사가 있을 때: 주어 + 조동사 + be + 과거분사 — The form must be submitted by Friday. / The essay should be revised. ③ 현재완료 수동태: 주어 + has/have been + 과거분사 — The deadline has been extended. ④ 부정은 첫 번째 조동사·be동사 바로 뒤에 not: The schedule was not announced. 과거분사를 be동사나 조동사 앞으로 보내거나 be 를 빼지 않도록 주의합니다.",
+    "common_mistake_ko": "The form must submitted be by Friday.(X) → The form must be submitted by Friday.(O) / The deadline has extended been.(X) → The deadline has been extended.(O) / The proposal not was approved.(X) → The proposal was not approved.(O) / The results announced were on Monday.(X) → The results were announced on Monday.(O)"
+   },
+   "vocabulary": [
+    {
+     "word": "deadline",
+     "part_of_speech": "명사",
+     "meaning_ko": "마감일",
+     "example_en": "The deadline for the paper is Friday.",
+     "example_ko": "그 과제의 마감일은 금요일이에요."
+    },
+    {
+     "word": "approve",
+     "part_of_speech": "동사",
+     "meaning_ko": "승인하다",
+     "example_en": "The committee approved the proposal.",
+     "example_ko": "위원회가 그 제안을 승인했어요."
+    },
+    {
+     "word": "announce",
+     "part_of_speech": "동사",
+     "meaning_ko": "발표하다",
+     "example_en": "The university announced the new schedule.",
+     "example_ko": "대학은 새 일정을 발표했어요."
+    },
+    {
+     "word": "revise",
+     "part_of_speech": "동사",
+     "meaning_ko": "수정하다",
+     "example_en": "Please revise your essay before you submit it.",
+     "example_ko": "제출하기 전에 에세이를 수정하세요."
+    },
+    {
+     "word": "extend",
+     "part_of_speech": "동사",
+     "meaning_ko": "연장하다",
+     "example_en": "The library extended its opening hours.",
+     "example_ko": "도서관은 운영 시간을 연장했어요."
+    },
+    {
+     "word": "require",
+     "part_of_speech": "동사",
+     "meaning_ko": "요구하다, 필요로 하다",
+     "example_en": "This course requires a final project.",
+     "example_ko": "이 과목은 기말 과제를 요구해요."
+    }
+   ],
+   "examples": [
+    {
+     "en": "The results were announced on Monday.",
+     "ko": "결과는 월요일에 발표됐어요."
+    },
+    {
+     "en": "The form must be submitted by Friday.",
+     "ko": "양식은 금요일까지 제출되어야 해요."
+    },
+    {
+     "en": "The essay should be revised before the final submission.",
+     "ko": "에세이는 최종 제출 전에 수정되어야 해요."
+    },
+    {
+     "en": "The deadline has been extended until next Friday.",
+     "ko": "마감일이 다음 주 금요일까지 연장됐어요."
+    },
+    {
+     "en": "The proposal was not approved by the committee.",
+     "ko": "그 제안은 위원회에서 승인되지 않았어요."
+    },
+    {
+     "en": "The schedule was not announced last week.",
+     "ko": "일정은 지난주에 발표되지 않았어요."
+    },
+    {
+     "en": "A final project is required for this course.",
+     "ko": "이 과목에는 기말 과제가 요구돼요."
+    },
+    {
+     "en": "The library hours have been extended during exams.",
+     "ko": "시험 기간 동안 도서관 운영 시간이 연장됐어요."
+    },
+    {
+     "en": "All papers must be turned in on time.",
+     "ko": "모든 과제는 제때 제출되어야 해요."
+    }
+   ],
+   "questions": [
+    {
+     "type": "single_choice",
+     "stem": "어순이 올바른 문장은?",
+     "choices": [
+      "The results were announced on Monday.",
+      "The results announced were on Monday.",
+      "Announced the results were on Monday.",
+      "The results were on Monday announced."
+     ],
+     "answer_index": 0,
+     "explanation_ko": "수동태는 주어 + be동사 + 과거분사 순서입니다.",
+     "error_tag": "passive-order",
+     "id": "TOEFL-047-Q1"
+    },
+    {
+     "type": "single_choice",
+     "stem": "어순이 올바른 문장은?",
+     "choices": [
+      "The form must be submitted by Friday.",
+      "The form must submitted be by Friday.",
+      "The form be must submitted by Friday.",
+      "The form must be by Friday submitted."
+     ],
+     "answer_index": 0,
+     "explanation_ko": "조동사가 있는 수동태는 조동사 + be + 과거분사 순서입니다.",
+     "error_tag": "modal-passive",
+     "id": "TOEFL-047-Q2"
+    },
+    {
+     "type": "single_choice",
+     "stem": "어순이 올바른 문장은?",
+     "choices": [
+      "The proposal was not approved by the committee.",
+      "The proposal not was approved by the committee.",
+      "The proposal was by the committee not approved.",
+      "The proposal approved was not by the committee."
+     ],
+     "answer_index": 0,
+     "explanation_ko": "not 은 be동사 was 바로 뒤에 오고 그 뒤에 과거분사 approved 가 옵니다.",
+     "error_tag": "passive-negative",
+     "id": "TOEFL-047-Q3"
+    },
+    {
+     "type": "single_choice",
+     "stem": "어순이 올바른 문장은?",
+     "choices": [
+      "The deadline has been extended until next Friday.",
+      "The deadline has extended been until next Friday.",
+      "The deadline been has extended until next Friday.",
+      "The deadline has been until next Friday extended."
+     ],
+     "answer_index": 0,
+     "explanation_ko": "현재완료 수동태는 has been + 과거분사 순서입니다.",
+     "error_tag": "perfect-passive",
+     "id": "TOEFL-047-Q4"
+    },
+    {
+     "type": "typing",
+     "stem": "단어를 알맞은 순서로 배열해 한 문장을 쓰세요(The 로 시작, 마침표 생략 가능): [ should / revised / be / The / essay ]",
+     "answer_text": "The essay should be revised",
+     "accepted_answers": [
+      "The essay should be revised",
+      "The essay should be revised."
+     ],
+     "explanation_ko": "조동사 should + be + 과거분사 revised 순서입니다.",
+     "error_tag": "order-typing-modal",
+     "id": "TOEFL-047-Q5"
+    },
+    {
+     "type": "typing",
+     "stem": "단어를 알맞은 순서로 배열해 한 문장을 쓰세요(The 로 시작, 마침표 생략 가능): [ not / was / The / announced / schedule ]",
+     "answer_text": "The schedule was not announced",
+     "accepted_answers": [
+      "The schedule was not announced",
+      "The schedule was not announced."
+     ],
+     "explanation_ko": "was 뒤에 not, 그 뒤에 과거분사 announced 가 옵니다.",
+     "error_tag": "order-typing-negative",
+     "id": "TOEFL-047-Q6"
+    }
+   ],
+   "output_task": {
+    "prompt_ko": "be + 과거분사 문장 한 개와 조동사 + be + 과거분사 문장 한 개를 써 보세요.",
+    "example_answer_en": "The report was written by my partner. The report must be finished today.",
+    "note_ko": "예시 정답만 가능한 것은 아닙니다."
+   },
+   "publish_date": "2026-12-09",
+   "estimated_minutes": 15,
+   "content_kind": "original_practice",
+   "review_status": "draft",
+   "revision": {
+    "version": 1,
+    "last_revised": "2026-12-09"
+   }
   }
  ]
 }
