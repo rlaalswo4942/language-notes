@@ -11574,6 +11574,221 @@
    "content_status": "draft",
    "schema_validation": "passed",
    "editor_note_ko": "AI 초안: 자동 형식 검사만 통과, 언어 교육자 검수 전. 단계 구분은 사이트 자체 기준이며 JLPT 공식 목록이 아님."
+  },
+  {
+   "id": "JP-N2-54",
+   "day_index": 54,
+   "week_index": 8,
+   "level": "N2",
+   "unit_id": "N2-W08",
+   "lesson_type": "new",
+   "title_ko": "〜たところで: ~해 봤자, ~해도 소용없다",
+   "objective_ko": "〜たところで 로 ‘어떤 행동을 해도 기대한 결과가 되지 않는다’는 뜻을 말한다.",
+   "estimated_minutes": 15,
+   "prerequisite_lesson_ids": [
+    "JP-N2-53"
+   ],
+   "explanation_ko": "〜たところで는 ‘~해 봤자, 아무리 ~해도’라는 뜻으로, 어떤 행동을 해도 기대하는 결과가 되지 않거나 소용없다고 말할 때 씁니다. 접속은 동사 た형 + ところで 이고, 뒤에는 「〜ない」「無駄{むだ}だ」「意味{いみ}がない」「変{か}わらない」처럼 부정적인 판단·추측이 옵니다. 앞에 いくら·今更{いまさら} 가 자주 함께 쓰입니다. 뒤 문장에 바라는 일이나 과거의 사실(「〜た」)은 올 수 없습니다.",
+   "usage_notes": [
+    "동사 た형 + ところで: 謝{あやま}ったところで / 説得{せっとく}したところで.",
+    "뒤에는 「〜ない」「無駄{むだ}だ」「意味{いみ}がない」 등 부정적인 내용이 온다.",
+    "いくら〜たところで, 今更{いまさら}〜たところで 의 형태로 자주 쓴다."
+   ],
+   "common_mistakes": [
+    "説得{せっとく}するところで、無駄{むだ}だ(X) → 説得{せっとく}したところで、無駄{むだ}だ(O) — た형에 접속한다",
+    "急{いそ}いだところで、間{ま}に合{あ}った(X) → 뒤에는 間{ま}に合{あ}わない 같은 부정적 내용이 온다(間{ま}に合{あ}わないだろう)"
+   ],
+   "new_items": [
+    {
+     "kind": "word",
+     "text": "無駄{むだ}",
+     "reading_kana": "むだ",
+     "reading_romanized": "muda",
+     "meaning_ko": "헛됨, 소용없음",
+     "part_of_speech": "な형용사・명사",
+     "id": "w-JP-N2-54-01"
+    },
+    {
+     "kind": "word",
+     "text": "今更{いまさら}",
+     "reading_kana": "いまさら",
+     "reading_romanized": "imasara",
+     "meaning_ko": "이제 와서",
+     "part_of_speech": "부사",
+     "id": "w-JP-N2-54-02"
+    },
+    {
+     "kind": "word",
+     "text": "後悔{こうかい}",
+     "reading_kana": "こうかい",
+     "reading_romanized": "koukai",
+     "meaning_ko": "후회",
+     "part_of_speech": "명사・する동사",
+     "id": "w-JP-N2-54-03"
+    },
+    {
+     "kind": "word",
+     "text": "説得{せっとく}",
+     "reading_kana": "せっとく",
+     "reading_romanized": "settoku",
+     "meaning_ko": "설득",
+     "part_of_speech": "명사・する동사",
+     "id": "w-JP-N2-54-04"
+    },
+    {
+     "kind": "word",
+     "text": "焦{あせ}る",
+     "reading_kana": "あせる",
+     "reading_romanized": "aseru",
+     "meaning_ko": "초조해하다, 서두르다",
+     "part_of_speech": "동사",
+     "id": "w-JP-N2-54-05"
+    },
+    {
+     "kind": "word",
+     "text": "文句{もんく}",
+     "reading_kana": "もんく",
+     "reading_romanized": "monku",
+     "meaning_ko": "불평, 불만",
+     "part_of_speech": "명사",
+     "id": "w-JP-N2-54-06"
+    }
+   ],
+   "examples": [
+    {
+     "japanese": "今更{いまさら}後悔{こうかい}したところで、時間{じかん}は戻{もど}らない。",
+     "meaning_ko": "이제 와서 후회해 봤자 시간은 돌아오지 않는다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "焦{あせ}ったところで、試験{しけん}の日{ひ}は変{か}わらない。",
+     "meaning_ko": "초조해해 봤자 시험 날은 바뀌지 않는다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "いくら説得{せっとく}したところで、彼{かれ}は考{かんが}えを変{か}えないだろう。",
+     "meaning_ko": "아무리 설득해 봤자 그는 생각을 바꾸지 않을 것이다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "今{いま}から走{はし}ったところで、もう間{ま}に合{あ}わない。",
+     "meaning_ko": "지금부터 달려 봤자 이미 늦는다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "謝{あやま}ったところで、壊{こわ}れた花瓶{かびん}は元{もと}に戻{もど}らない。",
+     "meaning_ko": "사과해 봤자 깨진 꽃병은 원래대로 돌아오지 않는다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "反対{はんたい}したところで、決定{けってい}は変{か}わらないと思{おも}う。",
+     "meaning_ko": "반대해 봤자 결정은 바뀌지 않을 거라고 생각한다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "一人{ひとり}で悩{なや}んだところで、答{こた}えは出{で}ない。",
+     "meaning_ko": "혼자 고민해 봤자 답은 나오지 않는다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "今更{いまさら}文句{もんく}を言{い}ったところで無駄{むだ}だ。",
+     "meaning_ko": "이제 와서 불평해 봤자 소용없다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "高{たか}い辞書{じしょ}を買{か}ったところで、使{つか}わなければ意味{いみ}がない。",
+     "meaning_ko": "비싼 사전을 사 봤자 쓰지 않으면 의미가 없다.",
+     "explanation_ko": ""
+    }
+   ],
+   "exercises": [
+    {
+     "id": "JP-N2-54-Q1",
+     "type": "single_choice",
+     "prompt_ko": "「今更{いまさら}謝{あやま}った（　）、許{ゆる}してもらえないだろう。」 ( )에 알맞은 말은?",
+     "options": [
+      "ところで",
+      "ところに",
+      "ところへ",
+      "ところが ない"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "〜たところで 는 ‘해 봤자’라는 뜻입니다. ところに 는 ‘마침 ~할 때에’ 입니다."
+    },
+    {
+     "id": "JP-N2-54-Q2",
+     "type": "single_choice",
+     "prompt_ko": "「いくら急{いそ}いだところで、」 뒤에 이어질 말로 알맞은 것은?",
+     "options": [
+      "もう 間{ま}に 合{あ}わないだろう。",
+      "必{かなら}ず 間{ま}に 合{あ}うだろう。",
+      "間{ま}に 合{あ}って よかった。",
+      "間{ま}に 合{あ}って ください。"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "〜たところで 뒤에는 부정적인 추측이 옵니다. 바라는 일·명령·과거 사실은 오지 않습니다."
+    },
+    {
+     "id": "JP-N2-54-Q3",
+     "type": "single_choice",
+     "prompt_ko": "「〜たところで」의 뜻으로 알맞은 설명은?",
+     "options": [
+      "해 봤자 기대한 결과가 되지 않는다",
+      "하기 전에",
+      "하는 도중에",
+      "하고 나서 바로"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "〜たところで 는 행동을 해도 소용없음을 나타냅니다."
+    },
+    {
+     "id": "JP-N2-54-Q4",
+     "type": "single_choice",
+     "prompt_ko": "「説得{せっとく}（　）ところで、無駄{むだ}だ。」 ( )에 알맞은 형태는?",
+     "options": [
+      "した",
+      "する",
+      "して",
+      "します"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "〜たところで 는 た형에 접속하므로 した 입니다."
+    },
+    {
+     "id": "JP-N2-54-Q5",
+     "type": "typing",
+     "prompt_ko": "「無駄{むだ}」를 로마자로 입력하세요.",
+     "answer_text": "muda",
+     "accepted_answers": [
+      "muda"
+     ],
+     "explanation_ko": "無駄 → むだ(muda)."
+    },
+    {
+     "id": "JP-N2-54-Q6",
+     "type": "typing",
+     "prompt_ko": "「今更{いまさら}」를 로마자로 입력하세요.",
+     "answer_text": "imasara",
+     "accepted_answers": [
+      "imasara"
+     ],
+     "explanation_ko": "今更 → いまさら(imasara)."
+    }
+   ],
+   "review_offsets_days": [
+    1,
+    3,
+    7,
+    14,
+    30
+   ],
+   "source_refs": [
+    "JLPT_LEVELS",
+    "TADOKU"
+   ],
+   "content_status": "draft",
+   "schema_validation": "passed",
+   "editor_note_ko": "AI 초안: 자동 형식 검사만 통과, 언어 교육자 검수 전. 단계 구분은 사이트 자체 기준이며 JLPT 공식 목록이 아님."
   }
  ]
 }

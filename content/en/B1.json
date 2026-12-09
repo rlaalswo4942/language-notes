@@ -9322,6 +9322,181 @@
     "version": 1,
     "last_revised": "2026-12-09"
    }
+  },
+  {
+   "id": "B1-049",
+   "level": "B1",
+   "track": "general",
+   "day": 49,
+   "title_ko": "7주 복습: 세 단어 구동사·be used to/get used to·all/most/some/none of·another/other/others·be supposed to·-ed/-ing 형용사",
+   "objective_ko": "B1 일곱째 주에 배운 여섯 가지 문법(B1-043~048)을 섞어서 문제에 적용한다.",
+   "reference_sources": [
+    {
+     "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2",
+     "publisher": "British Council",
+     "supports": "문법 학습 주제",
+     "checked_at": "2026-12-10"
+    }
+   ],
+   "grammar": {
+    "explanation_ko": "이번 주에 배운 여섯 가지를 한 번에 복습합니다. ① 세 단어 구동사: run out of / come up with / put up with. ② be used to + -ing(익숙하다) / get used to + -ing(익숙해지다). ③ all / most / some / none of + the + 명사. ④ another(또 하나) / other / others / the other(남은 하나) / the others(나머지 전부). ⑤ be supposed to + 동사원형: ~하기로 되어 있다, ~해야 한다. ⑥ -ed 형용사는 느끼는 사람의 감정, -ing 형용사는 감정을 일으키는 대상: bored / boring.",
+    "common_mistake_ko": "I'm used to get up early.(X) → getting up / Most of students came.(X) → Most of the students / This film is bored.(X) → boring / I ran out sugar.(X) → ran out of sugar."
+   },
+   "vocabulary": [
+    {
+     "word": "reminder",
+     "part_of_speech": "명사",
+     "meaning_ko": "상기시켜 주는 것, 알림",
+     "example_en": "I set a reminder for the meeting.",
+     "example_ko": "회의 알림을 설정해 놓았어요."
+    },
+    {
+     "word": "recently",
+     "part_of_speech": "부사",
+     "meaning_ko": "최근에",
+     "example_en": "I have been very busy recently.",
+     "example_ko": "나는 최근에 아주 바빴어요."
+    }
+   ],
+   "examples": [
+    {
+     "en": "We ran out of milk this morning.",
+     "ko": "오늘 아침에 우유가 다 떨어졌어요."
+    },
+    {
+     "en": "She came up with a great idea for the party.",
+     "ko": "그녀가 파티를 위한 멋진 아이디어를 떠올렸어요."
+    },
+    {
+     "en": "I can't put up with this noise any longer.",
+     "ko": "이 소음을 더는 참을 수 없어요."
+    },
+    {
+     "en": "I'm not used to getting up early, but I'm getting used to it.",
+     "ko": "나는 일찍 일어나는 데 익숙하지 않지만 점점 익숙해지고 있어요."
+    },
+    {
+     "en": "Most of the students passed the test, but none of them got a perfect score.",
+     "ko": "학생 대부분이 시험에 합격했지만 만점을 받은 학생은 아무도 없어요."
+    },
+    {
+     "en": "One of my friends lives in Busan, and the others live in Seoul.",
+     "ko": "내 친구 한 명은 부산에 살고, 나머지는 서울에 살아요."
+    },
+    {
+     "en": "This cup is dirty. Can I have another one?",
+     "ko": "이 컵이 더러워요. 하나 더 받을 수 있을까요?"
+    },
+    {
+     "en": "You are supposed to wear a helmet here.",
+     "ko": "여기서는 헬멧을 써야 해요."
+    },
+    {
+     "en": "The train was supposed to arrive at ten, but it was late.",
+     "ko": "기차는 10시에 도착하기로 되어 있었지만 늦었어요."
+    },
+    {
+     "en": "The movie was boring, so I felt bored.",
+     "ko": "영화가 지루해서 나는 지루했어요."
+    },
+    {
+     "en": "I was surprised by the surprising news.",
+     "ko": "나는 그 놀라운 소식에 놀랐어요."
+    }
+   ],
+   "questions": [
+    {
+     "type": "single_choice",
+     "stem": "We have no sugar left. We have ___ sugar.",
+     "choices": [
+      "run out of",
+      "run out",
+      "run into",
+      "run away from"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "'~이 떨어지다'는 run out of + 명사입니다. ran out of sugar 처럼 쓰는 세 단어 구동사예요.",
+     "error_tag": "phrasal-verb",
+     "id": "B1-049-Q1"
+    },
+    {
+     "type": "single_choice",
+     "stem": "I moved to Japan last month. I'm still getting used to ___ on the left.",
+     "choices": [
+      "driving",
+      "drive",
+      "to drive",
+      "drove"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "get used to 의 to 는 전치사이므로 뒤에 -ing 를 씁니다.",
+     "error_tag": "used-to",
+     "id": "B1-049-Q2"
+    },
+    {
+     "type": "single_choice",
+     "stem": "There are ten books on the shelf. I have read nine of them, so ___ book is left.",
+     "choices": [
+      "the other",
+      "another",
+      "others",
+      "the others"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "열 권 중 아홉 권을 읽고 남은 한 권은 정해져 있으므로 the other 를 씁니다.",
+     "error_tag": "other-another",
+     "id": "B1-049-Q3"
+    },
+    {
+     "type": "single_choice",
+     "stem": "The lesson was really ___. Everyone was interested in it.",
+     "choices": [
+      "interesting",
+      "interested",
+      "interest",
+      "interests"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "수업이 재미를 주는 쪽이므로 -ing 형용사 interesting 을 씁니다. interested 는 사람이 느끼는 감정입니다.",
+     "error_tag": "ed-ing",
+     "id": "B1-049-Q4"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 알맞은 한 단어를 쓰세요: Most of ___ students in my class like music. (정해진 학생들을 가리키는 한 단어, t 로 시작)",
+     "answer_text": "the",
+     "accepted_answers": [
+      "the"
+     ],
+     "explanation_ko": "most of 뒤에는 the / my / these 같은 한정사가 필요합니다: most of the students.",
+     "error_tag": "quantifier",
+     "id": "B1-049-Q5"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 알맞은 한 단어를 쓰세요: You are ___ to turn off your phone in the cinema. (~하기로 되어 있다, s 로 시작)",
+     "answer_text": "supposed",
+     "accepted_answers": [
+      "supposed"
+     ],
+     "explanation_ko": "be supposed to + 동사원형은 규칙이나 기대에 따라 '~해야 한다'는 뜻입니다.",
+     "error_tag": "supposed-to",
+     "id": "B1-049-Q6"
+    }
+   ],
+   "output_task": {
+    "prompt_ko": "이번 주에 배운 문법 중 두 가지를 골라 나의 이야기를 두 문장으로 써 보세요.",
+    "example_answer_en": "I'm getting used to my new job. Most of my coworkers are very friendly.",
+    "note_ko": "예시 정답만 가능한 것은 아닙니다."
+   },
+   "publish_date": "2026-12-10",
+   "estimated_minutes": 15,
+   "content_kind": "original_practice",
+   "review_status": "draft",
+   "revision": {
+    "version": 1,
+    "last_revised": "2026-12-10"
+   }
   }
  ]
 }

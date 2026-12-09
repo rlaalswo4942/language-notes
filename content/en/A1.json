@@ -10683,6 +10683,205 @@
     "version": 1,
     "last_revised": "2026-12-09"
    }
+  },
+  {
+   "id": "A1-055",
+   "level": "A1",
+   "track": "foundation",
+   "day": 55,
+   "title_ko": "소유대명사: mine / yours / hers / ours / theirs와 Whose ...?",
+   "objective_ko": "Whose bag is this? 라고 묻고, It's mine. / It's hers. 처럼 '~의 것'을 말한다.",
+   "reference_sources": [
+    {
+     "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2",
+     "publisher": "British Council",
+     "supports": "문법 학습 주제",
+     "checked_at": "2026-12-10"
+    }
+   ],
+   "grammar": {
+    "explanation_ko": "소유대명사는 '~의 것'이라는 뜻으로 뒤에 명사를 쓰지 않습니다. my → mine, your → yours, her → hers, our → ours, their → theirs, his → his (그대로). 소유 형용사는 명사 앞에 씁니다: This is my bag. 소유대명사는 명사를 대신합니다: This bag is mine. 누구의 것인지 물을 때는 Whose + 명사 + be ...? 를 씁니다: Whose bag is this?",
+    "common_mistake_ko": "This bag is my(X) → This bag is mine. / It's mine bag(X) → It's my bag. / hers' 또는 her's(X) → hers / Who's bag is this?(X) → Whose bag is this?"
+   },
+   "vocabulary": [
+    {
+     "word": "whose",
+     "part_of_speech": "의문사",
+     "meaning_ko": "누구의",
+     "example_en": "Whose bag is this?",
+     "example_ko": "이것은 누구의 가방이에요?"
+    },
+    {
+     "word": "mine",
+     "part_of_speech": "대명사",
+     "meaning_ko": "나의 것",
+     "example_en": "This pen is mine.",
+     "example_ko": "이 펜은 내 것이에요."
+    },
+    {
+     "word": "yours",
+     "part_of_speech": "대명사",
+     "meaning_ko": "너의 것, 당신의 것",
+     "example_en": "Is this seat yours?",
+     "example_ko": "이 자리는 당신 거예요?"
+    },
+    {
+     "word": "hers",
+     "part_of_speech": "대명사",
+     "meaning_ko": "그녀의 것",
+     "example_en": "The red coat is hers.",
+     "example_ko": "빨간 코트는 그녀의 것이에요."
+    },
+    {
+     "word": "ours",
+     "part_of_speech": "대명사",
+     "meaning_ko": "우리의 것",
+     "example_en": "That car is ours.",
+     "example_ko": "저 차는 우리 거예요."
+    },
+    {
+     "word": "theirs",
+     "part_of_speech": "대명사",
+     "meaning_ko": "그들의 것",
+     "example_en": "The blue house is theirs.",
+     "example_ko": "파란 집은 그들의 것이에요."
+    }
+   ],
+   "examples": [
+    {
+     "en": "Whose bag is this?",
+     "ko": "이것은 누구의 가방이에요?"
+    },
+    {
+     "en": "It's mine.",
+     "ko": "내 것이에요."
+    },
+    {
+     "en": "This pen is mine, and that pen is yours.",
+     "ko": "이 펜은 내 것이고, 저 펜은 네 것이에요."
+    },
+    {
+     "en": "Is this seat yours?",
+     "ko": "이 자리는 당신 거예요?"
+    },
+    {
+     "en": "The red coat is hers.",
+     "ko": "빨간 코트는 그녀의 것이에요."
+    },
+    {
+     "en": "That car is ours.",
+     "ko": "저 차는 우리 거예요."
+    },
+    {
+     "en": "The blue house is theirs.",
+     "ko": "파란 집은 그들의 것이에요."
+    },
+    {
+     "en": "Whose keys are these? They're his.",
+     "ko": "이것들은 누구의 열쇠예요? 그의 것이에요."
+    },
+    {
+     "en": "My phone is old, but yours is new.",
+     "ko": "내 휴대폰은 낡았지만 네 것은 새것이에요."
+    },
+    {
+     "en": "This isn't my book. Mine is on the desk.",
+     "ko": "이것은 내 책이 아니에요. 내 것은 책상 위에 있어요."
+    }
+   ],
+   "questions": [
+    {
+     "type": "single_choice",
+     "stem": "Whose bag is this? — It's ___.",
+     "choices": [
+      "mine",
+      "my",
+      "I",
+      "me"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "뒤에 명사가 없으므로 '나의 것'을 뜻하는 mine 을 씁니다. my 는 my bag 처럼 명사 앞에 씁니다.",
+     "error_tag": "possessive-pronoun-mine",
+     "id": "A1-055-Q1"
+    },
+    {
+     "type": "single_choice",
+     "stem": "My phone is old. ___ is new. (너의 것)",
+     "choices": [
+      "Yours",
+      "Your",
+      "You",
+      "Youre"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "'너의 것'은 yours 입니다. your 는 명사 앞에서만 씁니다.",
+     "error_tag": "possessive-pronoun-yours",
+     "id": "A1-055-Q2"
+    },
+    {
+     "type": "single_choice",
+     "stem": "That house is ___. We live there.",
+     "choices": [
+      "ours",
+      "our",
+      "we",
+      "us"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "명사 없이 '우리의 것'은 ours 입니다.",
+     "error_tag": "possessive-pronoun-ours",
+     "id": "A1-055-Q3"
+    },
+    {
+     "type": "single_choice",
+     "stem": "Whose pens are these? (그들의 것) — They're ___.",
+     "choices": [
+      "theirs",
+      "their",
+      "them",
+      "they"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "'그들의 것'은 theirs 입니다. their 는 their pens 처럼 명사가 필요합니다.",
+     "error_tag": "possessive-pronoun-theirs",
+     "id": "A1-055-Q4"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 알맞은 말을 쓰세요: Is this your book? — Yes, it's ___. (나의 것)",
+     "answer_text": "mine",
+     "accepted_answers": [
+      "mine"
+     ],
+     "explanation_ko": "'나의 것'은 mine 입니다.",
+     "error_tag": "possessive-typing-mine",
+     "id": "A1-055-Q5"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 알맞은 말을 쓰세요: Whose coat is this? — It's Anna's. It's ___. (그녀의 것)",
+     "answer_text": "hers",
+     "accepted_answers": [
+      "hers"
+     ],
+     "explanation_ko": "'그녀의 것'은 hers 입니다. her's 라고 쓰지 않습니다.",
+     "error_tag": "possessive-typing-hers",
+     "id": "A1-055-Q6"
+    }
+   ],
+   "output_task": {
+    "prompt_ko": "자기 물건과 친구 물건을 mine 과 yours 로 비교해 문장 두 개를 써 보세요.",
+    "example_answer_en": "This pen is mine. That pen is yours.",
+    "note_ko": "예시 정답만 가능한 것은 아닙니다."
+   },
+   "publish_date": "2026-12-10",
+   "estimated_minutes": 15,
+   "content_kind": "original_practice",
+   "review_status": "draft",
+   "revision": {
+    "version": 1,
+    "last_revised": "2026-12-10"
+   }
   }
  ]
 }

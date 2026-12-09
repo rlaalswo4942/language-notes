@@ -10458,6 +10458,201 @@
     "version": 1,
     "last_revised": "2026-12-09"
    }
+  },
+  {
+   "id": "B2-054",
+   "level": "B2",
+   "track": "general",
+   "day": 54,
+   "title_ko": "결과절: so ... that / such ... that (너무 ~해서 ~했다)",
+   "objective_ko": "so + 형용사·부사 + that, such (a) + 형용사 + 명사 + that 으로 정도와 결과를 한 문장에 말한다.",
+   "reference_sources": [
+    {
+     "url": "https://learnenglish.britishcouncil.org/grammar/b1-b2",
+     "publisher": "British Council",
+     "supports": "문법 학습 주제",
+     "checked_at": "2026-12-10"
+    }
+   ],
+   "grammar": {
+    "explanation_ko": "정도가 커서 어떤 결과가 생겼음을 말할 때 so/such ... that 을 씁니다. ① so + 형용사/부사 + that: The test was so difficult that nobody finished it. ② such + a/an + 형용사 + 단수명사 + that: It was such a boring film that we left early. ③ such + 형용사 + 복수명사/셀 수 없는 명사 + that: They are such hard workers that ... ④ 수량이 많을 때는 so much / so many + 명사 + that: so many mistakes that ... 구어에서는 that 을 생략하기도 합니다.",
+    "common_mistake_ko": "It was so a boring film.(X) → such a boring film / The film was such boring.(X) → The film was so boring. / She spoke such quickly.(X) → so quickly"
+   },
+   "vocabulary": [
+    {
+     "word": "enormous",
+     "part_of_speech": "형용사",
+     "meaning_ko": "엄청나게 큰",
+     "example_en": "The stadium was so enormous that we got lost inside.",
+     "example_ko": "경기장이 너무 커서 안에서 길을 잃었어요."
+    },
+    {
+     "word": "scarce",
+     "part_of_speech": "형용사",
+     "meaning_ko": "부족한, 드문",
+     "example_en": "Water was so scarce that farmers shared every drop.",
+     "example_ko": "물이 너무 귀해서 농부들은 한 방울까지 나눠 썼어요."
+    },
+    {
+     "word": "exhausted",
+     "part_of_speech": "형용사",
+     "meaning_ko": "녹초가 된",
+     "example_en": "She was so exhausted that she fell asleep at her desk.",
+     "example_ko": "그녀는 너무 지쳐서 책상에서 잠이 들었어요."
+    },
+    {
+     "word": "remarkable",
+     "part_of_speech": "형용사",
+     "meaning_ko": "놀라운, 주목할 만한",
+     "example_en": "It was such a remarkable story that everyone stopped talking.",
+     "example_ko": "너무 놀라운 이야기여서 모두가 말을 멈췄어요."
+    },
+    {
+     "word": "fragile",
+     "part_of_speech": "형용사",
+     "meaning_ko": "깨지기 쉬운",
+     "example_en": "The glass was so fragile that we wrapped it twice.",
+     "example_ko": "유리가 너무 깨지기 쉬워서 두 번 포장했어요."
+    },
+    {
+     "word": "reluctant",
+     "part_of_speech": "형용사",
+     "meaning_ko": "내키지 않는",
+     "example_en": "He was so reluctant to leave that he stayed another hour.",
+     "example_ko": "그는 떠나기가 너무 내키지 않아서 한 시간 더 머물렀어요."
+    }
+   ],
+   "examples": [
+    {
+     "en": "The test was so difficult that nobody finished it.",
+     "ko": "시험이 너무 어려워서 아무도 끝내지 못했어요."
+    },
+    {
+     "en": "It was such a boring film that we left early.",
+     "ko": "너무 지루한 영화여서 우리는 일찍 나왔어요."
+    },
+    {
+     "en": "She spoke so quickly that I couldn't follow her.",
+     "ko": "그녀가 너무 빨리 말해서 저는 따라갈 수 없었어요."
+    },
+    {
+     "en": "We have such friendly neighbours that everyone likes them.",
+     "ko": "우리는 아주 친절한 이웃이 있어서 모두가 그들을 좋아해요."
+    },
+    {
+     "en": "There was so much traffic that the bus arrived an hour late.",
+     "ko": "교통량이 너무 많아서 버스가 한 시간 늦게 도착했어요."
+    },
+    {
+     "en": "He made so many mistakes that the teacher asked him to start again.",
+     "ko": "그는 실수를 너무 많이 해서 선생님이 다시 시작하라고 했어요."
+    },
+    {
+     "en": "It was such good weather that we ate outside.",
+     "ko": "날씨가 너무 좋아서 우리는 밖에서 먹었어요."
+    },
+    {
+     "en": "The water was so cold that I couldn't swim.",
+     "ko": "물이 너무 차서 저는 수영할 수 없었어요."
+    },
+    {
+     "en": "They are such hard workers that the project finished early.",
+     "ko": "그들은 아주 열심히 일하는 사람들이어서 프로젝트가 일찍 끝났어요."
+    }
+   ],
+   "questions": [
+    {
+     "type": "single_choice",
+     "stem": "The test was ___ difficult that nobody finished it.",
+     "choices": [
+      "so",
+      "such",
+      "very",
+      "too"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "형용사 앞에는 so ... that 을 씁니다. such 는 명사가 있을 때, very 와 too 는 that 절과 짝이 아닙니다.",
+     "error_tag": "so-such-adj",
+     "id": "B2-054-Q1"
+    },
+    {
+     "type": "single_choice",
+     "stem": "It was ___ a boring film that we left early.",
+     "choices": [
+      "such",
+      "so",
+      "very",
+      "too"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "such + a + 형용사 + 단수명사 + that 입니다. 명사(film)가 있으므로 such 를 씁니다.",
+     "error_tag": "so-such-noun",
+     "id": "B2-054-Q2"
+    },
+    {
+     "type": "single_choice",
+     "stem": "She spoke ___ quickly that I couldn't follow her.",
+     "choices": [
+      "so",
+      "such",
+      "such a",
+      "much"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "quickly 는 부사이므로 so 를 씁니다.",
+     "error_tag": "so-such-adv",
+     "id": "B2-054-Q3"
+    },
+    {
+     "type": "single_choice",
+     "stem": "We have ___ that everyone likes them.",
+     "choices": [
+      "such friendly neighbours",
+      "so friendly neighbours",
+      "such friendly neighbour",
+      "so friendly a neighbours"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "복수명사가 있으면 such + 형용사 + 복수명사 입니다. so 뒤에는 명사구를 바로 쓰지 않습니다.",
+     "error_tag": "such-plural",
+     "id": "B2-054-Q4"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 so 또는 such 중 알맞은 말을 쓰세요: The soup was ___ hot that I couldn't eat it.",
+     "answer_text": "so",
+     "accepted_answers": [
+      "so"
+     ],
+     "explanation_ko": "hot 은 형용사이고 뒤에 명사가 없으므로 so 입니다.",
+     "error_tag": "so-such-typing-so",
+     "id": "B2-054-Q5"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 so 또는 such 중 알맞은 말을 쓰세요: It was ___ a heavy box that I couldn't lift it.",
+     "answer_text": "such",
+     "accepted_answers": [
+      "such"
+     ],
+     "explanation_ko": "a heavy box 는 명사구이므로 such a 입니다.",
+     "error_tag": "so-such-typing-such",
+     "id": "B2-054-Q6"
+    }
+   ],
+   "output_task": {
+    "prompt_ko": "so ... that 을 사용해 오늘 하루가 어땠는지(예: 너무 바빠서 ~했다) 한 문장으로 써 보세요.",
+    "example_answer_en": "I was so busy today that I forgot to eat lunch.",
+    "note_ko": "예시 정답만 가능한 것은 아닙니다."
+   },
+   "publish_date": "2026-12-10",
+   "estimated_minutes": 15,
+   "content_kind": "original_practice",
+   "review_status": "draft",
+   "revision": {
+    "version": 1,
+    "last_revised": "2026-12-10"
+   }
   }
  ]
 }

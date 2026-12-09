@@ -11540,6 +11540,223 @@
    "content_status": "draft",
    "schema_validation": "passed",
    "editor_note_ko": "AI 초안: 자동 형식 검사만 통과, 언어 교육자 검수 전. 단계 구분은 사이트 자체 기준이며 JLPT 공식 목록이 아님."
+  },
+  {
+   "id": "JP-N1-54",
+   "day_index": 54,
+   "week_index": 8,
+   "level": "N1",
+   "unit_id": "N1-W08",
+   "lesson_type": "new",
+   "title_ko": "〜ずじまい: ~하지 못한 채 끝나다",
+   "objective_ko": "〜ずじまい 로 하려던 일이나 해야 할 일을 결국 하지 못한 채 끝난 것을 말한다.",
+   "estimated_minutes": 15,
+   "prerequisite_lesson_ids": [
+    "JP-N1-53"
+   ],
+   "explanation_ko": "〜ずじまい 는 ‘결국 ~하지 못한 채 끝나 버렸다’는 뜻으로, 하려던 일·할 수 있었던 일이 이루어지지 않고 끝난 것을 아쉬움과 함께 말합니다. 「友達{ともだち}に会{あ}わずじまいだった。」 접속은 동사 ない형의 ない 를 ず 로 바꾸고 (する → せず) じまい 를 붙입니다. 「〜ずじまいだった」「〜ずじまいになった」「〜ずじまいで…」 형태로 쓰며, 이미 끝난 일을 되돌아보는 표현이므로 주로 과거에 씁니다. 〜ずに終{お}わる 와 비슷하지만 ‘결국’이라는 아쉬움이 더 강합니다.",
+   "usage_notes": [
+    "동사 ない형 + ず + じまい: 行{い}かずじまい / 言{い}わずじまい / 読{よ}まずじまい.",
+    "する는 せず: 何{なに}もせずじまい.",
+    "주로 過去형(〜ずじまいだった·〜ずじまいになった)으로 끝난 일을 말한다.",
+    "결국이라는 뜻의 結局{けっきょく} 와 함께 자주 쓴다."
+   ],
+   "common_mistakes": [
+    "行{い}きずじまい(X) → 行{い}かずじまい(O) — ない형(行{い}か)에 이어진다",
+    "しずじまい(X) → せずじまい(O) — する 는 せず",
+    "행동하지 않은 채 끝난 일을 나타내므로 〜ずじまいの 앞에 ‘~하는 도중’ 같은 진행 의미를 쓰지 않는다"
+   ],
+   "new_items": [
+    {
+     "kind": "word",
+     "text": "結局{けっきょく}",
+     "reading_kana": "けっきょく",
+     "reading_romanized": "kekkyoku",
+     "meaning_ko": "결국",
+     "part_of_speech": "부사",
+     "id": "w-JP-N1-54-01"
+    },
+    {
+     "kind": "word",
+     "text": "機会{きかい}",
+     "reading_kana": "きかい",
+     "reading_romanized": "kikai",
+     "meaning_ko": "기회",
+     "part_of_speech": "명사",
+     "id": "w-JP-N1-54-02"
+    },
+    {
+     "kind": "word",
+     "text": "延期{えんき}",
+     "reading_kana": "えんき",
+     "reading_romanized": "enki",
+     "meaning_ko": "연기",
+     "part_of_speech": "명사",
+     "id": "w-JP-N1-54-03"
+    },
+    {
+     "kind": "word",
+     "text": "打{う}ち明{あ}ける",
+     "reading_kana": "うちあける",
+     "reading_romanized": "uchiakeru",
+     "meaning_ko": "털어놓다",
+     "part_of_speech": "동사",
+     "id": "w-JP-N1-54-04"
+    },
+    {
+     "kind": "word",
+     "text": "果{は}たす",
+     "reading_kana": "はたす",
+     "reading_romanized": "hatasu",
+     "meaning_ko": "이루다, 완수하다",
+     "part_of_speech": "동사",
+     "id": "w-JP-N1-54-05"
+    },
+    {
+     "kind": "word",
+     "text": "断念{だんねん}",
+     "reading_kana": "だんねん",
+     "reading_romanized": "dannen",
+     "meaning_ko": "단념",
+     "part_of_speech": "명사",
+     "id": "w-JP-N1-54-06"
+    }
+   ],
+   "examples": [
+    {
+     "japanese": "忙{いそが}しくて、友達{ともだち}に会{あ}わずじまいだった。",
+     "meaning_ko": "바빠서 친구를 만나지 못한 채 끝났다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "結局{けっきょく}、彼女{かのじょ}は本当{ほんとう}のことを言{い}わずじまいで帰国{きこく}してしまった。",
+     "meaning_ko": "결국 그녀는 진실을 말하지 못한 채 귀국해 버렸다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "雨{あめ}のため、旅行{りょこう}は行{い}かずじまいになった。",
+     "meaning_ko": "비 때문에 여행은 가지 못한 채 끝나 버렸다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "買{か}った本{ほん}は、結局{けっきょく}読{よ}まずじまいで本棚{ほんだな}に残{のこ}っている。",
+     "meaning_ko": "산 책은 결국 읽지 못한 채 책장에 남아 있다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "機会{きかい}がなく、先生{せんせい}にお礼{れい}を伝{つた}えずじまいだった。",
+     "meaning_ko": "기회가 없어서 선생님께 감사 인사를 전하지 못한 채 끝났다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "彼{かれ}は悩{なや}みを誰{だれ}にも打{う}ち明{あ}けずじまいだった。",
+     "meaning_ko": "그는 고민을 아무에게도 털어놓지 못한 채 끝났다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "会議{かいぎ}の延期{えんき}で、提案{ていあん}を発表{はっぴょう}せずじまいになった。",
+     "meaning_ko": "회의가 연기되어 제안을 발표하지 못한 채 끝났다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "約束{やくそく}を果{は}たさずじまいで、祖父{そふ}は亡{な}くなった。",
+     "meaning_ko": "약속을 이루지 못한 채 할아버지는 돌아가셨다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "計画{けいかく}は断念{だんねん}され、何{なに}も始{はじ}めずじまいに終{お}わった。",
+     "meaning_ko": "계획은 단념되어 아무것도 시작하지 못한 채 끝났다.",
+     "explanation_ko": ""
+    }
+   ],
+   "exercises": [
+    {
+     "type": "single_choice",
+     "prompt_ko": "「結局{けっきょく}、京都{きょうと}へは（　）じまいだった。」 ( )에 ‘行く’의 알맞은 형태는?",
+     "options": [
+      "行{い}かず",
+      "行{い}き",
+      "行{い}く",
+      "行{い}って"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "ない형 行{い}か 의 ない 를 ず 로 바꾼 行{い}かず 에 じまい 가 붙습니다.",
+     "id": "JP-N1-54-Q1"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「〜ずじまい」의 뜻으로 알맞은 것은?",
+     "options": [
+      "하려던 일을 결국 하지 못한 채 끝나다",
+      "반드시 ~하게 만든다",
+      "~하지 않고는 견딜 수 없다",
+      "~할 필요도 없다"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "〜ずじまい 는 ‘~하지 않은 채로 끝나 버리다’, 곧 하려던 일이 이루어지지 않고 끝난 것을 나타냅니다.",
+     "id": "JP-N1-54-Q2"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「結局{けっきょく}、何{なに}も（　）じまいだった。」 ( )에 ‘する’의 알맞은 형태는?",
+     "options": [
+      "せず",
+      "さず",
+      "しず",
+      "しないず"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "する 는 せず 가 되어 せずじまい 가 됩니다.",
+     "id": "JP-N1-54-Q3"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「話{はな}すつもりだったが、結局{けっきょく}話{はな}さなかった」와 가장 가까운 문형은?",
+     "options": [
+      "話{はな}さずじまいだった",
+      "話{はな}さずにはおかなかった",
+      "話{はな}さずにはいられなかった",
+      "話{はな}すまでもなかった"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "하려던 일을 하지 못한 채 끝난 것은 ずじまい. ずにはおかない 는 반드시 ~하게 한다, ずにはいられない 는 참지 못하고 ~한다는 뜻입니다.",
+     "id": "JP-N1-54-Q4"
+    },
+    {
+     "type": "typing",
+     "prompt_ko": "「結局{けっきょく}」를 로마자로 입력하세요.",
+     "answer_text": "kekkyoku",
+     "accepted_answers": [
+      "kekkyoku"
+     ],
+     "explanation_ko": "結局 → けっきょく(kekkyoku).",
+     "id": "JP-N1-54-Q5"
+    },
+    {
+     "type": "typing",
+     "prompt_ko": "「延期{えんき}」를 로마자로 입력하세요.",
+     "answer_text": "enki",
+     "accepted_answers": [
+      "enki"
+     ],
+     "explanation_ko": "延期 → えんき(enki).",
+     "id": "JP-N1-54-Q6"
+    }
+   ],
+   "review_offsets_days": [
+    1,
+    3,
+    7,
+    14,
+    30
+   ],
+   "source_refs": [
+    "JLPT_LEVELS",
+    "JLPT_FORMAT"
+   ],
+   "content_status": "draft",
+   "schema_validation": "passed",
+   "editor_note_ko": "AI 초안: 자동 형식 검사만 통과, 언어 교육자 검수 전. 단계 구분은 사이트 자체 기준이며 JLPT 공식 목록이 아님."
   }
  ]
 }

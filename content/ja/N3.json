@@ -11612,6 +11612,224 @@
    "content_status": "draft",
    "schema_validation": "passed",
    "editor_note_ko": "AI 초안: 자동 형식 검사만 통과, 언어 교육자 검수 전. 단계 구분은 사이트 자체 기준이며 JLPT 공식 목록이 아님."
+  },
+  {
+   "id": "JP-N3-54",
+   "day_index": 54,
+   "week_index": 8,
+   "level": "N3",
+   "unit_id": "N3-W08",
+   "lesson_type": "new",
+   "title_ko": "〜ずに・〜ないで: ~하지 않고",
+   "objective_ko": "食{た}べずに・相談{そうだん}せずに 처럼 ~하지 않은 채 다른 동작을 하는 말을 만든다.",
+   "estimated_minutes": 15,
+   "prerequisite_lesson_ids": [
+    "JP-N3-53"
+   ],
+   "explanation_ko": "〜ずに는 〜ないで 와 같은 뜻으로 ‘~하지 않고’를 나타냅니다. 동사 ない형에서 ない 대신 ず 를 붙여 만들며(食{た}べない → 食{た}べずに, 使{つか}わない → 使{つか}わずに), 〜ないで 보다 글이나 정중한 말에서 자주 쓰입니다. 「朝{あさ}ごはんを食{た}べずに出{で}かけた。」처럼 어떤 동작을 하지 않은 상태로 뒤의 동작을 한다는 뜻입니다. する 는 예외로 せずに 가 됩니다(相談{そうだん}せずに).",
+   "usage_notes": [
+    "동사 ない형 − ない + ずに: 食{た}べずに / 読{よ}まずに / 言{い}わずに.",
+    "する → せずに: 予約{よやく}せずに / 我慢{がまん}せずに.",
+    "〜ないで 로 바꿔 말해도 뜻은 같다: 準備{じゅんび}しないで.",
+    "〜ずに 뒤에는 ‘하지 않은 채로 하는 동작’이 온다."
+   ],
+   "common_mistakes": [
+    "相談{そうだん}しずに(X) → 相談{そうだん}せずに(O) — する 는 せずに",
+    "食{た}べないずに(X) → 食{た}べずに(O) — ない 를 ず 로 바꾼다",
+    "言{い}えずに 는 ‘말하지 못하고’라는 뜻이라 言{い}わずに(말하지 않고)와 다르다"
+   ],
+   "new_items": [
+    {
+     "kind": "word",
+     "text": "辞書{じしょ}",
+     "reading_kana": "じしょ",
+     "reading_romanized": "jisho",
+     "meaning_ko": "사전",
+     "part_of_speech": "명사",
+     "id": "w-JP-N3-54-01"
+    },
+    {
+     "kind": "word",
+     "text": "相談{そうだん}",
+     "reading_kana": "そうだん",
+     "reading_romanized": "soudan",
+     "meaning_ko": "상담, 상의",
+     "part_of_speech": "명사·동사(する)",
+     "id": "w-JP-N3-54-02"
+    },
+    {
+     "kind": "word",
+     "text": "我慢{がまん}",
+     "reading_kana": "がまん",
+     "reading_romanized": "gaman",
+     "meaning_ko": "참음, 인내",
+     "part_of_speech": "명사·동사(する)",
+     "id": "w-JP-N3-54-03"
+    },
+    {
+     "kind": "word",
+     "text": "無理{むり}",
+     "reading_kana": "むり",
+     "reading_romanized": "muri",
+     "meaning_ko": "무리",
+     "part_of_speech": "명사·な형용사",
+     "id": "w-JP-N3-54-04"
+    },
+    {
+     "kind": "word",
+     "text": "予約{よやく}",
+     "reading_kana": "よやく",
+     "reading_romanized": "yoyaku",
+     "meaning_ko": "예약",
+     "part_of_speech": "명사·동사(する)",
+     "id": "w-JP-N3-54-05"
+    },
+    {
+     "kind": "word",
+     "text": "準備{じゅんび}",
+     "reading_kana": "じゅんび",
+     "reading_romanized": "junbi",
+     "meaning_ko": "준비",
+     "part_of_speech": "명사·동사(する)",
+     "id": "w-JP-N3-54-06"
+    }
+   ],
+   "examples": [
+    {
+     "japanese": "朝{あさ}ごはんを食{た}べずに会社{かいしゃ}へ行{い}った。",
+     "meaning_ko": "아침을 먹지 않고 회사에 갔다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "辞書{じしょ}を使{つか}わずに英語{えいご}の本{ほん}を読{よ}んだ。",
+     "meaning_ko": "사전을 쓰지 않고 영어책을 읽었다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "予約{よやく}せずに店{みせ}に行{い}ったので、三十分{さんじゅっぷん}待{ま}った。",
+     "meaning_ko": "예약하지 않고 가게에 갔기 때문에 30분 기다렸다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "無理{むり}をせずに、少{すこ}し休{やす}んでください。",
+     "meaning_ko": "무리하지 말고 조금 쉬세요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "誰{だれ}にも相談{そうだん}せずに、一人{ひとり}で決{き}めてしまった。",
+     "meaning_ko": "아무에게도 상의하지 않고 혼자서 정해 버렸다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "傘{かさ}を持{も}たずに出{で}かけたら、雨{あめ}が降{ふ}り出{だ}した。",
+     "meaning_ko": "우산을 가지고 가지 않고 나갔더니 비가 내리기 시작했다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "彼{かれ}は何{なに}も言{い}わずに部屋{へや}を出{で}ていった。",
+     "meaning_ko": "그는 아무 말도 하지 않고 방을 나갔다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "準備{じゅんび}をしないで会議{かいぎ}に出{で}ると、困{こま}る。",
+     "meaning_ko": "준비하지 않고 회의에 나가면 곤란하다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "我慢{がまん}せずに、痛{いた}いときは病院{びょういん}へ行{い}きましょう。",
+     "meaning_ko": "참지 말고 아플 때는 병원에 갑시다.",
+     "explanation_ko": ""
+    }
+   ],
+   "exercises": [
+    {
+     "type": "single_choice",
+     "prompt_ko": "「朝{あさ}ごはんを（　）に 出{で}かけた。」 ‘먹지 않고’가 되도록 알맞은 말은?",
+     "options": [
+      "食{た}べずに",
+      "食{た}べないずに",
+      "食{た}べずで",
+      "食{た}べなくに"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "食{た}べない의 ない를 ず로 바꿔 食{た}べずに.",
+     "id": "JP-N3-54-Q1"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「誰{だれ}にも 相談{そうだん}（　）に 決{き}めた。」 ( )에 알맞은 말은?",
+     "options": [
+      "せずに",
+      "しずに",
+      "さずに",
+      "しないずに"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "する는 예외로 せずに가 됩니다.",
+     "id": "JP-N3-54-Q2"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「傘{かさ}を 持{も}たずに 出{で}かけた」의 뜻으로 알맞은 것은?",
+     "options": [
+      "우산을 가지고 가지 않고 나갔다",
+      "우산을 가지고 나갔다",
+      "우산이 없어서 나가지 않았다",
+      "우산을 빌려서 나갔다"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "持{も}たずに는 ‘들지 않고’입니다.",
+     "id": "JP-N3-54-Q3"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「何{なに}も（　）に 部屋{へや}を 出{で}ていった。」 ‘말하지 않고’가 되도록 알맞은 말은?",
+     "options": [
+      "言{い}わずに",
+      "言{い}えずに",
+      "言{い}いずに",
+      "言{い}うずに"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "言{い}わない → 言{い}わずに. 言{い}えずに는 ‘말하지 못하고’입니다.",
+     "id": "JP-N3-54-Q4"
+    },
+    {
+     "type": "typing",
+     "prompt_ko": "「予約{よやく}」를 로마자로 입력하세요.",
+     "answer_text": "yoyaku",
+     "accepted_answers": [
+      "yoyaku"
+     ],
+     "explanation_ko": "予約 → よやく(yoyaku).",
+     "id": "JP-N3-54-Q5"
+    },
+    {
+     "type": "typing",
+     "prompt_ko": "「我慢{がまん}」을 로마자로 입력하세요.",
+     "answer_text": "gaman",
+     "accepted_answers": [
+      "gaman",
+      "gamann"
+     ],
+     "explanation_ko": "我慢 → がまん(gaman).",
+     "id": "JP-N3-54-Q6"
+    }
+   ],
+   "review_offsets_days": [
+    1,
+    3,
+    7,
+    14,
+    30
+   ],
+   "source_refs": [
+    "JLPT_LEVELS",
+    "TADOKU"
+   ],
+   "content_status": "draft",
+   "schema_validation": "passed",
+   "editor_note_ko": "AI 초안: 자동 형식 검사만 통과, 언어 교육자 검수 전. 단계 구분은 사이트 자체 기준이며 JLPT 공식 목록이 아님."
   }
  ]
 }

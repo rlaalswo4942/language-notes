@@ -9191,6 +9191,203 @@
     "version": 1,
     "last_revised": "2026-12-09"
    }
+  },
+  {
+   "id": "TOEIC-048",
+   "level": "TOEIC",
+   "track": "toeic",
+   "day": 48,
+   "title_ko": "TOEIC Part 7: 청구서(invoice)에서 소계·배송비·할인 조건 찾기",
+   "objective_ko": "청구서의 항목·수량·소계·지불 기한·할인 조건을 구별해 필요한 정보를 찾는다.",
+   "reference_sources": [
+    {
+     "url": "https://www.ets.org/toeic/about/listening-reading.html",
+     "publisher": "ETS",
+     "supports": "공식 시험 형식",
+     "checked_at": "2026-12-10"
+    }
+   ],
+   "grammar": {
+    "explanation_ko": "TOEIC L&R Part 7에는 이메일·공지·광고 외에 청구서, 영수증, 양식 같은 문서도 나올 수 있습니다(비공식 자체 연습이며 ETS 문항이 아닙니다). 청구서는 ① 누가 누구에게(고객명) ② 무엇을 얼마나(품목·수량·금액) ③ 소계(subtotal) ④ 배송비·할인 같은 조건 ⑤ 지불 기한(due) 순서로 읽습니다. 풀이 순서는 질문이 묻는 항목(금액·수량·조건·날짜)을 먼저 확인하고 해당 줄을 찾는 것입니다. 점수 예측과는 무관합니다.",
+    "common_mistake_ko": "소계(subtotal)와 개별 품목 금액을 혼동하는 실수 → 소계는 품목 금액을 모두 더한 값 / 할인 조건(10일 안에 결제)과 최종 지불 기한(June 30)을 혼동하는 실수 → 두 날짜의 역할이 다름 / 수량(괄호 안 숫자)과 금액을 혼동하는 실수"
+   },
+   "vocabulary": [
+    {
+     "word": "invoice",
+     "part_of_speech": "명사",
+     "meaning_ko": "청구서, 송장",
+     "example_en": "The invoice arrived with the delivery.",
+     "example_ko": "청구서가 배송과 함께 도착했어요."
+    },
+    {
+     "word": "subtotal",
+     "part_of_speech": "명사",
+     "meaning_ko": "소계(할인·배송비 등을 더하기 전 합계)",
+     "example_en": "The subtotal does not include tax.",
+     "example_ko": "소계에는 세금이 포함되지 않아요."
+    },
+    {
+     "word": "quantity",
+     "part_of_speech": "명사",
+     "meaning_ko": "수량",
+     "example_en": "Please check the quantity before you sign.",
+     "example_ko": "서명하기 전에 수량을 확인해 주세요."
+    },
+    {
+     "word": "due",
+     "part_of_speech": "형용사",
+     "meaning_ko": "지불 기한이 된, ~까지인",
+     "example_en": "The payment is due on Friday.",
+     "example_ko": "대금은 금요일까지 내야 해요."
+    },
+    {
+     "word": "discount",
+     "part_of_speech": "명사",
+     "meaning_ko": "할인",
+     "example_en": "We offer a discount for early payment.",
+     "example_ko": "저희는 조기 결제에 할인을 해 드려요."
+    },
+    {
+     "word": "amount",
+     "part_of_speech": "명사",
+     "meaning_ko": "금액, 총액",
+     "example_en": "The total amount is shown at the bottom.",
+     "example_ko": "총 금액은 맨 아래에 있어요."
+    }
+   ],
+   "examples": [
+    {
+     "en": "Please send the invoice to our accounting office.",
+     "ko": "청구서를 저희 경리 부서로 보내 주세요."
+    },
+    {
+     "en": "The subtotal is $272.00 before shipping.",
+     "ko": "배송비를 더하기 전 소계는 272달러예요."
+    },
+    {
+     "en": "Check the quantity of each item on the list.",
+     "ko": "목록에서 각 물품의 수량을 확인하세요."
+    },
+    {
+     "en": "Payment is due by the end of the month.",
+     "ko": "대금은 월말까지 내야 해요."
+    },
+    {
+     "en": "A discount applies to early payments.",
+     "ko": "조기 결제에는 할인이 적용돼요."
+    },
+    {
+     "en": "The amount shown is in U.S. dollars.",
+     "ko": "표시된 금액은 미국 달러예요."
+    },
+    {
+     "en": "Shipping is free for orders over $250.",
+     "ko": "250달러가 넘는 주문은 배송이 무료예요."
+    },
+    {
+     "en": "Please pay within 10 days to receive the discount.",
+     "ko": "할인을 받으려면 10일 안에 결제해 주세요."
+    },
+    {
+     "en": "The invoice lists four ink cartridges.",
+     "ko": "청구서에는 잉크 카트리지 4개가 적혀 있어요."
+    }
+   ],
+   "questions": [
+    {
+     "type": "single_choice",
+     "stem": "Brightway Office Supply — Invoice\n\nInvoice No.: 4471\nDate: June 3\nCustomer: Harlow Dental Clinic\n\nItem / Quantity / Amount\nCopy paper (10 boxes): $120.00\nInk cartridges (4): $88.00\nDesk lamps (2): $64.00\n\nSubtotal: $272.00\nShipping: Free for orders over $250\nEarly payment: A 5% discount is available if the invoice is paid within 10 days.\nPayment due: June 30\n\nWhat is the invoice mainly for?",
+     "choices": [
+      "A purchase of office supplies",
+      "A dental appointment",
+      "A rental of office space",
+      "A repair of printers"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "Copy paper, ink cartridges, desk lamps 는 사무용품이므로 사무용품 구매 청구서입니다.",
+     "error_tag": "purpose-invoice",
+     "id": "TOEIC-048-Q1"
+    },
+    {
+     "type": "single_choice",
+     "stem": "Brightway Office Supply — Invoice\n\nInvoice No.: 4471\nDate: June 3\nCustomer: Harlow Dental Clinic\n\nItem / Quantity / Amount\nCopy paper (10 boxes): $120.00\nInk cartridges (4): $88.00\nDesk lamps (2): $64.00\n\nSubtotal: $272.00\nShipping: Free for orders over $250\nEarly payment: A 5% discount is available if the invoice is paid within 10 days.\nPayment due: June 30\n\nWhat is the subtotal?",
+     "choices": [
+      "$272.00",
+      "$120.00",
+      "$250.00",
+      "$64.00"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "Subtotal: $272.00 이라고 적혀 있습니다(120 + 88 + 64).",
+     "error_tag": "detail-subtotal",
+     "id": "TOEIC-048-Q2"
+    },
+    {
+     "type": "single_choice",
+     "stem": "Brightway Office Supply — Invoice\n\nInvoice No.: 4471\nDate: June 3\nCustomer: Harlow Dental Clinic\n\nItem / Quantity / Amount\nCopy paper (10 boxes): $120.00\nInk cartridges (4): $88.00\nDesk lamps (2): $64.00\n\nSubtotal: $272.00\nShipping: Free for orders over $250\nEarly payment: A 5% discount is available if the invoice is paid within 10 days.\nPayment due: June 30\n\nWhy is shipping free?",
+     "choices": [
+      "The order is over $250.",
+      "The customer paid early.",
+      "The items are small.",
+      "It is the customer's first order."
+     ],
+     "answer_index": 0,
+     "explanation_ko": "Free for orders over $250 이고 소계가 272달러이므로 주문액이 250달러를 넘기 때문입니다.",
+     "error_tag": "detail-shipping-reason",
+     "id": "TOEIC-048-Q3"
+    },
+    {
+     "type": "single_choice",
+     "stem": "Brightway Office Supply — Invoice\n\nInvoice No.: 4471\nDate: June 3\nCustomer: Harlow Dental Clinic\n\nItem / Quantity / Amount\nCopy paper (10 boxes): $120.00\nInk cartridges (4): $88.00\nDesk lamps (2): $64.00\n\nSubtotal: $272.00\nShipping: Free for orders over $250\nEarly payment: A 5% discount is available if the invoice is paid within 10 days.\nPayment due: June 30\n\nWhat should Harlow Dental Clinic do to get the 5% discount?",
+     "choices": [
+      "Pay within 10 days",
+      "Order more desk lamps",
+      "Pay on June 30",
+      "Call the shop"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "A 5% discount is available if the invoice is paid within 10 days 라고 했습니다. 6월 30일은 최종 지불 기한입니다.",
+     "error_tag": "detail-discount-condition",
+     "id": "TOEIC-048-Q4"
+    },
+    {
+     "type": "typing",
+     "stem": "Brightway Office Supply — Invoice\n\nInvoice No.: 4471\nDate: June 3\nCustomer: Harlow Dental Clinic\n\nItem / Quantity / Amount\nCopy paper (10 boxes): $120.00\nInk cartridges (4): $88.00\nDesk lamps (2): $64.00\n\nSubtotal: $272.00\nShipping: Free for orders over $250\nEarly payment: A 5% discount is available if the invoice is paid within 10 days.\nPayment due: June 30\n\n빈칸에 알맞은 숫자를 쓰세요: The invoice includes ___ ink cartridges.",
+     "answer_text": "4",
+     "accepted_answers": [
+      "4",
+      "four"
+     ],
+     "explanation_ko": "Ink cartridges (4) 라고 적혀 있습니다.",
+     "error_tag": "detail-number-typing",
+     "id": "TOEIC-048-Q5"
+    },
+    {
+     "type": "typing",
+     "stem": "Brightway Office Supply — Invoice\n\nInvoice No.: 4471\nDate: June 3\nCustomer: Harlow Dental Clinic\n\nItem / Quantity / Amount\nCopy paper (10 boxes): $120.00\nInk cartridges (4): $88.00\nDesk lamps (2): $64.00\n\nSubtotal: $272.00\nShipping: Free for orders over $250\nEarly payment: A 5% discount is available if the invoice is paid within 10 days.\nPayment due: June 30\n\n빈칸에 알맞은 숫자를 쓰세요: The clinic bought ___ boxes of copy paper.",
+     "answer_text": "10",
+     "accepted_answers": [
+      "10",
+      "ten"
+     ],
+     "explanation_ko": "Copy paper (10 boxes) 라고 적혀 있습니다.",
+     "error_tag": "detail-quantity-typing",
+     "id": "TOEIC-048-Q6"
+    }
+   ],
+   "output_task": {
+    "prompt_ko": "discount 또는 due 를 넣어 청구서와 관련된 영어 문장 한 개를 써 보세요.",
+    "example_answer_en": "The payment is due on June 30.",
+    "note_ko": "예시 정답만 가능한 것은 아닙니다."
+   },
+   "publish_date": "2026-12-10",
+   "estimated_minutes": 15,
+   "content_kind": "original_practice",
+   "review_status": "draft",
+   "revision": {
+    "version": 1,
+    "last_revised": "2026-12-10"
+   }
   }
  ]
 }

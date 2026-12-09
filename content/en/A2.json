@@ -10452,6 +10452,205 @@
     "version": 1,
     "last_revised": "2026-12-09"
    }
+  },
+  {
+   "id": "A2-054",
+   "level": "A2",
+   "track": "general",
+   "day": 54,
+   "title_ko": "too / enough: 너무 ~한 것과 충분히 ~한 것 말하기",
+   "objective_ko": "too + 형용사, 형용사 + enough, enough + 명사, too much / too many 를 알맞은 자리에 넣어 ‘지나침’과 ‘충분함’을 말한다.",
+   "reference_sources": [
+    {
+     "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2",
+     "publisher": "British Council",
+     "supports": "문법 학습 주제",
+     "checked_at": "2026-12-10"
+    }
+   ],
+   "grammar": {
+    "explanation_ko": "too 는 ‘필요 이상으로 너무’라는 뜻으로 형용사·부사 앞에 둡니다: This bag is too heavy.(이 가방은 너무 무거워요. 들 수 없을 만큼 지나치다는 느낌) enough 는 ‘충분히’라는 뜻으로 형용사·부사 뒤에 둡니다: The room is big enough.(방이 충분히 커요.) 명사 앞에서는 enough + 명사: We have enough chairs.(의자가 충분해요.) 뒤에 to + 동사원형을 이어 목적을 말할 수 있습니다: I'm not old enough to drive.(나는 운전할 만큼 나이가 많지 않아요.) too + 형용사 + to + 동사원형: It's too cold to swim.(수영하기엔 너무 추워요.) 명사가 너무 많을 때는 too much(셀 수 없는 명사) / too many(셀 수 있는 복수 명사)를 씁니다: too much noise, too many people.",
+    "common_mistake_ko": "The room is enough big.(X) → big enough (enough 는 형용사 뒤) / I have too money.(X) → too much money / This is too much expensive.(X) → too expensive / very 와 too 는 다릅니다: very hot 은 단순히 매우 더운 것이고, too hot 은 지나쳐서 문제가 되는 것입니다."
+   },
+   "vocabulary": [
+    {
+     "word": "too",
+     "part_of_speech": "부사",
+     "meaning_ko": "너무 (지나치게)",
+     "example_en": "This soup is too salty.",
+     "example_ko": "이 수프는 너무 짜요."
+    },
+    {
+     "word": "enough",
+     "part_of_speech": "부사·한정사",
+     "meaning_ko": "충분히, 충분한",
+     "example_en": "Is the water warm enough?",
+     "example_ko": "물이 충분히 따뜻해요?"
+    },
+    {
+     "word": "heavy",
+     "part_of_speech": "형용사",
+     "meaning_ko": "무거운",
+     "example_en": "My suitcase is too heavy to carry.",
+     "example_ko": "내 여행 가방은 너무 무거워서 들 수 없어요."
+    },
+    {
+     "word": "crowded",
+     "part_of_speech": "형용사",
+     "meaning_ko": "붐비는",
+     "example_en": "The subway is crowded in the morning.",
+     "example_ko": "지하철은 아침에 붐벼요."
+    },
+    {
+     "word": "narrow",
+     "part_of_speech": "형용사",
+     "meaning_ko": "좁은",
+     "example_en": "The road is too narrow for a big bus.",
+     "example_ko": "그 길은 큰 버스가 다니기엔 너무 좁아요."
+    },
+    {
+     "word": "noise",
+     "part_of_speech": "명사",
+     "meaning_ko": "소음, 시끄러운 소리",
+     "example_en": "There is too much noise in this room.",
+     "example_ko": "이 방은 소음이 너무 많아요."
+    }
+   ],
+   "examples": [
+    {
+     "en": "This bag is too heavy.",
+     "ko": "이 가방은 너무 무거워요."
+    },
+    {
+     "en": "The room is big enough for six people.",
+     "ko": "그 방은 여섯 명이 쓰기에 충분히 커요."
+    },
+    {
+     "en": "We don't have enough chairs.",
+     "ko": "우리는 의자가 충분하지 않아요."
+    },
+    {
+     "en": "It's too cold to swim today.",
+     "ko": "오늘은 수영하기엔 너무 추워요."
+    },
+    {
+     "en": "I'm not tall enough to reach the shelf.",
+     "ko": "나는 선반에 닿을 만큼 키가 크지 않아요."
+    },
+    {
+     "en": "There are too many people on the bus.",
+     "ko": "버스에 사람이 너무 많아요."
+    },
+    {
+     "en": "Don't put too much sugar in my tea.",
+     "ko": "내 차에 설탕을 너무 많이 넣지 마세요."
+    },
+    {
+     "en": "He speaks slowly enough for me to understand.",
+     "ko": "그는 내가 이해할 수 있을 만큼 천천히 말해요."
+    },
+    {
+     "en": "The street is too narrow for big trucks.",
+     "ko": "그 거리는 큰 트럭이 다니기엔 너무 좁아요."
+    },
+    {
+     "en": "Do you have enough money for the ticket?",
+     "ko": "표를 살 돈이 충분해요?"
+    }
+   ],
+   "questions": [
+    {
+     "type": "single_choice",
+     "stem": "The soup is ___ hot. I can't drink it.",
+     "choices": [
+      "too",
+      "enough",
+      "very much",
+      "too much"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "지나쳐서 마실 수 없다는 뜻이므로 형용사 앞에 too 를 씁니다: too hot. enough 는 형용사 뒤에 옵니다.",
+     "error_tag": "too-adj",
+     "id": "A2-054-Q1"
+    },
+    {
+     "type": "single_choice",
+     "stem": "Is the room warm ___ for you?",
+     "choices": [
+      "enough",
+      "too",
+      "too much",
+      "very much"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "‘충분히 따뜻한가’는 형용사 뒤에 enough 를 둡니다: warm enough.",
+     "error_tag": "enough-after-adj",
+     "id": "A2-054-Q2"
+    },
+    {
+     "type": "single_choice",
+     "stem": "There are ___ people in this shop. I want to leave.",
+     "choices": [
+      "too many",
+      "too much",
+      "enough much",
+      "much too"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "people 은 셀 수 있는 복수 명사이므로 too many 입니다.",
+     "error_tag": "too-many",
+     "id": "A2-054-Q3"
+    },
+    {
+     "type": "single_choice",
+     "stem": "We need six chairs, and we have six. We have ___ chairs.",
+     "choices": [
+      "enough",
+      "too",
+      "too much",
+      "very"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "필요한 만큼 있으므로 명사 앞에 enough 를 씁니다: enough chairs.",
+     "error_tag": "enough-noun",
+     "id": "A2-054-Q4"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 알맞은 한 단어를 쓰세요: This coat is ___ small for me. I can't wear it.",
+     "answer_text": "too",
+     "accepted_answers": [
+      "too"
+     ],
+     "explanation_ko": "입을 수 없을 만큼 지나치게 작다는 뜻이므로 too small 입니다.",
+     "error_tag": "too-typing",
+     "id": "A2-054-Q5"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 알맞은 한 단어를 쓰세요: I'm not old ___ to drive a car.",
+     "answer_text": "enough",
+     "accepted_answers": [
+      "enough"
+     ],
+     "explanation_ko": "‘운전할 만큼 나이가 많지 않다’는 형용사 뒤에 enough 를 두어 old enough to drive 가 됩니다.",
+     "error_tag": "enough-typing",
+     "id": "A2-054-Q6"
+    }
+   ],
+   "output_task": {
+    "prompt_ko": "too 를 넣은 문장 하나와 enough 를 넣은 문장 하나를 써 보세요. (예: 오늘 날씨나 내 방에 대해)",
+    "example_answer_en": "It's too hot to study today. My room is big enough for a small desk.",
+    "note_ko": "예시 정답만 가능한 것은 아닙니다."
+   },
+   "publish_date": "2026-12-10",
+   "estimated_minutes": 15,
+   "content_kind": "original_practice",
+   "review_status": "draft",
+   "revision": {
+    "version": 1,
+    "last_revised": "2026-12-10"
+   }
   }
  ]
 }

@@ -11629,6 +11629,223 @@
    "content_status": "draft",
    "schema_validation": "passed",
    "editor_note_ko": "AI 초안: 자동 형식 검사만 통과, 언어 교육자 검수 전. 단계 구분은 사이트 자체 기준이며 JLPT 공식 목록이 아님."
+  },
+  {
+   "id": "JP-N4-54",
+   "day_index": 54,
+   "week_index": 8,
+   "level": "N4",
+   "unit_id": "N4-W08",
+   "lesson_type": "new",
+   "title_ko": "〜ことに します: ~하기로 하다 (결정)",
+   "objective_ko": "〜ことに しました 와 〜ことに して います 로 스스로 정한 일과 습관을 말한다.",
+   "estimated_minutes": 15,
+   "prerequisite_lesson_ids": [
+    "JP-N4-53"
+   ],
+   "explanation_ko": "자신이 ‘~하기로 정했다’고 말할 때 동사 사전형·ない형 + ことに します 를 씁니다. ① 〜ことに しました: 결정을 내렸다는 뜻입니다. 来月{らいげつ}から 運動{うんどう}する ことに しました。 ② 〜ことに して います: 정해 두고 계속하고 있는 습관·규칙입니다. 毎朝{まいあさ} 歩{ある}く ことに して います。 부정은 ない형 + ことに します(飲{の}まない ことに しました) 입니다. 이 문형은 말하는 사람 본인의 결정을 나타냅니다.",
+   "usage_notes": [
+    "V 사전형 + ことに します: ~하기로 하다",
+    "V ない형 + ことに します: ~하지 않기로 하다",
+    "〜ことに しました: 결정했다 / 〜ことに して います: 정해 두고 하고 있다(습관)",
+    "앞에 오는 것은 본인의 결정이다."
+   ],
+   "common_mistakes": [
+    "運動{うんどう}した ことに しました(X) → 運動{うんどう}する ことに しました(O) — 앞은 사전형(또는 ない형)",
+    "飲{の}みません ことに しました(X) → 飲{の}まない ことに しました(O) — 정중형이 아니라 ない형",
+    "行{い}く ことを しました(X) → 行{い}く ことに しました(O) — ‘こと に’ 를 쓴다"
+   ],
+   "new_items": [
+    {
+     "kind": "word",
+     "text": "運動{うんどう}する",
+     "reading_kana": "うんどうする",
+     "reading_romanized": "undou suru",
+     "meaning_ko": "운동하다",
+     "part_of_speech": "동사",
+     "id": "w-JP-N4-54-01"
+    },
+    {
+     "kind": "word",
+     "text": "毎朝{まいあさ}",
+     "reading_kana": "まいあさ",
+     "reading_romanized": "maiasa",
+     "meaning_ko": "매일 아침",
+     "part_of_speech": "명사·부사",
+     "id": "w-JP-N4-54-02"
+    },
+    {
+     "kind": "word",
+     "text": "引{ひ}っ越{こ}す",
+     "reading_kana": "ひっこす",
+     "reading_romanized": "hikkosu",
+     "meaning_ko": "이사하다",
+     "part_of_speech": "동사",
+     "id": "w-JP-N4-54-03"
+    },
+    {
+     "kind": "word",
+     "text": "辞{や}める",
+     "reading_kana": "やめる",
+     "reading_romanized": "yameru",
+     "meaning_ko": "그만두다",
+     "part_of_speech": "동사",
+     "id": "w-JP-N4-54-04"
+    },
+    {
+     "kind": "word",
+     "text": "習{なら}う",
+     "reading_kana": "ならう",
+     "reading_romanized": "narau",
+     "meaning_ko": "배우다",
+     "part_of_speech": "동사",
+     "id": "w-JP-N4-54-05"
+    },
+    {
+     "kind": "word",
+     "text": "節約{せつやく}する",
+     "reading_kana": "せつやくする",
+     "reading_romanized": "setsuyaku suru",
+     "meaning_ko": "절약하다",
+     "part_of_speech": "동사",
+     "id": "w-JP-N4-54-06"
+    }
+   ],
+   "examples": [
+    {
+     "japanese": "来月{らいげつ}から 毎朝{まいあさ} 運動{うんどう}する ことに しました。",
+     "meaning_ko": "다음 달부터 매일 아침 운동하기로 했어요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "体{からだ}の ために、お酒{さけ}を 飲{の}まない ことに しました。",
+     "meaning_ko": "몸을 위해 술을 마시지 않기로 했어요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "来年{らいねん}、東京{とうきょう}に 引{ひ}っ越{こ}す ことに しました。",
+     "meaning_ko": "내년에 도쿄로 이사하기로 했어요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "会社{かいしゃ}を 辞{や}める ことに しました。",
+     "meaning_ko": "회사를 그만두기로 했어요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "ピアノを 習{なら}う ことに しました。",
+     "meaning_ko": "피아노를 배우기로 했어요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "夏休{なつやす}みは 家族{かぞく}と 海{うみ}へ 行{い}く ことに しました。",
+     "meaning_ko": "여름휴가는 가족과 바다에 가기로 했어요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "お金{かね}を 節約{せつやく}する ために、外{そと}で 食{た}べない ことに しました。",
+     "meaning_ko": "돈을 절약하기 위해 밖에서 먹지 않기로 했어요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "毎日{まいにち} 日本語{にほんご}を 十分{じゅっぷん} 勉強{べんきょう}する ことに して います。",
+     "meaning_ko": "매일 일본어를 10분 공부하기로 하고 있어요(습관).",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "夜{よる}は 甘{あま}い ものを 食{た}べない ことに して います。",
+     "meaning_ko": "밤에는 단것을 먹지 않기로 하고 있어요(습관).",
+     "explanation_ko": ""
+    }
+   ],
+   "exercises": [
+    {
+     "type": "single_choice",
+     "prompt_ko": "「来月{らいげつ}から 運動{うんどう}する（　）しました。」 ( )에 알맞은 말은?",
+     "options": [
+      "ことに",
+      "ながら",
+      "そうに",
+      "ばかりに"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "〜ことに しました 는 ‘~하기로 했습니다’라는 자신의 결정을 말합니다.",
+     "id": "JP-N4-54-Q1"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「お酒{さけ}を 飲{の}まない ことに しました」의 뜻으로 알맞은 것은?",
+     "options": [
+      "술을 마시지 않기로 했어요",
+      "술을 마실 수 없게 됐어요",
+      "술을 마시지 않았어요",
+      "술을 마시고 싶어요"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "〜ない ことに しました 는 ‘~하지 않기로 했다’입니다.",
+     "id": "JP-N4-54-Q2"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「毎日{まいにち} 十分{じゅっぷん} 歩{ある}く ことに して います」의 뜻으로 알맞은 것은?",
+     "options": [
+      "매일 10분 걷기로 하고 있어요(습관)",
+      "어제 10분 걸었어요",
+      "매일 10분 걷고 싶어요",
+      "10분 걸을 수 있어요"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "〜ことに して います 는 정해 두고 계속하는 습관·규칙을 말합니다.",
+     "id": "JP-N4-54-Q3"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「甘{あま}い ものを 食{た}べ（　）ことに しました。」 ‘먹지 않기로’가 되도록 ( )에 알맞은 말은?",
+     "options": [
+      "ない",
+      "なく",
+      "なかった",
+      "ません"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "ことに 앞에는 동사 사전형 또는 ない형(食べない)이 옵니다.",
+     "id": "JP-N4-54-Q4"
+    },
+    {
+     "type": "typing",
+     "prompt_ko": "「辞{や}める」를 로마자로 입력하세요.",
+     "answer_text": "yameru",
+     "accepted_answers": [
+      "yameru"
+     ],
+     "explanation_ko": "辞める → やめる(yameru).",
+     "id": "JP-N4-54-Q5"
+    },
+    {
+     "type": "typing",
+     "prompt_ko": "「習{なら}う」를 로마자로 입력하세요.",
+     "answer_text": "narau",
+     "accepted_answers": [
+      "narau"
+     ],
+     "explanation_ko": "習う → ならう(narau).",
+     "id": "JP-N4-54-Q6"
+    }
+   ],
+   "review_offsets_days": [
+    1,
+    3,
+    7,
+    14,
+    30
+   ],
+   "source_refs": [
+    "JF_IRODORI",
+    "JLPT_LEVELS"
+   ],
+   "content_status": "draft",
+   "schema_validation": "passed",
+   "editor_note_ko": "AI 초안: 자동 형식 검사만 통과, 언어 교육자 검수 전. 단계 구분은 사이트 자체 기준이며 JLPT 공식 목록이 아님."
   }
  ]
 }
