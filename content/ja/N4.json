@@ -11846,6 +11846,241 @@
    "content_status": "draft",
    "schema_validation": "passed",
    "editor_note_ko": "AI 초안: 자동 형식 검사만 통과, 언어 교육자 검수 전. 단계 구분은 사이트 자체 기준이며 JLPT 공식 목록이 아님."
+  },
+  {
+   "id": "JP-N4-55",
+   "day_index": 55,
+   "week_index": 8,
+   "level": "N4",
+   "unit_id": "N4-W08",
+   "lesson_type": "practice",
+   "title_ko": "적용: 시험 준비를 하는 학생 이야기 읽기",
+   "objective_ko": "8주차에 배운 문형(〜ても・〜までに・〜ように 言います・頼みます・〜て もらえませんか・〜て いただけませんか・〜ことに します)이 들어 있는 시험 준비 이야기를 읽고 내용을 확인한다.",
+   "estimated_minutes": 15,
+   "prerequisite_lesson_ids": [
+    "JP-N4-54"
+   ],
+   "explanation_ko": "이번 주에 배운 〜ても(비록 ~해도), 〜までに(~까지는, 기한), 〜ように 言{い}います・頼{たの}みます(~하라고 말하다·부탁하다), 〜て もらえませんか・〜て いただけませんか(정중한 부탁), 〜ことに します(~하기로 하다)를 시험 준비를 하는 학생 이야기에서 복습합니다. 〜ても 는 동사 て형 + も(降{ふ}っても), い형용사 〜くても(難{むずか}しくても)로 만들고 뒤의 결과는 달라지지 않습니다. 〜までに 는 한 번에 끝나는 동작의 기한, 〜まで 는 계속되는 기간에 씁니다. 〜ように 言{い}います 는 상대에게 に 를 붙여 지시의 내용만 전하고, 부탁은 윗사람에게 いただけませんか 로 더 공손하게 말합니다. 자신이 정한 일은 사전형 + ことに しました 로 말합니다.",
+   "usage_notes": [
+    "雨{あめ}が 降{ふ}っても / 難{むずか}しくても: 뒤의 결과는 앞의 조건과 상관없이 같다.",
+    "時間・日付 + までに + 한 번에 끝나는 동작: 기한 / まで: 계속되는 기간.",
+    "상대 + に + 사전형·ない형 + ように 言{い}います・頼{たの}みます.",
+    "〜て もらえませんか: 정중한 부탁 / 윗사람에게는 〜て いただけませんか.",
+    "사전형·ない형 + ことに しました: 본인이 정한 결정."
+   ],
+   "common_mistakes": [
+    "レポートは 金曜日{きんようび}まで 出{だ}して ください(X) → 金曜日{きんようび}までに 出{だ}して ください(O) — 제출은 한 번에 끝나는 동작이라 までに",
+    "先生{せんせい}は 学生{がくせい}を 来{く}るように 言{い}いました(X) → 学生{がくせい}に 来{く}るように 言{い}いました(O) — 상대에는 に",
+    "毎日{まいにち} 書{か}いた ことに しました(X) → 毎日{まいにち} 書{か}く ことに しました(O) — 사전형을 쓴다"
+   ],
+   "new_items": [
+    {
+     "kind": "word",
+     "text": "試験{しけん}",
+     "reading_kana": "しけん",
+     "reading_romanized": "shiken",
+     "meaning_ko": "시험",
+     "part_of_speech": "명사",
+     "id": "w-JP-N4-55-01"
+    },
+    {
+     "kind": "word",
+     "text": "図書館{としょかん}",
+     "reading_kana": "としょかん",
+     "reading_romanized": "toshokan",
+     "meaning_ko": "도서관",
+     "part_of_speech": "명사",
+     "id": "w-JP-N4-55-02"
+    },
+    {
+     "kind": "word",
+     "text": "作文{さくぶん}",
+     "reading_kana": "さくぶん",
+     "reading_romanized": "sakubun",
+     "meaning_ko": "작문",
+     "part_of_speech": "명사",
+     "id": "w-JP-N4-55-03"
+    },
+    {
+     "kind": "word",
+     "text": "漢字{かんじ}",
+     "reading_kana": "かんじ",
+     "reading_romanized": "kanji",
+     "meaning_ko": "한자",
+     "part_of_speech": "명사",
+     "id": "w-JP-N4-55-04"
+    },
+    {
+     "kind": "word",
+     "text": "あきらめる",
+     "reading_kana": "あきらめる",
+     "reading_romanized": "akirameru",
+     "meaning_ko": "포기하다",
+     "part_of_speech": "동사",
+     "id": "w-JP-N4-55-05"
+    },
+    {
+     "kind": "word",
+     "text": "電気{でんき}",
+     "reading_kana": "でんき",
+     "reading_romanized": "denki",
+     "meaning_ko": "전기, 전등",
+     "part_of_speech": "명사",
+     "id": "w-JP-N4-55-06"
+    }
+   ],
+   "examples": [
+    {
+     "japanese": "試験{しけん}は 来月{らいげつ}です。",
+     "meaning_ko": "시험은 다음 달이에요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "雨{あめ}が 降{ふ}っても、毎朝{まいあさ} 図書館{としょかん}へ 行{い}って 勉強{べんきょう}します。",
+     "meaning_ko": "비가 와도 매일 아침 도서관에 가서 공부해요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "漢字{かんじ}が 難{むずか}しくても、あきらめません。",
+     "meaning_ko": "한자가 어려워도 포기하지 않아요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "作文{さくぶん}は 金曜日{きんようび}までに 出{だ}して ください。",
+     "meaning_ko": "작문은 금요일까지는 내 주세요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "先生{せんせい}は 学生{がくせい}に 九時{くじ}までに 来{く}るように 言{い}いました。",
+     "meaning_ko": "선생님은 학생들에게 9시까지는 오라고 말했어요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "母{はは}は 私{わたし}に 夜{よる}、遅{おそ}くまで 起{お}きて いないように 言{い}いました。",
+     "meaning_ko": "어머니는 나에게 밤늦게까지 깨어 있지 말라고 말했어요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "友{とも}だちに 教室{きょうしつ}の 電気{でんき}を 消{け}すように 頼{たの}みました。",
+     "meaning_ko": "친구에게 교실의 불을 끄도록 부탁했어요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "すみません、この 漢字{かんじ}の 読{よ}み方{かた}を 教{おし}えて もらえませんか。",
+     "meaning_ko": "죄송하지만 이 한자의 읽는 법을 가르쳐 줄 수 있나요?",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "先生{せんせい}、作文{さくぶん}を 見{み}て いただけませんか。",
+     "meaning_ko": "선생님, 작문을 봐 주실 수 있을까요?",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "毎日{まいにち} 三十分{さんじゅっぷん} 漢字{かんじ}を 書{か}く ことに しました。",
+     "meaning_ko": "매일 30분 한자를 쓰기로 했어요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "夜{よる}は ゲームを しない ことに しました。",
+     "meaning_ko": "밤에는 게임을 하지 않기로 했어요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "試験{しけん}の 前{まえ}の 日{ひ}までに、この 本{ほん}を 全部{ぜんぶ} 読{よ}む ことに しました。",
+     "meaning_ko": "시험 전날까지는 이 책을 전부 읽기로 했어요.",
+     "explanation_ko": ""
+    }
+   ],
+   "exercises": [
+    {
+     "type": "single_choice",
+     "prompt_ko": "「雨{あめ}が（　）、毎朝{まいあさ} 図書館{としょかん}へ 行{い}きます」 (비가 와도) ( )에 알맞은 말은?",
+     "options": [
+      "降{ふ}っても",
+      "降{ふ}ったら",
+      "降{ふ}ると",
+      "降{ふ}らないで"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "‘비가 와도’처럼 조건이 있어도 결과가 달라지지 않을 때는 て형 + も 입니다.",
+     "id": "JP-N4-55-Q1"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「作文{さくぶん}は 金曜日{きんようび}（　）出{だ}して ください」 ( )에 알맞은 말은?",
+     "options": [
+      "までに",
+      "まで",
+      "から",
+      "ので"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "제출은 한 번에 끝나는 동작이므로 기한을 나타내는 までに 입니다. まで 는 계속되는 기간에 씁니다.",
+     "id": "JP-N4-55-Q2"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「先生{せんせい}は 学生{がくせい}に 九時{くじ}までに 来{く}る（　）言{い}いました」 ( )에 알맞은 말은?",
+     "options": [
+      "ように",
+      "ことに",
+      "ために",
+      "ながら"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "상대에게 ‘~하라고 말하다’는 사전형 + ように 言{い}います 입니다.",
+     "id": "JP-N4-55-Q3"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「この 漢字{かんじ}の 読{よ}み方{かた}を 教{おし}えて（　）」 (가르쳐 줄 수 있나요?) ( )에 알맞은 말은?",
+     "options": [
+      "もらえませんか",
+      "あげませんか",
+      "いませんか",
+      "いけませんか"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "정중하게 부탁할 때는 て형 + もらえませんか 를 씁니다. あげます 는 내가 상대에게 해 줄 때 씁니다.",
+     "id": "JP-N4-55-Q4"
+    },
+    {
+     "type": "typing",
+     "prompt_ko": "「試験{しけん}」의 읽기를 로마자로 입력하세요.",
+     "answer_text": "shiken",
+     "accepted_answers": [
+      "shiken",
+      "siken"
+     ],
+     "explanation_ko": "試験 는 しけん(shiken), ‘시험’입니다.",
+     "id": "JP-N4-55-Q5"
+    },
+    {
+     "type": "typing",
+     "prompt_ko": "「図書館{としょかん}」의 읽기를 로마자로 입력하세요.",
+     "answer_text": "toshokan",
+     "accepted_answers": [
+      "toshokan",
+      "tosyokan"
+     ],
+     "explanation_ko": "図書館 는 としょかん(toshokan), ‘도서관’입니다.",
+     "id": "JP-N4-55-Q6"
+    }
+   ],
+   "review_offsets_days": [
+    1,
+    3,
+    7,
+    14,
+    30
+   ],
+   "source_refs": [
+    "JF_IRODORI",
+    "JLPT_LEVELS"
+   ],
+   "content_status": "draft",
+   "schema_validation": "passed",
+   "editor_note_ko": "AI 초안: 자동 형식 검사만 통과, 언어 교육자 검수 전. 단계 구분은 사이트 자체 기준이며 JLPT 공식 목록이 아님."
   }
  ]
 }

@@ -9362,6 +9362,201 @@
     "version": 1,
     "last_revised": "2026-12-10"
    }
+  },
+  {
+   "id": "TOEFL-049",
+   "level": "TOEFL",
+   "track": "toefl",
+   "day": 49,
+   "title_ko": "TOEFL 2026 7주 복습: 토론 글쓰기·일상 읽기·이메일 쓰기·응답 고르기·문장 만들기·단어 완성",
+   "objective_ko": "TOEFL 43~48일차(Write for an Academic Discussion, Read in Daily Life, Write an Email, Listen and Choose a Response, Build a Sentence, Complete the Words)를 섞어 다시 확인한다.",
+   "reference_sources": [
+    {
+     "url": "https://www.ets.org/content/ets-org/language-master/ko/home/toefl/test-takers/ibt/about/content.html",
+     "publisher": "ETS",
+     "supports": "2026 형식 유형명",
+     "checked_at": "2026-12-11"
+    }
+   ],
+   "grammar": {
+    "explanation_ko": "이번 주에 배운 여섯 가지를 복습합니다(2026-01-21 이후 TOEFL iBT 유형명을 쓴 비공식 자체 연습이며 점수를 예측하지 않습니다). ① 토론 글쓰기: Although 절로 상대 의견을 인정하고 주절에 내 주장을 씁니다. Although 와 but 은 한 문장에 함께 쓰지 않습니다(TOEFL-043). ② Read in Daily Life: 일정표에서 줄별 정보를 찾고 조건 문장을 따로 읽습니다. fewer than six 는 6명 미만입니다(TOEFL-044). ③ 이메일 쓰기: 인사 → 감사 → 구체적 질문(Could you ...?) → 마무리 순서이며 Thank you for + 명사 / -ing 입니다(TOEFL-045). ④ 응답 고르기: 초대 거절은 I'd love to, but ... 처럼 이유를 덧붙이고, 질문과 단어만 겹치는 보기는 지웁니다(TOEFL-046). ⑤ 문장 만들기: 조동사 + be + 과거분사, has been + 과거분사 어순을 지킵니다(TOEFL-047). ⑥ 단어 완성: 앞뒤 문맥과 however · because · so 같은 연결어를 단서로 쓰고 마지막에 철자를 확인합니다(TOEFL-048).",
+    "common_mistake_ko": "Although Ben has a point, but I disagree.(X) → Although Ben has a point, I disagree.(O) / fewer than six 를 '6명 이상'으로 읽는다 → 6명 미만입니다. / Thank you for help me.(X) → Thank you for helping me.(O) / The form must submitted be by Friday.(X) → The form must be submitted by Friday.(O) / 보이는 글자만 보고 비슷해 보이는 단어를 고른다 → 문맥으로 뜻을 정합니다."
+   },
+   "vocabulary": [
+    {
+     "word": "alternative",
+     "part_of_speech": "명사",
+     "meaning_ko": "대안",
+     "example_en": "A shorter schedule is a good alternative.",
+     "example_ko": "더 짧은 일정이 좋은 대안이에요."
+    },
+    {
+     "word": "decline",
+     "part_of_speech": "동사",
+     "meaning_ko": "정중히 거절하다",
+     "example_en": "I had to decline the invitation because I was busy.",
+     "example_ko": "저는 바빠서 초대를 정중히 거절해야 했어요."
+    },
+    {
+     "word": "beginner",
+     "part_of_speech": "명사",
+     "meaning_ko": "초보자",
+     "example_en": "The pottery class is for beginners.",
+     "example_ko": "그 도예 수업은 초보자를 위한 거예요."
+    },
+    {
+     "word": "gratitude",
+     "part_of_speech": "명사",
+     "meaning_ko": "감사",
+     "example_en": "She wrote an email to show her gratitude.",
+     "example_ko": "그녀는 감사를 전하려고 이메일을 썼어요."
+    },
+    {
+     "word": "extend",
+     "part_of_speech": "동사",
+     "meaning_ko": "연장하다",
+     "example_en": "The library extended its hours before the exams.",
+     "example_ko": "도서관은 시험 전에 운영 시간을 연장했어요."
+    },
+    {
+     "word": "context",
+     "part_of_speech": "명사",
+     "meaning_ko": "문맥, 맥락",
+     "example_en": "The context helps you guess the missing word.",
+     "example_ko": "문맥이 빠진 단어를 짐작하게 도와줘요."
+    }
+   ],
+   "examples": [
+    {
+     "en": "Although Ben makes a good point, I think a shorter schedule would help more students.",
+     "ko": "벤의 말도 일리가 있지만, 더 짧은 일정이 더 많은 학생에게 도움이 될 것 같아요."
+    },
+    {
+     "en": "Instead of canceling the event, we should move it to a larger room.",
+     "ko": "행사를 취소하는 대신 더 큰 방으로 옮겨야 해요."
+    },
+    {
+     "en": "The class meets twice a week, and the fee is lower for residents.",
+     "ko": "수업은 일주일에 두 번 있고 주민은 비용이 더 낮아요."
+    },
+    {
+     "en": "If fewer than six people register, the class will be canceled.",
+     "ko": "등록자가 6명 미만이면 수업은 취소돼요."
+    },
+    {
+     "en": "Thank you for meeting with me yesterday. Could you clarify when the final report is due?",
+     "ko": "어제 만나 주셔서 감사합니다. 최종 보고서 마감이 언제인지 알려 주시겠어요?"
+    },
+    {
+     "en": "Would you like to join us on Friday? — I'd love to, but I have another class then.",
+     "ko": "금요일에 같이 할래요? — 그러고 싶지만 그때 다른 수업이 있어요."
+    },
+    {
+     "en": "The deadline has been extended, and the form must be submitted online.",
+     "ko": "마감이 연장되었고 신청서는 온라인으로 제출해야 해요."
+    },
+    {
+     "en": "The lecture was long; however, it was not boring.",
+     "ko": "강의는 길었지만 지루하지는 않았어요."
+    },
+    {
+     "en": "Read the whole sentence first, because the context shows what kind of word you need.",
+     "ko": "문맥이 어떤 단어가 필요한지 알려 주므로 먼저 문장 전체를 읽으세요."
+    }
+   ],
+   "questions": [
+    {
+     "type": "single_choice",
+     "stem": "토론 글쓰기에서 상대 의견을 인정하며 내 주장을 쓴 문장으로 알맞은 것은?",
+     "choices": [
+      "Although Ben makes a good point, I think a shorter schedule would help more students.",
+      "Although Ben makes a good point, but I think a shorter schedule would help more students.",
+      "Although Ben a good point, I think a shorter schedule would help more students.",
+      "Although of Ben's point, I think a shorter schedule would help more students."
+     ],
+     "answer_index": 0,
+     "explanation_ko": "Although 절에는 주어와 동사가 있어야 하고, 주절 앞에 but 을 함께 쓰지 않습니다. 나머지 보기는 but 이 중복되거나 동사가 빠지거나 형태가 틀립니다.",
+     "error_tag": "academic-discussion",
+     "id": "TOEFL-049-Q1"
+    },
+    {
+     "type": "single_choice",
+     "stem": "Pottery for Beginners — Tuesdays and Thursdays, 6:00–7:30 p.m. Fee: $60 for residents, $80 for non-residents. If fewer than six people register, the class will be canceled. 수업이 취소되는 경우는?",
+     "choices": [
+      "다섯 명만 등록했을 때",
+      "여섯 명이 등록했을 때",
+      "여덟 명이 등록했을 때",
+      "주민이 아닌 사람이 등록했을 때"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "fewer than six 는 6명 미만이므로 5명 이하입니다. 6명은 조건에 해당하지 않고, 주민 여부는 비용만 바꿉니다.",
+     "error_tag": "daily-life-condition",
+     "id": "TOEFL-049-Q2"
+    },
+    {
+     "type": "single_choice",
+     "stem": "교수에게 보내는 이메일에서 추가 질문을 정중하게 쓴 문장은?",
+     "choices": [
+      "Could you clarify when the final report is due?",
+      "I want you tell me the date.",
+      "Tell me the due date now.",
+      "Thank you for help me."
+     ],
+     "answer_index": 0,
+     "explanation_ko": "정중한 요청은 Could you ...? 로 하고 질문은 한 문장에 하나만 담습니다. 나머지는 직접적이거나 문법이 틀립니다.",
+     "error_tag": "email-question",
+     "id": "TOEFL-049-Q3"
+    },
+    {
+     "type": "single_choice",
+     "stem": "\"Would you like to join our study group on Friday?\" 에 가장 자연스러운 응답은?",
+     "choices": [
+      "I'd love to, but I have another class then.",
+      "Yes, I studied it last night.",
+      "It is on the second floor.",
+      "Because the group was big."
+     ],
+     "answer_index": 0,
+     "explanation_ko": "초대에는 I'd love to, but ... 처럼 이유를 덧붙여 정중히 거절할 수 있습니다. 나머지는 질문의 종류와 맞지 않습니다.",
+     "error_tag": "choose-response",
+     "id": "TOEFL-049-Q4"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 알맞은 한 단어를 쓰세요: The form must be ___ by Friday. (submit 의 과거분사)",
+     "answer_text": "submitted",
+     "accepted_answers": [
+      "submitted"
+     ],
+     "explanation_ko": "조동사 + be + 과거분사 어순입니다. submit 의 과거분사는 submitted 입니다.",
+     "error_tag": "passive-typing",
+     "id": "TOEFL-049-Q5"
+    },
+    {
+     "type": "typing",
+     "stem": "문맥에 맞게 빈칸을 완성하고 단어 전체를 쓰세요: 'The lecture was long; however, it was not bor___.'",
+     "answer_text": "boring",
+     "accepted_answers": [
+      "boring"
+     ],
+     "explanation_ko": "however 뒤에는 앞과 반대되는 내용이 오므로 '길었지만 지루하지 않았다'가 되어 boring 입니다.",
+     "error_tag": "complete-words-typing",
+     "id": "TOEFL-049-Q6"
+    }
+   ],
+   "output_task": {
+    "prompt_ko": "although 를 사용해 의견 한 문장을 쓰고, 이어서 Could you ...? 로 시작하는 정중한 질문 한 문장을 영어로 써 보세요.",
+    "example_answer_en": "Although online classes are convenient, I prefer meeting in person. Could you tell me when the next meeting is?",
+    "note_ko": "예시 정답만 가능한 것은 아닙니다."
+   },
+   "publish_date": "2026-12-11",
+   "estimated_minutes": 15,
+   "content_kind": "original_practice",
+   "review_status": "draft",
+   "revision": {
+    "version": 1,
+    "last_revised": "2026-12-11"
+   }
   }
  ]
 }

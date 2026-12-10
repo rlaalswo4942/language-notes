@@ -10651,6 +10651,202 @@
     "version": 1,
     "last_revised": "2026-12-10"
    }
+  },
+  {
+   "id": "A2-055",
+   "level": "A2",
+   "track": "general",
+   "day": 55,
+   "title_ko": "What is ... like? / look like: 성격·모습·날씨 묻고 말하기",
+   "objective_ko": "What is ... like? 는 성격·분위기를, What does ... look like? 는 겉모습을 묻는다는 것을 구별하고, 전치사 like(~처럼, ~와 닮은)를 사용한다.",
+   "reference_sources": [
+    {
+     "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2",
+     "publisher": "British Council",
+     "supports": "문법 학습 주제",
+     "checked_at": "2026-12-11"
+    }
+   ],
+   "grammar": {
+    "explanation_ko": "① What is / are ... like? 는 사람·장소·날씨가 '어떤지(성격, 분위기, 상태)'를 묻습니다. What's your new teacher like? — She's friendly and patient. / What's the weather like? — It's cloudy. ② What does ... look like? 는 '겉모습'을 묻습니다. What does your brother look like? — He's tall and has short black hair. ③ 여기서 like 는 '~처럼, ~와 비슷한'을 뜻하는 전치사라서 뒤에 명사나 대명사가 옵니다. She looks like her mother.(그녀는 어머니를 닮았어요.) ④ What does she like? 는 전혀 다른 뜻입니다. 이것은 동사 like 이고 '그녀가 무엇을 좋아하는지'를 묻습니다. What's she like? 와 구별하세요.",
+    "common_mistake_ko": "What does your teacher like?(성격을 물으려는 뜻이면 X) → What is your teacher like?(O) / What is he look like?(X) → What does he look like?(O) / She looks like tall.(X) → She looks tall. / She looks like her mother.(O, like 뒤는 명사) / He is like kind.(X) → He is kind."
+   },
+   "vocabulary": [
+    {
+     "word": "kind",
+     "part_of_speech": "형용사",
+     "meaning_ko": "친절한",
+     "example_en": "My neighbor is very kind to everyone.",
+     "example_ko": "우리 이웃은 모든 사람에게 아주 친절해요."
+    },
+    {
+     "word": "funny",
+     "part_of_speech": "형용사",
+     "meaning_ko": "웃기는, 재미있는",
+     "example_en": "Our teacher is funny, so the class is never boring.",
+     "example_ko": "우리 선생님은 웃겨서 수업이 지루하지 않아요."
+    },
+    {
+     "word": "shy",
+     "part_of_speech": "형용사",
+     "meaning_ko": "수줍음을 타는",
+     "example_en": "My cousin is shy with new people.",
+     "example_ko": "내 사촌은 낯선 사람 앞에서 수줍음을 타요."
+    },
+    {
+     "word": "look like",
+     "part_of_speech": "동사구",
+     "meaning_ko": "~처럼 보이다, ~를 닮다",
+     "example_en": "Tom looks like his father.",
+     "example_ko": "톰은 아버지를 닮았어요."
+    },
+    {
+     "word": "twin",
+     "part_of_speech": "명사",
+     "meaning_ko": "쌍둥이 중 한 명",
+     "example_en": "My sister has a twin.",
+     "example_ko": "내 여동생에게는 쌍둥이 형제(자매)가 있어요."
+    },
+    {
+     "word": "neighbor",
+     "part_of_speech": "명사",
+     "meaning_ko": "이웃",
+     "example_en": "I haven't met my new neighbor yet.",
+     "example_ko": "저는 새 이웃을 아직 만나지 못했어요."
+    }
+   ],
+   "examples": [
+    {
+     "en": "What's your new neighbor like? — He's quiet and very kind.",
+     "ko": "새 이웃은 어떤 사람이에요? — 조용하고 아주 친절해요."
+    },
+    {
+     "en": "What does your neighbor look like? — He's tall and has gray hair.",
+     "ko": "이웃은 어떻게 생겼어요? — 키가 크고 흰머리가 있어요."
+    },
+    {
+     "en": "What's the weather like in Busan today? — It's warm and sunny.",
+     "ko": "오늘 부산 날씨는 어때요? — 따뜻하고 화창해요."
+    },
+    {
+     "en": "What was the hotel like? — It was small, but it was clean.",
+     "ko": "그 호텔은 어땠어요? — 작았지만 깨끗했어요."
+    },
+    {
+     "en": "My sister looks like our mother, but she is funny like our father.",
+     "ko": "내 여동생은 어머니를 닮았지만 아버지처럼 웃겨요."
+    },
+    {
+     "en": "The twins look like each other, but they are very different.",
+     "ko": "쌍둥이는 서로 닮았지만 아주 달라요."
+    },
+    {
+     "en": "What are your classmates like? — They are friendly, but a few are shy.",
+     "ko": "반 친구들은 어떤 사람들이에요? — 친절하지만 몇 명은 수줍음을 타요."
+    },
+    {
+     "en": "What does your teacher like? — She likes tea and old movies.",
+     "ko": "선생님은 무엇을 좋아하세요? — 차와 옛날 영화를 좋아하세요."
+    },
+    {
+     "en": "That cloud looks like a big fish.",
+     "ko": "저 구름은 큰 물고기처럼 보여요."
+    }
+   ],
+   "questions": [
+    {
+     "type": "single_choice",
+     "stem": "\"What is your new teacher like?\" 에 알맞은 대답은?",
+     "choices": [
+      "She is friendly and patient.",
+      "Yes, she likes me.",
+      "She likes music.",
+      "She is a teacher."
+     ],
+     "answer_index": 0,
+     "explanation_ko": "What is ... like? 는 성격이나 분위기를 묻습니다. 친절하고 참을성 있다는 대답이 맞습니다. 나머지는 좋아하는 것이나 직업을 말하는 대답입니다.",
+     "error_tag": "what-is-like",
+     "id": "A2-055-Q1"
+    },
+    {
+     "type": "single_choice",
+     "stem": "\"What does your brother look like?\" 에 알맞은 대답은?",
+     "choices": [
+      "He is tall and has short black hair.",
+      "He is kind and funny.",
+      "He likes football.",
+      "He looks at me."
+     ],
+     "answer_index": 0,
+     "explanation_ko": "What does ... look like? 는 겉모습을 묻습니다. 키와 머리 모양을 말한 대답이 맞습니다. kind and funny 는 성격입니다.",
+     "error_tag": "look-like-question",
+     "id": "A2-055-Q2"
+    },
+    {
+     "type": "single_choice",
+     "stem": "Tom ___ his father. They both have the same smile.",
+     "choices": [
+      "looks like",
+      "looks",
+      "likes like",
+      "is look like"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "'~를 닮았다'는 look like + 명사입니다. looks 뒤에 명사가 바로 오면 안 되고, likes like 와 is look like 는 틀린 형태입니다.",
+     "error_tag": "look-like",
+     "id": "A2-055-Q3"
+    },
+    {
+     "type": "single_choice",
+     "stem": "성격이 어떤지 묻는 질문은 어느 것인가요?",
+     "choices": [
+      "What is she like?",
+      "What does she look like?",
+      "What does she like?",
+      "Where is she?"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "What is she like? 는 성격·인상을 묻습니다. What does she look like? 는 겉모습, What does she like? 는 좋아하는 것을 묻습니다.",
+     "error_tag": "question-types",
+     "id": "A2-055-Q4"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 알맞은 한 단어를 쓰세요: What ___ your teacher like? — He is very kind.",
+     "answer_text": "is",
+     "accepted_answers": [
+      "is",
+      "'s"
+     ],
+     "explanation_ko": "성격을 묻는 What is ... like? 입니다. 주어 your teacher 는 3인칭 단수이므로 is 를 씁니다.",
+     "error_tag": "what-is-like-typing",
+     "id": "A2-055-Q5"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 알맞은 한 단어를 쓰세요: He looks ___ his grandfather. (~를 닮았다)",
+     "answer_text": "like",
+     "accepted_answers": [
+      "like"
+     ],
+     "explanation_ko": "닮았다고 말할 때는 look like + 명사입니다. 이때 like 는 전치사입니다.",
+     "error_tag": "look-like-typing",
+     "id": "A2-055-Q6"
+    }
+   ],
+   "output_task": {
+    "prompt_ko": "가족이나 친구 한 명의 성격과 겉모습을 What is ... like? / What does ... look like? 에 대한 대답으로 영어 두 문장으로 써 보세요.",
+    "example_answer_en": "My friend Jiwon is kind and funny. She is short and has long hair.",
+    "note_ko": "예시 정답만 가능한 것은 아닙니다."
+   },
+   "publish_date": "2026-12-11",
+   "estimated_minutes": 15,
+   "content_kind": "original_practice",
+   "review_status": "draft",
+   "revision": {
+    "version": 1,
+    "last_revised": "2026-12-11"
+   }
   }
  ]
 }

@@ -11830,6 +11830,238 @@
    "content_status": "draft",
    "schema_validation": "passed",
    "editor_note_ko": "AI 초안: 자동 형식 검사만 통과, 언어 교육자 검수 전. 단계 구분은 사이트 자체 기준이며 JLPT 공식 목록이 아님."
+  },
+  {
+   "id": "JP-N3-55",
+   "day_index": 55,
+   "week_index": 8,
+   "level": "N3",
+   "unit_id": "N3-W08",
+   "lesson_type": "practice",
+   "title_ko": "적용: 첫 해외여행 후기 읽기",
+   "objective_ko": "8주차에 배운 문형(〜ばよかった・〜ことだ・〜によって・〜ことに(は)・〜ずに)이 들어 있는 해외여행 후기를 읽고 뜻을 확인한다.",
+   "estimated_minutes": 15,
+   "prerequisite_lesson_ids": [
+    "JP-N3-54"
+   ],
+   "explanation_ko": "〜ばよかった・〜なければよかった, 〜ことだ・〜ないことだ, 〜によって, 〜ことに(は), 〜ずに 를 첫 해외여행 후기에서 복습합니다. 〜ばよかった 는 하지 않은 일을, 〜なければよかった 는 이미 한 일을 후회하는 말입니다. 〜ことだ 는 동사 사전형·ない형에 붙어 ‘~하는 것이 좋다’는 충고를 나타내며 보통 〜たければ 같은 목표 뒤에 옵니다. 〜によって 는 문맥에 따라 원인(天気{てんき}の悪化{あっか}によって)·차이(国{くに}によって)·수단(アプリによって)을 나타냅니다. 〜ことに(は) 는 감정을 먼저 말하고 사실을 이어 말하며, 〜ずに 는 〜ないで 와 같은 ‘~하지 않고’입니다(する 는 せずに).",
+   "usage_notes": [
+    "V ば형 + よかった: 하지 않은 일에 대한 후회 / V ない형 + なければよかった: 한 일에 대한 후회.",
+    "V 사전형·ない형 + ことだ: 충고 — 〜たければ・〜なら 뒤에 자주 온다.",
+    "N + によって: 원인·차이·수단은 문장 끝의 말로 판단한다(違{ちが}う → 차이).",
+    "감정 표현 + ことに(は): 嬉{うれ}しいことに・残念{ざんねん}なことに / V ない형 + ずに: ~하지 않고."
+   ],
+   "common_mistakes": [
+    "傘{かさ}を持{も}って行{い}くばよかった(X) → 傘{かさ}を持{も}って行{い}けばよかった(O) — ば형을 쓴다",
+    "夜道{よみち}を歩{ある}かないことでした(X: 충고) → 夜道{よみち}を歩{ある}かないことだ(O)",
+    "地図{ちず}を見{み}ないずに歩{ある}いた(X) → 地図{ちず}を見{み}ずに歩{ある}いた(O) — ない 를 빼고 ず 를 붙인다"
+   ],
+   "new_items": [
+    {
+     "kind": "word",
+     "text": "現地{げんち}",
+     "reading_kana": "げんち",
+     "reading_romanized": "genchi",
+     "meaning_ko": "현지",
+     "part_of_speech": "명사",
+     "id": "w-JP-N3-55-01"
+    },
+    {
+     "kind": "word",
+     "text": "荷物{にもつ}",
+     "reading_kana": "にもつ",
+     "reading_romanized": "nimotsu",
+     "meaning_ko": "짐",
+     "part_of_speech": "명사",
+     "id": "w-JP-N3-55-02"
+    },
+    {
+     "kind": "word",
+     "text": "迷{まよ}う",
+     "reading_kana": "まよう",
+     "reading_romanized": "mayou",
+     "meaning_ko": "길을 잃다, 망설이다",
+     "part_of_speech": "동사",
+     "id": "w-JP-N3-55-03"
+    },
+    {
+     "kind": "word",
+     "text": "目的地{もくてきち}",
+     "reading_kana": "もくてきち",
+     "reading_romanized": "mokutekichi",
+     "meaning_ko": "목적지",
+     "part_of_speech": "명사",
+     "id": "w-JP-N3-55-04"
+    },
+    {
+     "kind": "word",
+     "text": "親切{しんせつ}",
+     "reading_kana": "しんせつ",
+     "reading_romanized": "shinsetsu",
+     "meaning_ko": "친절함",
+     "part_of_speech": "な형용사・명사",
+     "id": "w-JP-N3-55-05"
+    },
+    {
+     "kind": "word",
+     "text": "習慣{しゅうかん}",
+     "reading_kana": "しゅうかん",
+     "reading_romanized": "shuukan",
+     "meaning_ko": "습관, 관습",
+     "part_of_speech": "명사",
+     "id": "w-JP-N3-55-06"
+    }
+   ],
+   "examples": [
+    {
+     "japanese": "初{はじ}めての海外旅行{かいがいりょこう}は、楽{たの}しかったが失敗{しっぱい}も多{おお}かった。",
+     "meaning_ko": "첫 해외여행은 즐거웠지만 실수도 많았다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "出発{しゅっぱつ}の前{まえ}に、もっと現地{げんち}の様子{ようす}を調{しら}べておけばよかった。",
+     "meaning_ko": "출발 전에 현지 상황을 더 조사해 둘걸.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "雨{あめ}が降{ふ}った日{ひ}、傘{かさ}を持{も}って行{い}けばよかったと後悔{こうかい}した。",
+     "meaning_ko": "비가 온 날 우산을 가져갈걸 하고 후회했다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "あんなにお土産{みやげ}を買{か}わなければよかった。荷物{にもつ}が重{おも}すぎた。",
+     "meaning_ko": "그렇게 기념품을 사지 말걸. 짐이 너무 무거웠다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "知{し}らない国{くに}で不安{ふあん}なら、まず現地{げんち}の人{ひと}に聞{き}いてみることだ。",
+     "meaning_ko": "모르는 나라에서 불안하면 먼저 현지 사람에게 물어보는 것이 좋다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "荷物{にもつ}を軽{かる}くしたければ、本当{ほんとう}に必要{ひつよう}なものだけを持{も}って行{い}くことだ。",
+     "meaning_ko": "짐을 가볍게 하고 싶으면 정말 필요한 것만 가져가는 것이 좋다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "夜道{よみち}を一人{ひとり}で歩{ある}かないことだ。",
+     "meaning_ko": "밤길을 혼자 걷지 않는 것이 좋다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "天気{てんき}の悪化{あっか}によって、飛行機{ひこうき}が二時間{にじかん}遅{おく}れた。",
+     "meaning_ko": "날씨 악화로 비행기가 두 시간 늦어졌다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "国{くに}によって、チップの習慣{しゅうかん}が違{ちが}う。",
+     "meaning_ko": "나라에 따라 팁 관습이 다르다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "嬉{うれ}しいことに、ホテルの人{ひと}はとても親切{しんせつ}だった。",
+     "meaning_ko": "기쁘게도 호텔 직원은 아주 친절했다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "残念{ざんねん}なことに、行{い}った日{ひ}は美術館{びじゅつかん}が休{やす}みだった。",
+     "meaning_ko": "안타깝게도 간 날은 미술관이 쉬는 날이었다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "地図{ちず}を見{み}ずに歩{ある}いたので、結局{けっきょく}道{みち}に迷{まよ}ってしまった。",
+     "meaning_ko": "지도를 보지 않고 걸었기 때문에 결국 길을 잃고 말았다.",
+     "explanation_ko": ""
+    }
+   ],
+   "exercises": [
+    {
+     "type": "single_choice",
+     "prompt_ko": "「傘{かさ}を持{も}って行{い}（　）よかった」 (가져갈걸) ( )에 알맞은 말은?",
+     "options": [
+      "けば",
+      "った",
+      "かず",
+      "って"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "하지 않은 일을 후회할 때는 ば형 + よかった 입니다. 行{い}く 의 ば형은 行{い}けば 입니다.",
+     "id": "JP-N3-55-Q1"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「荷物{にもつ}を軽{かる}くしたければ、必要{ひつよう}なものだけを持{も}って行{い}く（　）」 ( )에 알맞은 말은?",
+     "options": [
+      "ことだ",
+      "ためだ",
+      "ところだ",
+      "わけだ"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "목표(軽くしたければ) 뒤에서 ‘~하는 것이 좋다’는 충고를 나타내는 것은 ことだ 입니다.",
+     "id": "JP-N3-55-Q2"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「天気{てんき}の悪化{あっか}（　）、飛行機{ひこうき}が二時間{にじかん}遅{おく}れた」 ( )에 알맞은 말은?",
+     "options": [
+      "によって",
+      "について",
+      "にとって",
+      "として"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "날씨 악화가 지연의 원인이므로 원인을 나타내는 によって 입니다.",
+     "id": "JP-N3-55-Q3"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「嬉{うれ}しい（　）、ホテルの人{ひと}はとても親切{しんせつ}だった」 ( )에 알맞은 말은?",
+     "options": [
+      "ことに",
+      "ために",
+      "ように",
+      "ので"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "감정을 먼저 말하고 사실을 이어 말하는 표현은 〜ことに 입니다.",
+     "id": "JP-N3-55-Q4"
+    },
+    {
+     "type": "typing",
+     "prompt_ko": "「荷物{にもつ}」의 읽기를 로마자로 입력하세요.",
+     "answer_text": "nimotsu",
+     "accepted_answers": [
+      "nimotsu"
+     ],
+     "explanation_ko": "荷物 는 にもつ(nimotsu), ‘짐’입니다.",
+     "id": "JP-N3-55-Q5"
+    },
+    {
+     "type": "typing",
+     "prompt_ko": "「現地{げんち}」의 읽기를 로마자로 입력하세요.",
+     "answer_text": "genchi",
+     "accepted_answers": [
+      "genchi"
+     ],
+     "explanation_ko": "現地 는 げんち(genchi), ‘현지’입니다.",
+     "id": "JP-N3-55-Q6"
+    }
+   ],
+   "review_offsets_days": [
+    1,
+    3,
+    7,
+    14,
+    30
+   ],
+   "source_refs": [
+    "JLPT_LEVELS",
+    "TADOKU"
+   ],
+   "content_status": "draft",
+   "schema_validation": "passed",
+   "editor_note_ko": "AI 초안: 자동 형식 검사만 통과, 언어 교육자 검수 전. 단계 구분은 사이트 자체 기준이며 JLPT 공식 목록이 아님."
   }
  ]
 }

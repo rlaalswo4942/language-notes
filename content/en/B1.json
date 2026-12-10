@@ -9497,6 +9497,201 @@
     "version": 1,
     "last_revised": "2026-12-10"
    }
+  },
+  {
+   "id": "B1-050",
+   "level": "B1",
+   "track": "general",
+   "day": 50,
+   "title_ko": "make와 do: make a decision / do homework 등 짝 이루는 말 구별하기",
+   "objective_ko": "make 와 do 가 각각 어떤 명사와 자주 함께 쓰이는지 익히고, 일상 표현에서 알맞은 동사를 고른다.",
+   "reference_sources": [
+    {
+     "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2",
+     "publisher": "British Council",
+     "supports": "문법 학습 주제",
+     "checked_at": "2026-12-11"
+    }
+   ],
+   "grammar": {
+    "explanation_ko": "make 와 do 는 뜻이 비슷해 보여도 짝을 이루는 명사가 굳어 있어서 하나씩 익혀야 합니다. ① make: 무엇을 만들어 내거나 결과가 생길 때 — make a decision(결정하다), make a mistake(실수하다), make an appointment(약속·예약을 잡다), make a plan(계획을 세우다), make progress(진전을 보이다), make a phone call(전화를 걸다), make noise(소음을 내다), make money(돈을 벌다), make a suggestion(제안하다). ② do: 일·활동·집안일을 할 때 — do homework(숙제하다), do the dishes(설거지하다), do the laundry(빨래하다), do housework(집안일을 하다), do research(조사·연구하다), do exercise(운동하다), do a job(일을 하다), do someone a favor(~의 부탁을 들어주다), do your best(최선을 다하다). ③ 질문이나 물건 이름이 없이 막연한 활동을 가리킬 때도 do 를 씁니다: What are you doing? / Can I do anything for you?",
+    "common_mistake_ko": "I made my homework.(X) → I did my homework.(O) / She did a mistake.(X) → She made a mistake.(O) / Can you make me a favor?(X) → Can you do me a favor?(O) / We did a decision.(X) → We made a decision.(O) / He is doing noise.(X) → He is making noise.(O)"
+   },
+   "vocabulary": [
+    {
+     "word": "decision",
+     "part_of_speech": "명사",
+     "meaning_ko": "결정",
+     "example_en": "It was a difficult decision, but I made it.",
+     "example_ko": "어려운 결정이었지만 제가 내렸어요."
+    },
+    {
+     "word": "mistake",
+     "part_of_speech": "명사",
+     "meaning_ko": "실수",
+     "example_en": "Everyone makes mistakes when they learn a language.",
+     "example_ko": "언어를 배울 때는 누구나 실수를 해요."
+    },
+    {
+     "word": "favor",
+     "part_of_speech": "명사",
+     "meaning_ko": "부탁, 호의",
+     "example_en": "Could you do me a favor and open the window?",
+     "example_ko": "부탁 하나만 들어줄래요? 창문 좀 열어 줘요."
+    },
+    {
+     "word": "laundry",
+     "part_of_speech": "명사",
+     "meaning_ko": "빨래, 세탁물",
+     "example_en": "I usually do the laundry on Saturday morning.",
+     "example_ko": "저는 보통 토요일 아침에 빨래를 해요."
+    },
+    {
+     "word": "progress",
+     "part_of_speech": "명사",
+     "meaning_ko": "진전, 발전",
+     "example_en": "You are making good progress in English.",
+     "example_ko": "당신은 영어가 잘 늘고 있어요."
+    },
+    {
+     "word": "appointment",
+     "part_of_speech": "명사",
+     "meaning_ko": "(병원 등의) 예약, 약속",
+     "example_en": "I made an appointment with the dentist for Tuesday.",
+     "example_ko": "저는 화요일로 치과 예약을 잡았어요."
+    }
+   ],
+   "examples": [
+    {
+     "en": "I need to make a decision about my job by Friday.",
+     "ko": "저는 금요일까지 직장에 대해 결정을 내려야 해요."
+    },
+    {
+     "en": "She made three mistakes in the test because she was nervous.",
+     "ko": "그녀는 긴장해서 시험에서 실수를 세 개 했어요."
+    },
+    {
+     "en": "Could you do me a favor? I can't carry all these bags.",
+     "ko": "부탁 하나 들어줄래요? 이 가방들을 다 들 수가 없어요."
+    },
+    {
+     "en": "My brother does the dishes, and I do the laundry.",
+     "ko": "형은 설거지를 하고 저는 빨래를 해요."
+    },
+    {
+     "en": "Please don't make so much noise. The baby is sleeping.",
+     "ko": "너무 시끄럽게 하지 마세요. 아기가 자고 있어요."
+    },
+    {
+     "en": "We made a plan for the trip and booked the hotel online.",
+     "ko": "우리는 여행 계획을 세우고 호텔을 온라인으로 예약했어요."
+    },
+    {
+     "en": "Have you done your homework yet? — Not yet. I'm still doing research for my report.",
+     "ko": "숙제 다 했어요? — 아직요. 보고서 조사를 아직 하고 있어요."
+    },
+    {
+     "en": "He does exercise every morning, and he is making progress.",
+     "ko": "그는 매일 아침 운동을 하고 있고 실력이 늘고 있어요."
+    },
+    {
+     "en": "Do your best on the test. I'll make a phone call to your teacher.",
+     "ko": "시험에서 최선을 다하세요. 제가 선생님께 전화할게요."
+    }
+   ],
+   "questions": [
+    {
+     "type": "single_choice",
+     "stem": "I need to ___ a decision about my job by Friday.",
+     "choices": [
+      "make",
+      "do",
+      "take care",
+      "have to"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "'결정하다'는 make a decision 입니다. do a decision 은 쓰지 않습니다.",
+     "error_tag": "make-decision",
+     "id": "B1-050-Q1"
+    },
+    {
+     "type": "single_choice",
+     "stem": "Could you ___ me a favor? I need help with my bags.",
+     "choices": [
+      "do",
+      "make",
+      "take",
+      "give"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "'부탁을 들어주다'는 do someone a favor 입니다. make a favor 는 쓰지 않습니다.",
+     "error_tag": "do-favor",
+     "id": "B1-050-Q2"
+    },
+    {
+     "type": "single_choice",
+     "stem": "She ___ a lot of mistakes in the test because she was nervous.",
+     "choices": [
+      "made",
+      "did",
+      "took",
+      "had"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "'실수하다'는 make a mistake 이고, 과거형은 made 입니다.",
+     "error_tag": "make-mistake",
+     "id": "B1-050-Q3"
+    },
+    {
+     "type": "single_choice",
+     "stem": "Which sentence is correct?",
+     "choices": [
+      "I do the laundry on Sundays.",
+      "I make the laundry on Sundays.",
+      "I do a phone call to my mother.",
+      "I make my homework after dinner."
+     ],
+     "answer_index": 0,
+     "explanation_ko": "빨래는 do the laundry 입니다. 전화는 make a phone call, 숙제는 do homework 라고 하므로 나머지는 틀립니다.",
+     "error_tag": "make-do-sentence",
+     "id": "B1-050-Q4"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 알맞은 한 단어를 쓰세요: I'd like to ___ an appointment with Dr. Kim for Monday.",
+     "answer_text": "make",
+     "accepted_answers": [
+      "make"
+     ],
+     "explanation_ko": "예약·약속을 잡는다는 표현은 make an appointment 입니다.",
+     "error_tag": "make-appointment",
+     "id": "B1-050-Q5"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 알맞은 한 단어를 쓰세요: Have you ___ your homework yet? (과거분사)",
+     "answer_text": "done",
+     "accepted_answers": [
+      "done"
+     ],
+     "explanation_ko": "숙제를 하다는 do homework 이고, 현재완료의 과거분사는 done 입니다.",
+     "error_tag": "do-homework",
+     "id": "B1-050-Q6"
+    }
+   ],
+   "output_task": {
+    "prompt_ko": "이번 주에 한 일을 make 와 do 를 하나씩 사용해 영어 두 문장으로 써 보세요.",
+    "example_answer_en": "I made an appointment with the dentist. I did the laundry on Sunday.",
+    "note_ko": "예시 정답만 가능한 것은 아닙니다."
+   },
+   "publish_date": "2026-12-11",
+   "estimated_minutes": 15,
+   "content_kind": "original_practice",
+   "review_status": "draft",
+   "revision": {
+    "version": 1,
+    "last_revised": "2026-12-11"
+   }
   }
  ]
 }

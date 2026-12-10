@@ -10653,6 +10653,201 @@
     "version": 1,
     "last_revised": "2026-12-10"
    }
+  },
+  {
+   "id": "B2-055",
+   "level": "B2",
+   "track": "general",
+   "day": 55,
+   "title_ko": "완료 분사구문: Having + 과거분사 / Not having + 과거분사 / Having been + 과거분사",
+   "objective_ko": "주절보다 먼저 일어난 일이나 이유를 Having + 과거분사로 간결하게 나타내고, 부정형과 수동형도 올바르게 만든다.",
+   "reference_sources": [
+    {
+     "url": "https://learnenglish.britishcouncil.org/grammar/b1-b2",
+     "publisher": "British Council",
+     "supports": "문법 학습 주제",
+     "checked_at": "2026-12-11"
+    }
+   ],
+   "grammar": {
+    "explanation_ko": "분사구문(B2-006)은 접속사와 주어를 줄여 두 동작을 한 문장에 잇는 방법입니다. 주절보다 앞서 일어난 일을 나타낼 때는 완료 분사구문 Having + 과거분사를 씁니다. ① 기본형: Having finished the report, she sent it to her manager.(= After she had finished the report, she sent it ...) 먼저 끝낸 일이 Having 으로 시작합니다. ② 이유: Having lived in Seoul for ten years, Mina knows the city well.(= Because she has lived ...) ③ 부정형: not 은 Having 앞에 둡니다 — Not having eaten since morning, he felt dizzy. ④ 수동형: Having been + 과거분사 — Having been warned about the storm, the hikers stayed in the hut. (문맥이 분명하면 Having been 을 빼고 Warned about the storm, ... 처럼 줄이기도 하지만, 먼저 일어난 일임을 보이려면 Having been 이 분명합니다.) ⑤ 분사구문의 주어는 주절의 주어와 같아야 합니다. 주어가 다르면 접속사를 쓴 절로 바꿉니다.",
+    "common_mistake_ko": "Having finishing the report, ...(X) → Having finished the report, ...(O) / Having not ate since morning, ...(X) → Not having eaten since morning, ...(O) / Having warned about the storm, the hikers stayed in the hut.(X, 등산객이 경고를 '받은' 것이므로 수동) → Having been warned ... / Having finished the report, the email was sent.(X, 주어가 다름) → Having finished the report, she sent the email.(O)"
+   },
+   "vocabulary": [
+    {
+     "word": "warn",
+     "part_of_speech": "동사",
+     "meaning_ko": "경고하다, 주의를 주다",
+     "example_en": "The guide warned us about the slippery path.",
+     "example_ko": "안내인이 우리에게 미끄러운 길을 조심하라고 주의를 주었어요."
+    },
+    {
+     "word": "exhausted",
+     "part_of_speech": "형용사",
+     "meaning_ko": "녹초가 된, 몹시 지친",
+     "example_en": "Having run ten kilometers, he was exhausted.",
+     "example_ko": "10킬로미터를 달린 뒤라 그는 녹초가 되었어요."
+    },
+    {
+     "word": "submit",
+     "part_of_speech": "동사",
+     "meaning_ko": "제출하다",
+     "example_en": "Having submitted my application, I waited for a reply.",
+     "example_ko": "지원서를 제출한 뒤 저는 답을 기다렸어요."
+    },
+    {
+     "word": "apologize",
+     "part_of_speech": "동사",
+     "meaning_ko": "사과하다",
+     "example_en": "She apologized for being late.",
+     "example_ko": "그녀는 늦은 것에 대해 사과했어요."
+    },
+    {
+     "word": "reservation",
+     "part_of_speech": "명사",
+     "meaning_ko": "예약",
+     "example_en": "Not having made a reservation, we had to wait for a table.",
+     "example_ko": "예약을 하지 않아서 우리는 자리가 나기를 기다려야 했어요."
+    },
+    {
+     "word": "unaware",
+     "part_of_speech": "형용사",
+     "meaning_ko": "알지 못하는, 눈치채지 못한",
+     "example_en": "Unaware of the change, he went to the old room.",
+     "example_ko": "변경을 모르고 그는 예전 방으로 갔어요."
+    }
+   ],
+   "examples": [
+    {
+     "en": "Having finished the report, she sent it to her manager.",
+     "ko": "보고서를 끝낸 뒤 그녀는 그것을 관리자에게 보냈어요."
+    },
+    {
+     "en": "Having lived in Seoul for ten years, Mina knows the city well.",
+     "ko": "서울에서 10년을 살았기 때문에 미나는 그 도시를 잘 알아요."
+    },
+    {
+     "en": "Not having eaten since morning, he felt dizzy.",
+     "ko": "아침부터 아무것도 먹지 못해서 그는 어지러웠어요."
+    },
+    {
+     "en": "Having been warned about the storm, the hikers stayed in the hut.",
+     "ko": "폭풍에 대해 경고를 받았기 때문에 등산객들은 산장에 머물렀어요."
+    },
+    {
+     "en": "Having submitted my application, I waited for a reply.",
+     "ko": "지원서를 제출한 뒤 저는 답장을 기다렸어요."
+    },
+    {
+     "en": "Not having made a reservation, we had to wait for a table.",
+     "ko": "예약을 하지 않았기 때문에 우리는 자리가 나기를 기다려야 했어요."
+    },
+    {
+     "en": "Having run ten kilometers, he was exhausted.",
+     "ko": "10킬로미터를 달렸기 때문에 그는 녹초가 되었어요."
+    },
+    {
+     "en": "Having been told the wrong time, they arrived an hour late.",
+     "ko": "잘못된 시간을 들었기 때문에 그들은 한 시간 늦게 도착했어요."
+    },
+    {
+     "en": "Having apologized twice, she decided to say nothing more.",
+     "ko": "두 번 사과했기 때문에 그녀는 더 이상 아무 말도 하지 않기로 했어요."
+    }
+   ],
+   "questions": [
+    {
+     "type": "single_choice",
+     "stem": "'그녀는 보고서를 끝낸 뒤 상사에게 보냈다'를 완료 분사구문으로 쓸 때 빈칸에 알맞은 것은? ___ the report, she sent it to her manager.",
+     "choices": [
+      "Having finished",
+      "Having finishing",
+      "Finished having",
+      "Finish"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "주절보다 먼저 일어난 일은 Having + 과거분사입니다. Having finishing 과 Finished having 은 형태가 틀립니다.",
+     "error_tag": "perfect-participle",
+     "id": "B2-055-Q1"
+    },
+    {
+     "type": "single_choice",
+     "stem": "___ since morning, he felt dizzy.",
+     "choices": [
+      "Not having eaten",
+      "Having not ate",
+      "Not eating having",
+      "Not having ate"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "부정 완료 분사구문은 Not having + 과거분사입니다. eat 의 과거분사는 eaten 이므로 ate 가 들어간 보기는 틀립니다.",
+     "error_tag": "negative-participle",
+     "id": "B2-055-Q2"
+    },
+    {
+     "type": "single_choice",
+     "stem": "___ about the storm, the hikers stayed in the hut.",
+     "choices": [
+      "Having been warned",
+      "Having warned",
+      "Been warned having",
+      "Having been warn"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "등산객이 경고를 '받은' 것이므로 수동형 Having been + 과거분사가 맞습니다. Having warned 는 '경고한'이라는 능동입니다.",
+     "error_tag": "passive-participle",
+     "id": "B2-055-Q3"
+    },
+    {
+     "type": "single_choice",
+     "stem": "Having lived in Seoul for ten years, Mina knows the city well. 와 뜻이 가장 가까운 문장은?",
+     "choices": [
+      "Because Mina has lived in Seoul for ten years, she knows the city well.",
+      "Although Mina has lived in Seoul for ten years, she doesn't know the city.",
+      "Mina will move to Seoul in ten years.",
+      "Mina knows the city because she arrived there yesterday."
+     ],
+     "answer_index": 0,
+     "explanation_ko": "완료 분사구문은 먼저 일어난 일(10년 거주)이 이유가 되는 문장으로 바꿀 수 있습니다. 두 번째 보기는 반대 뜻입니다.",
+     "error_tag": "participle-meaning",
+     "id": "B2-055-Q4"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 알맞은 한 단어를 쓰세요: Having ___ the email, I closed my laptop. (read 의 과거분사)",
+     "answer_text": "read",
+     "accepted_answers": [
+      "read"
+     ],
+     "explanation_ko": "read 의 과거분사는 철자가 같은 read 입니다(발음은 [red]).",
+     "error_tag": "participle-read",
+     "id": "B2-055-Q5"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 알맞은 한 단어를 쓰세요: Not having ___ the news, I was surprised. (hear 의 과거분사)",
+     "answer_text": "heard",
+     "accepted_answers": [
+      "heard"
+     ],
+     "explanation_ko": "hear 의 과거분사는 heard 입니다. Not having heard 는 '듣지 못했기 때문에'라는 뜻입니다.",
+     "error_tag": "participle-heard",
+     "id": "B2-055-Q6"
+    }
+   ],
+   "output_task": {
+    "prompt_ko": "Having + 과거분사 로 시작하는 문장을 하나 만들어, 먼저 한 일과 그 결과를 영어로 써 보세요.",
+    "example_answer_en": "Having studied for three hours, I felt ready for the exam.",
+    "note_ko": "예시 정답만 가능한 것은 아닙니다."
+   },
+   "publish_date": "2026-12-11",
+   "estimated_minutes": 15,
+   "content_kind": "original_practice",
+   "review_status": "draft",
+   "revision": {
+    "version": 1,
+    "last_revised": "2026-12-11"
+   }
   }
  ]
 }
