@@ -12081,6 +12081,236 @@
    "content_status": "draft",
    "schema_validation": "passed",
    "editor_note_ko": "AI 초안: 자동 형식 검사만 통과, 언어 교육자 검수 전. 단계 구분은 사이트 자체 기준이며 JLPT 공식 목록이 아님."
+  },
+  {
+   "id": "JP-N4-56",
+   "day_index": 56,
+   "week_index": 8,
+   "level": "N4",
+   "unit_id": "N4-W08",
+   "lesson_type": "checkpoint",
+   "title_ko": "8주 점검: 친구와 떠나는 교토 여행 이야기",
+   "objective_ko": "N4 여덟째 주 문형(〜ても・〜までに・〜ように 言います・頼みます・〜て もらえませんか・〜て いただけませんか・〜ことに します)을 여행 준비 이야기 속에서 종합 점검한다.",
+   "estimated_minutes": 15,
+   "prerequisite_lesson_ids": [
+    "JP-N4-55"
+   ],
+   "explanation_ko": "8주 차에 배운 〜ても(비록 ~해도), 〜までに(~까지는), 〜ように 言{い}います・頼{たの}みます(~하라고 말하다·부탁하다), 〜て もらえませんか・〜て いただけませんか(정중한 부탁), 〜ことに します(~하기로 하다)를 친구와 떠나는 교토 여행 이야기에서 한 번에 점검합니다. 기한은 金曜日{きんようび}までに 予約{よやく}します 처럼 〜までに 로 나타내고, 결정은 行{い}く ことに しました, 남에게 한 말은 早{はや}く 予約{よやく}するように 言{い}いました, 정중한 부탁은 教{おし}えて いただけませんか 처럼 씁니다. 〜ても 는 天気{てんき}が 悪{わる}くても 처럼 예상과 다른 상황에도 하겠다는 뜻입니다.",
+   "usage_notes": [
+    "〜ても: 雨{あめ}が 降{ふ}っても 行{い}きます / 高{たか}くても 買{か}います.",
+    "〜までに: 그 시점 안에 한 번 하는 일의 기한(予約{よやく}・出{だ}す)에 쓴다.",
+    "〜ように 言{い}います・頼{たの}みます: 상대에게 말한 내용은 사전형·ない형 + ように.",
+    "〜て もらえませんか(보통) / 〜て いただけませんか(더 정중), 〜ことに します: 스스로 정한 결정."
+   ],
+   "common_mistakes": [
+    "金曜日{きんようび}まで 予約{よやく}して ください(X) → 金曜日{きんようび}までに 予約{よやく}して ください(O)",
+    "早{はや}く 予約{よやく}しようと 言{い}いました(X: 전달) → 早{はや}く 予約{よやく}するように 言{い}いました(O)",
+    "行{い}く ことを しました(X) → 行{い}く ことに しました(O)"
+   ],
+   "new_items": [
+    {
+     "kind": "word",
+     "text": "出発{しゅっぱつ}",
+     "reading_kana": "しゅっぱつ",
+     "reading_romanized": "shuppatsu",
+     "meaning_ko": "출발",
+     "part_of_speech": "명사・する동사",
+     "id": "w-JP-N4-56-01"
+    },
+    {
+     "kind": "word",
+     "text": "予約{よやく}",
+     "reading_kana": "よやく",
+     "reading_romanized": "yoyaku",
+     "meaning_ko": "예약",
+     "part_of_speech": "명사・する동사",
+     "id": "w-JP-N4-56-02"
+    },
+    {
+     "kind": "word",
+     "text": "旅館{りょかん}",
+     "reading_kana": "りょかん",
+     "reading_romanized": "ryokan",
+     "meaning_ko": "여관(일본식 숙박 시설)",
+     "part_of_speech": "명사",
+     "id": "w-JP-N4-56-03"
+    },
+    {
+     "kind": "word",
+     "text": "地図{ちず}",
+     "reading_kana": "ちず",
+     "reading_romanized": "chizu",
+     "meaning_ko": "지도",
+     "part_of_speech": "명사",
+     "id": "w-JP-N4-56-04"
+    },
+    {
+     "kind": "word",
+     "text": "連絡{れんらく}",
+     "reading_kana": "れんらく",
+     "reading_romanized": "renraku",
+     "meaning_ko": "연락",
+     "part_of_speech": "명사・する동사",
+     "id": "w-JP-N4-56-05"
+    },
+    {
+     "kind": "word",
+     "text": "決{き}める",
+     "reading_kana": "きめる",
+     "reading_romanized": "kimeru",
+     "meaning_ko": "정하다",
+     "part_of_speech": "동사",
+     "id": "w-JP-N4-56-06"
+    }
+   ],
+   "examples": [
+    {
+     "japanese": "来月{らいげつ}、友{とも}だちと 京都{きょうと}へ 旅行{りょこう}に 行{い}く ことに しました。",
+     "meaning_ko": "다음 달에 친구와 교토로 여행을 가기로 했어요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "旅館{りょかん}は 今週{こんしゅう}の 金曜日{きんようび}までに 予約{よやく}しなければ なりません。",
+     "meaning_ko": "여관은 이번 주 금요일까지는 예약해야 해요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "友{とも}だちは 私{わたし}に 早{はや}く 予約{よやく}するように 言{い}いました。",
+     "meaning_ko": "친구는 나에게 일찍 예약하라고 말했어요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "私{わたし}は 友{とも}だちに 地図{ちず}を 持{も}って 来{く}るように 頼{たの}みました。",
+     "meaning_ko": "나는 친구에게 지도를 가져오도록 부탁했어요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "すみません、地図{ちず}を 見{み}せて もらえませんか。",
+     "meaning_ko": "죄송하지만 지도를 보여 줄 수 있나요?",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "すみません、駅{えき}までの 行{い}き方{かた}を 教{おし}えて いただけませんか。",
+     "meaning_ko": "죄송하지만 역까지 가는 법을 가르쳐 주실 수 있을까요?",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "天気{てんき}が 悪{わる}くても、出発{しゅっぱつ}する ことに しました。",
+     "meaning_ko": "날씨가 나빠도 출발하기로 했어요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "出発{しゅっぱつ}の 前{まえ}の 日{ひ}までに 荷物{にもつ}を 準備{じゅんび}して ください。",
+     "meaning_ko": "출발 전날까지는 짐을 준비해 주세요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "母{はは}は 私{わたし}に 着{つ}いたら 連絡{れんらく}するように 言{い}いました。",
+     "meaning_ko": "어머니는 나에게 도착하면 연락하라고 말했어요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "行{い}く 所{ところ}は 私{わたし}が 決{き}める ことに しました。",
+     "meaning_ko": "갈 곳은 내가 정하기로 했어요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "旅館{りょかん}が 高{たか}くても、予約{よやく}します。",
+     "meaning_ko": "여관이 비싸도 예약하겠어요.",
+     "explanation_ko": ""
+    }
+   ],
+   "exercises": [
+    {
+     "type": "single_choice",
+     "prompt_ko": "「金曜日（　）旅館を 予約して ください」 ( )에 알맞은 말은? (금요일까지는)",
+     "options": [
+      "までに",
+      "まで",
+      "ごろ",
+      "ほど"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "한 번 하는 일의 기한은 〜までに 로 나타냅니다.",
+     "id": "JP-N4-56-Q1"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「天気が 悪くても、出発します」의 뜻으로 알맞은 것은?",
+     "options": [
+      "날씨가 나빠도 출발해요",
+      "날씨가 나쁘면 출발하지 않아요",
+      "날씨가 나빠서 출발하지 못했어요",
+      "날씨가 좋으면 출발해요"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "〜ても 는 ‘비록 ~해도’라는 뜻입니다.",
+     "id": "JP-N4-56-Q2"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「友だちは 私に 早く 予約するように 言いました」의 뜻으로 알맞은 것은?",
+     "options": [
+      "친구는 나에게 일찍 예약하라고 말했어요",
+      "나는 친구에게 예약하라고 말했어요",
+      "친구는 일찍 예약했다고 말했어요",
+      "친구는 예약하지 않기로 했어요"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "〜ように 言{い}いました 는 ‘~하라고 말했다’입니다. 말한 사람은 친구, 듣는 사람은 나입니다.",
+     "id": "JP-N4-56-Q3"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「京都へ 行く ことに しました」의 뜻으로 알맞은 것은?",
+     "options": [
+      "교토에 가기로 했어요",
+      "교토에 갈 수 없어요",
+      "교토에 간 적이 있어요",
+      "교토에 가라고 들었어요"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "〜ことに しました 는 스스로 정한 결정 ‘~하기로 했다’입니다.",
+     "id": "JP-N4-56-Q4"
+    },
+    {
+     "type": "typing",
+     "prompt_ko": "「予約」의 읽기를 로마자로 입력하세요.",
+     "answer_text": "yoyaku",
+     "accepted_answers": [
+      "yoyaku"
+     ],
+     "explanation_ko": "予約 는 よやく(yoyaku)입니다.",
+     "id": "JP-N4-56-Q5"
+    },
+    {
+     "type": "typing",
+     "prompt_ko": "「出発」의 읽기를 로마자로 입력하세요.",
+     "answer_text": "shuppatsu",
+     "accepted_answers": [
+      "shuppatsu",
+      "syuppatsu",
+      "shuppatu",
+      "syuppatu"
+     ],
+     "explanation_ko": "出発 는 しゅっぱつ(shuppatsu)입니다.",
+     "id": "JP-N4-56-Q6"
+    }
+   ],
+   "review_offsets_days": [
+    1,
+    3,
+    7,
+    14,
+    30
+   ],
+   "source_refs": [
+    "JF_IRODORI",
+    "JLPT_LEVELS"
+   ],
+   "content_status": "draft",
+   "schema_validation": "passed",
+   "editor_note_ko": "AI 초안: 자동 형식 검사만 통과, 언어 교육자 검수 전. 단계 구분은 사이트 자체 기준이며 JLPT 공식 목록이 아님."
   }
  ]
 }

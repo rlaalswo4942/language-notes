@@ -9692,6 +9692,201 @@
     "version": 1,
     "last_revised": "2026-12-11"
    }
+  },
+  {
+   "id": "B1-051",
+   "level": "B1",
+   "track": "general",
+   "day": 51,
+   "title_ko": "have + 목적어 + 과거분사: 남에게 시켜서 하는 일 말하기 (I had my car repaired)",
+   "objective_ko": "남이 대신 해 준 일을 have + 목적어 + 과거분사로 말하고, 직접 한 일과 구별한다.",
+   "reference_sources": [
+    {
+     "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2",
+     "publisher": "British Council",
+     "supports": "문법 학습 주제",
+     "checked_at": "2026-12-12"
+    }
+   ],
+   "grammar": {
+    "explanation_ko": "① 내가 직접 하지 않고 전문가나 다른 사람이 해 준 일은 have + 목적어 + 과거분사로 말합니다: I had my car repaired. (차를 수리받았다.) / She has her hair cut every month. ② 시제는 have 가 나타냅니다: I'm having the window installed tomorrow. / Did you have your photos printed? (의문문에서는 did + have + 목적어 + 과거분사) ③ 구어에서는 have 대신 get 도 씁니다: I got my phone fixed. ④ 목적어와 동사의 관계가 수동이라서 과거분사를 씁니다: 차는 '수리되는' 대상이므로 repaired 입니다. ⑤ 직접 했다면 I repaired my car. 입니다. 한편 I had repaired my car. 는 과거완료로 '(그 전에) 내가 고쳤다'는 전혀 다른 뜻입니다.",
+    "common_mistake_ko": "I had my car repair.(X) → I had my car repaired.(O) / I cut my hair at the salon.(남이 해 준 일이면 어색) → I had my hair cut at the salon.(O) / Did you had your hair cut?(X) → Did you have your hair cut?(O) / I had repaired my car.(남이 해 준 뜻이면 X) → I had my car repaired.(O)"
+   },
+   "vocabulary": [
+    {
+     "word": "repair",
+     "part_of_speech": "동사",
+     "meaning_ko": "수리하다",
+     "example_en": "I need to repair my bike.",
+     "example_ko": "자전거를 수리해야 해요."
+    },
+    {
+     "word": "install",
+     "part_of_speech": "동사",
+     "meaning_ko": "설치하다",
+     "example_en": "They installed a new heater.",
+     "example_ko": "그들은 새 난방기를 설치했어요."
+    },
+    {
+     "word": "deliver",
+     "part_of_speech": "동사",
+     "meaning_ko": "배달하다",
+     "example_en": "The shop delivers food to your home.",
+     "example_ko": "그 가게는 집으로 음식을 배달해 줘요."
+    },
+    {
+     "word": "haircut",
+     "part_of_speech": "명사",
+     "meaning_ko": "머리 자르기, 이발",
+     "example_en": "I need a haircut.",
+     "example_ko": "저는 머리를 잘라야 해요."
+    },
+    {
+     "word": "mechanic",
+     "part_of_speech": "명사",
+     "meaning_ko": "정비사",
+     "example_en": "The mechanic checked my car.",
+     "example_ko": "정비사가 제 차를 점검했어요."
+    },
+    {
+     "word": "tailor",
+     "part_of_speech": "명사",
+     "meaning_ko": "재단사, 양복점 주인",
+     "example_en": "The tailor made my jacket shorter.",
+     "example_ko": "재단사가 제 재킷 길이를 줄여 주었어요."
+    }
+   ],
+   "examples": [
+    {
+     "en": "I had my car repaired last week.",
+     "ko": "저는 지난주에 차를 수리받았어요."
+    },
+    {
+     "en": "She has her hair cut every two months.",
+     "ko": "그녀는 두 달마다 머리를 잘라요."
+    },
+    {
+     "en": "We are having a new window installed tomorrow.",
+     "ko": "우리는 내일 새 창문을 설치받아요."
+    },
+    {
+     "en": "Did you have your photos printed?",
+     "ko": "사진을 인화했어요?"
+    },
+    {
+     "en": "He had his teeth checked yesterday.",
+     "ko": "그는 어제 치아를 검진받았어요."
+    },
+    {
+     "en": "I'm going to have my suit made shorter.",
+     "ko": "저는 정장 길이를 줄여 받을 거예요."
+    },
+    {
+     "en": "They had the pizza delivered to the office.",
+     "ko": "그들은 피자를 사무실로 배달시켰어요."
+    },
+    {
+     "en": "I got my phone fixed at the shop.",
+     "ko": "저는 가게에서 휴대폰을 고쳤어요."
+    },
+    {
+     "en": "I repaired my bike myself.",
+     "ko": "저는 자전거를 직접 고쳤어요."
+    }
+   ],
+   "questions": [
+    {
+     "type": "single_choice",
+     "stem": "I ___ my bike repaired yesterday.",
+     "choices": [
+      "had",
+      "made",
+      "did",
+      "was"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "남이 해 준 일은 have + 목적어 + 과거분사입니다. 어제 일이므로 had 입니다.",
+     "error_tag": "have-something-done",
+     "id": "B1-051-Q1"
+    },
+    {
+     "type": "single_choice",
+     "stem": "She is having her hair ___ tomorrow.",
+     "choices": [
+      "cut",
+      "cutting",
+      "to cut",
+      "cuts"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "머리는 '잘리는' 대상이므로 과거분사 cut 을 씁니다. cut 은 원형과 과거분사의 모양이 같습니다.",
+     "error_tag": "past-participle",
+     "id": "B1-051-Q2"
+    },
+    {
+     "type": "single_choice",
+     "stem": "전문가가 시계를 대신 고쳐 주었다는 뜻의 문장은?",
+     "choices": [
+      "I had my watch repaired.",
+      "I repaired my watch.",
+      "I had repaired my watch.",
+      "I was repaired my watch."
+     ],
+     "answer_index": 0,
+     "explanation_ko": "have + 목적어 + 과거분사가 '남이 해 준 일'입니다. I repaired my watch. 는 직접 고쳤다는 뜻이고, I had repaired my watch. 는 과거완료입니다.",
+     "error_tag": "have-vs-do",
+     "id": "B1-051-Q3"
+    },
+    {
+     "type": "single_choice",
+     "stem": "Where did you ___ your photos printed?",
+     "choices": [
+      "have",
+      "had",
+      "having",
+      "to have"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "의문문에서 did 뒤에는 동사원형 have 를 씁니다.",
+     "error_tag": "did-have",
+     "id": "B1-051-Q4"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 알맞은 한 단어를 쓰세요: I had my teeth ___ yesterday. (check 의 과거분사)",
+     "answer_text": "checked",
+     "accepted_answers": [
+      "checked"
+     ],
+     "explanation_ko": "have + 목적어 + 과거분사이므로 checked 입니다.",
+     "error_tag": "past-participle",
+     "id": "B1-051-Q5"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 알맞은 한 단어를 쓰세요: He ___ his house painted last year. (have 의 과거형)",
+     "answer_text": "had",
+     "accepted_answers": [
+      "had"
+     ],
+     "explanation_ko": "지난해의 일이고 '남이 칠해 주었다'는 뜻이므로 had 입니다.",
+     "error_tag": "have-something-done",
+     "id": "B1-051-Q6"
+    }
+   ],
+   "output_task": {
+    "prompt_ko": "최근에 남이 대신 해 주었거나 해 줄 일을 have + 목적어 + 과거분사로 한 문장 써 보세요.",
+    "example_answer_en": "I'm going to have my hair cut on Saturday.",
+    "note_ko": "예시 정답만 가능한 것은 아닙니다."
+   },
+   "publish_date": "2026-12-12",
+   "estimated_minutes": 15,
+   "content_kind": "original_practice",
+   "review_status": "draft",
+   "revision": {
+    "version": 1,
+    "last_revised": "2026-12-12"
+   }
   }
  ]
 }

@@ -10848,6 +10848,182 @@
     "version": 1,
     "last_revised": "2026-12-11"
    }
+  },
+  {
+   "id": "B2-056",
+   "level": "B2",
+   "track": "general",
+   "day": 56,
+   "title_ko": "8주 복습: seem/appear + to·even if/only if/in case·now that/since/as·명사화·so/such ... that·완료 분사구문",
+   "objective_ko": "B2 50~55일차(seem / appear + to부정사, even if / only if / in case / otherwise, now that / since / as, 명사화, so ... that / such ... that, 완료 분사구문)를 섞어 다시 확인한다.",
+   "reference_sources": [
+    {
+     "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2",
+     "publisher": "British Council",
+     "supports": "문법 학습 주제",
+     "checked_at": "2026-12-12"
+    }
+   ],
+   "grammar": {
+    "explanation_ko": "이번 주 여섯 가지를 복습합니다. ① seem / appear + to부정사: She seems to know the answer. / He appears to have left. (B2-050) ② even if(설령 ~라도) / only if(~일 때만) / in case(~에 대비해) / otherwise(그렇지 않으면). (B2-051) ③ 이유 접속사: because(새 이유) / since·as(상대도 아는 이유) / now that(이제 ~이니). (B2-052) ④ 명사화: decide → decision, improve → improvement, aware → awareness. (B2-053) ⑤ 결과절: so + 형용사/부사 + that / such + a/an + 형용사 + 명사 + that. (B2-054) ⑥ 완료 분사구문: Having + 과거분사 / Not having + 과거분사 / Having been + 과거분사. (B2-055)",
+    "common_mistake_ko": "She seems knowing the answer(X) → seems to know / I'll take an umbrella in case it will rain(X) → in case it rains / Now that I will finish(X) → Now that I have finished / She made an important decide(X) → decision / It was so a boring film(X) → such a boring film / Having not ate(X) → Not having eaten"
+   },
+   "vocabulary": [
+    {
+     "word": "delegate",
+     "part_of_speech": "동사",
+     "meaning_ko": "(일·권한을) 맡기다, 위임하다",
+     "example_en": "A good manager knows when to delegate tasks.",
+     "example_ko": "좋은 관리자는 언제 일을 맡겨야 하는지 알아요."
+    },
+    {
+     "word": "consequence",
+     "part_of_speech": "명사",
+     "meaning_ko": "결과, 영향",
+     "example_en": "Skipping the safety check had serious consequences.",
+     "example_ko": "안전 점검을 건너뛴 것은 심각한 결과를 낳았어요."
+    }
+   ],
+   "examples": [
+    {
+     "en": "The new manager seems to understand our problems.",
+     "ko": "새 매니저는 우리 문제를 이해하는 것 같아요."
+    },
+    {
+     "en": "He appears to have missed the last train.",
+     "ko": "그는 막차를 놓친 것 같아요."
+    },
+    {
+     "en": "We will start the picnic even if it rains.",
+     "ko": "비가 와도 우리는 소풍을 시작할 거예요."
+    },
+    {
+     "en": "Bring a charger in case your battery runs out.",
+     "ko": "배터리가 다 닳을 때를 대비해 충전기를 가져오세요."
+    },
+    {
+     "en": "You may enter the lab only if you wear a badge.",
+     "ko": "배지를 착용한 경우에만 실험실에 들어갈 수 있어요."
+    },
+    {
+     "en": "Now that the project is finished, we can take a short break.",
+     "ko": "프로젝트가 끝났으니 이제 잠깐 쉴 수 있어요."
+    },
+    {
+     "en": "Since you know the area well, could you show us around?",
+     "ko": "당신이 이 지역을 잘 아니까 우리에게 구경시켜 주시겠어요?"
+    },
+    {
+     "en": "Her improvement in speaking was so remarkable that the teacher praised her in front of the class.",
+     "ko": "그녀의 말하기 향상이 너무 눈에 띄어서 선생님이 반 앞에서 칭찬했어요."
+    },
+    {
+     "en": "It was such a long meeting that several people fell asleep.",
+     "ko": "너무 긴 회의여서 몇 사람이 잠들었어요."
+    },
+    {
+     "en": "Having been told about the delay, the passengers went to the café.",
+     "ko": "지연 소식을 들은 승객들은 카페로 갔어요."
+    },
+    {
+     "en": "Not having received a reply, she wrote to him again.",
+     "ko": "답장을 받지 못해서 그녀는 그에게 다시 편지를 썼어요."
+    }
+   ],
+   "questions": [
+    {
+     "type": "single_choice",
+     "stem": "The printer ___ to be broken again. (또 고장 난 것 같다)",
+     "choices": [
+      "seems",
+      "seem",
+      "seeming",
+      "is seemed"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "주어 The printer 는 3인칭 단수이므로 seems + to부정사 입니다. (B2-050)",
+     "error_tag": "seem-to",
+     "id": "B2-056-Q1"
+    },
+    {
+     "type": "single_choice",
+     "stem": "Bring a coat ___ it gets cold in the evening. (저녁에 추워질 때를 대비해)",
+     "choices": [
+      "in case",
+      "even if",
+      "only if",
+      "otherwise"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "‘~할 때를 대비해’는 in case 입니다. 조건이 아니라 대비이며 미래도 현재시제(gets)로 씁니다. (B2-051)",
+     "error_tag": "in-case",
+     "id": "B2-056-Q2"
+    },
+    {
+     "type": "single_choice",
+     "stem": "___ the exams are over, we can finally relax.",
+     "choices": [
+      "Now that",
+      "Even if",
+      "Unless",
+      "Only if"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "‘이제 ~이니’처럼 상황이 막 바뀐 이유는 now that 입니다. (B2-052)",
+     "error_tag": "now-that",
+     "id": "B2-056-Q3"
+    },
+    {
+     "type": "single_choice",
+     "stem": "The instructions were ___ confusing that nobody could finish the task.",
+     "choices": [
+      "so",
+      "such",
+      "too",
+      "very"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "형용사만 있고 명사가 없으므로 so + 형용사 + that 입니다. such 는 명사가 뒤따를 때 씁니다. (B2-054)",
+     "error_tag": "so-that",
+     "id": "B2-056-Q4"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 알맞은 한 단어를 쓰세요: Her ___ to speak three languages impressed everyone. (able 의 명사형)",
+     "answer_text": "ability",
+     "accepted_answers": [
+      "ability"
+     ],
+     "explanation_ko": "able 의 명사형은 ability 입니다. (B2-053)",
+     "error_tag": "nominalization",
+     "id": "B2-056-Q5"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 알맞은 한 단어를 쓰세요: ___ finished the report, she went home. (먼저 끝낸 일을 나타내는 분사구문)",
+     "answer_text": "Having",
+     "accepted_answers": [
+      "Having",
+      "having"
+     ],
+     "explanation_ko": "주절보다 먼저 일어난 일은 Having + 과거분사 로 씁니다. (B2-055)",
+     "error_tag": "perfect-participle",
+     "id": "B2-056-Q6"
+    }
+   ],
+   "output_task": {
+    "prompt_ko": "in case 또는 now that 을 쓴 문장 하나와, so ... that 을 쓴 문장 하나를 써 보세요.",
+    "example_answer_en": "Take an umbrella in case it rains. The soup was so hot that I couldn't eat it.",
+    "note_ko": "예시 정답만 가능한 것은 아닙니다."
+   },
+   "publish_date": "2026-12-12",
+   "estimated_minutes": 15,
+   "content_kind": "original_practice",
+   "review_status": "draft",
+   "revision": {
+    "version": 1,
+    "last_revised": "2026-12-12"
+   }
   }
  ]
 }

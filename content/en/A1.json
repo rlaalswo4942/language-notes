@@ -11081,6 +11081,202 @@
     "version": 1,
     "last_revised": "2026-12-11"
    }
+  },
+  {
+   "id": "A1-057",
+   "level": "A1",
+   "track": "foundation",
+   "day": 57,
+   "title_ko": "몸 상태와 기분: I'm hungry / thirsty / tired / cold",
+   "objective_ko": "hungry, thirsty, tired, sleepy, cold, hot 같은 형용사를 be동사와 함께 써서 지금의 몸 상태를 말한다.",
+   "reference_sources": [
+    {
+     "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2",
+     "publisher": "British Council",
+     "supports": "문법 학습 주제",
+     "checked_at": "2026-12-12"
+    }
+   ],
+   "grammar": {
+    "explanation_ko": "① 배고픔·피곤함·더위 같은 몸 상태는 be동사 + 형용사로 말합니다: I'm hungry. (배고파요.) / She is tired. (그녀는 피곤해요.) / We are cold. (우리는 추워요.) ② 질문은 be동사를 앞으로 보냅니다: Are you thirsty? — Yes, I am. / No, I'm not. ③ 상대의 상태를 짐작할 때는 You look tired.(피곤해 보여요.)처럼 말하고, 걱정되면 Are you OK?(괜찮아요?)라고 묻습니다. ④ very 는 형용사 앞에서 뜻을 세게 합니다: I'm very hungry. ⑤ 상태를 말한 뒤 want 로 바라는 것을 이어 말할 수 있습니다: I'm thirsty. I want some water.",
+    "common_mistake_ko": "I have hungry.(X) → I'm hungry.(O) / She tired.(X) → She is tired.(O) / I am hunger.(X) → I am hungry.(O) / Are you cold?에 Yes, I do.(X) → Yes, I am.(O)"
+   },
+   "vocabulary": [
+    {
+     "word": "hungry",
+     "part_of_speech": "형용사",
+     "meaning_ko": "배고픈",
+     "example_en": "I'm very hungry. Let's eat lunch.",
+     "example_ko": "저는 정말 배고파요. 점심 먹어요."
+    },
+    {
+     "word": "thirsty",
+     "part_of_speech": "형용사",
+     "meaning_ko": "목마른",
+     "example_en": "Are you thirsty? Here is some water.",
+     "example_ko": "목말라요? 여기 물이 있어요."
+    },
+    {
+     "word": "tired",
+     "part_of_speech": "형용사",
+     "meaning_ko": "피곤한",
+     "example_en": "My father is tired after work.",
+     "example_ko": "아버지는 퇴근 후에 피곤하세요."
+    },
+    {
+     "word": "sleepy",
+     "part_of_speech": "형용사",
+     "meaning_ko": "졸린",
+     "example_en": "The baby is sleepy.",
+     "example_ko": "아기가 졸려 해요."
+    },
+    {
+     "word": "cold",
+     "part_of_speech": "형용사",
+     "meaning_ko": "추운, 차가운",
+     "example_en": "I'm cold. Can I close the window?",
+     "example_ko": "추워요. 창문을 닫아도 될까요?"
+    },
+    {
+     "word": "hot",
+     "part_of_speech": "형용사",
+     "meaning_ko": "더운, 뜨거운",
+     "example_en": "It's hot today, and we are hot, too.",
+     "example_ko": "오늘은 날이 더워서 우리도 더워요."
+    }
+   ],
+   "examples": [
+    {
+     "en": "I'm hungry. I want some bread.",
+     "ko": "배고파요. 빵을 좀 먹고 싶어요."
+    },
+    {
+     "en": "Are you thirsty? Yes, I am.",
+     "ko": "목말라요? 네, 목말라요."
+    },
+    {
+     "en": "She is tired because she worked all day.",
+     "ko": "그녀는 하루 종일 일해서 피곤해요."
+    },
+    {
+     "en": "The children are sleepy now.",
+     "ko": "아이들은 지금 졸려 해요."
+    },
+    {
+     "en": "It's cold today. I'm cold, too.",
+     "ko": "오늘은 추워요. 저도 추워요."
+    },
+    {
+     "en": "He isn't hungry. He ate lunch.",
+     "ko": "그는 배고프지 않아요. 점심을 먹었어요."
+    },
+    {
+     "en": "You look tired. Are you OK?",
+     "ko": "피곤해 보여요. 괜찮아요?"
+    },
+    {
+     "en": "We are very hot. Let's open the window.",
+     "ko": "우리는 너무 더워요. 창문을 열어요."
+    },
+    {
+     "en": "My dog is thirsty. It wants some water.",
+     "ko": "우리 개는 목말라 해요. 물을 마시고 싶어 해요."
+    }
+   ],
+   "questions": [
+    {
+     "type": "single_choice",
+     "stem": "I'm thirsty. I want some ___.",
+     "choices": [
+      "water",
+      "chairs",
+      "shoes",
+      "pencils"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "목마를 때는 마실 것을 원합니다. 정답은 water 입니다. 나머지는 마실 수 없고, some 뒤에 복수 명사를 쓰는 것도 어색합니다.",
+     "error_tag": "feeling-want",
+     "id": "A1-057-Q1"
+    },
+    {
+     "type": "single_choice",
+     "stem": "It's winter. I'm ___.",
+     "choices": [
+      "cold",
+      "coldly",
+      "coldness",
+      "coldes"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "be동사 뒤에는 상태를 나타내는 형용사 cold 를 씁니다. 나머지는 형용사가 아닙니다.",
+     "error_tag": "be-adjective",
+     "id": "A1-057-Q2"
+    },
+    {
+     "type": "single_choice",
+     "stem": "They ___ hungry. They want dinner.",
+     "choices": [
+      "are",
+      "is",
+      "am",
+      "has"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "주어 They 에는 be동사 are 를 씁니다. have/has 로 배고픔을 말하지 않습니다.",
+     "error_tag": "be-feeling",
+     "id": "A1-057-Q3"
+    },
+    {
+     "type": "single_choice",
+     "stem": "올바른 문장은?",
+     "choices": [
+      "He is sleepy.",
+      "He sleepy.",
+      "He have sleepy.",
+      "He sleepy is."
+     ],
+     "answer_index": 0,
+     "explanation_ko": "몸 상태는 주어 + be동사 + 형용사 순서로 말합니다: He is sleepy.",
+     "error_tag": "feeling-order",
+     "id": "A1-057-Q4"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 알맞은 한 단어를 쓰세요: We ___ thirsty. Let's get some water.",
+     "answer_text": "are",
+     "accepted_answers": [
+      "are"
+     ],
+     "explanation_ko": "주어 We 에는 are 를 씁니다.",
+     "error_tag": "be-feeling",
+     "id": "A1-057-Q5"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 알맞은 한 단어를 쓰세요: I'm very ___. I want to sleep. (졸린)",
+     "answer_text": "sleepy",
+     "accepted_answers": [
+      "sleepy",
+      "tired"
+     ],
+     "explanation_ko": "졸리다는 sleepy 입니다. 자고 싶을 만큼 피곤하다는 뜻으로 tired 도 자연스럽습니다.",
+     "error_tag": "feeling-adjective",
+     "id": "A1-057-Q6"
+    }
+   ],
+   "output_task": {
+    "prompt_ko": "지금 내 몸 상태를 나타내는 문장 두 개를 영어로 써 보세요.",
+    "example_answer_en": "I'm hungry. I'm a little tired.",
+    "note_ko": "예시 정답만 가능한 것은 아닙니다."
+   },
+   "publish_date": "2026-12-12",
+   "estimated_minutes": 15,
+   "content_kind": "original_practice",
+   "review_status": "draft",
+   "revision": {
+    "version": 1,
+    "last_revised": "2026-12-12"
+   }
   }
  ]
 }

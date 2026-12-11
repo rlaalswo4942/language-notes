@@ -12024,6 +12024,237 @@
    "content_status": "draft",
    "schema_validation": "passed",
    "editor_note_ko": "AI 초안: 자동 형식 검사만 통과, 언어 교육자 검수 전. 단계 구분은 사이트 자체 기준이며 JLPT 공식 목록이 아님."
+  },
+  {
+   "id": "JP-N2-56",
+   "day_index": 56,
+   "week_index": 8,
+   "level": "N2",
+   "unit_id": "N2-W08",
+   "lesson_type": "checkpoint",
+   "title_ko": "8주 점검: 신입 사원 연수 이야기",
+   "objective_ko": "N2 여덟째 주 문형(〜を通じて・〜に先立って・〜に加えて・〜反面・〜たところで)을 신입 사원 연수 이야기 속에서 종합 점검한다.",
+   "estimated_minutes": 15,
+   "prerequisite_lesson_ids": [
+    "JP-N2-55"
+   ],
+   "explanation_ko": "8주 차에 배운 〜を通じて(~을 통해, ~동안 내내), 〜に先立って(~에 앞서), 〜に加えて(~에 더하여), 〜反面(~인 반면), 〜たところで(~해 봤자)를 신입 사원 연수 이야기에서 점검합니다. 〜を通じて는 수단·기간 모두에 쓰이고, 〜に先立って는 큰 행사·일 앞에 쓰입니다. 〜たところで 뒤에는 ‘소용없다·의미 없다’처럼 기대와 다른 결과가 옵니다.",
+   "usage_notes": [
+    "〜を通じて: 명사 + を通じて — 수단(상사를 통해) / 기간(일 년 내내).",
+    "〜に先立って: 명사 + に先立って / 동사 사전형 + のに先立って — 큰 일 앞에서.",
+    "〜に加えて: 명사 + に加えて — 추가.",
+    "〜反面: 한 가지 일의 양면 / 보통형 + 反面.",
+    "〜たところで: た형 + ところで — 뒤에 소용없다·의미 없다 등이 온다."
+   ],
+   "common_mistakes": [
+    "今さら後悔したところで、期限が延びた(X) → 後悔したところで、期限は延びない(O) — 뒤에 기대와 다른 결과가 온다",
+    "研修に加えて、語学の授業はない(X: 추가가 아님) → 研修に加えて、語学の授業もある(O)",
+    "〜に先立って 뒤의 행동은 일이 시작되기 전에 일어난다 — 始まったあとの일에는 쓸 수 없다"
+   ],
+   "new_items": [
+    {
+     "kind": "word",
+     "text": "研修{けんしゅう}",
+     "reading_kana": "けんしゅう",
+     "reading_romanized": "kenshuu",
+     "meaning_ko": "연수",
+     "part_of_speech": "명사・する동사",
+     "id": "w-JP-N2-56-01"
+    },
+    {
+     "kind": "word",
+     "text": "新人{しんじん}",
+     "reading_kana": "しんじん",
+     "reading_romanized": "shinjin",
+     "meaning_ko": "신입",
+     "part_of_speech": "명사",
+     "id": "w-JP-N2-56-02"
+    },
+    {
+     "kind": "word",
+     "text": "上司{じょうし}",
+     "reading_kana": "じょうし",
+     "reading_romanized": "joushi",
+     "meaning_ko": "상사",
+     "part_of_speech": "명사",
+     "id": "w-JP-N2-56-03"
+    },
+    {
+     "kind": "word",
+     "text": "提出{ていしゅつ}",
+     "reading_kana": "ていしゅつ",
+     "reading_romanized": "teishutsu",
+     "meaning_ko": "제출",
+     "part_of_speech": "명사・する동사",
+     "id": "w-JP-N2-56-04"
+    },
+    {
+     "kind": "word",
+     "text": "成果{せいか}",
+     "reading_kana": "せいか",
+     "reading_romanized": "seika",
+     "meaning_ko": "성과",
+     "part_of_speech": "명사",
+     "id": "w-JP-N2-56-05"
+    },
+    {
+     "kind": "word",
+     "text": "目標{もくひょう}",
+     "reading_kana": "もくひょう",
+     "reading_romanized": "mokuhyou",
+     "meaning_ko": "목표",
+     "part_of_speech": "명사",
+     "id": "w-JP-N2-56-06"
+    }
+   ],
+   "examples": [
+    {
+     "japanese": "一年{いちねん}を通{つう}じて、新人{しんじん}は様々{さまざま}な研修{けんしゅう}を受{う}ける。",
+     "meaning_ko": "일 년 내내 신입 사원은 여러 가지 연수를 받는다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "上司{じょうし}を通{つう}じて、取引先{とりひきさき}に資料{しりょう}を送{おく}った。",
+     "meaning_ko": "상사를 통해 거래처에 자료를 보냈다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "研修{けんしゅう}の開始{かいし}に先立{さきだ}って、目標{もくひょう}が発表{はっぴょう}された。",
+     "meaning_ko": "연수 시작에 앞서 목표가 발표되었다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "会議{かいぎ}に先立{さきだ}ち、資料{しりょう}が配{くば}られた。",
+     "meaning_ko": "회의에 앞서 자료가 배부되었다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "基本{きほん}の研修{けんしゅう}に加{くわ}えて、語学{ごがく}の授業{じゅぎょう}もある。",
+     "meaning_ko": "기본 연수에 더해 어학 수업도 있다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "給料{きゅうりょう}に加{くわ}え、住宅{じゅうたく}の手当{てあて}も出{で}る。",
+     "meaning_ko": "급여에 더해 주택 수당도 나온다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "この仕事{しごと}はやりがいがある反面{はんめん}、責任{せきにん}も重{おも}い。",
+     "meaning_ko": "이 일은 보람이 있는 반면 책임도 무겁다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "在宅{ざいたく}勤務{きんむ}は楽{らく}な反面{はんめん}、仕事{しごと}と休{やす}みの区別{くべつ}がつきにくい。",
+     "meaning_ko": "재택근무는 편한 반면 일과 휴식의 구분이 되기 어렵다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "今{いま}さら後悔{こうかい}したところで、提出{ていしゅつ}の期限{きげん}は延{の}びない。",
+     "meaning_ko": "이제 와서 후회해 봤자 제출 기한은 늘어나지 않는다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "いくら説明{せつめい}したところで、相手{あいて}が聞{き}く気{き}がなければ意味{いみ}がない。",
+     "meaning_ko": "아무리 설명해 봤자 상대가 들을 마음이 없으면 의미가 없다.",
+     "explanation_ko": ""
+    }
+   ],
+   "exercises": [
+    {
+     "type": "single_choice",
+     "prompt_ko": "「いくら説明したところで、相手が聞く気がなければ意味がない」의 뜻으로 알맞은 것은?",
+     "options": [
+      "아무리 설명해 봤자 상대가 들을 마음이 없으면 의미가 없다",
+      "설명했더니 상대가 들을 마음이 생겼다",
+      "설명하는 동안 상대는 계속 듣지 않았다",
+      "설명한 덕분에 의미가 생겼다"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "〜たところで 는 ‘~해 봤자’로 뒤에 소용없다는 내용이 이어집니다.",
+     "id": "JP-N2-56-Q1"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "（　）に 入る ものを 選んで ください。 研修の開始（　）、目標が発表された。",
+     "options": [
+      "に先立って",
+      "に加えて",
+      "反面",
+      "を通じて"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "시작 전에 발표했으므로 〜に先立って 입니다.",
+     "id": "JP-N2-56-Q2"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "（　）に 入る ものを 選んで ください。 この仕事はやりがいがある（　）、責任も重い。",
+     "options": [
+      "反面",
+      "に先立って",
+      "たところで",
+      "を通じて"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "좋은 면과 힘든 면을 함께 말하는 〜反面 입니다.",
+     "id": "JP-N2-56-Q3"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "（　）に 入る ものを 選んで ください。 基本の研修（　）、語学の授業もある。",
+     "options": [
+      "に加えて",
+      "たところで",
+      "反面",
+      "あげく"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "기본 연수에 어학 수업이 추가되므로 〜に加えて 입니다.",
+     "id": "JP-N2-56-Q4"
+    },
+    {
+     "type": "typing",
+     "prompt_ko": "「研修」의 읽기를 로마자로 입력하세요.",
+     "answer_text": "kenshuu",
+     "accepted_answers": [
+      "kenshuu",
+      "kensyuu",
+      "kenshu",
+      "kensyu"
+     ],
+     "explanation_ko": "研修 = けんしゅう(kenshuu), ‘연수’입니다.",
+     "id": "JP-N2-56-Q5"
+    },
+    {
+     "type": "typing",
+     "prompt_ko": "「上司」의 읽기를 로마자로 입력하세요.",
+     "answer_text": "joushi",
+     "accepted_answers": [
+      "joushi",
+      "jousi",
+      "zyousi",
+      "joshi",
+      "josi",
+      "zyosi"
+     ],
+     "explanation_ko": "上司 = じょうし(joushi), ‘상사’입니다.",
+     "id": "JP-N2-56-Q6"
+    }
+   ],
+   "review_offsets_days": [
+    1,
+    3,
+    7,
+    14,
+    30
+   ],
+   "source_refs": [
+    "JLPT_LEVELS",
+    "TADOKU"
+   ],
+   "content_status": "draft",
+   "schema_validation": "passed",
+   "editor_note_ko": "AI 초안: 자동 형식 검사만 통과, 언어 교육자 검수 전. 단계 구분은 사이트 자체 기준이며 JLPT 공식 목록이 아님."
   }
  ]
 }

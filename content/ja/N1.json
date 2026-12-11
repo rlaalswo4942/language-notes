@@ -11991,6 +11991,233 @@
    "content_status": "draft",
    "schema_validation": "passed",
    "editor_note_ko": "AI 초안: 자동 형식 검사만 통과, 언어 교육자 검수 전. 단계 구분은 사이트 자체 기준이며 JLPT 공식 목록이 아님."
+  },
+  {
+   "id": "JP-N1-56",
+   "day_index": 56,
+   "week_index": 8,
+   "level": "N1",
+   "unit_id": "N1-W08",
+   "lesson_type": "checkpoint",
+   "title_ko": "8주 점검: 고서점을 지킨 사람",
+   "objective_ko": "N1 여덟째 주 문형(〜にとどまらず・〜もさることながら・〜といったらない・〜ずにはおかない・〜ずじまい)을 고서점 이야기 속에서 종합 점검한다.",
+   "estimated_minutes": 15,
+   "prerequisite_lesson_ids": [
+    "JP-N1-55"
+   ],
+   "explanation_ko": "8주 차에 배운 〜にとどまらず(~에 그치지 않고), 〜もさることながら(~도 물론이지만), 〜といったらない(~하기 짝이 없다), 〜ずにはおかない(반드시 ~하게 만든다), 〜ずじまい(~하지 못한 채 끝나다)를 고서점 이야기에서 점검합니다. 〜といったらない는 嬉しさ·静かさ처럼 감정·상태의 명사형에 붙고, 〜ずにはおかない는 사역·감정을 일으키는 동사에 붙습니다. 〜ずじまい는 하려던 일을 끝내 하지 못했다는 아쉬움을 나타냅니다.",
+   "usage_notes": [
+    "〜にとどまらず: 명사 + にとどまらず — 범위가 더 넓어진다.",
+    "〜もさることながら: 명사 + もさることながら — 앞도 당연하지만 뒤가 더 중요하다.",
+    "〜といったらない: 형용사 명사형 + といったらない — 정도가 극단적.",
+    "〜ずにはおかない: ない형 + ずにはおかない — 반드시 ~하게 만든다.",
+    "〜ずじまい: ない형 + ずじまい — 끝내 하지 못했다."
+   ],
+   "common_mistakes": [
+    "嬉しいといったらない(△) → 嬉{うれ}しさといったらない(O) — 명사형에 붙이는 것이 자연스럽다",
+    "感動{かんどう}させずじまい(X: 의미가 맞지 않음) → 感動{かんどう}させずにはおかない(O)",
+    "行{い}かずじまい(O) / 行{い}けずじまい(O) — 끝내 ‘가지 못한 채’ 끝났다는 뜻으로 의지가 있었던 일에 쓴다"
+   ],
+   "new_items": [
+    {
+     "kind": "word",
+     "text": "古書店{こしょてん}",
+     "reading_kana": "こしょてん",
+     "reading_romanized": "koshoten",
+     "meaning_ko": "헌책방",
+     "part_of_speech": "명사",
+     "id": "w-JP-N1-56-01"
+    },
+    {
+     "kind": "word",
+     "text": "蔵書{ぞうしょ}",
+     "reading_kana": "ぞうしょ",
+     "reading_romanized": "zousho",
+     "meaning_ko": "장서",
+     "part_of_speech": "명사",
+     "id": "w-JP-N1-56-02"
+    },
+    {
+     "kind": "word",
+     "text": "評判{ひょうばん}",
+     "reading_kana": "ひょうばん",
+     "reading_romanized": "hyouban",
+     "meaning_ko": "평판, 소문",
+     "part_of_speech": "명사",
+     "id": "w-JP-N1-56-03"
+    },
+    {
+     "kind": "word",
+     "text": "店番{みせばん}",
+     "reading_kana": "みせばん",
+     "reading_romanized": "miseban",
+     "meaning_ko": "가게 보기, 가게를 보는 사람",
+     "part_of_speech": "명사・する동사",
+     "id": "w-JP-N1-56-04"
+    },
+    {
+     "kind": "word",
+     "text": "読者{どくしゃ}",
+     "reading_kana": "どくしゃ",
+     "reading_romanized": "dokusha",
+     "meaning_ko": "독자",
+     "part_of_speech": "명사",
+     "id": "w-JP-N1-56-05"
+    },
+    {
+     "kind": "word",
+     "text": "熱意{ねつい}",
+     "reading_kana": "ねつい",
+     "reading_romanized": "netsui",
+     "meaning_ko": "열의",
+     "part_of_speech": "명사",
+     "id": "w-JP-N1-56-06"
+    }
+   ],
+   "examples": [
+    {
+     "japanese": "この古書店{こしょてん}の評判{ひょうばん}は、町{まち}にとどまらず、全国{ぜんこく}に広{ひろ}がっている。",
+     "meaning_ko": "이 헌책방의 평판은 동네에 그치지 않고 전국으로 퍼지고 있다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "店主{てんしゅ}の活動{かつどう}は、本{ほん}の販売{はんばい}にとどまらず、読書会{どくしょかい}の開催{かいさい}にまで及{およ}ぶ。",
+     "meaning_ko": "가게 주인의 활동은 책 판매에 그치지 않고 독서 모임 개최에까지 이른다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "蔵書{ぞうしょ}の豊富{ほうふ}さもさることながら、店主{てんしゅ}が選{えら}ぶ本{ほん}の質{しつ}が評判{ひょうばん}を呼{よ}んでいる。",
+     "meaning_ko": "장서가 풍부한 것도 물론이지만 주인이 고르는 책의 질이 평판을 부르고 있다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "価格{かかく}もさることながら、状態{じょうたい}のよさも客{きゃく}には大{おお}きな魅力{みりょく}だ。",
+     "meaning_ko": "가격도 물론이지만 상태가 좋은 것도 손님에게는 큰 매력이다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "古{ふる}い本{ほん}のにおいの懐{なつ}かしさといったらない。",
+     "meaning_ko": "오래된 책 냄새의 그리움이란 이루 말할 수 없다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "初版本{しょはんぼん}を見{み}つけたときの嬉{うれ}しさといったらなかった。",
+     "meaning_ko": "초판본을 찾았을 때의 기쁨이란 이루 말할 수 없었다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "その一冊{いっさつ}は、読{よ}む者{もの}を感動{かんどう}させずにはおかない。",
+     "meaning_ko": "그 책 한 권은 읽는 이를 감동시키지 않고는 두지 않는다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "店主{てんしゅ}の熱意{ねつい}は、客{きゃく}の心{こころ}を動{うご}かさずにはおかなかった。",
+     "meaning_ko": "가게 주인의 열의는 손님의 마음을 움직이지 않고는 두지 않았다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "忙{いそが}しくて、あの店{みせ}には一度{いちど}も行{い}けずじまいだった。",
+     "meaning_ko": "바빠서 그 가게에는 한 번도 가 보지 못한 채로 끝났다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "買{か}おうと思{おも}っていた全集{ぜんしゅう}は、結局{けっきょく}買{か}わずじまいだった。",
+     "meaning_ko": "사려고 했던 전집은 결국 사지 못한 채로 끝났다.",
+     "explanation_ko": ""
+    }
+   ],
+   "exercises": [
+    {
+     "type": "single_choice",
+     "prompt_ko": "「この店の評判は、町にとどまらず、全国に広がっている」의 뜻으로 알맞은 것은?",
+     "options": [
+      "이 가게의 평판은 동네에 그치지 않고 전국으로 퍼지고 있다",
+      "이 가게의 평판은 동네에서만 퍼지고 있다",
+      "이 가게는 동네에 머물러 있어서 전국으로 퍼지지 않았다",
+      "이 가게는 전국에서는 평판이 좋지만 동네에서는 나쁘다"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "〜にとどまらず 는 ‘~에 그치지 않고’로 범위가 더 넓어짐을 나타냅니다.",
+     "id": "JP-N1-56-Q1"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "（　）に 入る ものを 選んで ください。 蔵書の豊富さ（　）、店主の選ぶ本の質が評判を呼んでいる。",
+     "options": [
+      "もさることながら",
+      "ずじまい",
+      "ずにはおかない",
+      "といったらない"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "앞의 것도 당연하지만 뒤가 더 중요하다는 〜もさることながら 입니다.",
+     "id": "JP-N1-56-Q2"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "（　）に 入る ものを 選んで ください。 初版本を見つけたときの嬉しさ（　）なかった。",
+     "options": [
+      "といったら",
+      "もさることながら",
+      "ずにはおかず",
+      "にとどまらず"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "嬉しさといったらなかった = 기쁨이란 이루 말할 수 없었다.",
+     "id": "JP-N1-56-Q3"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "（　）に 入る ものを 選んで ください。 その一冊は、読む者を感動させ（　）。",
+     "options": [
+      "ずにはおかない",
+      "といったらない",
+      "もさることながら",
+      "にとどまらず"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "감동시키지 않고는 두지 않는다는 뜻의 〜ずにはおかない 입니다.",
+     "id": "JP-N1-56-Q4"
+    },
+    {
+     "type": "typing",
+     "prompt_ko": "「蔵書」의 읽기를 로마자로 입력하세요.",
+     "answer_text": "zousho",
+     "accepted_answers": [
+      "zousho",
+      "zosho",
+      "zousyo",
+      "zosyo"
+     ],
+     "explanation_ko": "蔵書 = ぞうしょ(zousho), ‘장서’입니다.",
+     "id": "JP-N1-56-Q5"
+    },
+    {
+     "type": "typing",
+     "prompt_ko": "「評判」의 읽기를 로마자로 입력하세요.",
+     "answer_text": "hyouban",
+     "accepted_answers": [
+      "hyouban",
+      "hyoban"
+     ],
+     "explanation_ko": "評判 = ひょうばん(hyouban), ‘평판’입니다.",
+     "id": "JP-N1-56-Q6"
+    }
+   ],
+   "review_offsets_days": [
+    1,
+    3,
+    7,
+    14,
+    30
+   ],
+   "source_refs": [
+    "JLPT_LEVELS",
+    "JLPT_FORMAT"
+   ],
+   "content_status": "draft",
+   "schema_validation": "passed",
+   "editor_note_ko": "AI 초안: 자동 형식 검사만 통과, 언어 교육자 검수 전. 단계 구분은 사이트 자체 기준이며 JLPT 공식 목록이 아님."
   }
  ]
 }

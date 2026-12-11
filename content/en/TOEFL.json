@@ -9557,6 +9557,211 @@
     "version": 1,
     "last_revised": "2026-12-11"
    }
+  },
+  {
+   "id": "TOEFL-050",
+   "level": "TOEFL",
+   "track": "toefl",
+   "day": 50,
+   "title_ko": "TOEFL 2026 Listen to a Conversation 4: 돌려 말한 표현의 의도와 제안·권유 구별하기",
+   "objective_ko": "교수의 돌려 말하는 표현(…, isn't it?)이 실제로 무엇을 뜻하는지 파악하고, 제안과 권유, 숫자·요일 정보를 구별해 찾는다.",
+   "reference_sources": [
+    {
+     "url": "https://www.ets.org/content/ets-org/language-master/ko/home/toefl/test-takers/ibt/about/content.html",
+     "publisher": "ETS",
+     "supports": "2026 형식 유형명",
+     "checked_at": "2026-12-12"
+    }
+   ],
+   "grammar": {
+    "explanation_ko": "2026-01-21 이후 TOEFL iBT Listening에는 Listen to a Conversation 유형이 안내되어 있습니다(공식 안내 유형명). 이 사이트는 소리가 없으므로 아래는 대화문을 글로 읽는 비공식 자체 연습이며 점수를 예측하지 않습니다. 이번에는 ‘말한 이유·의도’를 묻는 문제를 봅니다. ① 교수는 직접 ‘안 된다’고 하지 않고 돌려 말하기도 합니다: that is quite a broad topic, isn't it? 는 질문이 아니라 ‘주제가 너무 넓다’는 지적입니다. ② Hmm, Well 은 망설임이나 완곡한 반대의 신호입니다. ③ That sounds much better 는 바뀐 계획을 받아들인다는 뜻입니다. ④ I can lend you ... 는 제안(교수가 해 줄 일), I would start with ... 는 권유(학생이 할 일)입니다. ⑤ 숫자(eight pages, five years)와 기한(by Wednesday)은 정확히 듣습니다.",
+    "common_mistake_ko": "isn't it? 를 보고 교수가 정보를 묻고 있다고 오해하는 실수 / 권유(I would start with the library database)를 교수가 해 주는 일로 착각하는 실수 / 만나는 날(Thursday)과 개요를 보내는 기한(Wednesday)을 섞는 실수"
+   },
+   "vocabulary": [
+    {
+     "word": "broad",
+     "part_of_speech": "형용사",
+     "meaning_ko": "폭넓은, 범위가 큰",
+     "example_en": "That is too broad a topic for a short paper.",
+     "example_ko": "그것은 짧은 보고서에는 너무 범위가 큰 주제예요."
+    },
+    {
+     "word": "narrow",
+     "part_of_speech": "동사",
+     "meaning_ko": "좁히다",
+     "example_en": "Try to narrow your topic to one question.",
+     "example_ko": "주제를 하나의 질문으로 좁혀 보세요."
+    },
+    {
+     "word": "focus",
+     "part_of_speech": "동사",
+     "meaning_ko": "집중하다, 초점을 맞추다",
+     "example_en": "I will focus on how students study online.",
+     "example_ko": "저는 학생들이 온라인으로 공부하는 방식에 초점을 맞출게요."
+    },
+    {
+     "word": "source",
+     "part_of_speech": "명사",
+     "meaning_ko": "자료, 출처",
+     "example_en": "Have you found a good source for your paper?",
+     "example_ko": "보고서에 쓸 좋은 자료를 찾았나요?"
+    },
+    {
+     "word": "outline",
+     "part_of_speech": "명사",
+     "meaning_ko": "개요",
+     "example_en": "Please send me an outline before we meet.",
+     "example_ko": "만나기 전에 개요를 보내 주세요."
+    },
+    {
+     "word": "feedback",
+     "part_of_speech": "명사",
+     "meaning_ko": "피드백, 의견",
+     "example_en": "I will give you feedback by Friday.",
+     "example_ko": "금요일까지 피드백을 드릴게요."
+    }
+   ],
+   "examples": [
+    {
+     "en": "That is quite a broad topic for a short paper.",
+     "ko": "짧은 보고서에는 꽤 범위가 넓은 주제예요."
+    },
+    {
+     "en": "Could you narrow it down to one question?",
+     "ko": "하나의 질문으로 좁혀 주시겠어요?"
+    },
+    {
+     "en": "I would like to focus on how students study online.",
+     "ko": "저는 학생들이 온라인으로 공부하는 방식에 초점을 맞추고 싶어요."
+    },
+    {
+     "en": "Have you found any good sources yet?",
+     "ko": "좋은 자료를 아직 찾았나요?"
+    },
+    {
+     "en": "Please send me an outline before we meet.",
+     "ko": "만나기 전에 개요를 보내 주세요."
+    },
+    {
+     "en": "I can give you feedback by Friday.",
+     "ko": "금요일까지 피드백을 드릴 수 있어요."
+    },
+    {
+     "en": "Hmm, isn't that a bit too much for one week?",
+     "ko": "음, 일주일에 하기엔 좀 많지 않나요?"
+    },
+    {
+     "en": "That sounds much better than your first idea.",
+     "ko": "그건 처음 생각보다 훨씬 좋아요."
+    },
+    {
+     "en": "I would start with the library database.",
+     "ko": "저라면 도서관 데이터베이스부터 시작하겠어요."
+    },
+    {
+     "en": "Stop by my office if you have any questions.",
+     "ko": "질문이 있으면 제 연구실에 들러요."
+    }
+   ],
+   "questions": [
+    {
+     "type": "single_choice",
+     "stem": "대화(글로 읽는 연습): 'Student: Professor Lewis, I am thinking about writing my paper on social media. Professor: Hmm, that is quite a broad topic, isn't it? You only have eight pages. Student: I see. I could focus on how students use it for studying. Professor: That sounds much better. Have you found any sources? Student: Not yet. I was hoping you could recommend one. Professor: I would start with the library database. Search for studies from the last five years. And I can lend you a book on online learning if you stop by my office on Thursday. Student: That would be great. Should I send an outline first? Professor: Yes, please send it by Wednesday so I can give you feedback before we meet. Student: Okay, I will do that. Thank you.' 질문: Why does the professor say, \"that is quite a broad topic, isn't it?\"",
+     "choices": [
+      "To suggest that the topic is too large for the paper",
+      "To praise the student's choice of topic",
+      "To ask the student to explain social media",
+      "To say that the paper is due soon"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "돌려 말한 지적입니다. 이어서 ‘페이지가 8쪽뿐’이라고 하며 주제가 너무 넓음을 알려 줍니다.",
+     "error_tag": "speaker-intent",
+     "id": "TOEFL-050-Q1"
+    },
+    {
+     "type": "single_choice",
+     "stem": "대화(글로 읽는 연습): 'Student: Professor Lewis, I am thinking about writing my paper on social media. Professor: Hmm, that is quite a broad topic, isn't it? You only have eight pages. Student: I see. I could focus on how students use it for studying. Professor: That sounds much better. Have you found any sources? Student: Not yet. I was hoping you could recommend one. Professor: I would start with the library database. Search for studies from the last five years. And I can lend you a book on online learning if you stop by my office on Thursday. Student: That would be great. Should I send an outline first? Professor: Yes, please send it by Wednesday so I can give you feedback before we meet. Student: Okay, I will do that. Thank you.' 질문: What does the student decide to focus on?",
+     "choices": [
+      "How students use social media for studying",
+      "How companies advertise online",
+      "How teachers use library databases",
+      "How social media changed in five years"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "I could focus on how students use it for studying 라고 말하고, 교수가 That sounds much better 라고 받아들입니다.",
+     "error_tag": "detail",
+     "id": "TOEFL-050-Q2"
+    },
+    {
+     "type": "single_choice",
+     "stem": "대화(글로 읽는 연습): 'Student: Professor Lewis, I am thinking about writing my paper on social media. Professor: Hmm, that is quite a broad topic, isn't it? You only have eight pages. Student: I see. I could focus on how students use it for studying. Professor: That sounds much better. Have you found any sources? Student: Not yet. I was hoping you could recommend one. Professor: I would start with the library database. Search for studies from the last five years. And I can lend you a book on online learning if you stop by my office on Thursday. Student: That would be great. Should I send an outline first? Professor: Yes, please send it by Wednesday so I can give you feedback before we meet. Student: Okay, I will do that. Thank you.' 질문: What does the professor offer to do for the student?",
+     "choices": [
+      "Lend a book on online learning",
+      "Give a library password",
+      "Rewrite the outline",
+      "Extend the deadline"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "I can lend you a book on online learning 이 교수의 제안입니다. 데이터베이스 검색은 학생이 할 일에 대한 권유입니다.",
+     "error_tag": "offer",
+     "id": "TOEFL-050-Q3"
+    },
+    {
+     "type": "single_choice",
+     "stem": "대화(글로 읽는 연습): 'Student: Professor Lewis, I am thinking about writing my paper on social media. Professor: Hmm, that is quite a broad topic, isn't it? You only have eight pages. Student: I see. I could focus on how students use it for studying. Professor: That sounds much better. Have you found any sources? Student: Not yet. I was hoping you could recommend one. Professor: I would start with the library database. Search for studies from the last five years. And I can lend you a book on online learning if you stop by my office on Thursday. Student: That would be great. Should I send an outline first? Professor: Yes, please send it by Wednesday so I can give you feedback before we meet. Student: Okay, I will do that. Thank you.' 질문: When should the student send the outline?",
+     "choices": [
+      "By Wednesday",
+      "On Thursday",
+      "Today",
+      "After the meeting"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "please send it by Wednesday 라고 합니다. Thursday 는 교수 연구실에 들르는 날입니다.",
+     "error_tag": "deadline",
+     "id": "TOEFL-050-Q4"
+    },
+    {
+     "type": "typing",
+     "stem": "대화(글로 읽는 연습): 'Student: Professor Lewis, I am thinking about writing my paper on social media. Professor: Hmm, that is quite a broad topic, isn't it? You only have eight pages. Student: I see. I could focus on how students use it for studying. Professor: That sounds much better. Have you found any sources? Student: Not yet. I was hoping you could recommend one. Professor: I would start with the library database. Search for studies from the last five years. And I can lend you a book on online learning if you stop by my office on Thursday. Student: That would be great. Should I send an outline first? Professor: Yes, please send it by Wednesday so I can give you feedback before we meet. Student: Okay, I will do that. Thank you.' 질문: How many pages is the paper? (숫자 또는 영어 단어)",
+     "answer_text": "8",
+     "accepted_answers": [
+      "8",
+      "eight",
+      "eight pages",
+      "8 pages"
+     ],
+     "explanation_ko": "You only have eight pages 라고 말합니다.",
+     "error_tag": "number",
+     "id": "TOEFL-050-Q5"
+    },
+    {
+     "type": "typing",
+     "stem": "대화(글로 읽는 연습): 'Student: Professor Lewis, I am thinking about writing my paper on social media. Professor: Hmm, that is quite a broad topic, isn't it? You only have eight pages. Student: I see. I could focus on how students use it for studying. Professor: That sounds much better. Have you found any sources? Student: Not yet. I was hoping you could recommend one. Professor: I would start with the library database. Search for studies from the last five years. And I can lend you a book on online learning if you stop by my office on Thursday. Student: That would be great. Should I send an outline first? Professor: Yes, please send it by Wednesday so I can give you feedback before we meet. Student: Okay, I will do that. Thank you.' 질문: The professor tells the student to search for studies from the last how many years? (숫자 또는 영어 단어)",
+     "answer_text": "5",
+     "accepted_answers": [
+      "5",
+      "five",
+      "five years",
+      "5 years"
+     ],
+     "explanation_ko": "Search for studies from the last five years 라고 말합니다.",
+     "error_tag": "number",
+     "id": "TOEFL-050-Q6"
+    }
+   ],
+   "output_task": {
+    "prompt_ko": "너무 넓은 주제를 좁히자고 제안하는 영어 문장 두 개를 써 보세요.",
+    "example_answer_en": "That topic is too broad. Could you narrow it down?",
+    "note_ko": "예시 정답만 가능한 것은 아닙니다."
+   },
+   "publish_date": "2026-12-12",
+   "estimated_minutes": 15,
+   "content_kind": "original_practice",
+   "review_status": "draft",
+   "revision": {
+    "version": 1,
+    "last_revised": "2026-12-12"
+   }
   }
  ]
 }

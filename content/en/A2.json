@@ -10847,6 +10847,201 @@
     "version": 1,
     "last_revised": "2026-12-11"
    }
+  },
+  {
+   "id": "A2-056",
+   "level": "A2",
+   "track": "general",
+   "day": 56,
+   "title_ko": "8주 복습: 동명사 주어·형용사 + to부정사·made of/used for·else·too/enough·What is ... like?",
+   "objective_ko": "A2 50~55일차(동명사 주어, 형용사 + to부정사, made of / made from / used for, else, too / enough, What is ... like? / look like)를 섞어 다시 확인한다.",
+   "reference_sources": [
+    {
+     "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2",
+     "publisher": "British Council",
+     "supports": "문법 학습 주제",
+     "checked_at": "2026-12-12"
+    }
+   ],
+   "grammar": {
+    "explanation_ko": "이번 주 여섯 가지를 복습합니다. ① 동명사 주어: Swimming is good for you. / It's + 형용사 + to ... 로도 말합니다: It's fun to swim. (A2-050) ② 형용사 + to부정사: I'm glad to see you. / I'm sorry to hear that. (A2-051) ③ 재료와 쓰임: This table is made of wood. / Cheese is made from milk. / A pen is used for writing. (A2-052) ④ else: Anything else? / What else? / somewhere else — 앞에 나온 것 말고 또 다른 것을 뜻합니다. (A2-053) ⑤ too 는 '너무 ~해서 안 된다', enough 는 형용사 뒤에서 '충분히 ~한'입니다: too hot, old enough (A2-054) ⑥ What is ... like? 는 성격·상태를, What does ... look like? 는 겉모습을 묻습니다. (A2-055)",
+    "common_mistake_ko": "Swim is good for you.(X) → Swimming is good for you.(O) / I'm glad seeing you.(X) → I'm glad to see you.(O) / This table is made by wood.(X) → This table is made of wood.(O) / Anything other?(X) → Anything else?(O) / The soup is enough hot.(X) → The soup is hot enough. / The soup is too hot to eat.(O) / What does he like?(겉모습을 물으려는 뜻이면 X) → What does he look like?(O)"
+   },
+   "vocabulary": [
+    {
+     "word": "health",
+     "part_of_speech": "명사",
+     "meaning_ko": "건강",
+     "example_en": "Walking is good for your health.",
+     "example_ko": "걷기는 건강에 좋아요."
+    },
+    {
+     "word": "wood",
+     "part_of_speech": "명사",
+     "meaning_ko": "나무(재료), 목재",
+     "example_en": "The chair is made of wood.",
+     "example_ko": "그 의자는 나무로 만들어졌어요."
+    },
+    {
+     "word": "sorry",
+     "part_of_speech": "형용사",
+     "meaning_ko": "안타까운, 미안한",
+     "example_en": "I'm sorry to hear that.",
+     "example_ko": "그 소식을 들으니 안타깝네요."
+    },
+    {
+     "word": "anything",
+     "part_of_speech": "대명사",
+     "meaning_ko": "무엇이든, 아무것",
+     "example_en": "Would you like anything else?",
+     "example_ko": "다른 것을 더 드릴까요?"
+    },
+    {
+     "word": "enough",
+     "part_of_speech": "부사",
+     "meaning_ko": "충분히",
+     "example_en": "He is old enough to drive.",
+     "example_ko": "그는 운전할 수 있을 만큼 나이가 들었어요."
+    },
+    {
+     "word": "friendly",
+     "part_of_speech": "형용사",
+     "meaning_ko": "친절한, 상냥한",
+     "example_en": "My new teacher is friendly.",
+     "example_ko": "새 선생님은 친절하세요."
+    }
+   ],
+   "examples": [
+    {
+     "en": "Reading is my favorite hobby.",
+     "ko": "독서는 제가 가장 좋아하는 취미예요."
+    },
+    {
+     "en": "It's important to drink water every day.",
+     "ko": "매일 물을 마시는 것은 중요해요."
+    },
+    {
+     "en": "I'm happy to meet you.",
+     "ko": "만나서 기뻐요."
+    },
+    {
+     "en": "Cheese is made from milk.",
+     "ko": "치즈는 우유로 만들어져요."
+    },
+    {
+     "en": "A knife is used for cutting food.",
+     "ko": "칼은 음식을 자르는 데 쓰여요."
+    },
+    {
+     "en": "What else do you need? — Nothing else, thanks.",
+     "ko": "또 필요한 게 뭐예요? — 더는 없어요, 고마워요."
+    },
+    {
+     "en": "This bag is too small to carry my books.",
+     "ko": "이 가방은 너무 작아서 내 책을 담아 나를 수 없어요."
+    },
+    {
+     "en": "Is the water warm enough to swim in?",
+     "ko": "물은 수영할 만큼 충분히 따뜻한가요?"
+    },
+    {
+     "en": "What's your new neighbor like? — He's very kind.",
+     "ko": "새 이웃은 어떤 사람이에요? — 아주 친절해요."
+    }
+   ],
+   "questions": [
+    {
+     "type": "single_choice",
+     "stem": "___ is good for your health.",
+     "choices": [
+      "Swimming",
+      "Swim",
+      "To swimming",
+      "Swims"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "동사를 주어로 쓸 때는 동명사(-ing)를 씁니다. Swimming is good for your health.",
+     "error_tag": "gerund-subject",
+     "id": "A2-056-Q1"
+    },
+    {
+     "type": "single_choice",
+     "stem": "I'm glad ___ you.",
+     "choices": [
+      "to see",
+      "see",
+      "seeing of",
+      "for see"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "감정을 나타내는 형용사 뒤에는 to부정사를 씁니다: I'm glad to see you.",
+     "error_tag": "adjective-to",
+     "id": "A2-056-Q2"
+    },
+    {
+     "type": "single_choice",
+     "stem": "This table is ___ wood.",
+     "choices": [
+      "made of",
+      "made by",
+      "made in",
+      "made to"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "재료가 눈에 보이는 그대로일 때 be made of 를 씁니다. made by 는 만든 사람 앞에 씁니다.",
+     "error_tag": "made-of",
+     "id": "A2-056-Q3"
+    },
+    {
+     "type": "single_choice",
+     "stem": "친구의 겉모습을 묻는 질문으로 알맞은 것은?",
+     "choices": [
+      "What does she look like?",
+      "What does she like?",
+      "How does she like?",
+      "What is she look like?"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "겉모습을 물을 때는 What does ... look like? 입니다. What does she like? 는 무엇을 좋아하는지 묻는 질문입니다.",
+     "error_tag": "look-like",
+     "id": "A2-056-Q4"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 알맞은 한 단어를 쓰세요: The soup is ___ hot to eat. (너무 뜨거워서 먹을 수 없다)",
+     "answer_text": "too",
+     "accepted_answers": [
+      "too"
+     ],
+     "explanation_ko": "'너무 ~해서 …할 수 없다'는 too + 형용사 + to부정사입니다.",
+     "error_tag": "too-enough",
+     "id": "A2-056-Q5"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 알맞은 한 단어를 쓰세요: Would you like anything ___? (그 밖에 다른 것)",
+     "answer_text": "else",
+     "accepted_answers": [
+      "else"
+     ],
+     "explanation_ko": "anything 뒤에 else 를 붙이면 '그 밖에 다른 것'이라는 뜻입니다.",
+     "error_tag": "else",
+     "id": "A2-056-Q6"
+    }
+   ],
+   "output_task": {
+    "prompt_ko": "친구나 가족의 성격을 What is ... like? 의 답으로 한 문장, 물건의 재료를 말하는 문장 한 개를 써 보세요.",
+    "example_answer_en": "My sister is kind and funny. This bag is made of leather.",
+    "note_ko": "예시 정답만 가능한 것은 아닙니다."
+   },
+   "publish_date": "2026-12-12",
+   "estimated_minutes": 15,
+   "content_kind": "original_practice",
+   "review_status": "draft",
+   "revision": {
+    "version": 1,
+    "last_revised": "2026-12-12"
+   }
   }
  ]
 }
