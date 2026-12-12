@@ -11024,6 +11024,201 @@
     "version": 1,
     "last_revised": "2026-12-12"
    }
+  },
+  {
+   "id": "B2-057",
+   "level": "B2",
+   "track": "general",
+   "day": 57,
+   "title_ko": "be to + 동사원형: 공식 예정·지시·조건절의 목적",
+   "objective_ko": "be to + 동사원형으로 공식적인 예정과 지시를 말하고, If ... are to ... 형태로 목적을 나타낸다.",
+   "reference_sources": [
+    {
+     "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2",
+     "publisher": "British Council",
+     "supports": "문법 학습 주제",
+     "checked_at": "2026-12-13"
+    }
+   ],
+   "grammar": {
+    "explanation_ko": "① 공식 예정: The new library is to open next month. (새 도서관은 다음 달에 문을 열 예정이다.) 뉴스·공문에서 자주 보입니다. ② 지시·규칙: You are to report to the manager at nine. (9시에 관리자에게 보고해야 한다.) 부정은 be not to 이고 ‘~해서는 안 된다’는 금지입니다: Visitors are not to enter this area. ③ if 절에서의 목적: If we are to finish on time, we must start now. (제시간에 끝내려면 지금 시작해야 한다.) ④ 과거형 was / were to 는 ‘~할 예정이었다’: The ceremony was to take place on Friday, but it was postponed. ⑤ 수동 예정은 is to be + 과거분사: The meeting is to be held in Room 3. be about to(곧 ~하려 하다), be going to 와는 격식·뉘앙스가 다릅니다.",
+    "common_mistake_ko": "The meeting is to be hold(X) → is to be held(O) / You are to not enter(X) → You are not to enter(O) / is to going(X) → is to 뒤에는 바로 동사원형"
+   },
+   "vocabulary": [
+    {
+     "word": "ceremony",
+     "part_of_speech": "명사",
+     "meaning_ko": "의식, 기념식",
+     "example_en": "The opening ceremony is to begin at ten.",
+     "example_ko": "개막식은 10시에 시작될 예정이다."
+    },
+    {
+     "word": "announce",
+     "part_of_speech": "동사",
+     "meaning_ko": "발표하다",
+     "example_en": "The company is to announce its new plan on Monday.",
+     "example_ko": "회사는 월요일에 새 계획을 발표할 예정이다."
+    },
+    {
+     "word": "committee",
+     "part_of_speech": "명사",
+     "meaning_ko": "위원회",
+     "example_en": "The committee is to meet twice a month.",
+     "example_ko": "위원회는 한 달에 두 번 모일 예정이다."
+    },
+    {
+     "word": "obey",
+     "part_of_speech": "동사",
+     "meaning_ko": "따르다, 지키다",
+     "example_en": "All staff are to obey the safety rules.",
+     "example_ko": "모든 직원은 안전 수칙을 지켜야 한다."
+    },
+    {
+     "word": "tournament",
+     "part_of_speech": "명사",
+     "meaning_ko": "토너먼트, 대회",
+     "example_en": "If we are to win the tournament, we need more practice.",
+     "example_ko": "대회에서 이기려면 연습이 더 필요하다."
+    },
+    {
+     "word": "merger",
+     "part_of_speech": "명사",
+     "meaning_ko": "합병",
+     "example_en": "The two banks are to complete their merger next year.",
+     "example_ko": "두 은행은 내년에 합병을 마칠 예정이다."
+    }
+   ],
+   "examples": [
+    {
+     "en": "The new stadium is to open in March.",
+     "ko": "새 경기장은 3월에 문을 열 예정이다."
+    },
+    {
+     "en": "The committee is to announce its decision on Monday.",
+     "ko": "위원회는 월요일에 결정을 발표할 예정이다."
+    },
+    {
+     "en": "You are to report to the front desk at nine.",
+     "ko": "9시에 안내 데스크로 와서 보고해야 합니다."
+    },
+    {
+     "en": "Visitors are not to enter the laboratory without permission.",
+     "ko": "방문객은 허가 없이 실험실에 들어가서는 안 된다."
+    },
+    {
+     "en": "If we are to win the tournament, we must practice every day.",
+     "ko": "대회에서 이기려면 매일 연습해야 한다."
+    },
+    {
+     "en": "The ceremony was to take place on Friday, but it was postponed.",
+     "ko": "기념식은 금요일에 열릴 예정이었으나 연기되었다."
+    },
+    {
+     "en": "The annual meeting is to be held in the main hall.",
+     "ko": "연례 회의는 대강당에서 열릴 예정이다."
+    },
+    {
+     "en": "All employees are to obey the new safety rules.",
+     "ko": "모든 직원은 새 안전 수칙을 지켜야 한다."
+    },
+    {
+     "en": "If the project is to succeed, everyone has to cooperate.",
+     "ko": "프로젝트가 성공하려면 모두가 협력해야 한다."
+    }
+   ],
+   "questions": [
+    {
+     "type": "single_choice",
+     "stem": "The committee ___ announce its decision on Monday. (공식 예정)",
+     "choices": [
+      "is to",
+      "is going",
+      "do to",
+      "to be"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "공식 예정은 be to + 동사원형입니다: is to announce.",
+     "error_tag": "be-to-plan",
+     "id": "B2-057-Q1"
+    },
+    {
+     "type": "single_choice",
+     "stem": "You ___ enter this room without permission. (금지, 공식 지시)",
+     "choices": [
+      "are not to",
+      "not to",
+      "is not to",
+      "do not to"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "금지는 be not to 입니다. 주어 You 에는 are not to 를 씁니다.",
+     "error_tag": "be-not-to",
+     "id": "B2-057-Q2"
+    },
+    {
+     "type": "single_choice",
+     "stem": "If we ___ win the tournament, we must practice every day.",
+     "choices": [
+      "are to",
+      "are going",
+      "are for",
+      "are in"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "If we are to win 은 ‘이기려면’이라는 목적·조건을 나타냅니다.",
+     "error_tag": "if-be-to",
+     "id": "B2-057-Q3"
+    },
+    {
+     "type": "single_choice",
+     "stem": "The ceremony ___ take place on Friday, but it was postponed.",
+     "choices": [
+      "was to",
+      "is to",
+      "will",
+      "has to"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "과거에 정해져 있던 예정은 was to 입니다. 뒤의 but it was postponed 와 시제가 맞습니다.",
+     "error_tag": "was-to",
+     "id": "B2-057-Q4"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 알맞은 한 단어를 쓰세요: The new bridge is ___ open next spring.",
+     "answer_text": "to",
+     "accepted_answers": [
+      "to"
+     ],
+     "explanation_ko": "예정을 나타내는 is to open 입니다.",
+     "error_tag": "be-to-plan",
+     "id": "B2-057-Q5"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 알맞은 한 단어를 쓰세요: All visitors ___ to report to the front desk. (be동사의 알맞은 형태)",
+     "answer_text": "are",
+     "accepted_answers": [
+      "are"
+     ],
+     "explanation_ko": "주어 All visitors 는 복수이므로 are to report 입니다.",
+     "error_tag": "be-to-order",
+     "id": "B2-057-Q6"
+    }
+   ],
+   "output_task": {
+    "prompt_ko": "회사나 학교의 공지문이라고 생각하고, be to 를 써서 예정 한 문장과 규칙 한 문장을 써 보세요.",
+    "example_answer_en": "The school festival is to be held in May. Students are not to use their phones in class.",
+    "note_ko": "예시 정답만 가능한 것은 아닙니다."
+   },
+   "publish_date": "2026-12-13",
+   "estimated_minutes": 15,
+   "content_kind": "original_practice",
+   "review_status": "draft",
+   "revision": {
+    "version": 1,
+    "last_revised": "2026-12-13"
+   }
   }
  ]
 }

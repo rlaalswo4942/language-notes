@@ -12218,6 +12218,223 @@
    "content_status": "draft",
    "schema_validation": "passed",
    "editor_note_ko": "AI 초안: 자동 형식 검사만 통과, 언어 교육자 검수 전. 단계 구분은 사이트 자체 기준이며 JLPT 공식 목록이 아님."
+  },
+  {
+   "id": "JP-N1-57",
+   "day_index": 57,
+   "week_index": 9,
+   "level": "N1",
+   "unit_id": "N1-W09",
+   "lesson_type": "new",
+   "title_ko": "〜とばかりに: ~라는 듯이",
+   "objective_ko": "〜とばかりに 로 실제로 말하지는 않았지만 마치 그렇게 말하는 듯한 태도·행동을 묘사한다.",
+   "estimated_minutes": 15,
+   "prerequisite_lesson_ids": [
+    "JP-N1-56"
+   ],
+   "explanation_ko": "「…」とばかりに 는 ‘마치 …라고 말하기라도 하는 듯이’라는 뜻으로, 입으로 말하지는 않았지만 그렇게 말하는 것처럼 보이는 태도나 행동을 묘사합니다. 앞에는 그 사람이 속으로 하고 있을 말(대사·명령형·보통형)이 오고, 뒤에는 그 말과 어울리는 눈에 띄는 행동이 옵니다: 彼{かれ}は「もう我慢{がまん}できない」とばかりに席{せき}を立{た}った。 보통 제3자의 행동을 묘사할 때 쓰며, 자기 자신의 행동에는 잘 쓰지 않습니다. 〜と言{い}わんばかりに 도 거의 같은 뜻으로 쓰입니다. 뒤에 오는 행동은 대개 강하거나 눈에 띄는 동작입니다.",
+   "usage_notes": [
+    "「…」とばかりに + 행동: ~라는 듯이 ~하다.",
+    "앞에는 속마음의 대사(보통형·명령형·의지형)가 온다.",
+    "주로 제3자의 눈에 띄는 행동을 묘사한다.",
+    "待{ま}ってましたとばかりに / ここぞとばかりに 는 자주 쓰는 형태."
+   ],
+   "common_mistakes": [
+    "私{わたし}は「帰{かえ}りたい」とばかりに帰{かえ}った(X: 1인칭의 자기 행동에는 부자연스러움) → 彼{かれ}は帰{かえ}りたいとばかりに時計{とけい}を見{み}た(O)",
+    "待{ま}ってましたばかりに(X) → 待{ま}ってましたとばかりに(O) — と 를 빼지 않는다",
+    "「無理{むり}だ」とばかりに言{い}った(X: 실제로 말한 경우에는 쓰지 않음) → 「無理{むり}だ」とばかりに首{くび}を振{ふ}った(O) — 행동과 함께 쓴다"
+   ],
+   "new_items": [
+    {
+     "kind": "word",
+     "text": "我慢{がまん}",
+     "reading_kana": "がまん",
+     "reading_romanized": "gaman",
+     "meaning_ko": "참음, 인내",
+     "part_of_speech": "명사・する동사",
+     "id": "w-JP-N1-57-01"
+    },
+    {
+     "kind": "word",
+     "text": "反撃{はんげき}",
+     "reading_kana": "はんげき",
+     "reading_romanized": "hangeki",
+     "meaning_ko": "반격",
+     "part_of_speech": "명사・する동사",
+     "id": "w-JP-N1-57-02"
+    },
+    {
+     "kind": "word",
+     "text": "審査員{しんさいん}",
+     "reading_kana": "しんさいん",
+     "reading_romanized": "shinsain",
+     "meaning_ko": "심사위원",
+     "part_of_speech": "명사",
+     "id": "w-JP-N1-57-03"
+    },
+    {
+     "kind": "word",
+     "text": "尻尾{しっぽ}",
+     "reading_kana": "しっぽ",
+     "reading_romanized": "shippo",
+     "meaning_ko": "꼬리",
+     "part_of_speech": "명사",
+     "id": "w-JP-N1-57-04"
+    },
+    {
+     "kind": "word",
+     "text": "閉店{へいてん}",
+     "reading_kana": "へいてん",
+     "reading_romanized": "heiten",
+     "meaning_ko": "폐점, 가게 문을 닫음",
+     "part_of_speech": "명사・する동사",
+     "id": "w-JP-N1-57-05"
+    },
+    {
+     "kind": "word",
+     "text": "店内{てんない}",
+     "reading_kana": "てんない",
+     "reading_romanized": "tennai",
+     "meaning_ko": "매장 안",
+     "part_of_speech": "명사",
+     "id": "w-JP-N1-57-06"
+    }
+   ],
+   "examples": [
+    {
+     "japanese": "店{みせ}が開{あ}くと、客{きゃく}は待{ま}ってましたとばかりに店内{てんない}へなだれ込{こ}んだ。",
+     "meaning_ko": "가게가 열리자 손님들은 기다렸다는 듯이 매장 안으로 쏟아져 들어갔다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "彼{かれ}は「もう我慢{がまん}できない」とばかりに席{せき}を立{た}った。",
+     "meaning_ko": "그는 ‘더는 못 참겠다’는 듯이 자리에서 일어났다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "相手{あいて}チームはここぞとばかりに反撃{はんげき}を始{はじ}めた。",
+     "meaning_ko": "상대 팀은 지금이 기회라는 듯이 반격을 시작했다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "子供{こども}たちは我先{われさき}にとばかりに、おもちゃ売{う}り場{ば}へ駆{か}けて行{い}った。",
+     "meaning_ko": "아이들은 앞다투어 장난감 매장으로 달려갔다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "部長{ぶちょう}は「お前{まえ}には無理{むり}だ」とばかりに首{くび}を横{よこ}に振{ふ}った。",
+     "meaning_ko": "부장은 ‘너에게는 무리다’라는 듯이 고개를 가로저었다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "審査員{しんさいん}は、聞{き}く価値{かち}もないとばかりに途中{とちゅう}で席{せき}を外{はず}した。",
+     "meaning_ko": "심사위원은 들을 가치도 없다는 듯이 도중에 자리를 떴다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "母{はは}は「やっと終{お}わった」とばかりに大{おお}きく息{いき}をついた。",
+     "meaning_ko": "어머니는 ‘드디어 끝났다’는 듯이 크게 숨을 내쉬었다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "犬{いぬ}は散歩{さんぽ}の時間{じかん}だとばかりに、玄関{げんかん}で尻尾{しっぽ}を振{ふ}って待{ま}っていた。",
+     "meaning_ko": "개는 산책 시간이라는 듯이 현관에서 꼬리를 흔들며 기다리고 있었다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "店員{てんいん}は、もう帰{かえ}ってくれとばかりに、閉店{へいてん}の音楽{おんがく}を大{おお}きくした。",
+     "meaning_ko": "점원은 이제 돌아가 달라는 듯이 폐점 음악의 소리를 키웠다.",
+     "explanation_ko": ""
+    }
+   ],
+   "exercises": [
+    {
+     "type": "single_choice",
+     "prompt_ko": "「客{きゃく}は待{ま}ってましたとばかりに店{みせ}に入{はい}った」의 뜻으로 알맞은 것은?",
+     "options": [
+      "손님은 기다렸다는 듯이 가게에 들어갔다",
+      "손님은 기다리지 않고 가게에 들어갔다",
+      "손님은 기다렸지만 들어가지 못했다",
+      "손님은 기다리라고 말하고 들어갔다"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "待ってましたとばかりに 는 ‘기다렸다는 듯이’라는 태도를 나타냅니다.",
+     "id": "JP-N1-57-Q1"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "〜とばかりに 의 설명으로 알맞은 것은?",
+     "options": [
+      "말하지는 않았지만 마치 그렇게 말하는 듯한 태도·행동을 나타낸다",
+      "실제로 한 말을 그대로 인용한다",
+      "원인과 이유를 나타낸다",
+      "가정과 조건을 나타낸다"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "〜とばかりに 는 말로 하지 않은 속마음을 행동으로 드러내는 듯한 모습을 묘사합니다.",
+     "id": "JP-N1-57-Q2"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「彼{かれ}は「もう我慢{がまん}できない」（　）席{せき}を立{た}った。」 ( )에 알맞은 것은?",
+     "options": [
+      "とばかりに",
+      "のばかりに",
+      "とばかり",
+      "ほどに"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "‘~라는 듯이’는 とばかりに 입니다. のばかりに 는 ‘~탓에’라는 뜻이 됩니다.",
+     "id": "JP-N1-57-Q3"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「母{はは}は「やっと終{お}わった」とばかりに大{おお}きく息{いき}をついた」에서 어머니의 기분은?",
+     "options": [
+      "일이 끝나서 안도한 듯한 모습",
+      "일이 끝났다고 화를 낸 모습",
+      "일이 끝나서 슬퍼하는 모습",
+      "일이 끝나기를 기다리지 않는 모습"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "‘드디어 끝났다’는 속마음을 보이는 듯 크게 숨을 내쉬었다는 뜻이므로 안도한 모습입니다.",
+     "id": "JP-N1-57-Q4"
+    },
+    {
+     "type": "typing",
+     "prompt_ko": "「我慢{がまん}」을 로마자로 입력하세요.",
+     "answer_text": "gaman",
+     "accepted_answers": [
+      "gaman"
+     ],
+     "explanation_ko": "我慢 → がまん(gaman), ‘참음’입니다.",
+     "id": "JP-N1-57-Q5"
+    },
+    {
+     "type": "typing",
+     "prompt_ko": "「反撃{はんげき}」을 로마자로 입력하세요.",
+     "answer_text": "hangeki",
+     "accepted_answers": [
+      "hangeki"
+     ],
+     "explanation_ko": "反撃 → はんげき(hangeki), ‘반격’입니다.",
+     "id": "JP-N1-57-Q6"
+    }
+   ],
+   "review_offsets_days": [
+    1,
+    3,
+    7,
+    14,
+    30
+   ],
+   "source_refs": [
+    "JLPT_LEVELS",
+    "JLPT_FORMAT"
+   ],
+   "content_status": "draft",
+   "schema_validation": "passed",
+   "editor_note_ko": "AI 초안: 자동 형식 검사만 통과, 언어 교육자 검수 전. 단계 구분은 사이트 자체 기준이며 JLPT 공식 목록이 아님."
   }
  ]
 }

@@ -9782,6 +9782,201 @@
     "version": 1,
     "last_revised": "2026-12-12"
    }
+  },
+  {
+   "id": "TOEIC-051",
+   "level": "TOEIC",
+   "track": "toeic",
+   "day": 51,
+   "title_ko": "TOEIC Part 5: 재귀대명사 himself / themselves / by oneself 와 강조 용법",
+   "objective_ko": "주어와 목적어가 같을 때와 주어를 강조할 때 재귀대명사를 고르고, 다른 대명사와 구별한다.",
+   "reference_sources": [
+    {
+     "url": "https://www.ets.org/toeic/about/listening-reading.html",
+     "publisher": "ETS",
+     "supports": "공식 시험 형식",
+     "checked_at": "2026-12-13"
+    }
+   ],
+   "grammar": {
+    "explanation_ko": "TOEIC L&R Part 5(공식 형식명)에서 대명사 자리 문제를 푸는 연습입니다(이 사이트가 만든 비공식 문항). ① 주어와 목적어가 같은 사람이면 재귀대명사: Ms. Kim introduced herself to the staff. ② 주어가 다른 사람을 가리키면 일반 목적격: Ms. Kim introduced her(다른 여자) to the staff. ③ 강조 용법: 주어 바로 뒤나 문장 끝에 놓아 ‘직접’이라는 뜻을 더합니다: The director himself will present the award. ④ by oneself 는 ‘혼자서(남의 도움 없이)’: We finished the report by ourselves. ⑤ 사물에도 씁니다: The printer turns itself off. ⑥ 재귀대명사는 주어 역할을 하지 못합니다: Himself will attend(X).",
+    "common_mistake_ko": "Ms. Kim introduced her to the staff.(자기소개 의미일 때 X) → herself(O) / The director him will present(X) → himself / by theirselves(X) → by themselves(O) / Myself will attend(X) → I myself will attend(O)"
+   },
+   "vocabulary": [
+    {
+     "word": "himself",
+     "part_of_speech": "대명사",
+     "meaning_ko": "그 자신(남성)",
+     "example_en": "Mr. Park repaired the machine himself.",
+     "example_ko": "박 씨는 직접 그 기계를 고쳤다."
+    },
+    {
+     "word": "herself",
+     "part_of_speech": "대명사",
+     "meaning_ko": "그녀 자신",
+     "example_en": "The new manager introduced herself to the team.",
+     "example_ko": "새 매니저는 팀원들에게 자기소개를 했다."
+    },
+    {
+     "word": "itself",
+     "part_of_speech": "대명사",
+     "meaning_ko": "그것 자체",
+     "example_en": "The software updates itself every week.",
+     "example_ko": "그 소프트웨어는 매주 스스로 업데이트된다."
+    },
+    {
+     "word": "themselves",
+     "part_of_speech": "대명사",
+     "meaning_ko": "그들 자신",
+     "example_en": "The employees organized the event themselves.",
+     "example_ko": "직원들이 직접 행사를 준비했다."
+    },
+    {
+     "word": "ourselves",
+     "part_of_speech": "대명사",
+     "meaning_ko": "우리 자신",
+     "example_en": "We completed the survey by ourselves.",
+     "example_ko": "우리는 설문 조사를 우리끼리 끝냈다."
+    },
+    {
+     "word": "yourself",
+     "part_of_speech": "대명사",
+     "meaning_ko": "너 자신",
+     "example_en": "Please help yourself to the coffee.",
+     "example_ko": "커피는 마음껏 드세요."
+    }
+   ],
+   "examples": [
+    {
+     "en": "Ms. Kim introduced herself to the new employees.",
+     "ko": "김 씨는 신입 직원들에게 자기소개를 했다."
+    },
+    {
+     "en": "The director himself will present the award.",
+     "ko": "상은 이사님이 직접 수여하실 것이다."
+    },
+    {
+     "en": "The printer turns itself off after ten minutes.",
+     "ko": "프린터는 10분 뒤에 저절로 꺼진다."
+    },
+    {
+     "en": "The staff organized the party themselves.",
+     "ko": "직원들이 직접 파티를 준비했다."
+    },
+    {
+     "en": "We finished the report by ourselves.",
+     "ko": "우리는 보고서를 우리끼리 끝냈다."
+    },
+    {
+     "en": "You should read the contract yourself before you sign.",
+     "ko": "서명하기 전에 계약서를 직접 읽어 보셔야 합니다."
+    },
+    {
+     "en": "Mr. Park asked Ms. Choi to send the invoice to him.",
+     "ko": "박 씨는 최 씨에게 청구서를 자신에게 보내 달라고 했다."
+    },
+    {
+     "en": "The customers served themselves at the buffet.",
+     "ko": "고객들은 뷔페에서 음식을 직접 가져다 먹었다."
+    },
+    {
+     "en": "I myself will check the schedule tomorrow.",
+     "ko": "내일은 제가 직접 일정을 확인하겠습니다."
+    }
+   ],
+   "questions": [
+    {
+     "type": "single_choice",
+     "stem": "Ms. Kim introduced ___ to the new employees.",
+     "choices": [
+      "herself",
+      "her",
+      "she",
+      "hers"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "주어(Ms. Kim)와 목적어가 같은 사람이므로 재귀대명사 herself 입니다.",
+     "error_tag": "reflexive-object",
+     "id": "TOEIC-051-Q1"
+    },
+    {
+     "type": "single_choice",
+     "stem": "The director ___ will present the award.",
+     "choices": [
+      "himself",
+      "him",
+      "his",
+      "he"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "‘이사가 직접’이라는 강조 용법으로 주어 뒤에 himself 를 씁니다.",
+     "error_tag": "reflexive-emphasis",
+     "id": "TOEIC-051-Q2"
+    },
+    {
+     "type": "single_choice",
+     "stem": "Mr. Park asked Ms. Choi to send the invoice to ___ .",
+     "choices": [
+      "him",
+      "himself",
+      "he",
+      "his"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "보내는 사람은 Ms. Choi 이고 받는 사람은 Mr. Park 이므로 다른 사람을 가리키는 목적격 him 입니다.",
+     "error_tag": "object-vs-reflexive",
+     "id": "TOEIC-051-Q3"
+    },
+    {
+     "type": "single_choice",
+     "stem": "The printer turns ___ off after ten minutes.",
+     "choices": [
+      "itself",
+      "it",
+      "its",
+      "them"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "주어 The printer 가 스스로 꺼지므로 itself 입니다.",
+     "error_tag": "reflexive-thing",
+     "id": "TOEIC-051-Q4"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 알맞은 한 단어를 쓰세요: Our team finished the report by ___ . (우리끼리)",
+     "answer_text": "ourselves",
+     "accepted_answers": [
+      "ourselves"
+     ],
+     "explanation_ko": "by + 재귀대명사는 ‘혼자서, 스스로’입니다. 주어가 Our team(우리)이므로 ourselves 입니다.",
+     "error_tag": "by-oneself",
+     "id": "TOEIC-051-Q5"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 알맞은 한 단어를 쓰세요: You should read the contract ___ before you sign. (직접, 강조)",
+     "answer_text": "yourself",
+     "accepted_answers": [
+      "yourself"
+     ],
+     "explanation_ko": "상대(you)가 직접 읽으라는 강조이므로 yourself 입니다.",
+     "error_tag": "reflexive-emphasis",
+     "id": "TOEIC-051-Q6"
+    }
+   ],
+   "output_task": {
+    "prompt_ko": "재귀대명사(himself, themselves 등)를 하나 넣어 회사 생활과 관련된 영어 문장 한 개를 써 보세요.",
+    "example_answer_en": "The manager herself answered the customer's question.",
+    "note_ko": "예시 정답만 가능한 것은 아닙니다."
+   },
+   "publish_date": "2026-12-13",
+   "estimated_minutes": 15,
+   "content_kind": "original_practice",
+   "review_status": "draft",
+   "revision": {
+    "version": 1,
+    "last_revised": "2026-12-13"
+   }
   }
  ]
 }

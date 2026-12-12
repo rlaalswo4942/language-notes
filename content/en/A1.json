@@ -11277,6 +11277,201 @@
     "version": 1,
     "last_revised": "2026-12-12"
    }
+  },
+  {
+   "id": "A1-058",
+   "level": "A1",
+   "track": "foundation",
+   "day": 58,
+   "title_ko": "집과 방: living room / bathroom / sofa / lamp / mirror / shower",
+   "objective_ko": "집 안의 방과 물건 이름을 말하고, There is ... 와 Where's ...? 로 위치를 묻고 답한다.",
+   "reference_sources": [
+    {
+     "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2",
+     "publisher": "British Council",
+     "supports": "문법 학습 주제",
+     "checked_at": "2026-12-13"
+    }
+   ],
+   "grammar": {
+    "explanation_ko": "① 집 안의 방: the living room(거실), the bathroom(욕실), the kitchen, the bedroom. ② 있는지 말하기: There is a sofa in the living room. (거실에 소파가 있어요.) / There are two lamps in the bedroom. ③ 있는지 묻기: Is there a mirror in the bathroom? — Yes, there is. / No, there isn't. ④ 위치 묻기: Where's the lamp? — It's on the table. (Where's = Where is) 복수는 Where are the lamps? — They're in the bedroom. ⑤ 방 안에 있다고 할 때는 in the + 방 이름을 씁니다.",
+    "common_mistake_ko": "There is sofa in the living room.(X) → There is a sofa in the living room.(O) / Where is the lamps?(X) → Where are the lamps?(O) / Is there a mirror?에 Yes, it is.(X) → Yes, there is.(O)"
+   },
+   "vocabulary": [
+    {
+     "word": "living room",
+     "part_of_speech": "명사",
+     "meaning_ko": "거실",
+     "example_en": "We watch TV in the living room.",
+     "example_ko": "우리는 거실에서 TV를 봐요."
+    },
+    {
+     "word": "bathroom",
+     "part_of_speech": "명사",
+     "meaning_ko": "욕실, 화장실",
+     "example_en": "The bathroom is next to my bedroom.",
+     "example_ko": "욕실은 내 침실 옆에 있어요."
+    },
+    {
+     "word": "sofa",
+     "part_of_speech": "명사",
+     "meaning_ko": "소파",
+     "example_en": "My cat sleeps on the sofa.",
+     "example_ko": "우리 고양이는 소파에서 자요."
+    },
+    {
+     "word": "lamp",
+     "part_of_speech": "명사",
+     "meaning_ko": "램프, 스탠드",
+     "example_en": "There is a lamp on the desk.",
+     "example_ko": "책상 위에 스탠드가 있어요."
+    },
+    {
+     "word": "mirror",
+     "part_of_speech": "명사",
+     "meaning_ko": "거울",
+     "example_en": "I look in the mirror every morning.",
+     "example_ko": "저는 매일 아침 거울을 봐요."
+    },
+    {
+     "word": "shower",
+     "part_of_speech": "명사",
+     "meaning_ko": "샤워(기)",
+     "example_en": "I take a shower after swimming.",
+     "example_ko": "저는 수영하고 나서 샤워를 해요."
+    }
+   ],
+   "examples": [
+    {
+     "en": "There is a big sofa in the living room.",
+     "ko": "거실에 큰 소파가 있어요."
+    },
+    {
+     "en": "Is there a mirror in the bathroom? Yes, there is.",
+     "ko": "욕실에 거울이 있어요? 네, 있어요."
+    },
+    {
+     "en": "Where's the lamp? It's on the small table.",
+     "ko": "스탠드는 어디에 있어요? 작은 탁자 위에 있어요."
+    },
+    {
+     "en": "There are two lamps in my bedroom.",
+     "ko": "내 침실에는 스탠드가 두 개 있어요."
+    },
+    {
+     "en": "Is there a shower in the bathroom? No, there isn't.",
+     "ko": "욕실에 샤워기가 있어요? 아니요, 없어요."
+    },
+    {
+     "en": "Where are my shoes? They're in the living room.",
+     "ko": "내 신발은 어디에 있어요? 거실에 있어요."
+    },
+    {
+     "en": "The sofa is old, but it's very soft.",
+     "ko": "그 소파는 낡았지만 아주 푹신해요."
+    },
+    {
+     "en": "My brother is in the bathroom. He's taking a shower.",
+     "ko": "형은 욕실에 있어요. 샤워를 하고 있어요."
+    },
+    {
+     "en": "There is a mirror on the wall in the hall.",
+     "ko": "현관 복도 벽에 거울이 하나 있어요."
+    }
+   ],
+   "questions": [
+    {
+     "type": "single_choice",
+     "stem": "Where do you take a shower? In the ___.",
+     "choices": [
+      "bathroom",
+      "garden",
+      "library",
+      "classroom"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "샤워는 욕실(bathroom)에서 합니다. 나머지 장소에서는 보통 샤워하지 않습니다.",
+     "error_tag": "room-name",
+     "id": "A1-058-Q1"
+    },
+    {
+     "type": "single_choice",
+     "stem": "We sit on the ___ in the living room and watch TV.",
+     "choices": [
+      "sofa",
+      "lamp",
+      "shower",
+      "mirror"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "앉는 물건은 sofa 입니다. lamp·shower·mirror 에는 앉지 않습니다.",
+     "error_tag": "room-object",
+     "id": "A1-058-Q2"
+    },
+    {
+     "type": "single_choice",
+     "stem": "___ a lamp in the bedroom?",
+     "choices": [
+      "Is there",
+      "Are there",
+      "Is it",
+      "Do there"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "lamp 하나(단수)가 있는지 물을 때는 Is there a ...? 입니다.",
+     "error_tag": "is-there",
+     "id": "A1-058-Q3"
+    },
+    {
+     "type": "single_choice",
+     "stem": "Where's the mirror?",
+     "choices": [
+      "It's in the bathroom.",
+      "Yes, there is.",
+      "It's a mirror.",
+      "There are two."
+     ],
+     "answer_index": 0,
+     "explanation_ko": "Where's ...? 에는 위치로 답합니다: It's in the bathroom. Yes/No 로 답하지 않습니다.",
+     "error_tag": "where-is",
+     "id": "A1-058-Q4"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 알맞은 한 단어를 쓰세요: There ___ a sofa in the living room.",
+     "answer_text": "is",
+     "accepted_answers": [
+      "is"
+     ],
+     "explanation_ko": "sofa 한 개(단수)에는 There is 를 씁니다.",
+     "error_tag": "there-is",
+     "id": "A1-058-Q5"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 알맞은 한 단어를 쓰세요: Where ___ the lamps? They're on the table.",
+     "answer_text": "are",
+     "accepted_answers": [
+      "are"
+     ],
+     "explanation_ko": "lamps 는 복수이므로 Where are ...? 를 씁니다.",
+     "error_tag": "where-are",
+     "id": "A1-058-Q6"
+    }
+   ],
+   "output_task": {
+    "prompt_ko": "우리 집 방 하나를 골라 그 방에 무엇이 있는지 There is / There are 로 두 문장 써 보세요.",
+    "example_answer_en": "There is a sofa in the living room. There are two lamps in my bedroom.",
+    "note_ko": "예시 정답만 가능한 것은 아닙니다."
+   },
+   "publish_date": "2026-12-13",
+   "estimated_minutes": 15,
+   "content_kind": "original_practice",
+   "review_status": "draft",
+   "revision": {
+    "version": 1,
+    "last_revised": "2026-12-13"
+   }
   }
  ]
 }

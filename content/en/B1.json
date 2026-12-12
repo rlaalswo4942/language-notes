@@ -9887,6 +9887,201 @@
     "version": 1,
     "last_revised": "2026-12-12"
    }
+  },
+  {
+   "id": "B1-052",
+   "level": "B1",
+   "track": "general",
+   "day": 52,
+   "title_ko": "비교와 닮음: the same as / different from / similar to / compare A with B",
+   "objective_ko": "두 가지가 같은지 다른지, 닮았는지를 the same as · different from · similar to 로 말하고 compare 를 바르게 쓴다.",
+   "reference_sources": [
+    {
+     "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2",
+     "publisher": "British Council",
+     "supports": "문법 학습 주제",
+     "checked_at": "2026-12-13"
+    }
+   ],
+   "grammar": {
+    "explanation_ko": "① the same as: 완전히 같을 때. My bag is the same as yours. (the 를 빼먹지 않습니다.) ② similar to: 비슷하지만 똑같지는 않을 때. This song is similar to that one. ③ different from: 다를 때. Life here is different from life in my hometown. (영국 영어에서는 different to 도 쓰지만 from 이 가장 무난합니다.) ④ alike: be 동사 뒤나 look alike 처럼 ‘서로 닮은’. The twins look alike. ⑤ compare A with B 는 ‘A를 B와 견주다’, the difference between A and B 는 ‘A와 B의 차이’. ⑥ 같다·다르다를 말한 뒤 but 으로 차이를 덧붙이면 자연스럽습니다.",
+    "common_mistake_ko": "same with / same like(X) → the same as(O) / different than(미국식에서만 흔함) 대신 different from 으로 익히기 / similar with(X) → similar to(O) / the differences of A and B(X) → the difference between A and B(O)"
+   },
+   "vocabulary": [
+    {
+     "word": "similar",
+     "part_of_speech": "형용사",
+     "meaning_ko": "비슷한",
+     "example_en": "Her style is similar to her mother's.",
+     "example_ko": "그녀의 스타일은 어머니와 비슷해요."
+    },
+    {
+     "word": "different",
+     "part_of_speech": "형용사",
+     "meaning_ko": "다른",
+     "example_en": "My opinion is different from his.",
+     "example_ko": "내 의견은 그의 의견과 달라요."
+    },
+    {
+     "word": "same",
+     "part_of_speech": "형용사",
+     "meaning_ko": "같은",
+     "example_en": "We bought the same shoes by chance.",
+     "example_ko": "우리는 우연히 같은 신발을 샀어요."
+    },
+    {
+     "word": "alike",
+     "part_of_speech": "형용사",
+     "meaning_ko": "서로 닮은",
+     "example_en": "The two brothers are very much alike.",
+     "example_ko": "두 형제는 아주 많이 닮았어요."
+    },
+    {
+     "word": "difference",
+     "part_of_speech": "명사",
+     "meaning_ko": "차이",
+     "example_en": "What's the difference between these two phones?",
+     "example_ko": "이 두 휴대폰은 뭐가 달라요?"
+    },
+    {
+     "word": "compare",
+     "part_of_speech": "동사",
+     "meaning_ko": "비교하다",
+     "example_en": "Let's compare the prices of the two shops.",
+     "example_ko": "두 가게의 가격을 비교해 봅시다."
+    }
+   ],
+   "examples": [
+    {
+     "en": "My umbrella is the same as yours.",
+     "ko": "내 우산은 네 것과 똑같아요."
+    },
+    {
+     "en": "This café is similar to the one near my school.",
+     "ko": "이 카페는 우리 학교 근처 카페와 비슷해요."
+    },
+    {
+     "en": "Life in a small town is different from life in a big city.",
+     "ko": "작은 마을의 생활은 대도시의 생활과 달라요."
+    },
+    {
+     "en": "The twins look alike, but their voices are different.",
+     "ko": "쌍둥이는 닮았지만 목소리는 달라요."
+    },
+    {
+     "en": "What is the difference between a cold and the flu?",
+     "ko": "감기와 독감은 뭐가 달라요?"
+    },
+    {
+     "en": "If you compare the two plans, the second one is cheaper.",
+     "ko": "두 계획을 비교하면 두 번째 것이 더 싸요."
+    },
+    {
+     "en": "She compared her new job with her old one.",
+     "ko": "그녀는 새 직장을 예전 직장과 견주어 보았어요."
+    },
+    {
+     "en": "Our ideas are similar, but they are not exactly the same.",
+     "ko": "우리 생각은 비슷하지만 똑같지는 않아요."
+    },
+    {
+     "en": "Is your phone the same as mine?",
+     "ko": "네 휴대폰도 내 것과 같은 거야?"
+    }
+   ],
+   "questions": [
+    {
+     "type": "single_choice",
+     "stem": "My phone is the same ___ yours.",
+     "choices": [
+      "as",
+      "to",
+      "than",
+      "of"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "‘~와 같은’은 the same as 입니다.",
+     "error_tag": "same-as",
+     "id": "B1-052-Q1"
+    },
+    {
+     "type": "single_choice",
+     "stem": "This city is very different ___ my hometown.",
+     "choices": [
+      "from",
+      "as",
+      "in",
+      "so"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "‘~와 다른’은 different from 입니다.",
+     "error_tag": "different-from",
+     "id": "B1-052-Q2"
+    },
+    {
+     "type": "single_choice",
+     "stem": "The twins look ___. It's hard to tell them apart.",
+     "choices": [
+      "alike",
+      "same",
+      "different",
+      "difference"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "look alike 는 ‘서로 닮아 보이다’입니다. same 은 the same 형태로 씁니다.",
+     "error_tag": "alike",
+     "id": "B1-052-Q3"
+    },
+    {
+     "type": "single_choice",
+     "stem": "What is the ___ between these two plans? One is cheaper.",
+     "choices": [
+      "difference",
+      "different",
+      "differ",
+      "differently"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "the 뒤에는 명사가 옵니다. the difference between A and B 입니다.",
+     "error_tag": "difference",
+     "id": "B1-052-Q4"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 알맞은 한 단어를 쓰세요: Her bag is similar ___ mine.",
+     "answer_text": "to",
+     "accepted_answers": [
+      "to"
+     ],
+     "explanation_ko": "‘~와 비슷한’은 similar to 입니다.",
+     "error_tag": "similar-to",
+     "id": "B1-052-Q5"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 알맞은 한 단어를 쓰세요: If you ___ the two photos, you can see small differences. (비교하다)",
+     "answer_text": "compare",
+     "accepted_answers": [
+      "compare"
+     ],
+     "explanation_ko": "두 사진을 견주어 본다는 뜻이므로 compare 입니다. If 절에서는 현재형을 씁니다.",
+     "error_tag": "compare",
+     "id": "B1-052-Q6"
+    }
+   ],
+   "output_task": {
+    "prompt_ko": "내가 가진 물건 두 가지(또는 두 도시)를 골라 비슷한 점 한 문장, 다른 점 한 문장을 써 보세요.",
+    "example_answer_en": "My bike is similar to my brother's. But my bike is different from his in color.",
+    "note_ko": "예시 정답만 가능한 것은 아닙니다."
+   },
+   "publish_date": "2026-12-13",
+   "estimated_minutes": 15,
+   "content_kind": "original_practice",
+   "review_status": "draft",
+   "revision": {
+    "version": 1,
+    "last_revised": "2026-12-13"
+   }
   }
  ]
 }

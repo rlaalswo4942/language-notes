@@ -9762,6 +9762,201 @@
     "version": 1,
     "last_revised": "2026-12-12"
    }
+  },
+  {
+   "id": "TOEFL-051",
+   "level": "TOEFL",
+   "track": "toefl",
+   "day": 51,
+   "title_ko": "TOEFL 2026 Read an Academic Passage 4: this / they / themselves 가 가리키는 대상 찾기",
+   "objective_ko": "학술 지문에서 대명사와 지시어가 가리키는 대상을 찾고, 세부 정보와 저자 설명의 흐름을 확인한다.",
+   "reference_sources": [
+    {
+     "url": "https://www.ets.org/content/ets-org/language-master/ko/home/toefl/test-takers/ibt/about/content.html",
+     "publisher": "ETS",
+     "supports": "2026 형식 유형명",
+     "checked_at": "2026-12-13"
+    }
+   ],
+   "grammar": {
+    "explanation_ko": "2026-01-21 이후 TOEFL iBT Reading에는 Read an Academic Passage 유형이 안내되어 있습니다(공식 안내 유형명). 아래 지문은 이 사이트가 만든 비공식 연습입니다. ① this / these 뒤에 명사가 붙은 말(this movement)은 바로 앞 문장의 내용을 요약해 가리킵니다. ② they / themselves 같은 대명사는 단수·복수가 맞는 가장 가까운 선행사에서 시작해 찾고, 그 말을 대명사 자리에 넣어 읽어 의미가 통하는지 확인합니다. ③ 세부 정보 문제는 지문에서 해당 문장을 찾아 숫자·방향·정도 같은 핵심어를 대조합니다. ④ 추론 문제는 once(한때), but(그러나) 같은 연결어로 필자의 태도를 파악합니다. 점수를 예측하는 자료가 아닙니다.",
+    "common_mistake_ko": "가장 가까운 명사를 무조건 정답으로 고르는 실수 → 단수·복수와 문맥으로 확인합니다. / 지문에 나온 단어가 그대로 들어간 보기를 곧바로 고르는 실수."
+   },
+   "vocabulary": [
+    {
+     "word": "communicate",
+     "part_of_speech": "동사",
+     "meaning_ko": "의사소통하다, 전달하다",
+     "example_en": "Bees communicate by moving in special patterns.",
+     "example_ko": "벌은 특별한 패턴으로 움직여 정보를 전달해요."
+    },
+    {
+     "word": "location",
+     "part_of_speech": "명사",
+     "meaning_ko": "위치, 장소",
+     "example_en": "The map shows the location of the library.",
+     "example_ko": "지도는 도서관의 위치를 보여 줘요."
+    },
+    {
+     "word": "hive",
+     "part_of_speech": "명사",
+     "meaning_ko": "벌집",
+     "example_en": "The bee flew back to the hive.",
+     "example_ko": "벌은 벌집으로 날아서 돌아왔어요."
+    },
+    {
+     "word": "angle",
+     "part_of_speech": "명사",
+     "meaning_ko": "각도",
+     "example_en": "The angle of the line shows the direction.",
+     "example_ko": "선의 각도가 방향을 보여 줘요."
+    },
+    {
+     "word": "precisely",
+     "part_of_speech": "부사",
+     "meaning_ko": "정확하게",
+     "example_en": "The clock shows the time precisely.",
+     "example_ko": "그 시계는 시간을 정확하게 보여 줘요."
+    },
+    {
+     "word": "experiment",
+     "part_of_speech": "명사",
+     "meaning_ko": "실험",
+     "example_en": "The experiment took three weeks.",
+     "example_ko": "그 실험은 3주가 걸렸어요."
+    }
+   ],
+   "examples": [
+    {
+     "en": "Honeybees communicate the location of food through a movement.",
+     "ko": "꿀벌은 움직임으로 먹이의 위치를 전달해요."
+    },
+    {
+     "en": "This movement is called the waggle dance.",
+     "ko": "이 움직임을 ‘꼬리 흔들기 춤’이라고 불러요."
+    },
+    {
+     "en": "A bee that has found flowers returns to the hive.",
+     "ko": "꽃을 찾은 벌은 벌집으로 돌아와요."
+    },
+    {
+     "en": "It moves in a figure-eight pattern.",
+     "ko": "그 벌은 8자 모양으로 움직여요."
+    },
+    {
+     "en": "The angle of this movement shows the direction of the food.",
+     "ko": "이 움직임의 각도는 먹이가 있는 방향을 보여 줘요."
+    },
+    {
+     "en": "The length of the middle part shows how far away the food is.",
+     "ko": "가운데 부분의 길이는 먹이가 얼마나 먼지를 보여 줘요."
+    },
+    {
+     "en": "Other bees watch the dance and then fly out themselves.",
+     "ko": "다른 벌들은 춤을 보고 직접 날아가요."
+    },
+    {
+     "en": "Scientists once doubted that insects could share information precisely.",
+     "ko": "과학자들은 한때 곤충이 정보를 정확히 나눌 수 있다는 것을 의심했어요."
+    },
+    {
+     "en": "Careful experiments have supported this explanation.",
+     "ko": "신중한 실험들이 이 설명을 뒷받침해 왔어요."
+    }
+   ],
+   "questions": [
+    {
+     "type": "single_choice",
+     "stem": "지문(자체 제작 연습): 'Honeybees communicate the location of food through a movement called the waggle dance. A bee that has found flowers returns to the hive and moves in a figure-eight pattern. The angle of this movement shows the direction of the food relative to the sun, and the length of the middle part shows how far away it is. Other bees watch the dance and then fly out to find the flowers themselves. Scientists once doubted that insects could share information so precisely, but careful experiments have supported this explanation.' — The phrase 'this movement' in the passage refers to",
+     "choices": [
+      "the figure-eight pattern of the returning bee",
+      "the flight of other bees to the flowers",
+      "the position of the sun",
+      "the work of the scientists"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "바로 앞 문장에서 꽃을 찾은 벌이 8자 모양으로 움직인다고 했으므로 this movement 는 그 움직임을 가리킵니다.",
+     "error_tag": "reference",
+     "id": "TOEFL-051-Q1"
+    },
+    {
+     "type": "single_choice",
+     "stem": "지문(자체 제작 연습): 'Honeybees communicate the location of food through a movement called the waggle dance. A bee that has found flowers returns to the hive and moves in a figure-eight pattern. The angle of this movement shows the direction of the food relative to the sun, and the length of the middle part shows how far away it is. Other bees watch the dance and then fly out to find the flowers themselves. Scientists once doubted that insects could share information so precisely, but careful experiments have supported this explanation.' — The word 'themselves' in the passage refers to",
+     "choices": [
+      "Other bees",
+      "the returning bee",
+      "Scientists",
+      "the flowers"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "‘다른 벌들이 춤을 보고 날아가서 직접 꽃을 찾는다’는 문맥이므로 Other bees 입니다.",
+     "error_tag": "reference",
+     "id": "TOEFL-051-Q2"
+    },
+    {
+     "type": "single_choice",
+     "stem": "지문(자체 제작 연습): 'Honeybees communicate the location of food through a movement called the waggle dance. A bee that has found flowers returns to the hive and moves in a figure-eight pattern. The angle of this movement shows the direction of the food relative to the sun, and the length of the middle part shows how far away it is. Other bees watch the dance and then fly out to find the flowers themselves. Scientists once doubted that insects could share information so precisely, but careful experiments have supported this explanation.' — According to the passage, what does the length of the middle part of the dance show?",
+     "choices": [
+      "How far away the food is",
+      "The direction of the food",
+      "How many bees are in the hive",
+      "What time of day it is"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "지문에 the length of the middle part shows how far away it is 라고 되어 있어 먹이까지의 거리를 뜻합니다.",
+     "error_tag": "detail",
+     "id": "TOEFL-051-Q3"
+    },
+    {
+     "type": "single_choice",
+     "stem": "지문(자체 제작 연습): 'Honeybees communicate the location of food through a movement called the waggle dance. A bee that has found flowers returns to the hive and moves in a figure-eight pattern. The angle of this movement shows the direction of the food relative to the sun, and the length of the middle part shows how far away it is. Other bees watch the dance and then fly out to find the flowers themselves. Scientists once doubted that insects could share information so precisely, but careful experiments have supported this explanation.' — What can be inferred about the scientists' early view?",
+     "choices": [
+      "Some did not at first believe insects could share precise information.",
+      "They had already proved the dance was precise.",
+      "They thought bees could not fly.",
+      "They never did any experiments."
+     ],
+     "answer_index": 0,
+     "explanation_ko": "once doubted 는 한때 의심했다는 뜻이고, but 뒤에서 실험이 설명을 뒷받침했다고 했으므로 처음에는 믿지 않은 과학자가 있었다고 추론할 수 있습니다.",
+     "error_tag": "inference",
+     "id": "TOEFL-051-Q4"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 알맞은 한 단어를 쓰세요(지문 속 단어): The ___ of this movement shows the direction of the food.",
+     "answer_text": "angle",
+     "accepted_answers": [
+      "angle"
+     ],
+     "explanation_ko": "지문의 The angle of this movement shows the direction of the food 에서 빈칸은 angle 입니다.",
+     "error_tag": "detail",
+     "id": "TOEFL-051-Q5"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 알맞은 한 단어를 쓰세요(지문 속 단어): Scientists once ___ that insects could share information so precisely. (의심했다)",
+     "answer_text": "doubted",
+     "accepted_answers": [
+      "doubted"
+     ],
+     "explanation_ko": "지문의 Scientists once doubted that ... 에서 빈칸은 doubted 입니다.",
+     "error_tag": "detail",
+     "id": "TOEFL-051-Q6"
+    }
+   ],
+   "output_task": {
+    "prompt_ko": "꿀벌의 춤처럼 동물의 행동 하나를 골라, 지시어 this 를 써서 앞 문장을 이어 받는 영어 문장 두 개를 써 보세요.",
+    "example_answer_en": "Ants leave a chemical trail. This trail helps other ants find food.",
+    "note_ko": "예시 정답만 가능한 것은 아닙니다."
+   },
+   "publish_date": "2026-12-13",
+   "estimated_minutes": 15,
+   "content_kind": "original_practice",
+   "review_status": "draft",
+   "revision": {
+    "version": 1,
+    "last_revised": "2026-12-13"
+   }
   }
  ]
 }

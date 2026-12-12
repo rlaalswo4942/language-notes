@@ -12255,6 +12255,225 @@
    "content_status": "draft",
    "schema_validation": "passed",
    "editor_note_ko": "AI 초안: 자동 형식 검사만 통과, 언어 교육자 검수 전. 단계 구분은 사이트 자체 기준이며 JLPT 공식 목록이 아님."
+  },
+  {
+   "id": "JP-N2-57",
+   "day_index": 57,
+   "week_index": 9,
+   "level": "N2",
+   "unit_id": "N2-W09",
+   "lesson_type": "new",
+   "title_ko": "〜得{う}る・〜得{え}ない: ~할 수 있다 / ~할 수 없다",
+   "objective_ko": "동사 ます형 + 得る 로 가능성이 있음을, 得ない 로 있을 수 없음을 말한다.",
+   "estimated_minutes": 15,
+   "prerequisite_lesson_ids": [
+    "JP-N2-56"
+   ],
+   "explanation_ko": "동사 ます형 + 得{う}る(得{え}る) 는 ‘~할 가능성이 있다, ~할 수 있다’는 뜻이고, 부정은 〜得{え}ない 입니다. 起{お}こり得{う}る 事故{じこ}(일어날 수 있는 사고), あり得{え}ない 話{はなし}(있을 수 없는 이야기)처럼 가능성의 정도를 말하는 데 주로 쓰고, 개인의 능력을 말하는 데는 쓰지 않습니다. 읽기는 〜得る 가 うる 또는 える, 〜得ない 는 えない 입니다(〜うない 라고는 하지 않음). する동사는 想像{そうぞう}し得{え}ない 처럼 し + 得ない 가 됩니다. 문어체·격식 있는 표현으로 자주 쓰입니다.",
+   "usage_notes": [
+    "V(ます형) + 得る(うる・える): ~할 가능성이 있다.",
+    "V(ます형) + 得ない(えない): ~할 수 없다, 있을 수 없다.",
+    "あり得る・あり得ない 가 가장 자주 쓰이는 형태.",
+    "능력(泳{およ}ぎ得る 등)보다 가능성·사실 판단에 쓴다."
+   ],
+   "common_mistakes": [
+    "起{お}こる得{う}る(X) → 起{お}こり得{う}る(O) — ます형에 붙인다",
+    "想像{そうぞう}得{え}ない(X) → 想像{そうぞう}し得{え}ない(O) — する동사는 し 를 넣는다",
+    "あり得{う}ない(X) → あり得{え}ない(O) — 부정은 えない"
+   ],
+   "new_items": [
+    {
+     "kind": "word",
+     "text": "事故{じこ}",
+     "reading_kana": "じこ",
+     "reading_romanized": "jiko",
+     "meaning_ko": "사고",
+     "part_of_speech": "명사",
+     "id": "w-JP-N2-57-01"
+    },
+    {
+     "kind": "word",
+     "text": "想像{そうぞう}",
+     "reading_kana": "そうぞう",
+     "reading_romanized": "souzou",
+     "meaning_ko": "상상",
+     "part_of_speech": "명사・する동사",
+     "id": "w-JP-N2-57-02"
+    },
+    {
+     "kind": "word",
+     "text": "可能性{かのうせい}",
+     "reading_kana": "かのうせい",
+     "reading_romanized": "kanousei",
+     "meaning_ko": "가능성",
+     "part_of_speech": "명사",
+     "id": "w-JP-N2-57-03"
+    },
+    {
+     "kind": "word",
+     "text": "事前{じぜん}",
+     "reading_kana": "じぜん",
+     "reading_romanized": "jizen",
+     "meaning_ko": "사전, 미리",
+     "part_of_speech": "명사",
+     "id": "w-JP-N2-57-04"
+    },
+    {
+     "kind": "word",
+     "text": "検討{けんとう}",
+     "reading_kana": "けんとう",
+     "reading_romanized": "kentou",
+     "meaning_ko": "검토",
+     "part_of_speech": "명사・する동사",
+     "id": "w-JP-N2-57-05"
+    },
+    {
+     "kind": "word",
+     "text": "失敗{しっぱい}",
+     "reading_kana": "しっぱい",
+     "reading_romanized": "shippai",
+     "meaning_ko": "실패",
+     "part_of_speech": "명사・する동사",
+     "id": "w-JP-N2-57-06"
+    }
+   ],
+   "examples": [
+    {
+     "japanese": "この事故{じこ}は、誰{だれ}にでも起{お}こり得{う}ることだ。",
+     "meaning_ko": "이 사고는 누구에게나 일어날 수 있는 일이다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "そんな話{はなし}は、あり得{え}ない。",
+     "meaning_ko": "그런 이야기는 있을 수 없다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "想像{そうぞう}し得{え}ないほどの大雪{おおゆき}だった。",
+     "meaning_ko": "상상할 수 없을 만큼의 폭설이었다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "彼{かれ}が約束{やくそく}を破{やぶ}るなど、考{かんが}え得{え}ない。",
+     "meaning_ko": "그가 약속을 어기다니 생각할 수 없다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "この方法{ほうほう}で問題{もんだい}が解決{かいけつ}し得{う}るかどうか、検討{けんとう}してみよう。",
+     "meaning_ko": "이 방법으로 문제가 해결될 수 있을지 검토해 보자.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "台風{たいふう}の影響{えいきょう}で、電車{でんしゃ}が止{と}まり得{う}る。",
+     "meaning_ko": "태풍의 영향으로 전철이 멈출 수 있다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "あり得{う}る失敗{しっぱい}を、事前{じぜん}に洗{あら}い出{だ}しておく。",
+     "meaning_ko": "있을 수 있는 실패를 사전에 미리 파악해 둔다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "彼女{かのじょ}の気持{きも}ちは、私{わたし}には理解{りかい}し得{え}ない。",
+     "meaning_ko": "그녀의 마음은 나로서는 이해할 수 없다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "それは十分{じゅうぶん}あり得{う}る話{はなし}だ。",
+     "meaning_ko": "그것은 충분히 있을 수 있는 이야기다.",
+     "explanation_ko": ""
+    }
+   ],
+   "exercises": [
+    {
+     "type": "single_choice",
+     "prompt_ko": "「そんなことは、あり得{え}ない。」의 뜻으로 알맞은 것은?",
+     "options": [
+      "그런 일은 있을 수 없다",
+      "그런 일은 있을지도 모른다",
+      "그런 일은 없어도 된다",
+      "그런 일은 있어서는 안 된다"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "〜得ない 는 ‘~할 수 없다, 있을 수 없다’는 뜻입니다.",
+     "id": "JP-N2-57-Q1"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「誰{だれ}にでも起{お}こり（　）ことだ。」 ‘일어날 수 있는’ 뜻이 되도록 ( )에 알맞은 것은?",
+     "options": [
+      "得{う}る",
+      "得{え}ない",
+      "得{え}た",
+      "得{え}ず"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "‘~할 수 있다’는 〜得る(うる)입니다. 得ない 는 부정, 得た 는 ‘얻었다’는 뜻이 되어 맞지 않습니다.",
+     "id": "JP-N2-57-Q2"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「想像{そうぞう}し得{え}ない」의 뜻으로 알맞은 것은?",
+     "options": [
+      "상상할 수 없는",
+      "상상해서는 안 되는",
+      "상상하게 만드는",
+      "상상할 수 있는"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "し得ない 는 ‘~할 수 없다’이므로 상상할 수 없다는 뜻입니다.",
+     "id": "JP-N2-57-Q3"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "〜得{う}る 의 접속이 올바른 것은?",
+     "options": [
+      "起{お}こり得{う}る",
+      "起{お}こる得{う}る",
+      "起{お}きて得{う}る",
+      "起{お}こらず得{う}る"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "〜得る 는 동사 ます형에 붙습니다: 起こり得る.",
+     "id": "JP-N2-57-Q4"
+    },
+    {
+     "type": "typing",
+     "prompt_ko": "「事故{じこ}」를 로마자로 입력하세요.",
+     "answer_text": "jiko",
+     "accepted_answers": [
+      "jiko",
+      "ziko"
+     ],
+     "explanation_ko": "事故 → じこ(jiko), ‘사고’입니다.",
+     "id": "JP-N2-57-Q5"
+    },
+    {
+     "type": "typing",
+     "prompt_ko": "「可能性{かのうせい}」를 로마자로 입력하세요.",
+     "answer_text": "kanousei",
+     "accepted_answers": [
+      "kanousei",
+      "kanosei"
+     ],
+     "explanation_ko": "可能性 → かのうせい(kanousei), ‘가능성’입니다.",
+     "id": "JP-N2-57-Q6"
+    }
+   ],
+   "review_offsets_days": [
+    1,
+    3,
+    7,
+    14,
+    30
+   ],
+   "source_refs": [
+    "JLPT_LEVELS",
+    "TADOKU"
+   ],
+   "content_status": "draft",
+   "schema_validation": "passed",
+   "editor_note_ko": "AI 초안: 자동 형식 검사만 통과, 언어 교육자 검수 전. 단계 구분은 사이트 자체 기준이며 JLPT 공식 목록이 아님."
   }
  ]
 }
