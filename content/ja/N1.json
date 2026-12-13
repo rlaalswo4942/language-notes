@@ -12435,6 +12435,223 @@
    "content_status": "draft",
    "schema_validation": "passed",
    "editor_note_ko": "AI 초안: 자동 형식 검사만 통과, 언어 교육자 검수 전. 단계 구분은 사이트 자체 기준이며 JLPT 공식 목록이 아님."
+  },
+  {
+   "id": "JP-N1-58",
+   "day_index": 58,
+   "week_index": 9,
+   "level": "N1",
+   "unit_id": "N1-W09",
+   "lesson_type": "new",
+   "title_ko": "〜ないまでも: ~하지는 않더라도",
+   "objective_ko": "〜ないまでも 로 높은 정도는 아니더라도 적어도 그보다 낮은 정도는 해야 한다·하고 싶다고 말한다.",
+   "estimated_minutes": 15,
+   "prerequisite_lesson_ids": [
+    "JP-N1-57"
+   ],
+   "explanation_ko": "동사 ない형 + までも 는 ‘~하는 데까지는 가지 않더라도’라는 뜻입니다. 앞에서 높은 정도(전부·완전·매일 등)를 부정하고, 뒤에서 그보다 낮은 정도의 것을 희망·의무·권유로 말합니다: 毎日{まいにち}とは言{い}わないまでも、週{しゅう}に一度{いちど}は運動{うんどう}したほうがいい。(매일은 아니더라도 주 1회는 운동하는 편이 좋다.) 뒤에는 ‘적어도’의 뜻을 가진 せめて·少{すく}なくとも·最低限{さいていげん} 등이 자주 어울리며, 뒤 문장은 의지·희망·권유·당위 표현이 보통입니다. 앞뒤가 같은 방향의 정도 차이여야 하며, 반대 내용을 잇는 역접(けれども)과는 다릅니다. 명사에는 〜とは言わないまでも 로 이어 씁니다.",
+   "usage_notes": [
+    "V(ない형) + までも: ~하지는 않더라도(적어도 그 아래 정도는).",
+    "〜とは言わないまでも 가 자주 쓰이는 형태.",
+    "뒤에는 희망·당위·권유가 오며 せめて·少なくとも 와 잘 어울린다.",
+    "앞뒤는 정도의 높고 낮음 관계여야 한다."
+   ],
+   "common_mistakes": [
+    "優勝{ゆうしょう}はできないまでも、優勝{ゆうしょう}したい(X: 앞뒤가 같은 정도) → 優勝{ゆうしょう}はできないまでも、決勝{けっしょう}には進{すす}みたい(O)",
+    "言{い}うまでも(X) → 言{い}わないまでも(O) — ない형에 붙인다 (言{い}うまでもない 는 별개의 표현)",
+    "毎日{まいにち}しないまでも、毎日{まいにち}続{つづ}ける(X) → 毎日{まいにち}しないまでも、週{しゅう}に三回{さんかい}は続{つづ}ける(O)"
+   ],
+   "new_items": [
+    {
+     "kind": "word",
+     "text": "完璧{かんぺき}",
+     "reading_kana": "かんぺき",
+     "reading_romanized": "kanpeki",
+     "meaning_ko": "완벽",
+     "part_of_speech": "명사・な형용사",
+     "id": "w-JP-N1-58-01"
+    },
+    {
+     "kind": "word",
+     "text": "全額{ぜんがく}",
+     "reading_kana": "ぜんがく",
+     "reading_romanized": "zengaku",
+     "meaning_ko": "전액",
+     "part_of_speech": "명사",
+     "id": "w-JP-N1-58-02"
+    },
+    {
+     "kind": "word",
+     "text": "最低限{さいていげん}",
+     "reading_kana": "さいていげん",
+     "reading_romanized": "saiteigen",
+     "meaning_ko": "최소한",
+     "part_of_speech": "명사",
+     "id": "w-JP-N1-58-03"
+    },
+    {
+     "kind": "word",
+     "text": "謝罪{しゃざい}",
+     "reading_kana": "しゃざい",
+     "reading_romanized": "shazai",
+     "meaning_ko": "사죄",
+     "part_of_speech": "명사・する동사",
+     "id": "w-JP-N1-58-04"
+    },
+    {
+     "kind": "word",
+     "text": "欠{か}かす",
+     "reading_kana": "かかす",
+     "reading_romanized": "kakasu",
+     "meaning_ko": "거르다, 빠뜨리다",
+     "part_of_speech": "동사",
+     "id": "w-JP-N1-58-05"
+    },
+    {
+     "kind": "word",
+     "text": "見舞{みま}い",
+     "reading_kana": "みまい",
+     "reading_romanized": "mimai",
+     "meaning_ko": "병문안",
+     "part_of_speech": "명사",
+     "id": "w-JP-N1-58-06"
+    }
+   ],
+   "examples": [
+    {
+     "japanese": "完璧{かんぺき}とは言{い}わないまでも、せめて及第点{きゅうだいてん}は取{と}りたい。",
+     "meaning_ko": "완벽하다고는 못 해도 적어도 합격점은 받고 싶다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "毎日{まいにち}とは言{い}わないまでも、週{しゅう}に一度{いちど}は運動{うんどう}したほうがいい。",
+     "meaning_ko": "매일은 아니더라도 주 1회는 운동하는 편이 좋다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "全額{ぜんがく}とは言{い}わないまでも、半分{はんぶん}は返{かえ}してもらいたい。",
+     "meaning_ko": "전액은 아니더라도 절반은 돌려받고 싶다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "結婚式{けっこんしき}に出席{しゅっせき}できないまでも、お祝{いわ}いの電話{でんわ}ぐらいはするべきだ。",
+     "meaning_ko": "결혼식에 참석하지 못하더라도 축하 전화 정도는 해야 한다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "謝罪{しゃざい}しないまでも、事情{じじょう}を説明{せつめい}するべきだ。",
+     "meaning_ko": "사죄하지는 않더라도 사정은 설명해야 한다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "毎日{まいにち}欠{か}かさないまでも、できるだけ日記{にっき}をつけるようにしている。",
+     "meaning_ko": "매일 거르지 않지는 못해도 가능한 한 일기를 쓰려고 하고 있다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "毎週{まいしゅう}は行{い}けないまでも、月{つき}に一度{いちど}は友人{ゆうじん}の見舞{みま}いに行{い}きたい。",
+     "meaning_ko": "매주는 못 가더라도 한 달에 한 번은 친구 병문안을 가고 싶다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "優勝{ゆうしょう}はできないまでも、決勝{けっしょう}には進{すす}みたい。",
+     "meaning_ko": "우승은 못 하더라도 결승에는 진출하고 싶다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "暗記{あんき}はしないまでも、最低限{さいていげん}の基本{きほん}ルールは理解{りかい}しておく必要{ひつよう}がある。",
+     "meaning_ko": "암기까지는 하지 않더라도 최소한의 기본 규칙은 이해해 둘 필요가 있다.",
+     "explanation_ko": ""
+    }
+   ],
+   "exercises": [
+    {
+     "type": "single_choice",
+     "prompt_ko": "「完璧{かんぺき}とは言{い}（　）、せめて及第点{きゅうだいてん}は取{と}りたい。」 ( )에 알맞은 것은?",
+     "options": [
+      "わないまでも",
+      "わないうちに",
+      "わなかったばかりに",
+      "わないくせに"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "‘~는 아니더라도 적어도’는 〜ないまでも 입니다.",
+     "id": "JP-N1-58-Q1"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「毎日{まいにち}とは言{い}わないまでも、週{しゅう}に一度{いちど}は運動{うんどう}したい」의 뜻으로 알맞은 것은?",
+     "options": [
+      "매일은 아니더라도 주 1회는 운동하고 싶다",
+      "매일 운동하고 주 1회는 쉬고 싶다",
+      "매일 운동하지 않으면 주 1회도 하지 않겠다",
+      "매일 운동할 수 없어서 포기했다"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "〜ないまでも 는 높은 정도를 부정하고 낮은 정도를 바랍니다.",
+     "id": "JP-N1-58-Q2"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「優勝{ゆうしょう}はできないまでも、（　）。」 ( )에 자연스럽게 이어지는 것은?",
+     "options": [
+      "決勝{けっしょう}には進{すす}みたい",
+      "優勝{ゆうしょう}したい",
+      "優勝{ゆうしょう}できなかった",
+      "優勝{ゆうしょう}するはずだ"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "뒤에는 앞보다 낮은 정도의 희망이 옵니다.",
+     "id": "JP-N1-58-Q3"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「言{い}う」에 〜までも 를 붙여 ‘말하지는 않더라도’를 나타낸 형태는?",
+     "options": [
+      "言{い}わないまでも",
+      "言{い}うまでも",
+      "言{い}ったまでも",
+      "言{い}えまでも"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "ない형 + までも 입니다.",
+     "id": "JP-N1-58-Q4"
+    },
+    {
+     "type": "typing",
+     "prompt_ko": "「完璧{かんぺき}」을 로마자로 입력하세요.",
+     "answer_text": "kanpeki",
+     "accepted_answers": [
+      "kanpeki"
+     ],
+     "explanation_ko": "完璧 → かんぺき(kanpeki), ‘완벽’입니다.",
+     "id": "JP-N1-58-Q5"
+    },
+    {
+     "type": "typing",
+     "prompt_ko": "「最低限{さいていげん}」을 로마자로 입력하세요.",
+     "answer_text": "saiteigen",
+     "accepted_answers": [
+      "saiteigen"
+     ],
+     "explanation_ko": "最低限 → さいていげん(saiteigen), ‘최소한’입니다.",
+     "id": "JP-N1-58-Q6"
+    }
+   ],
+   "review_offsets_days": [
+    1,
+    3,
+    7,
+    14,
+    30
+   ],
+   "source_refs": [
+    "JLPT_LEVELS",
+    "JLPT_FORMAT"
+   ],
+   "content_status": "draft",
+   "schema_validation": "passed",
+   "editor_note_ko": "AI 초안: 자동 형식 검사만 통과, 언어 교육자 검수 전. 단계 구분은 사이트 자체 기준이며 JLPT 공식 목록이 아님."
   }
  ]
 }

@@ -11238,6 +11238,201 @@
     "version": 1,
     "last_revised": "2026-12-13"
    }
+  },
+  {
+   "id": "A2-058",
+   "level": "A2",
+   "track": "general",
+   "day": 58,
+   "title_ko": "Have you ever ...?: 해 본 적이 있는지 묻고 말하기 (경험의 현재완료)",
+   "objective_ko": "Have you ever + 과거분사 로 경험을 묻고, I've been to / I've never ... 로 대답한다.",
+   "reference_sources": [
+    {
+     "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2",
+     "publisher": "British Council",
+     "supports": "문법 학습 주제",
+     "checked_at": "2026-12-14"
+    }
+   ],
+   "grammar": {
+    "explanation_ko": "① 경험 묻기: Have you ever been to Japan? (일본에 가 본 적 있어요?) ② 대답: Yes, I have. / No, I haven't. ③ 경험 말하기: I've been to Japan twice. (I've = I have) ④ 한 번도 없다: I've never tried sushi. ⑤ 현재완료는 have/has + 과거분사입니다. 규칙 동사는 -ed(tried, visited), 불규칙은 go → gone/been, see → seen, eat → eaten, ride → ridden. ⑥ ‘언제’인지 말할 때는 과거형: I went there last year. (현재완료에는 last year 같은 과거 시점을 쓰지 않습니다.)",
+    "common_mistake_ko": "Did you ever been to Japan?(X) → Have you ever been to Japan?(O) / I have never saw snow.(X) → I've never seen snow.(O) / Have you ever been there last year?(X) → Did you go there last year?(O)"
+   },
+   "vocabulary": [
+    {
+     "word": "ever",
+     "part_of_speech": "부사",
+     "meaning_ko": "한 번이라도, 지금까지",
+     "example_en": "Have you ever met a famous person?",
+     "example_ko": "유명한 사람을 만난 적이 있어요?"
+    },
+    {
+     "word": "never",
+     "part_of_speech": "부사",
+     "meaning_ko": "한 번도 ~ 않다",
+     "example_en": "I've never ridden a horse.",
+     "example_ko": "저는 말을 타 본 적이 한 번도 없어요."
+    },
+    {
+     "word": "before",
+     "part_of_speech": "부사",
+     "meaning_ko": "전에, 이전에",
+     "example_en": "I've seen this movie before.",
+     "example_ko": "저는 이 영화를 전에 본 적이 있어요."
+    },
+    {
+     "word": "once",
+     "part_of_speech": "부사",
+     "meaning_ko": "한 번",
+     "example_en": "I've been to Jeju once.",
+     "example_ko": "저는 제주도에 한 번 가 봤어요."
+    },
+    {
+     "word": "been to",
+     "part_of_speech": "표현",
+     "meaning_ko": "~에 가 본 적이 있다",
+     "example_en": "She has been to London.",
+     "example_ko": "그녀는 런던에 가 본 적이 있어요."
+    },
+    {
+     "word": "try",
+     "part_of_speech": "동사",
+     "meaning_ko": "시도해 보다, 먹어 보다",
+     "example_en": "Have you tried Mexican food?",
+     "example_ko": "멕시코 음식을 먹어 본 적 있어요?"
+    }
+   ],
+   "examples": [
+    {
+     "en": "Have you ever been to Japan?",
+     "ko": "일본에 가 본 적이 있어요?"
+    },
+    {
+     "en": "Yes, I have. I've been there twice.",
+     "ko": "네, 있어요. 두 번 가 봤어요."
+    },
+    {
+     "en": "No, I haven't. I've never been abroad.",
+     "ko": "아니요, 없어요. 해외에 가 본 적이 한 번도 없어요."
+    },
+    {
+     "en": "I've never tried Thai food.",
+     "ko": "저는 태국 음식을 먹어 본 적이 한 번도 없어요."
+    },
+    {
+     "en": "Have you ever seen snow? Yes, I have.",
+     "ko": "눈을 본 적이 있어요? 네, 있어요."
+    },
+    {
+     "en": "My brother has ridden a horse once.",
+     "ko": "내 남동생은 말을 한 번 타 봤어요."
+    },
+    {
+     "en": "I've seen this film before. It's great.",
+     "ko": "저는 이 영화를 전에 본 적이 있어요. 아주 좋아요."
+    },
+    {
+     "en": "Has she ever eaten kimchi? No, she hasn't.",
+     "ko": "그녀는 김치를 먹어 본 적이 있어요? 아니요, 없어요."
+    },
+    {
+     "en": "We went to Busan last summer.",
+     "ko": "우리는 지난여름에 부산에 갔어요."
+    }
+   ],
+   "questions": [
+    {
+     "type": "single_choice",
+     "stem": "___ you ever been to Spain?",
+     "choices": [
+      "Have",
+      "Do",
+      "Are",
+      "Did"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "‘가 본 적 있어요?’는 Have you ever been to ...? 입니다. been 은 have 와 함께 씁니다.",
+     "error_tag": "have-ever",
+     "id": "A2-058-Q1"
+    },
+    {
+     "type": "single_choice",
+     "stem": "눈을 본 적이 한 번도 없다고 말하는 문장은?",
+     "choices": [
+      "I've never seen snow.",
+      "I've never saw snow.",
+      "I never seen snow.",
+      "I've ever seen snow."
+     ],
+     "answer_index": 0,
+     "explanation_ko": "never + 과거분사(seen)입니다. saw 는 과거형이고, ever 는 ‘없다’는 뜻이 되지 않습니다.",
+     "error_tag": "never-pp",
+     "id": "A2-058-Q2"
+    },
+    {
+     "type": "single_choice",
+     "stem": "Have you ever eaten Thai food?",
+     "choices": [
+      "Yes, I have.",
+      "Yes, I do.",
+      "Yes, I am.",
+      "Yes, it has."
+     ],
+     "answer_index": 0,
+     "explanation_ko": "Have you ...? 질문에는 Yes, I have. / No, I haven't. 로 답합니다.",
+     "error_tag": "short-answer",
+     "id": "A2-058-Q3"
+    },
+    {
+     "type": "single_choice",
+     "stem": "지난주에 영화를 봤다고 말하는 알맞은 문장은?",
+     "choices": [
+      "I saw a movie last week.",
+      "I have seen a movie last week.",
+      "I have saw a movie last week.",
+      "I see a movie last week."
+     ],
+     "answer_index": 0,
+     "explanation_ko": "last week 처럼 지난 시점을 말할 때는 과거형 saw 를 씁니다.",
+     "error_tag": "past-vs-pp",
+     "id": "A2-058-Q4"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 알맞은 한 단어를 쓰세요: I have ___ been to Spain. (한 번도 ~ 않다)",
+     "answer_text": "never",
+     "accepted_answers": [
+      "never"
+     ],
+     "explanation_ko": "경험이 한 번도 없을 때는 have never + 과거분사 입니다.",
+     "error_tag": "never",
+     "id": "A2-058-Q5"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 알맞은 한 단어를 쓰세요: Have you ever ___ a horse? (ride 의 과거분사)",
+     "answer_text": "ridden",
+     "accepted_answers": [
+      "ridden"
+     ],
+     "explanation_ko": "ride 의 과거분사는 ridden 입니다(ride-rode-ridden).",
+     "error_tag": "ridden",
+     "id": "A2-058-Q6"
+    }
+   ],
+   "output_task": {
+    "prompt_ko": "가 본 곳이나 먹어 본 음식 하나, 아직 해 본 적 없는 것 하나를 현재완료로 써 보세요.",
+    "example_answer_en": "I've been to Jeju twice. I've never tried Mexican food.",
+    "note_ko": "예시 정답만 가능한 것은 아닙니다."
+   },
+   "publish_date": "2026-12-14",
+   "estimated_minutes": 15,
+   "content_kind": "original_practice",
+   "review_status": "draft",
+   "revision": {
+    "version": 1,
+    "last_revised": "2026-12-14"
+   }
   }
  ]
 }

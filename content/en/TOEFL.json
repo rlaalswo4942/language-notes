@@ -9957,6 +9957,201 @@
     "version": 1,
     "last_revised": "2026-12-13"
    }
+  },
+  {
+   "id": "TOEFL-052",
+   "level": "TOEFL",
+   "track": "toefl",
+   "day": 52,
+   "title_ko": "TOEFL 2026 Listen to an Academic Talk 4: 이유의 개수·다시 말하기·예시 표현으로 강의 구조 파악하기",
+   "objective_ko": "강의 속 first / second, in other words, for instance 같은 표현으로 이유·재진술·예시의 역할을 구별한다.",
+   "reference_sources": [
+    {
+     "url": "https://www.ets.org/content/ets-org/language-master/ko/home/toefl/test-takers/ibt/about/content.html",
+     "publisher": "ETS",
+     "supports": "2026 형식 유형명",
+     "checked_at": "2026-12-14"
+    }
+   ],
+   "grammar": {
+    "explanation_ko": "2026-01-21 이후 TOEFL iBT Listening에는 Listen to an Academic Talk 유형이 안내되어 있습니다(공식 안내 유형명). 이 사이트는 소리가 없으므로 아래는 짧은 강의를 글로 읽는 비공식 자체 연습이며 점수를 예측하지 않습니다. 이번에는 강의 구조를 알려 주는 표현을 찾습니다. ① There are two main reasons / First, Second: 이유의 개수와 순서를 알려 줍니다. ② in other words: 앞 내용을 쉬운 말로 다시 설명합니다(새 정보가 아니라 재진술). ③ for instance / for example: 바로 앞 주장을 뒷받침하는 예시입니다. ④ 화자가 왜 그 말을 했는지 묻는 문제는 앞뒤 문장에서 역할(재진술·예시·주제 전환)을 찾아 고릅니다. ⑤ For the next class ... 는 과제 안내이지 강의의 중심 내용이 아닙니다.",
+    "common_mistake_ko": "예시(a park)를 새로운 이유로 착각하는 실수 → for instance 뒤는 예시입니다. / 숙제 안내(read the section)를 강의 주제로 고르는 실수. / in other words 뒤를 반대 의견으로 오해하는 실수."
+   },
+   "vocabulary": [
+    {
+     "word": "absorb",
+     "part_of_speech": "동사",
+     "meaning_ko": "흡수하다",
+     "example_en": "Dark roofs absorb a lot of sunlight.",
+     "example_ko": "어두운 지붕은 햇빛을 많이 흡수해요."
+    },
+    {
+     "word": "release",
+     "part_of_speech": "동사",
+     "meaning_ko": "내보내다, 방출하다",
+     "example_en": "Roads release heat slowly at night.",
+     "example_ko": "도로는 밤에 열을 천천히 내보내요."
+    },
+    {
+     "word": "surface",
+     "part_of_speech": "명사",
+     "meaning_ko": "표면",
+     "example_en": "The surface of the road is very dark.",
+     "example_ko": "도로의 표면은 매우 어두워요."
+    },
+    {
+     "word": "reflect",
+     "part_of_speech": "동사",
+     "meaning_ko": "반사하다",
+     "example_en": "White roofs reflect sunlight.",
+     "example_ko": "하얀 지붕은 햇빛을 반사해요."
+    },
+    {
+     "word": "countryside",
+     "part_of_speech": "명사",
+     "meaning_ko": "시골, 교외",
+     "example_en": "The countryside is often cooler than the city.",
+     "example_ko": "시골은 도시보다 시원한 경우가 많아요."
+    },
+    {
+     "word": "effect",
+     "part_of_speech": "명사",
+     "meaning_ko": "효과, 영향",
+     "example_en": "The heat island effect makes cities warmer.",
+     "example_ko": "열섬 효과는 도시를 더 덥게 만들어요."
+    }
+   ],
+   "examples": [
+    {
+     "en": "Cities are often warmer than the countryside around them.",
+     "ko": "도시는 주변 시골보다 더운 경우가 많아요."
+    },
+    {
+     "en": "There are two main reasons.",
+     "ko": "주된 이유는 두 가지예요."
+    },
+    {
+     "en": "First, cities have many dark surfaces, such as roads and roofs.",
+     "ko": "첫째, 도시에는 도로와 지붕 같은 어두운 표면이 많아요."
+    },
+    {
+     "en": "These surfaces absorb sunlight and release the heat slowly at night.",
+     "ko": "이 표면들은 햇빛을 흡수하고 밤에 열을 천천히 내보내요."
+    },
+    {
+     "en": "Second, cities have fewer plants.",
+     "ko": "둘째, 도시에는 식물이 더 적어요."
+    },
+    {
+     "en": "Plants cool the air; in other words, they work like natural air conditioners.",
+     "ko": "식물은 공기를 식혀요. 다시 말해 천연 에어컨처럼 작용해요."
+    },
+    {
+     "en": "For instance, a park can be cooler than the streets next to it.",
+     "ko": "예를 들어 공원은 옆 거리보다 시원할 수 있어요."
+    },
+    {
+     "en": "Some cities paint roofs white to reflect sunlight.",
+     "ko": "어떤 도시들은 햇빛을 반사하려고 지붕을 하얗게 칠해요."
+    },
+    {
+     "en": "For the next class, please read the section about city planning.",
+     "ko": "다음 수업을 위해 도시 계획 부분을 읽어 오세요."
+    }
+   ],
+   "questions": [
+    {
+     "type": "single_choice",
+     "stem": "강의(글로 읽는 연습): Professor: 'Today I want to explain why cities are often warmer than the countryside around them. This is called the urban heat island effect. There are two main reasons. First, cities have many dark surfaces, such as roads and roofs. These surfaces absorb a lot of sunlight and release the heat slowly at night. Second, cities have fewer plants. Plants cool the air when water leaves their leaves; in other words, they work like natural air conditioners. For instance, a park can be cooler than the streets next to it. Some cities are now painting roofs white to reflect sunlight. For the next class, please read the section about city planning.' — 이 강의의 주제는?",
+     "choices": [
+      "Why cities are often warmer than the countryside",
+      "How to plant a garden",
+      "Why roofs are painted in many colors",
+      "How city planning began"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "Today I want to explain why cities are often warmer than the countryside 가 주제입니다.",
+     "error_tag": "lecture-topic",
+     "id": "TOEFL-052-Q1"
+    },
+    {
+     "type": "single_choice",
+     "stem": "강의(글로 읽는 연습): Professor: 'Today I want to explain why cities are often warmer than the countryside around them. This is called the urban heat island effect. There are two main reasons. First, cities have many dark surfaces, such as roads and roofs. These surfaces absorb a lot of sunlight and release the heat slowly at night. Second, cities have fewer plants. Plants cool the air when water leaves their leaves; in other words, they work like natural air conditioners. For instance, a park can be cooler than the streets next to it. Some cities are now painting roofs white to reflect sunlight. For the next class, please read the section about city planning.' — According to the professor, what is the first reason cities are warmer?",
+     "choices": [
+      "Dark surfaces such as roads and roofs absorb sunlight and release heat slowly.",
+      "Cities have too many plants.",
+      "Cities paint their roofs white.",
+      "The wind is stronger in cities."
+     ],
+     "answer_index": 0,
+     "explanation_ko": "First, cities have many dark surfaces ... 에서 첫 번째 이유를 말합니다. 흰 지붕은 해결책이고 식물은 더 적다고 했습니다.",
+     "error_tag": "lecture-detail",
+     "id": "TOEFL-052-Q2"
+    },
+    {
+     "type": "single_choice",
+     "stem": "강의(글로 읽는 연습): Professor: 'Today I want to explain why cities are often warmer than the countryside around them. This is called the urban heat island effect. There are two main reasons. First, cities have many dark surfaces, such as roads and roofs. These surfaces absorb a lot of sunlight and release the heat slowly at night. Second, cities have fewer plants. Plants cool the air when water leaves their leaves; in other words, they work like natural air conditioners. For instance, a park can be cooler than the streets next to it. Some cities are now painting roofs white to reflect sunlight. For the next class, please read the section about city planning.' — Why does the professor say 'in other words'?",
+     "choices": [
+      "To restate the idea about plants in simpler terms",
+      "To change the topic to city planning",
+      "To disagree with the earlier point",
+      "To give homework"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "in other words 뒤의 ‘천연 에어컨처럼 작용한다’는 앞의 ‘식물이 공기를 식힌다’를 쉽게 다시 설명한 것입니다.",
+     "error_tag": "speaker-purpose",
+     "id": "TOEFL-052-Q3"
+    },
+    {
+     "type": "single_choice",
+     "stem": "강의(글로 읽는 연습): Professor: 'Today I want to explain why cities are often warmer than the countryside around them. This is called the urban heat island effect. There are two main reasons. First, cities have many dark surfaces, such as roads and roofs. These surfaces absorb a lot of sunlight and release the heat slowly at night. Second, cities have fewer plants. Plants cool the air when water leaves their leaves; in other words, they work like natural air conditioners. For instance, a park can be cooler than the streets next to it. Some cities are now painting roofs white to reflect sunlight. For the next class, please read the section about city planning.' — Why does the professor mention a park?",
+     "choices": [
+      "To give an example of the cooling effect of plants",
+      "To say that parks are hotter than streets",
+      "To announce a trip to a park",
+      "To introduce a third reason"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "For instance 뒤의 공원은 식물이 시원하게 한다는 주장을 뒷받침하는 예시입니다. 이유는 두 가지뿐입니다.",
+     "error_tag": "speaker-purpose",
+     "id": "TOEFL-052-Q4"
+    },
+    {
+     "type": "typing",
+     "stem": "강의(글로 읽는 연습): Professor: 'Today I want to explain why cities are often warmer than the countryside around them. This is called the urban heat island effect. There are two main reasons. First, cities have many dark surfaces, such as roads and roofs. These surfaces absorb a lot of sunlight and release the heat slowly at night. Second, cities have fewer plants. Plants cool the air when water leaves their leaves; in other words, they work like natural air conditioners. For instance, a park can be cooler than the streets next to it. Some cities are now painting roofs white to reflect sunlight. For the next class, please read the section about city planning.' — 빈칸에 알맞은 한 단어를 쓰세요(지문 속 단어): Some cities are painting roofs ___ to reflect sunlight. (색)",
+     "answer_text": "white",
+     "accepted_answers": [
+      "white"
+     ],
+     "explanation_ko": "painting roofs white to reflect sunlight 에서 확인할 수 있습니다.",
+     "error_tag": "lecture-detail",
+     "id": "TOEFL-052-Q5"
+    },
+    {
+     "type": "typing",
+     "stem": "강의(글로 읽는 연습): Professor: 'Today I want to explain why cities are often warmer than the countryside around them. This is called the urban heat island effect. There are two main reasons. First, cities have many dark surfaces, such as roads and roofs. These surfaces absorb a lot of sunlight and release the heat slowly at night. Second, cities have fewer plants. Plants cool the air when water leaves their leaves; in other words, they work like natural air conditioners. For instance, a park can be cooler than the streets next to it. Some cities are now painting roofs white to reflect sunlight. For the next class, please read the section about city planning.' — 빈칸에 알맞은 한 단어를 쓰세요(지문 속 단어): Plants work like natural air ___ . (에어컨, 복수형)",
+     "answer_text": "conditioners",
+     "accepted_answers": [
+      "conditioners"
+     ],
+     "explanation_ko": "they work like natural air conditioners 에서 확인할 수 있습니다.",
+     "error_tag": "lecture-detail",
+     "id": "TOEFL-052-Q6"
+    }
+   ],
+   "output_task": {
+    "prompt_ko": "First 와 Second 를 써서, 평소 좋아하는 것의 이유 두 가지를 영어로 써 보세요.",
+    "example_answer_en": "I like walking. First, it is free. Second, it helps me think.",
+    "note_ko": "예시 정답만 가능한 것은 아닙니다."
+   },
+   "publish_date": "2026-12-14",
+   "estimated_minutes": 15,
+   "content_kind": "original_practice",
+   "review_status": "draft",
+   "revision": {
+    "version": 1,
+    "last_revised": "2026-12-14"
+   }
   }
  ]
 }

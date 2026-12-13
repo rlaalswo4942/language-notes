@@ -10082,6 +10082,202 @@
     "version": 1,
     "last_revised": "2026-12-13"
    }
+  },
+  {
+   "id": "B1-053",
+   "level": "B1",
+   "track": "general",
+   "day": 53,
+   "title_ko": "I wish + 과거형: 현재 사실과 다른 아쉬움 말하기",
+   "objective_ko": "I wish I had / were / could ... 로 현재의 아쉬운 사실과 바람을 말한다.",
+   "reference_sources": [
+    {
+     "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2",
+     "publisher": "British Council",
+     "supports": "문법 학습 주제",
+     "checked_at": "2026-12-14"
+    }
+   ],
+   "grammar": {
+    "explanation_ko": "① 지금 사실과 달라서 아쉬울 때 wish 뒤에 과거형을 씁니다: I don't have a car. → I wish I had a car. (차가 있으면 좋겠다.) ② 형태는 과거지만 뜻은 현재입니다. ③ be 동사는 모든 주어에 were 를 쓸 수 있습니다: I wish I were taller. (구어에서는 was 도 씁니다.) ④ 능력: I can't swim. → I wish I could swim. ⑤ 불만: I wish my neighbours weren't so noisy. ⑥ 실현될 수 있는 바람은 hope 를 씁니다: I hope it's sunny tomorrow.",
+    "common_mistake_ko": "I wish I have a car.(X) → I wish I had a car.(O) / I wish I can swim.(X) → I wish I could swim.(O) / 실현 가능한 일에 wish 를 쓰는 실수: I wish you pass the exam.(X) → I hope you pass the exam.(O)"
+   },
+   "vocabulary": [
+    {
+     "word": "wish",
+     "part_of_speech": "동사",
+     "meaning_ko": "~이면 좋겠다고 바라다",
+     "example_en": "I wish I had more time.",
+     "example_ko": "시간이 더 있으면 좋겠어요."
+    },
+    {
+     "word": "afford",
+     "part_of_speech": "동사",
+     "meaning_ko": "~할 여유가 있다, 살 형편이 되다",
+     "example_en": "I can't afford a new phone.",
+     "example_ko": "저는 새 휴대폰을 살 형편이 안 돼요."
+    },
+    {
+     "word": "tiny",
+     "part_of_speech": "형용사",
+     "meaning_ko": "아주 작은",
+     "example_en": "My room is tiny.",
+     "example_ko": "내 방은 아주 작아요."
+    },
+    {
+     "word": "noisy",
+     "part_of_speech": "형용사",
+     "meaning_ko": "시끄러운",
+     "example_en": "The street is very noisy at night.",
+     "example_ko": "그 거리는 밤에 아주 시끄러워요."
+    },
+    {
+     "word": "neighbour",
+     "part_of_speech": "명사",
+     "meaning_ko": "이웃",
+     "example_en": "My neighbour plays the drums.",
+     "example_ko": "내 이웃은 드럼을 쳐요."
+    },
+    {
+     "word": "talent",
+     "part_of_speech": "명사",
+     "meaning_ko": "재능",
+     "example_en": "She has a talent for music.",
+     "example_ko": "그녀는 음악에 재능이 있어요."
+    }
+   ],
+   "examples": [
+    {
+     "en": "I wish I had a bigger room.",
+     "ko": "방이 더 크면 좋겠어요."
+    },
+    {
+     "en": "I wish I could play the guitar.",
+     "ko": "기타를 칠 수 있으면 좋겠어요."
+    },
+    {
+     "en": "I wish it were warmer today.",
+     "ko": "오늘 날씨가 더 따뜻하면 좋겠어요."
+    },
+    {
+     "en": "She wishes she lived near the sea.",
+     "ko": "그녀는 바다 근처에 살면 좋겠다고 바라요."
+    },
+    {
+     "en": "I wish my neighbours weren't so noisy.",
+     "ko": "이웃이 그렇게 시끄럽지 않으면 좋겠어요."
+    },
+    {
+     "en": "We wish we could afford a bigger flat.",
+     "ko": "우리는 더 큰 아파트를 살 형편이 되면 좋겠어요."
+    },
+    {
+     "en": "I wish I had your talent for drawing.",
+     "ko": "나도 너의 그림 재능이 있으면 좋겠어."
+    },
+    {
+     "en": "I hope it's sunny tomorrow.",
+     "ko": "내일 날씨가 맑았으면 좋겠어요."
+    },
+    {
+     "en": "He wishes he had more free time.",
+     "ko": "그는 자유 시간이 더 있으면 좋겠다고 바라요."
+    }
+   ],
+   "questions": [
+    {
+     "type": "single_choice",
+     "stem": "I don't have a car. I wish I ___ one.",
+     "choices": [
+      "had",
+      "have",
+      "will have",
+      "would had"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "지금 사실과 다른 아쉬움은 wish + 과거형(had)입니다.",
+     "error_tag": "wish-past",
+     "id": "B1-053-Q1"
+    },
+    {
+     "type": "single_choice",
+     "stem": "It's too noisy here. I wish my neighbours ___ so loud.",
+     "choices": [
+      "weren't",
+      "aren't",
+      "won't be",
+      "didn't be"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "현재 불만은 wish + 과거형이며 be 동사 부정은 weren't 입니다.",
+     "error_tag": "wish-were",
+     "id": "B1-053-Q2"
+    },
+    {
+     "type": "single_choice",
+     "stem": "I can't play the piano. →",
+     "choices": [
+      "I wish I could play the piano.",
+      "I wish I can play the piano.",
+      "I wish I would play the piano.",
+      "I wish I could to play the piano."
+     ],
+     "answer_index": 0,
+     "explanation_ko": "할 수 없는 일을 바랄 때는 wish I could + 동사원형 입니다.",
+     "error_tag": "wish-could",
+     "id": "B1-053-Q3"
+    },
+    {
+     "type": "single_choice",
+     "stem": "알맞은 문장은?",
+     "choices": [
+      "I wish I lived near the sea.",
+      "I wish I live near the sea.",
+      "I wish I will live near the sea.",
+      "I wish I living near the sea."
+     ],
+     "answer_index": 0,
+     "explanation_ko": "wish 뒤에는 과거형(lived)을 씁니다.",
+     "error_tag": "wish-past",
+     "id": "B1-053-Q4"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 알맞은 한 단어를 쓰세요: I can't afford a big house. I wish I ___ afford it.",
+     "answer_text": "could",
+     "accepted_answers": [
+      "could"
+     ],
+     "explanation_ko": "능력·여유가 없는 현재의 아쉬움은 wish I could 입니다.",
+     "error_tag": "wish-could",
+     "id": "B1-053-Q5"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 알맞은 한 단어를 쓰세요: It's cold today. I wish it ___ warmer. (be)",
+     "answer_text": "were",
+     "accepted_answers": [
+      "were",
+      "was"
+     ],
+     "explanation_ko": "wish 뒤 be 동사는 were 를 씁니다(구어에서는 was 도 가능).",
+     "error_tag": "wish-were",
+     "id": "B1-053-Q6"
+    }
+   ],
+   "output_task": {
+    "prompt_ko": "지금 내 상황에서 달라졌으면 하는 것 두 가지를 I wish 로 써 보세요.",
+    "example_answer_en": "I wish I had more free time. I wish I could speak English better.",
+    "note_ko": "예시 정답만 가능한 것은 아닙니다."
+   },
+   "publish_date": "2026-12-14",
+   "estimated_minutes": 15,
+   "content_kind": "original_practice",
+   "review_status": "draft",
+   "revision": {
+    "version": 1,
+    "last_revised": "2026-12-14"
+   }
   }
  ]
 }

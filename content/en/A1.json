@@ -11472,6 +11472,201 @@
     "version": 1,
     "last_revised": "2026-12-13"
    }
+  },
+  {
+   "id": "A1-059",
+   "level": "A1",
+   "track": "foundation",
+   "day": 59,
+   "title_ko": "음식의 맛: sweet / salty / spicy / sour / delicious / fresh",
+   "objective_ko": "음식의 맛을 형용사로 말하고, How does it taste? 로 묻고 답한다.",
+   "reference_sources": [
+    {
+     "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2",
+     "publisher": "British Council",
+     "supports": "문법 학습 주제",
+     "checked_at": "2026-12-14"
+    }
+   ],
+   "grammar": {
+    "explanation_ko": "① 맛은 be 동사 + 형용사로 말합니다: The soup is salty. (수프가 짜요.) ② 맛이 어떤지 물을 때: How does it taste? — It's delicious. ③ taste 로도 말합니다: It tastes sweet. / It tastes good. (taste 뒤에는 형용사를 씁니다.) ④ 좋아하는 맛: I like spicy food. ⑤ 맛이 있는지 묻기: Is it spicy? — Yes, it is. / No, it isn't.",
+    "common_mistake_ko": "The soup is saltily.(X) → The soup is salty.(O) / It tastes well.(X) → It tastes good.(O) / Is it spicy?에 Yes, it does.(X) → Yes, it is.(O)"
+   },
+   "vocabulary": [
+    {
+     "word": "sweet",
+     "part_of_speech": "형용사",
+     "meaning_ko": "단, 달콤한",
+     "example_en": "This cake is very sweet.",
+     "example_ko": "이 케이크는 아주 달아요."
+    },
+    {
+     "word": "salty",
+     "part_of_speech": "형용사",
+     "meaning_ko": "짠",
+     "example_en": "The soup is too salty for me.",
+     "example_ko": "그 수프는 나에게 너무 짜요."
+    },
+    {
+     "word": "spicy",
+     "part_of_speech": "형용사",
+     "meaning_ko": "매운, 향신료가 든",
+     "example_en": "I like spicy noodles.",
+     "example_ko": "저는 매운 국수를 좋아해요."
+    },
+    {
+     "word": "sour",
+     "part_of_speech": "형용사",
+     "meaning_ko": "신",
+     "example_en": "This lemon is very sour.",
+     "example_ko": "이 레몬은 아주 시어요."
+    },
+    {
+     "word": "delicious",
+     "part_of_speech": "형용사",
+     "meaning_ko": "아주 맛있는",
+     "example_en": "Your pizza is delicious!",
+     "example_ko": "네 피자는 정말 맛있어!"
+    },
+    {
+     "word": "fresh",
+     "part_of_speech": "형용사",
+     "meaning_ko": "신선한",
+     "example_en": "The fish is fresh today.",
+     "example_ko": "오늘 생선은 신선해요."
+    }
+   ],
+   "examples": [
+    {
+     "en": "Sugar is sweet.",
+     "ko": "설탕은 달아요."
+    },
+    {
+     "en": "How does the soup taste? It's a little salty.",
+     "ko": "수프 맛이 어때요? 조금 짜요."
+    },
+    {
+     "en": "Is the curry spicy? Yes, it is.",
+     "ko": "카레가 매워요? 네, 매워요."
+    },
+    {
+     "en": "This lemon tea tastes sour.",
+     "ko": "이 레몬차는 신맛이 나요."
+    },
+    {
+     "en": "The bread is fresh and delicious.",
+     "ko": "그 빵은 신선하고 아주 맛있어요."
+    },
+    {
+     "en": "I don't like salty food.",
+     "ko": "저는 짠 음식을 좋아하지 않아요."
+    },
+    {
+     "en": "Is the cake sweet? No, it isn't.",
+     "ko": "케이크가 달아요? 아니요, 안 달아요."
+    },
+    {
+     "en": "My mother's soup always tastes good.",
+     "ko": "엄마의 수프는 항상 맛있어요."
+    },
+    {
+     "en": "These apples are fresh. They taste sweet.",
+     "ko": "이 사과들은 신선해요. 단맛이 나요."
+    }
+   ],
+   "questions": [
+    {
+     "type": "single_choice",
+     "stem": "Sugar tastes ___.",
+     "choices": [
+      "sweet",
+      "salty",
+      "sour",
+      "spicy"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "설탕은 단맛입니다. sweet 가 알맞습니다.",
+     "error_tag": "taste-adj",
+     "id": "A1-059-Q1"
+    },
+    {
+     "type": "single_choice",
+     "stem": "Kimchi is very ___. My mouth is hot.",
+     "choices": [
+      "spicy",
+      "sweet",
+      "fresh",
+      "delicious"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "입이 화끈한 것은 매운맛(spicy)입니다.",
+     "error_tag": "spicy",
+     "id": "A1-059-Q2"
+    },
+    {
+     "type": "single_choice",
+     "stem": "How does the soup taste?",
+     "choices": [
+      "It's delicious.",
+      "It's in the kitchen.",
+      "Yes, it does.",
+      "It's a bowl."
+     ],
+     "answer_index": 0,
+     "explanation_ko": "맛을 묻는 질문에는 맛을 나타내는 형용사로 답합니다.",
+     "error_tag": "how-taste",
+     "id": "A1-059-Q3"
+    },
+    {
+     "type": "single_choice",
+     "stem": "This bread tastes ___.",
+     "choices": [
+      "good",
+      "well",
+      "goodly",
+      "nicely"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "taste 뒤에는 부사가 아니라 형용사 good 을 씁니다.",
+     "error_tag": "taste-good",
+     "id": "A1-059-Q4"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 알맞은 한 단어를 쓰세요: The fish was caught today. It is very ___. (신선한)",
+     "answer_text": "fresh",
+     "accepted_answers": [
+      "fresh"
+     ],
+     "explanation_ko": "오늘 잡은 생선은 신선한(fresh) 것입니다.",
+     "error_tag": "fresh",
+     "id": "A1-059-Q5"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 알맞은 한 단어를 쓰세요: How does the cake ___? — It's sweet.",
+     "answer_text": "taste",
+     "accepted_answers": [
+      "taste"
+     ],
+     "explanation_ko": "맛이 어떤지 물을 때는 How does it taste? 입니다.",
+     "error_tag": "how-taste",
+     "id": "A1-059-Q6"
+    }
+   ],
+   "output_task": {
+    "prompt_ko": "요즘 먹은 음식 하나를 골라 맛이 어땠는지 두 문장으로 써 보세요.",
+    "example_answer_en": "I ate ramen yesterday. It was spicy and delicious.",
+    "note_ko": "예시 정답만 가능한 것은 아닙니다."
+   },
+   "publish_date": "2026-12-14",
+   "estimated_minutes": 15,
+   "content_kind": "original_practice",
+   "review_status": "draft",
+   "revision": {
+    "version": 1,
+    "last_revised": "2026-12-14"
+   }
   }
  ]
 }

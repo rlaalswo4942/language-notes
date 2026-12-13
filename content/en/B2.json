@@ -11219,6 +11219,201 @@
     "version": 1,
     "last_revised": "2026-12-13"
    }
+  },
+  {
+   "id": "B2-058",
+   "level": "B2",
+   "track": "general",
+   "day": 58,
+   "title_ko": "But for / Without + 명사: ~이 없다면, ~이 없었다면",
+   "objective_ko": "But for / Without 뒤에 명사를 붙여 가정의 의미를 나타내고, would / would have + 과거분사와 함께 쓴다.",
+   "reference_sources": [
+    {
+     "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2",
+     "publisher": "British Council",
+     "supports": "문법 학습 주제",
+     "checked_at": "2026-12-14"
+    }
+   ],
+   "grammar": {
+    "explanation_ko": "But for + 명사와 Without + 명사는 ‘~이 없다면 / ~이 없었다면’이라는 if 절 대신 쓰는 표현입니다. ① 과거에 대한 가정: But for your advice, I would have made a mistake. (당신의 조언이 없었다면 나는 실수했을 것이다. = If it had not been for your advice, ...) ② 현재에 대한 가정: Without sponsors, the festival would not take place every year. ③ 뒤에는 절(주어 + 동사)이 아니라 명사(구)가 옵니다. ④ But for 는 조금 격식 있는 표현이고, Without 은 일상에서도 자주 씁니다. ⑤ 주절은 과거 사실과 반대면 would (not) have + 과거분사, 현재·일반적 가정이면 would + 동사원형을 씁니다.",
+    "common_mistake_ko": "But for you helped me(X) → But for your help(O) (뒤에는 명사) / But for the rain, we had gone(X) → we would have gone(O) / Because of 와 달리 But for 는 ‘~이 없었다면’이라는 가정이라 주절에 would 가 필요합니다."
+   },
+   "vocabulary": [
+    {
+     "word": "assistance",
+     "part_of_speech": "명사",
+     "meaning_ko": "도움, 지원",
+     "example_en": "Without his assistance, I could not have moved the desk.",
+     "example_ko": "그의 도움이 없었다면 나는 책상을 옮기지 못했을 것이다."
+    },
+    {
+     "word": "sponsor",
+     "part_of_speech": "명사",
+     "meaning_ko": "후원자, 후원 기업",
+     "example_en": "But for our sponsor, the concert would have been cancelled.",
+     "example_ko": "후원 기업이 없었다면 콘서트는 취소되었을 것이다."
+    },
+    {
+     "word": "funding",
+     "part_of_speech": "명사",
+     "meaning_ko": "자금, 재정 지원",
+     "example_en": "Without funding, the project would stop.",
+     "example_ko": "자금이 없다면 그 프로젝트는 중단될 것이다."
+    },
+    {
+     "word": "backup",
+     "part_of_speech": "명사",
+     "meaning_ko": "백업, 예비",
+     "example_en": "Without a backup, we would have lost the files.",
+     "example_ko": "백업이 없었다면 우리는 파일을 잃었을 것이다."
+    },
+    {
+     "word": "forecast",
+     "part_of_speech": "명사",
+     "meaning_ko": "예보, 예측",
+     "example_en": "But for the forecast, we would have left without umbrellas.",
+     "example_ko": "예보가 아니었다면 우리는 우산 없이 나갔을 것이다."
+    },
+    {
+     "word": "disaster",
+     "part_of_speech": "명사",
+     "meaning_ko": "재난, 큰 불행",
+     "example_en": "Without quick action, the flood could have become a disaster.",
+     "example_ko": "신속한 조치가 없었다면 홍수는 큰 재난이 되었을 것이다."
+    }
+   ],
+   "examples": [
+    {
+     "en": "But for your advice, I would have made a serious mistake.",
+     "ko": "당신의 조언이 없었다면 나는 심각한 실수를 했을 것이다."
+    },
+    {
+     "en": "Without sponsors, the festival would not take place every year.",
+     "ko": "후원자가 없다면 그 축제는 매년 열리지 못할 것이다."
+    },
+    {
+     "en": "But for the heavy snow, we would have arrived on time.",
+     "ko": "폭설이 아니었다면 우리는 제시간에 도착했을 것이다."
+    },
+    {
+     "en": "Without funding, the research team could not have finished the project.",
+     "ko": "자금이 없었다면 연구팀은 프로젝트를 끝내지 못했을 것이다."
+    },
+    {
+     "en": "Without a reliable backup, all the data would be lost.",
+     "ko": "믿을 만한 백업이 없다면 모든 자료가 사라질 것이다."
+    },
+    {
+     "en": "But for the weather forecast, we would have forgotten the umbrellas.",
+     "ko": "일기예보가 아니었다면 우리는 우산을 잊었을 것이다."
+    },
+    {
+     "en": "If it had not been for her assistance, the plan would have failed.",
+     "ko": "그녀의 도움이 없었다면 계획은 실패했을 것이다."
+    },
+    {
+     "en": "Without the new bridge, the journey would take twice as long.",
+     "ko": "새 다리가 없다면 이동 시간은 두 배로 걸릴 것이다."
+    },
+    {
+     "en": "Without your support, I could not have changed my career.",
+     "ko": "당신의 지지가 없었다면 나는 직업을 바꾸지 못했을 것이다."
+    }
+   ],
+   "questions": [
+    {
+     "type": "single_choice",
+     "stem": "___ your help, I would have missed the deadline.",
+     "choices": [
+      "But for",
+      "In spite",
+      "Unless",
+      "Although"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "뒤에 명사(your help)가 오고 ‘~이 없었다면’이라는 가정이므로 But for 입니다. In spite 는 of 가 필요하고 Unless·Although 는 절을 이끕니다.",
+     "error_tag": "but-for",
+     "id": "B2-058-Q1"
+    },
+    {
+     "type": "single_choice",
+     "stem": "But for the storm, the match ___ on Sunday. (실제로는 폭풍 때문에 열리지 못했다)",
+     "choices": [
+      "would have been played",
+      "would be played",
+      "will be played",
+      "is played"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "과거 사실과 반대되는 가정이므로 would have + 과거분사(수동이면 would have been played)를 씁니다.",
+     "error_tag": "but-for-perfect",
+     "id": "B2-058-Q2"
+    },
+    {
+     "type": "single_choice",
+     "stem": "다음 중 올바른 문장은?",
+     "choices": [
+      "But for the doctor's quick action, the patient would have died.",
+      "But for the doctor acted quickly, the patient would have died.",
+      "But for the doctor's quick action, the patient would die yesterday.",
+      "But for the doctor's quick action, the patient had died."
+     ],
+     "answer_index": 0,
+     "explanation_ko": "But for 뒤에는 명사구가 오고, 과거 가정의 결과는 would have + 과거분사입니다.",
+     "error_tag": "but-for-form",
+     "id": "B2-058-Q3"
+    },
+    {
+     "type": "single_choice",
+     "stem": "'But for the ticket price, we would have joined the tour.' 와 가장 가까운 뜻은?",
+     "choices": [
+      "We did not join the tour because of the ticket price.",
+      "We joined the tour because the ticket was cheap.",
+      "We will join the tour if the ticket is cheap.",
+      "We never wanted to join the tour."
+     ],
+     "answer_index": 0,
+     "explanation_ko": "But for ~ would have joined 는 ‘~가 없었다면 참가했을 것이다’, 즉 가격 때문에 참가하지 않았다는 뜻입니다.",
+     "error_tag": "but-for-meaning",
+     "id": "B2-058-Q4"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 알맞은 한 단어를 쓰세요: ___ your support, I couldn't have finished the course. (~이 없었다면)",
+     "answer_text": "without",
+     "accepted_answers": [
+      "without"
+     ],
+     "explanation_ko": "Without + 명사 로 ‘~이 없었다면’을 나타냅니다.",
+     "error_tag": "without-conditional",
+     "id": "B2-058-Q5"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 알맞은 한 단어를 쓰세요: But ___ the heavy traffic, we would have arrived earlier.",
+     "answer_text": "for",
+     "accepted_answers": [
+      "for"
+     ],
+     "explanation_ko": "But for + 명사 의 짝입니다.",
+     "error_tag": "but-for",
+     "id": "B2-058-Q6"
+    }
+   ],
+   "output_task": {
+    "prompt_ko": "But for 또는 Without 을 써서, 누군가의 도움 덕분에 가능했던 일을 영어 한 문장으로 써 보세요.",
+    "example_answer_en": "But for my teacher's advice, I would have chosen the wrong course.",
+    "note_ko": "예시 정답만 가능한 것은 아닙니다."
+   },
+   "publish_date": "2026-12-14",
+   "estimated_minutes": 15,
+   "content_kind": "original_practice",
+   "review_status": "draft",
+   "revision": {
+    "version": 1,
+    "last_revised": "2026-12-14"
+   }
   }
  ]
 }

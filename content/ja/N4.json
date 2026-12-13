@@ -12533,6 +12533,228 @@
    "content_status": "draft",
    "schema_validation": "passed",
    "editor_note_ko": "AI 초안: 자동 형식 검사만 통과, 언어 교육자 검수 전. 단계 구분은 사이트 자체 기준이며 JLPT 공식 목록이 아님."
+  },
+  {
+   "id": "JP-N4-58",
+   "day_index": 58,
+   "week_index": 9,
+   "level": "N4",
+   "unit_id": "N4-W09",
+   "lesson_type": "new",
+   "title_ko": "〜はずです: 당연히 그럴 것이라고 말하기",
+   "objective_ko": "보통형 + はずです 로 근거가 있어서 ‘~일 것이다’라고 확신을 담아 말하고, はずが ありません 으로 ‘~일 리가 없다’고 말한다.",
+   "estimated_minutes": 15,
+   "prerequisite_lesson_ids": [
+    "JP-N4-57"
+   ],
+   "explanation_ko": "보통형(동사·い형용사) + はずです 는 이유나 근거가 있어서 ‘당연히 ~일 것이다’라고 확신을 담아 말하는 표현입니다: 荷物{にもつ}は 明日{あした} 届{とど}く はずです。(짐은 내일 도착할 거예요.) 이어지는 모양: 동사·い형용사는 보통형 그대로, な형용사는 〜な はずです, 명사는 〜の はずです. 과거에 대해서는 〜た はずです(~했을 텐데), 부정은 〜ない はずです(~하지 않을 거예요). ‘~일 리가 없다’고 강하게 부정할 때는 〜はずが ありません 을 씁니다. 〜かもしれません 은 가능성이 있다는 정도지만, 〜はずです 는 근거가 있는 확신입니다. 자기 의지는 〜つもりです 로 말하며, はずです 는 자기 계획에는 쓰지 않습니다.",
+   "usage_notes": [
+    "동사·い형용사(보통형) + はずです: 근거가 있는 추측·확신.",
+    "な형용사 + な はずです / 명사 + の はずです.",
+    "〜た はずです: ~했을 텐데 / 〜ない はずです: ~하지 않을 텐데.",
+    "〜はずが ありません: ~일 리가 없다."
+   ],
+   "common_mistakes": [
+    "上手{じょうず}の はずです(X) → 上手{じょうず}な はずです(O) — な형용사는 な",
+    "休{やす}みな はずです(X) → 休{やす}みの はずです(O) — 명사는 の",
+    "わたしは 明日{あした} 行{い}く はずです(X: 자기 의지) → 明日{あした} 行{い}く つもりです(O)"
+   ],
+   "new_items": [
+    {
+     "kind": "word",
+     "text": "荷物{にもつ}",
+     "reading_kana": "にもつ",
+     "reading_romanized": "nimotsu",
+     "meaning_ko": "짐",
+     "part_of_speech": "명사",
+     "id": "w-JP-N4-58-01"
+    },
+    {
+     "kind": "word",
+     "text": "届{とど}く",
+     "reading_kana": "とどく",
+     "reading_romanized": "todoku",
+     "meaning_ko": "도착하다, 닿다",
+     "part_of_speech": "동사",
+     "id": "w-JP-N4-58-02"
+    },
+    {
+     "kind": "word",
+     "text": "約束{やくそく}",
+     "reading_kana": "やくそく",
+     "reading_romanized": "yakusoku",
+     "meaning_ko": "약속",
+     "part_of_speech": "명사",
+     "id": "w-JP-N4-58-03"
+    },
+    {
+     "kind": "word",
+     "text": "連絡{れんらく}",
+     "reading_kana": "れんらく",
+     "reading_romanized": "renraku",
+     "meaning_ko": "연락",
+     "part_of_speech": "명사",
+     "id": "w-JP-N4-58-04"
+    },
+    {
+     "kind": "word",
+     "text": "留守{るす}",
+     "reading_kana": "るす",
+     "reading_romanized": "rusu",
+     "meaning_ko": "부재중, 집을 비움",
+     "part_of_speech": "명사",
+     "id": "w-JP-N4-58-05"
+    },
+    {
+     "kind": "word",
+     "text": "見{み}つかる",
+     "reading_kana": "みつかる",
+     "reading_romanized": "mitsukaru",
+     "meaning_ko": "발견되다, 찾아지다",
+     "part_of_speech": "동사",
+     "id": "w-JP-N4-58-06"
+    }
+   ],
+   "examples": [
+    {
+     "japanese": "荷物{にもつ}は 明日{あした} 届{とど}く はずです。",
+     "meaning_ko": "짐은 내일 도착할 거예요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "会議{かいぎ}は 三時{さんじ}に 始{はじ}まる はずです。",
+     "meaning_ko": "회의는 3시에 시작할 거예요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "山田{やまだ}さんは 約束{やくそく}を 忘{わす}れない はずです。",
+     "meaning_ko": "야마다 씨는 약속을 잊지 않을 거예요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "この 店{みせ}は 日曜日{にちようび}は 休{やす}みの はずです。",
+     "meaning_ko": "이 가게는 일요일은 쉴 거예요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "あの 人{ひと}は 日本人{にほんじん}ですから、日本語{にほんご}が 上手{じょうず}な はずです。",
+     "meaning_ko": "저 사람은 일본인이니까 일본어를 잘할 거예요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "先週{せんしゅう} 連絡{れんらく}しましたから、もう 知{し}って いる はずです。",
+     "meaning_ko": "지난주에 연락했으니까 벌써 알고 있을 거예요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "田中{たなか}さんは 今日{きょう} 留守{るす}の はずです。",
+     "meaning_ko": "다나카 씨는 오늘 집에 없을 거예요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "彼{かれ}が そんな ことを 言{い}う はずが ありません。",
+     "meaning_ko": "그가 그런 말을 할 리가 없어요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "鍵{かぎ}は ここに 置{お}いた はずですが、見{み}つかりません。",
+     "meaning_ko": "열쇠는 여기에 두었을 텐데 찾을 수 없어요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "駅{えき}は この 近{ちか}くの はずです。",
+     "meaning_ko": "역은 이 근처일 거예요.",
+     "explanation_ko": ""
+    }
+   ],
+   "exercises": [
+    {
+     "type": "single_choice",
+     "prompt_ko": "「荷物{にもつ}は 明日{あした} 届{とど}く（　）です。」 근거가 있는 ‘~일 거예요’가 되도록 ( )에 알맞은 말은?",
+     "options": [
+      "はず",
+      "つもり",
+      "ところ",
+      "ため"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "보통형 + はずです 로 근거가 있는 확신을 나타냅니다.",
+     "id": "JP-N4-58-Q1"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「この 店{みせ}は 日曜日{にちようび}は 休{やす}み（　）はずです。」 ( )에 알맞은 것은?",
+     "options": [
+      "の",
+      "な",
+      "が",
+      "に"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "명사 + の はずです 입니다.",
+     "id": "JP-N4-58-Q2"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「彼{かれ}が そんな ことを 言{い}う はずが ありません。」의 뜻으로 알맞은 것은?",
+     "options": [
+      "그가 그런 말을 할 리가 없어요",
+      "그가 그런 말을 했을지도 몰라요",
+      "그가 그런 말을 하고 싶어 해요",
+      "그가 그런 말을 해도 돼요"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "〜はずが ありません 은 ‘~일 리가 없다’는 강한 부정입니다.",
+     "id": "JP-N4-58-Q3"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「日本人{にほんじん}ですから、日本語{にほんご}が 上手{じょうず}（　）はずです。」 ( )에 알맞은 것은?",
+     "options": [
+      "な",
+      "の",
+      "に",
+      "で"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "な형용사 + な はずです 입니다.",
+     "id": "JP-N4-58-Q4"
+    },
+    {
+     "type": "typing",
+     "prompt_ko": "「荷物{にもつ}」를 로마자로 입력하세요.",
+     "answer_text": "nimotsu",
+     "accepted_answers": [
+      "nimotsu"
+     ],
+     "explanation_ko": "荷物 → にもつ(nimotsu).",
+     "id": "JP-N4-58-Q5"
+    },
+    {
+     "type": "typing",
+     "prompt_ko": "「約束{やくそく}」를 로마자로 입력하세요.",
+     "answer_text": "yakusoku",
+     "accepted_answers": [
+      "yakusoku"
+     ],
+     "explanation_ko": "約束 → やくそく(yakusoku).",
+     "id": "JP-N4-58-Q6"
+    }
+   ],
+   "review_offsets_days": [
+    1,
+    3,
+    7,
+    14,
+    30
+   ],
+   "source_refs": [
+    "JF_IRODORI",
+    "JLPT_LEVELS"
+   ],
+   "content_status": "draft",
+   "schema_validation": "passed",
+   "editor_note_ko": "AI 초안: 자동 형식 검사만 통과, 언어 교육자 검수 전. 단계 구분은 사이트 자체 기준이며 JLPT 공식 목록이 아님."
   }
  ]
 }

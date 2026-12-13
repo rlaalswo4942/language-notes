@@ -12474,6 +12474,228 @@
    "content_status": "draft",
    "schema_validation": "passed",
    "editor_note_ko": "AI 초안: 자동 형식 검사만 통과, 언어 교육자 검수 전. 단계 구분은 사이트 자체 기준이며 JLPT 공식 목록이 아님."
+  },
+  {
+   "id": "JP-N2-58",
+   "day_index": 58,
+   "week_index": 9,
+   "level": "N2",
+   "unit_id": "N2-W09",
+   "lesson_type": "new",
+   "title_ko": "〜きる・〜きれない: 끝까지 ~하다 / 다 ~할 수 없다",
+   "objective_ko": "동사 ます형 + きる 로 완전히·끝까지 한다는 뜻을, きれない 로 다 하지 못한다는 뜻을 말한다.",
+   "estimated_minutes": 15,
+   "prerequisite_lesson_ids": [
+    "JP-N2-57"
+   ],
+   "explanation_ko": "동사 ます형 + 切{き}る 는 두 가지로 쓰입니다. 첫째는 ‘남김없이 끝까지 ~하다’: 予算{よさん}を使{つか}い切{き}る(예산을 다 쓰다), 四十二{よんじゅうに}キロを走{はし}り切{き}る(42킬로를 완주하다). 둘째는 ‘완전히 ~한 상태가 되다’: 疲{つか}れ切{き}る(완전히 지치다), 信{しん}じ切{き}る(철석같이 믿다). 부정은 〜切{き}れない 로 ‘다 ~할 수 없다’는 뜻이며(食{た}べきれない), 〜切{き}れる 는 ‘다 ~할 수 있다’는 가능을 나타냅니다. 言{い}い切{き}る(단언하다)는 부정형 言{い}い切{き}れない(단언할 수 없다)로 자주 씁니다. 글에서는 切 를 한자로도, 가나(きる)로도 씁니다.",
+   "usage_notes": [
+    "V(ます형) + 切る: 끝까지 ~하다 / 완전히 ~하다.",
+    "V(ます형) + 切れない: 다 ~할 수 없다.",
+    "疲れ切る・信じ切る 는 완전한 상태를 나타낸다.",
+    "言い切れない: 단언할 수 없다."
+   ],
+   "common_mistakes": [
+    "食{た}べる切{き}れない(X) → 食{た}べ切{き}れない(O) — ます형(어간)에 붙인다",
+    "使{つか}い切{き}ない(X) → 使{つか}い切{き}れない(O) — 부정은 切れない",
+    "疲{つか}れ切{き}っていない 를 ‘조금 피곤하다’로 이해(X) → 완전히 지친 상태는 아니라는 뜻(O)"
+   ],
+   "new_items": [
+    {
+     "kind": "word",
+     "text": "使{つか}い切{き}る",
+     "reading_kana": "つかいきる",
+     "reading_romanized": "tsukaikiru",
+     "meaning_ko": "다 써 버리다",
+     "part_of_speech": "동사",
+     "id": "w-JP-N2-58-01"
+    },
+    {
+     "kind": "word",
+     "text": "走{はし}り切{き}る",
+     "reading_kana": "はしりきる",
+     "reading_romanized": "hashirikiru",
+     "meaning_ko": "끝까지 달리다, 완주하다",
+     "part_of_speech": "동사",
+     "id": "w-JP-N2-58-02"
+    },
+    {
+     "kind": "word",
+     "text": "信{しん}じ切{き}る",
+     "reading_kana": "しんじきる",
+     "reading_romanized": "shinjikiru",
+     "meaning_ko": "철석같이 믿다",
+     "part_of_speech": "동사",
+     "id": "w-JP-N2-58-03"
+    },
+    {
+     "kind": "word",
+     "text": "言{い}い切{き}る",
+     "reading_kana": "いいきる",
+     "reading_romanized": "iikiru",
+     "meaning_ko": "단언하다",
+     "part_of_speech": "동사",
+     "id": "w-JP-N2-58-04"
+    },
+    {
+     "kind": "word",
+     "text": "売{う}り切{き}れる",
+     "reading_kana": "うりきれる",
+     "reading_romanized": "urikireru",
+     "meaning_ko": "다 팔리다",
+     "part_of_speech": "동사",
+     "id": "w-JP-N2-58-05"
+    },
+    {
+     "kind": "word",
+     "text": "疲{つか}れ切{き}る",
+     "reading_kana": "つかれきる",
+     "reading_romanized": "tsukarekiru",
+     "meaning_ko": "완전히 지치다",
+     "part_of_speech": "동사",
+     "id": "w-JP-N2-58-06"
+    }
+   ],
+   "examples": [
+    {
+     "japanese": "今月{こんげつ}の予算{よさん}を使{つか}い切{き}ってしまった。",
+     "meaning_ko": "이번 달 예산을 다 써 버렸다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "彼{かれ}は四十二{よんじゅうに}キロを最後{さいご}まで走{はし}り切{き}った。",
+     "meaning_ko": "그는 42킬로를 끝까지 완주했다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "この量{りょう}は、一人{ひとり}では食{た}べきれない。",
+     "meaning_ko": "이 양은 혼자서는 다 먹을 수 없다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "彼女{かのじょ}の言葉{ことば}を信{しん}じ切{き}っていたので、疑{うたが}いもしなかった。",
+     "meaning_ko": "그녀의 말을 철석같이 믿고 있어서 의심조차 하지 않았다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "人気{にんき}の商品{しょうひん}は、発売{はつばい}初日{しょにち}に売{う}り切{き}れた。",
+     "meaning_ko": "인기 상품은 발매 첫날 다 팔렸다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "徹夜{てつや}の作業{さぎょう}で、みんな疲{つか}れ切{き}っている。",
+     "meaning_ko": "철야 작업으로 모두 완전히 지쳐 있다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "専門家{せんもんか}でも、成功{せいこう}するとは言{い}い切{き}れない。",
+     "meaning_ko": "전문가라도 성공한다고 단언할 수는 없다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "荷物{にもつ}が多{おお}すぎて、一度{いちど}には運{はこ}びきれない。",
+     "meaning_ko": "짐이 너무 많아서 한 번에는 다 옮길 수 없다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "この問題{もんだい}は、一日{いちにち}では考{かんが}え切{き}れない。",
+     "meaning_ko": "이 문제는 하루로는 다 생각할 수 없다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "彼{かれ}は自分{じぶん}の実力{じつりょく}を出{だ}し切{き}って、試合{しあい}に負{ま}けた。",
+     "meaning_ko": "그는 자신의 실력을 남김없이 발휘하고 시합에서 졌다.",
+     "explanation_ko": ""
+    }
+   ],
+   "exercises": [
+    {
+     "type": "single_choice",
+     "prompt_ko": "「この量{りょう}は一人{ひとり}では食{た}べ（　）。」 ‘다 먹을 수 없다’는 뜻이 되도록 ( )에 알맞은 것은?",
+     "options": [
+      "きれない",
+      "きる",
+      "きれる",
+      "きた"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "‘다 ~할 수 없다’는 〜切れない 입니다.",
+     "id": "JP-N2-58-Q1"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「みんな疲{つか}れ切{き}っている」의 뜻으로 알맞은 것은?",
+     "options": [
+      "모두 완전히 지쳐 있다",
+      "모두 조금 피곤하다",
+      "모두 피곤하지 않다",
+      "모두 피곤해질 것이다"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "〜切る 는 ‘완전히 ~한 상태’를 나타냅니다.",
+     "id": "JP-N2-58-Q2"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「走{はし}る」에 切る 를 붙인 올바른 형태는?",
+     "options": [
+      "走{はし}り切{き}る",
+      "走{はし}る切{き}る",
+      "走{はし}って切{き}る",
+      "走{はし}った切{き}る"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "切る 는 ます형(어간)에 붙습니다.",
+     "id": "JP-N2-58-Q3"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「成功{せいこう}するとは言{い}い切{き}れない」의 뜻으로 알맞은 것은?",
+     "options": [
+      "성공한다고 단언할 수는 없다",
+      "성공한다고 단언했다",
+      "성공하지 않는다고 말했다",
+      "성공해도 말하지 않는다"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "言い切れない 는 ‘단언할 수 없다’입니다.",
+     "id": "JP-N2-58-Q4"
+    },
+    {
+     "type": "typing",
+     "prompt_ko": "「予算{よさん}」을 로마자로 입력하세요.",
+     "answer_text": "yosan",
+     "accepted_answers": [
+      "yosan"
+     ],
+     "explanation_ko": "予算 → よさん(yosan), ‘예산’입니다.",
+     "id": "JP-N2-58-Q5"
+    },
+    {
+     "type": "typing",
+     "prompt_ko": "「売{う}り切{き}れ」를 로마자로 입력하세요.",
+     "answer_text": "urikire",
+     "accepted_answers": [
+      "urikire"
+     ],
+     "explanation_ko": "売り切れ → うりきれ(urikire), ‘품절’입니다.",
+     "id": "JP-N2-58-Q6"
+    }
+   ],
+   "review_offsets_days": [
+    1,
+    3,
+    7,
+    14,
+    30
+   ],
+   "source_refs": [
+    "JLPT_LEVELS",
+    "TADOKU"
+   ],
+   "content_status": "draft",
+   "schema_validation": "passed",
+   "editor_note_ko": "AI 초안: 자동 형식 검사만 통과, 언어 교육자 검수 전. 단계 구분은 사이트 자체 기준이며 JLPT 공식 목록이 아님."
   }
  ]
 }
