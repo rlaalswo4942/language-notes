@@ -11433,6 +11433,201 @@
     "version": 1,
     "last_revised": "2026-12-14"
    }
+  },
+  {
+   "id": "A2-059",
+   "level": "A2",
+   "track": "general",
+   "day": 59,
+   "title_ko": "for / since: 얼마나 오래 계속됐는지 말하기 (How long have you ...?)",
+   "objective_ko": "How long have you ...? 로 지속 기간을 묻고, for + 기간 / since + 시작 시점 으로 대답한다.",
+   "reference_sources": [
+    {
+     "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2",
+     "publisher": "British Council",
+     "supports": "문법 학습 주제",
+     "checked_at": "2026-12-15"
+    }
+   ],
+   "grammar": {
+    "explanation_ko": "① 과거에 시작해 지금도 계속되는 일은 현재완료로 말합니다: I have lived here for five years. ② 기간(five years, two weeks, a long time) 앞에는 for: for three years. ③ 시작 시점(2021, Monday, last June) 앞에는 since: since 2021. ④ 기간 묻기: How long have you lived here? ⑤ 지금도 계속되는 일이라 현재와 이어집니다. 과거에 끝난 일은 과거형: I lived in Busan for two years.(지금은 안 삽니다) ⑥ know, have, be 같은 상태 동사를 주로 씁니다: I've known her for years.",
+    "common_mistake_ko": "I live here for three years.(X) → I've lived here for three years.(O) / I've lived here for 2021.(X) → since 2021.(O) / I have been here since three years.(X) → for three years.(O)"
+   },
+   "vocabulary": [
+    {
+     "word": "for",
+     "part_of_speech": "전치사",
+     "meaning_ko": "~ 동안",
+     "example_en": "I've lived here for three years.",
+     "example_ko": "저는 여기에서 3년 동안 살았어요."
+    },
+    {
+     "word": "since",
+     "part_of_speech": "전치사",
+     "meaning_ko": "~ 이후로, ~부터 (지금까지)",
+     "example_en": "She has worked here since 2022.",
+     "example_ko": "그녀는 2022년부터 여기에서 일해 왔어요."
+    },
+    {
+     "word": "How long",
+     "part_of_speech": "표현",
+     "meaning_ko": "얼마나 오래",
+     "example_en": "How long have you studied English?",
+     "example_ko": "영어를 얼마나 오래 공부했어요?"
+    },
+    {
+     "word": "all day",
+     "part_of_speech": "표현",
+     "meaning_ko": "하루 종일",
+     "example_en": "He has been busy all day.",
+     "example_ko": "그는 하루 종일 바빴어요."
+    },
+    {
+     "word": "neighbor",
+     "part_of_speech": "명사",
+     "meaning_ko": "이웃",
+     "example_en": "We have known our neighbor for ten years.",
+     "example_ko": "우리는 이웃을 10년 동안 알고 지냈어요."
+    },
+    {
+     "word": "since then",
+     "part_of_speech": "표현",
+     "meaning_ko": "그때부터 (쭉)",
+     "example_en": "I met Jina in 2019, and we've been friends since then.",
+     "example_ko": "저는 2019년에 지나를 만났고, 그때부터 쭉 친구예요."
+    }
+   ],
+   "examples": [
+    {
+     "en": "How long have you lived in Seoul?",
+     "ko": "서울에 얼마나 오래 살았어요?"
+    },
+    {
+     "en": "I've lived here for five years.",
+     "ko": "저는 여기에서 5년 동안 살았어요."
+    },
+    {
+     "en": "I've lived here since 2021.",
+     "ko": "저는 2021년부터 여기에서 살았어요."
+    },
+    {
+     "en": "She has known him for a long time.",
+     "ko": "그녀는 그를 오랫동안 알고 지냈어요."
+    },
+    {
+     "en": "We've been married since last June.",
+     "ko": "우리는 지난 6월부터 결혼한 상태예요."
+    },
+    {
+     "en": "Tom has had this bike for two weeks.",
+     "ko": "탐은 이 자전거를 2주 동안 가지고 있어요."
+    },
+    {
+     "en": "How long has your sister worked at the bank?",
+     "ko": "언니는 은행에서 얼마나 오래 일했어요?"
+    },
+    {
+     "en": "They haven't seen each other since May.",
+     "ko": "그들은 5월 이후로 서로 만나지 못했어요."
+    },
+    {
+     "en": "I've been tired all day.",
+     "ko": "저는 하루 종일 피곤했어요."
+    }
+   ],
+   "questions": [
+    {
+     "type": "single_choice",
+     "stem": "I've lived here ___ three years.",
+     "choices": [
+      "for",
+      "since",
+      "ago",
+      "from"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "3년이라는 기간 앞에는 for 를 씁니다.",
+     "error_tag": "for-since",
+     "id": "A2-059-Q1"
+    },
+    {
+     "type": "single_choice",
+     "stem": "She has worked here ___ 2022.",
+     "choices": [
+      "since",
+      "for",
+      "during",
+      "in"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "2022 처럼 시작한 시점 앞에는 since 를 씁니다.",
+     "error_tag": "for-since",
+     "id": "A2-059-Q2"
+    },
+    {
+     "type": "single_choice",
+     "stem": "‘얼마나 오래 영어를 공부했어요?’를 영어로 하면?",
+     "choices": [
+      "How long have you studied English?",
+      "How long did you have studied English?",
+      "How many have you studied English?",
+      "How long are you studying English?"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "기간을 묻는 질문은 How long + have/has + 주어 + 과거분사 입니다.",
+     "error_tag": "how-long",
+     "id": "A2-059-Q3"
+    },
+    {
+     "type": "single_choice",
+     "stem": "‘저는 그를 10년 동안 알고 지냈어요.’로 알맞은 문장은?",
+     "choices": [
+      "I have known him for ten years.",
+      "I know him for ten years.",
+      "I knew him since ten years.",
+      "I am knowing him for ten years."
+     ],
+     "answer_index": 0,
+     "explanation_ko": "know 는 상태 동사라 진행형을 쓰지 않고, 이어진 기간은 have known + for 로 말합니다.",
+     "error_tag": "pp-state",
+     "id": "A2-059-Q4"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 알맞은 한 단어를 쓰세요: We have been friends ___ 2019. (2019년부터)",
+     "answer_text": "since",
+     "accepted_answers": [
+      "since"
+     ],
+     "explanation_ko": "2019 는 시작 시점이므로 since 입니다.",
+     "error_tag": "since",
+     "id": "A2-059-Q5"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 알맞은 한 단어를 쓰세요: He has lived here ___ two years. (2년 동안)",
+     "answer_text": "for",
+     "accepted_answers": [
+      "for"
+     ],
+     "explanation_ko": "two years 는 기간이므로 for 입니다.",
+     "error_tag": "for",
+     "id": "A2-059-Q6"
+    }
+   ],
+   "output_task": {
+    "prompt_ko": "for 를 쓴 문장 하나와 since 를 쓴 문장 하나로, 오래 해 온 일이나 계속 살아 온 곳을 써 보세요.",
+    "example_answer_en": "I've studied English for two years. I've lived in this town since 2020.",
+    "note_ko": "예시 정답만 가능한 것은 아닙니다."
+   },
+   "publish_date": "2026-12-15",
+   "estimated_minutes": 15,
+   "content_kind": "original_practice",
+   "review_status": "draft",
+   "revision": {
+    "version": 1,
+    "last_revised": "2026-12-15"
+   }
   }
  ]
 }

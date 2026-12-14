@@ -10278,6 +10278,201 @@
     "version": 1,
     "last_revised": "2026-12-14"
    }
+  },
+  {
+   "id": "B1-054",
+   "level": "B1",
+   "track": "general",
+   "day": 54,
+   "title_ko": "would rather / prefer: 선호 말하기",
+   "objective_ko": "would rather, prefer to, prefer -ing 로 더 좋아하는 쪽을 자연스럽게 말한다.",
+   "reference_sources": [
+    {
+     "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2",
+     "publisher": "British Council",
+     "supports": "문법 학습 주제",
+     "checked_at": "2026-12-15"
+    }
+   ],
+   "grammar": {
+    "explanation_ko": "① would rather + 동사원형: 둘 중 더 원하는 쪽. I'd rather stay home. ② 부정은 would rather not + 동사원형: I'd rather not go. ③ 비교 대상은 than 으로 잇습니다: I'd rather walk than take the bus. ④ prefer + 명사/-ing: I prefer tea. / I prefer walking. 비교는 prefer A to B (to 뒤에 명사나 -ing): I prefer tea to coffee. ⑤ 특정한 때의 선호는 prefer to + 동사원형: I'd prefer to wait here. ⑥ would rather 는 모든 주어에 같은 형태이며 -s 를 붙이지 않습니다: She would rather sleep.",
+    "common_mistake_ko": "I'd rather to stay home.(X) → I'd rather stay home.(O) / I prefer tea than coffee.(X) → I prefer tea to coffee.(O) / She would rathers sleep.(X) → She would rather sleep.(O)"
+   },
+   "vocabulary": [
+    {
+     "word": "rather",
+     "part_of_speech": "부사",
+     "meaning_ko": "차라리, 오히려 (would rather 로 쓰임)",
+     "example_en": "I'd rather have some water.",
+     "example_ko": "차라리 물을 마시고 싶어요."
+    },
+    {
+     "word": "prefer",
+     "part_of_speech": "동사",
+     "meaning_ko": "더 좋아하다",
+     "example_en": "I prefer tea to coffee.",
+     "example_ko": "저는 커피보다 차를 더 좋아해요."
+    },
+    {
+     "word": "crowded",
+     "part_of_speech": "형용사",
+     "meaning_ko": "붐비는",
+     "example_en": "The cafe is too crowded today.",
+     "example_ko": "그 카페는 오늘 너무 붐벼요."
+    },
+    {
+     "word": "quiet",
+     "part_of_speech": "형용사",
+     "meaning_ko": "조용한",
+     "example_en": "I'd like a quiet table.",
+     "example_ko": "조용한 자리를 원해요."
+    },
+    {
+     "word": "fancy",
+     "part_of_speech": "형용사",
+     "meaning_ko": "고급스러운, 화려한",
+     "example_en": "I don't like fancy restaurants.",
+     "example_ko": "저는 고급스러운 식당을 좋아하지 않아요."
+    },
+    {
+     "word": "rest",
+     "part_of_speech": "동사",
+     "meaning_ko": "쉬다",
+     "example_en": "I'd rather rest at home this weekend.",
+     "example_ko": "이번 주말에는 집에서 쉬고 싶어요."
+    }
+   ],
+   "examples": [
+    {
+     "en": "I'd rather stay home tonight.",
+     "ko": "오늘 밤은 집에 있고 싶어요."
+    },
+    {
+     "en": "I'd rather walk than take the bus.",
+     "ko": "버스를 타느니 걷겠어요."
+    },
+    {
+     "en": "Would you rather have tea or coffee?",
+     "ko": "차와 커피 중 어느 쪽이 좋으세요?"
+    },
+    {
+     "en": "I'd rather not talk about it.",
+     "ko": "그 이야기는 하고 싶지 않아요."
+    },
+    {
+     "en": "I prefer tea to coffee.",
+     "ko": "저는 커피보다 차를 더 좋아해요."
+    },
+    {
+     "en": "She prefers walking to driving.",
+     "ko": "그녀는 운전하는 것보다 걷는 것을 더 좋아해요."
+    },
+    {
+     "en": "I'd prefer to sit in a quiet place.",
+     "ko": "조용한 곳에 앉는 편이 좋겠어요."
+    },
+    {
+     "en": "We would rather rest than go to a crowded park.",
+     "ko": "우리는 붐비는 공원에 가느니 쉬는 게 낫겠어요."
+    },
+    {
+     "en": "He'd rather eat at home than in a fancy restaurant.",
+     "ko": "그는 고급 식당에서 먹느니 집에서 먹겠대요."
+    }
+   ],
+   "questions": [
+    {
+     "type": "single_choice",
+     "stem": "I'd rather ___ at home tonight.",
+     "choices": [
+      "stay",
+      "to stay",
+      "staying",
+      "stays"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "would rather 뒤에는 동사원형(stay)을 씁니다.",
+     "error_tag": "rather-base",
+     "id": "B1-054-Q1"
+    },
+    {
+     "type": "single_choice",
+     "stem": "I prefer tea ___ coffee.",
+     "choices": [
+      "to",
+      "than",
+      "from",
+      "over to"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "prefer A to B 의 형태이므로 to 를 씁니다.",
+     "error_tag": "prefer-to",
+     "id": "B1-054-Q2"
+    },
+    {
+     "type": "single_choice",
+     "stem": "'가기 싫다'는 뜻으로 알맞은 문장은?",
+     "choices": [
+      "I'd rather not go.",
+      "I'd not rather go.",
+      "I'd rather not to go.",
+      "I don't would rather go."
+     ],
+     "answer_index": 0,
+     "explanation_ko": "부정은 would rather not + 동사원형 입니다.",
+     "error_tag": "rather-not",
+     "id": "B1-054-Q3"
+    },
+    {
+     "type": "single_choice",
+     "stem": "알맞은 문장은?",
+     "choices": [
+      "She would rather sleep than watch TV.",
+      "She would rathers sleep than watch TV.",
+      "She would rather to sleep than watch TV.",
+      "She would rather sleeping than watch TV."
+     ],
+     "answer_index": 0,
+     "explanation_ko": "would rather 는 주어에 상관없이 같은 형태이고 뒤에 동사원형이 옵니다.",
+     "error_tag": "rather-form",
+     "id": "B1-054-Q4"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 알맞은 한 단어를 쓰세요: I'd rather walk ___ take the bus.",
+     "answer_text": "than",
+     "accepted_answers": [
+      "than"
+     ],
+     "explanation_ko": "would rather A than B 로 비교 대상을 than 으로 잇습니다.",
+     "error_tag": "rather-than",
+     "id": "B1-054-Q5"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 알맞은 한 단어를 쓰세요: I prefer reading ___ watching TV.",
+     "answer_text": "to",
+     "accepted_answers": [
+      "to"
+     ],
+     "explanation_ko": "prefer -ing to -ing 형태입니다.",
+     "error_tag": "prefer-to",
+     "id": "B1-054-Q6"
+    }
+   ],
+   "output_task": {
+    "prompt_ko": "주말에 하고 싶은 것과 하기 싫은 것을 I'd rather / I'd rather not 으로 한 문장씩 써 보세요.",
+    "example_answer_en": "I'd rather rest at home than go out. I'd rather not go to a crowded place.",
+    "note_ko": "예시 정답만 가능한 것은 아닙니다."
+   },
+   "publish_date": "2026-12-15",
+   "estimated_minutes": 15,
+   "content_kind": "original_practice",
+   "review_status": "draft",
+   "revision": {
+    "version": 1,
+    "last_revised": "2026-12-15"
+   }
   }
  ]
 }

@@ -12652,6 +12652,225 @@
    "content_status": "draft",
    "schema_validation": "passed",
    "editor_note_ko": "AI 초안: 자동 형식 검사만 통과, 언어 교육자 검수 전. 단계 구분은 사이트 자체 기준이며 JLPT 공식 목록이 아님."
+  },
+  {
+   "id": "JP-N1-59",
+   "day_index": 59,
+   "week_index": 9,
+   "level": "N1",
+   "unit_id": "N1-W09",
+   "lesson_type": "new",
+   "title_ko": "〜たところで: ~해 봐야 (소용없다)",
+   "objective_ko": "〜たところで 로 ‘그렇게 해도 기대한 결과가 나오지 않는다·소용없다’고 말한다.",
+   "estimated_minutes": 15,
+   "prerequisite_lesson_ids": [
+    "JP-N1-58"
+   ],
+   "explanation_ko": "동사 た형 + ところで 는 ‘~해 봐야, 설령 ~해도’라는 뜻으로, 어떤 행동을 해도 기대하는 결과가 되지 않거나 별 의미가 없다는 화자의 판단을 나타냅니다. 뒤에는 ない형·だろう·に決まっている 같은 부정적·소용없다는 취지의 말이 옵니다: 今{いま}から走{はし}ったところで、間{ま}に合{あ}わない。(지금부터 뛰어 봐야 시간에 맞추지 못한다.) いくら·どんなに·たとえ 와 자주 함께 쓰입니다.",
+   "usage_notes": [
+    "V(た형) + ところで: ~해 봐야, 설령 ~해도.",
+    "뒤에는 ‘소용없다·변하지 않는다·큰 차이 없다’ 는 취지의 부정적 내용이 온다.",
+    "いくら·どんなに·たとえ·今更 와 잘 어울린다.",
+    "과거의 사실을 말하는 ‘~한 곳에서’가 아니라 가정적 판단이다."
+   ],
+   "common_mistakes": [
+    "今{いま}から走{はし}ったところで、間{ま}に合{あ}う(X: 뒤가 긍정적 결과) → 間{ま}に合{あ}わない(O)",
+    "言{い}うところで(X) → 言{い}ったところで(O) — 보통형 과거 た형에 붙인다",
+    "謝{あやま}ったところで、許{ゆる}してもらえた(X: 실제 일어난 일) → 許{ゆる}してもらえないだろう(O)"
+   ],
+   "new_items": [
+    {
+     "kind": "word",
+     "text": "今更{いまさら}",
+     "reading_kana": "いまさら",
+     "reading_romanized": "imasara",
+     "meaning_ko": "이제 와서",
+     "part_of_speech": "부사",
+     "id": "w-JP-N1-59-01"
+    },
+    {
+     "kind": "word",
+     "text": "無駄{むだ}",
+     "reading_kana": "むだ",
+     "reading_romanized": "muda",
+     "meaning_ko": "쓸데없음, 헛됨",
+     "part_of_speech": "명사・な형용사",
+     "id": "w-JP-N1-59-02"
+    },
+    {
+     "kind": "word",
+     "text": "焦{あせ}る",
+     "reading_kana": "あせる",
+     "reading_romanized": "aseru",
+     "meaning_ko": "초조해하다, 조급해하다",
+     "part_of_speech": "동사",
+     "id": "w-JP-N1-59-03"
+    },
+    {
+     "kind": "word",
+     "text": "後悔{こうかい}",
+     "reading_kana": "こうかい",
+     "reading_romanized": "koukai",
+     "meaning_ko": "후회",
+     "part_of_speech": "명사・する동사",
+     "id": "w-JP-N1-59-04"
+    },
+    {
+     "kind": "word",
+     "text": "嘆{なげ}く",
+     "reading_kana": "なげく",
+     "reading_romanized": "nageku",
+     "meaning_ko": "한탄하다",
+     "part_of_speech": "동사",
+     "id": "w-JP-N1-59-05"
+    },
+    {
+     "kind": "word",
+     "text": "大差{たいさ}",
+     "reading_kana": "たいさ",
+     "reading_romanized": "taisa",
+     "meaning_ko": "큰 차이",
+     "part_of_speech": "명사",
+     "id": "w-JP-N1-59-06"
+    }
+   ],
+   "examples": [
+    {
+     "japanese": "今{いま}から走{はし}ったところで、もう電車{でんしゃ}には間{ま}に合{あ}わないだろう。",
+     "meaning_ko": "지금부터 뛰어 봐야 이미 전철 시간에 맞추지 못할 것이다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "いくら後悔{こうかい}したところで、過{す}ぎた時間{じかん}は戻{もど}らない。",
+     "meaning_ko": "아무리 후회해 봐야 지나간 시간은 돌아오지 않는다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "今更{いまさら}謝{あやま}ったところで、彼{かれ}が許{ゆる}してくれるとは思{おも}えない。",
+     "meaning_ko": "이제 와서 사과해 봐야 그가 용서해 줄 것 같지 않다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "焦{あせ}ったところで、結果{けっか}は変{か}わらない。",
+     "meaning_ko": "초조해해 봐야 결과는 바뀌지 않는다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "どんなに嘆{なげ}いたところで、事実{じじつ}は変{か}えられない。",
+     "meaning_ko": "아무리 한탄해 봐야 사실은 바꿀 수 없다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "今{いま}から勉強{べんきょう}したところで、試験{しけん}の結果{けっか}に大差{たいさ}はないだろう。",
+     "meaning_ko": "지금부터 공부해 봐야 시험 결과에 큰 차이는 없을 것이다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "彼{かれ}に頼{たの}んだところで、断{ことわ}られるに決{き}まっている。",
+     "meaning_ko": "그에게 부탁해 봐야 거절당할 게 뻔하다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "説明{せつめい}したところで、分{わ}かってもらえないだろう。",
+     "meaning_ko": "설명해 봐야 이해받지 못할 것이다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "たとえ値上{ねあ}げしたところで、客{きゃく}はそれほど減{へ}らないだろう。",
+     "meaning_ko": "설령 가격을 올려도 손님은 그다지 줄지 않을 것이다.",
+     "explanation_ko": ""
+    }
+   ],
+   "exercises": [
+    {
+     "type": "single_choice",
+     "prompt_ko": "「今{いま}から急{いそ}いだ（　）、もう間{ま}に合{あ}わない。」 ( )에 알맞은 것은?",
+     "options": [
+      "ところで",
+      "うちに",
+      "ばかりに",
+      "かたわら"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "‘해 봐야 소용없다’는 〜たところで 입니다.",
+     "id": "JP-N1-59-Q1"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「焦{あせ}ったところで、結果{けっか}は変{か}わらない」의 뜻으로 알맞은 것은?",
+     "options": [
+      "초조해해 봐야 결과는 바뀌지 않는다",
+      "초조해한 덕분에 결과가 바뀌었다",
+      "초조해하는 곳에서 결과가 나온다",
+      "초조해하지 않으면 결과가 바뀐다"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "〜たところで 는 해 봐야 소용없다는 뜻입니다.",
+     "id": "JP-N1-59-Q2"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「いくら後悔{こうかい}したところで、（　）。」 ( )에 자연스럽게 이어지는 것은?",
+     "options": [
+      "過{す}ぎた時間{じかん}は戻{もど}らない",
+      "過{す}ぎた時間{じかん}が戻{もど}るはずだ",
+      "もっと後悔{こうかい}したい",
+      "結果{けっか}が良{よ}くなった"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "뒤에는 소용없다는 취지의 부정적 내용이 옵니다.",
+     "id": "JP-N1-59-Q3"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「言{い}う」에 〜ところで 를 붙여 ‘말해 봐야’를 나타낸 형태는?",
+     "options": [
+      "言{い}ったところで",
+      "言{い}うところで",
+      "言{い}わないところで",
+      "言{い}いところで"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "た형 + ところで 입니다.",
+     "id": "JP-N1-59-Q4"
+    },
+    {
+     "type": "typing",
+     "prompt_ko": "「無駄{むだ}」를 로마자로 입력하세요.",
+     "answer_text": "muda",
+     "accepted_answers": [
+      "muda"
+     ],
+     "explanation_ko": "無駄 → むだ(muda), ‘쓸데없음’입니다.",
+     "id": "JP-N1-59-Q5"
+    },
+    {
+     "type": "typing",
+     "prompt_ko": "「後悔{こうかい}」를 로마자로 입력하세요.",
+     "answer_text": "koukai",
+     "accepted_answers": [
+      "koukai",
+      "kokai",
+      "koukai"
+     ],
+     "explanation_ko": "後悔 → こうかい(koukai), ‘후회’입니다.",
+     "id": "JP-N1-59-Q6"
+    }
+   ],
+   "review_offsets_days": [
+    1,
+    3,
+    7,
+    14,
+    30
+   ],
+   "source_refs": [
+    "JLPT_LEVELS",
+    "JLPT_FORMAT"
+   ],
+   "content_status": "draft",
+   "schema_validation": "passed",
+   "editor_note_ko": "AI 초안: 자동 형식 검사만 통과, 언어 교육자 검수 전. 단계 구분은 사이트 자체 기준이며 JLPT 공식 목록이 아님."
   }
  ]
 }

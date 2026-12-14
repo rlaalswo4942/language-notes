@@ -11414,6 +11414,202 @@
     "version": 1,
     "last_revised": "2026-12-14"
    }
+  },
+  {
+   "id": "B2-059",
+   "level": "B2",
+   "track": "general",
+   "day": 59,
+   "title_ko": "No sooner ... than / Hardly ... when: ~하자마자 ...했다",
+   "objective_ko": "No sooner / Hardly / Scarcely 를 문두에 두고 had + 주어 + 과거분사로 ‘~하자마자 ...했다’를 말한다.",
+   "reference_sources": [
+    {
+     "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2",
+     "publisher": "British Council",
+     "supports": "문법 학습 주제",
+     "checked_at": "2026-12-15"
+    }
+   ],
+   "grammar": {
+    "explanation_ko": "‘A 하자마자 B 했다’는 No sooner had + 주어 + 과거분사 + than B, 또는 Hardly / Scarcely had + 주어 + 과거분사 + when B 로 말합니다. ① A 가 먼저 일어난 일이라 had + 과거분사(과거완료), B 는 단순 과거입니다. ② 부정 부사가 문두에 오면 주어와 had 가 도치됩니다. ③ No sooner 는 than, Hardly / Scarcely 는 when 과 짝을 이룹니다. ④ 격식 있고 강조하는 표현이며, 일상에서는 as soon as 나 the moment 를 씁니다.",
+    "common_mistake_ko": "No sooner she had left(X) → No sooner had she left(O) (도치) / No sooner had she left when(X) → than(O) / Hardly had she left than(X) → when(O)"
+   },
+   "vocabulary": [
+    {
+     "word": "depart",
+     "part_of_speech": "동사",
+     "meaning_ko": "출발하다",
+     "example_en": "The train departs at nine.",
+     "example_ko": "그 기차는 아홉 시에 출발한다."
+    },
+    {
+     "word": "announcement",
+     "part_of_speech": "명사",
+     "meaning_ko": "발표, 안내 방송",
+     "example_en": "The announcement surprised everyone.",
+     "example_ko": "그 발표는 모두를 놀라게 했다."
+    },
+    {
+     "word": "applaud",
+     "part_of_speech": "동사",
+     "meaning_ko": "박수를 치다",
+     "example_en": "The audience began to applaud.",
+     "example_ko": "관객이 박수를 치기 시작했다."
+    },
+    {
+     "word": "sprint",
+     "part_of_speech": "동사",
+     "meaning_ko": "전력 질주하다",
+     "example_en": "She had to sprint to catch the bus.",
+     "example_ko": "그녀는 버스를 타려고 전력 질주해야 했다."
+    },
+    {
+     "word": "lightning",
+     "part_of_speech": "명사",
+     "meaning_ko": "번개",
+     "example_en": "Lightning struck the old tree.",
+     "example_ko": "번개가 오래된 나무를 쳤다."
+    },
+    {
+     "word": "hang up",
+     "part_of_speech": "구동사",
+     "meaning_ko": "전화를 끊다",
+     "example_en": "He hung up before I could answer.",
+     "example_ko": "그는 내가 대답하기 전에 전화를 끊었다."
+    }
+   ],
+   "examples": [
+    {
+     "en": "No sooner had the train departed than it started to rain.",
+     "ko": "기차가 출발하자마자 비가 오기 시작했다."
+    },
+    {
+     "en": "Hardly had she sat down when the phone rang.",
+     "ko": "그녀가 앉자마자 전화가 울렸다."
+    },
+    {
+     "en": "No sooner had the announcement ended than the crowd began to applaud.",
+     "ko": "발표가 끝나자마자 군중이 박수를 치기 시작했다."
+    },
+    {
+     "en": "Scarcely had we left the office when the lights went out.",
+     "ko": "우리가 사무실을 나서자마자 불이 나갔다."
+    },
+    {
+     "en": "As soon as the train departed, it started to rain.",
+     "ko": "기차가 출발하자마자 비가 오기 시작했다."
+    },
+    {
+     "en": "No sooner had he hung up than she called back.",
+     "ko": "그가 전화를 끊자마자 그녀가 다시 전화했다."
+    },
+    {
+     "en": "Hardly had the lightning flashed when we heard the thunder.",
+     "ko": "번개가 치자마자 천둥소리가 들렸다."
+    },
+    {
+     "en": "The moment she arrived, the meeting began.",
+     "ko": "그녀가 도착하는 순간 회의가 시작되었다."
+    },
+    {
+     "en": "No sooner had I started to sprint than my shoe came off.",
+     "ko": "내가 전력 질주를 시작하자마자 신발이 벗겨졌다."
+    }
+   ],
+   "questions": [
+    {
+     "type": "single_choice",
+     "stem": "No sooner ___ the door than the alarm went off.",
+     "choices": [
+      "had he opened",
+      "he had opened",
+      "he opened had",
+      "did he had open"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "No sooner 가 문두에 오면 도치되어 had + 주어 + 과거분사 순서입니다.",
+     "error_tag": "no-sooner-inversion",
+     "id": "B2-059-Q1"
+    },
+    {
+     "type": "single_choice",
+     "stem": "Hardly had the film started ___ the power failed.",
+     "choices": [
+      "when",
+      "than",
+      "because",
+      "while"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "Hardly / Scarcely 는 when 과 짝을 이룹니다. than 은 No sooner 와 씁니다.",
+     "error_tag": "hardly-when",
+     "id": "B2-059-Q2"
+    },
+    {
+     "type": "single_choice",
+     "stem": "다음 중 올바른 문장은?",
+     "choices": [
+      "No sooner had she left than the guests arrived.",
+      "No sooner she had left than the guests arrived.",
+      "No sooner had she left when the guests arrived.",
+      "No sooner did she leave than the guests had arrived."
+     ],
+     "answer_index": 0,
+     "explanation_ko": "No sooner + had + 주어 + 과거분사 ... than 이 올바른 형태입니다.",
+     "error_tag": "no-sooner-form",
+     "id": "B2-059-Q3"
+    },
+    {
+     "type": "single_choice",
+     "stem": "'No sooner had we sat down than the show began.' 과 가장 가까운 뜻은?",
+     "choices": [
+      "The show began as soon as we sat down.",
+      "We sat down after the show ended.",
+      "The show began long before we sat down.",
+      "We never sat down during the show."
+     ],
+     "answer_index": 0,
+     "explanation_ko": "No sooner A than B 는 ‘A 하자마자 B’입니다.",
+     "error_tag": "no-sooner-meaning",
+     "id": "B2-059-Q4"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 알맞은 한 단어를 쓰세요: No sooner had the bell rung ___ the students ran out.",
+     "answer_text": "than",
+     "accepted_answers": [
+      "than"
+     ],
+     "explanation_ko": "No sooner ... than 의 짝입니다.",
+     "error_tag": "no-sooner-than",
+     "id": "B2-059-Q5"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 알맞은 한 단어를 쓰세요: Hardly had I arrived ___ it began to snow.",
+     "answer_text": "when",
+     "accepted_answers": [
+      "when",
+      "before"
+     ],
+     "explanation_ko": "Hardly ... when 의 짝입니다. (before 도 쓰이지만 기본 짝은 when)",
+     "error_tag": "hardly-when",
+     "id": "B2-059-Q6"
+    }
+   ],
+   "output_task": {
+    "prompt_ko": "No sooner ... than 또는 Hardly ... when 을 써서, 오늘 있었던 ‘~하자마자 ...한’ 일을 영어 한 문장으로 써 보세요.",
+    "example_answer_en": "No sooner had I got home than it started to rain.",
+    "note_ko": "예시 정답만 가능한 것은 아닙니다."
+   },
+   "publish_date": "2026-12-15",
+   "estimated_minutes": 15,
+   "content_kind": "original_practice",
+   "review_status": "draft",
+   "revision": {
+    "version": 1,
+    "last_revised": "2026-12-15"
+   }
   }
  ]
 }

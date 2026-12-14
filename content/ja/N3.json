@@ -12745,6 +12745,229 @@
    "content_status": "draft",
    "schema_validation": "passed",
    "editor_note_ko": "AI 초안: 자동 형식 검사만 통과, 언어 교육자 검수 전. 단계 구분은 사이트 자체 기준이며 JLPT 공식 목록이 아님."
+  },
+  {
+   "id": "JP-N3-59",
+   "day_index": 59,
+   "week_index": 9,
+   "level": "N3",
+   "unit_id": "N3-W09",
+   "lesson_type": "new",
+   "title_ko": "〜に違いない: ~임에 틀림없다 (강한 확신)",
+   "objective_ko": "〜に違いない 로 근거를 바탕으로 한 강한 확신을 말한다.",
+   "estimated_minutes": 15,
+   "prerequisite_lesson_ids": [
+    "JP-N3-58"
+   ],
+   "explanation_ko": "〜に違{ちが}いない 는 ‘~임에 틀림없다’라는 뜻으로, 눈앞의 근거나 경험을 바탕으로 말하는 사람이 강하게 확신할 때 씁니다: 電気{でんき}がついているから、まだ会社{かいしゃ}にいるに違{ちが}いない。 접속은 동사·い형용사는 보통형, な형용사 어간과 명사는 だ 없이 그대로 붙입니다(本物{ほんもの}に違{ちが}いない). 과거 사실에 대한 확신도 〜たに違{ちが}いない 로 말할 수 있습니다. 〜はず 가 근거에 따른 논리적 예상이라면, 〜に違{ちが}いない 는 말하는 사람의 확신이 더 강하게 드러나는 표현입니다.",
+   "usage_notes": [
+    "V·い형 보통형 / な형 어간·N + に違いない: ~임에 틀림없다.",
+    "な형용사·명사 뒤에는 だ 를 붙이지 않는다.",
+    "과거는 〜たに違いない, 부정은 〜ないに違いない.",
+    "말하는 사람의 판단이므로 의지·명령·부탁에는 쓰지 않는다."
+   ],
+   "common_mistakes": [
+    "本物{ほんもの}だに違{ちが}いない(X) → 本物{ほんもの}に違{ちが}いない(O)",
+    "静{しず}かだに違{ちが}いない(X) → 静{しず}かに違{ちが}いない(O) — な형용사 어간에 바로 붙인다",
+    "明日{あした}行{い}くに違{ちが}いない(X: 자신의 의지) → 明日{あした}行{い}くつもりだ(O)"
+   ],
+   "new_items": [
+    {
+     "kind": "word",
+     "text": "落{お}とし物{もの}",
+     "reading_kana": "おとしもの",
+     "reading_romanized": "otoshimono",
+     "meaning_ko": "분실물",
+     "part_of_speech": "명사",
+     "id": "w-JP-N3-59-01"
+    },
+    {
+     "kind": "word",
+     "text": "間違{まちが}い",
+     "reading_kana": "まちがい",
+     "reading_romanized": "machigai",
+     "meaning_ko": "실수, 틀림",
+     "part_of_speech": "명사",
+     "id": "w-JP-N3-59-02"
+    },
+    {
+     "kind": "word",
+     "text": "証拠{しょうこ}",
+     "reading_kana": "しょうこ",
+     "reading_romanized": "shouko",
+     "meaning_ko": "증거",
+     "part_of_speech": "명사",
+     "id": "w-JP-N3-59-03"
+    },
+    {
+     "kind": "word",
+     "text": "本物{ほんもの}",
+     "reading_kana": "ほんもの",
+     "reading_romanized": "honmono",
+     "meaning_ko": "진짜, 진품",
+     "part_of_speech": "명사",
+     "id": "w-JP-N3-59-04"
+    },
+    {
+     "kind": "word",
+     "text": "態度{たいど}",
+     "reading_kana": "たいど",
+     "reading_romanized": "taido",
+     "meaning_ko": "태도",
+     "part_of_speech": "명사",
+     "id": "w-JP-N3-59-05"
+    },
+    {
+     "kind": "word",
+     "text": "嘘{うそ}",
+     "reading_kana": "うそ",
+     "reading_romanized": "uso",
+     "meaning_ko": "거짓말",
+     "part_of_speech": "명사",
+     "id": "w-JP-N3-59-06"
+    }
+   ],
+   "examples": [
+    {
+     "japanese": "電気{でんき}がついているから、彼{かれ}はまだ会社{かいしゃ}にいるに違{ちが}いない。",
+     "meaning_ko": "불이 켜져 있으니 그는 아직 회사에 있음에 틀림없다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "こんなに高{たか}いのだから、これは本物{ほんもの}に違{ちが}いない。",
+     "meaning_ko": "이렇게 비싸니 이것은 진짜임에 틀림없다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "彼女{かのじょ}は嘘{うそ}をついているに違{ちが}いない。",
+     "meaning_ko": "그녀는 거짓말을 하고 있음에 틀림없다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "この店{みせ}の料理{りょうり}は、きっとおいしいに違{ちが}いない。",
+     "meaning_ko": "이 가게 요리는 분명 맛있을 것임에 틀림없다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "あの人{ひと}はとても親切{しんせつ}な人{ひと}に違{ちが}いない。",
+     "meaning_ko": "저 사람은 매우 친절한 사람임에 틀림없다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "財布{さいふ}は電車{でんしゃ}の中{なか}に忘{わす}れたに違{ちが}いない。",
+     "meaning_ko": "지갑은 전철 안에 두고 내렸음에 틀림없다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "証拠{しょうこ}が見{み}つかったので、犯人{はんにん}はあの男{おとこ}に違{ちが}いない。",
+     "meaning_ko": "증거가 발견되었으니 범인은 저 남자임에 틀림없다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "彼{かれ}の態度{たいど}を見{み}ると、何{なに}か隠{かく}しているに違{ちが}いない。",
+     "meaning_ko": "그의 태도를 보면 뭔가 숨기고 있음에 틀림없다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "落{お}とし物{もの}は交番{こうばん}に届{とど}いているに違{ちが}いない。",
+     "meaning_ko": "분실물은 파출소에 전달되어 있음에 틀림없다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "彼{かれ}は来{く}るはずだ。連絡{れんらく}がないのは、道{みち}に迷{まよ}っているに違{ちが}いない。",
+     "meaning_ko": "그는 올 것이다. 연락이 없는 것은 길을 잃었음에 틀림없다.",
+     "explanation_ko": ""
+    }
+   ],
+   "exercises": [
+    {
+     "type": "single_choice",
+     "prompt_ko": "「これは本物{ほんもの}（　）違{ちが}いない。」 ( )에 알맞은 것은?",
+     "options": [
+      "に",
+      "だに",
+      "なに",
+      "のに"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "명사 뒤에는 だ 없이 に違いない 가 붙습니다.",
+     "id": "JP-N3-59-Q1"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "〜に違{ちが}いない 를 올바르게 쓴 문장은?",
+     "options": [
+      "彼{かれ}は嘘{うそ}をついているに違{ちが}いない。",
+      "明日{あした}、私{わたし}は行{い}くに違{ちが}いない。",
+      "早{はや}く来{き}てに違{ちが}いない。",
+      "静{しず}かだだに違{ちが}いない。"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "자신의 의지에는 쓸 수 없고, 접속 형태도 맞아야 합니다.",
+     "id": "JP-N3-59-Q2"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「財布{さいふ}は電車{でんしゃ}の中{なか}に忘{わす}れたに違{ちが}いない」의 뜻으로 알맞은 것은?",
+     "options": [
+      "지갑은 전철 안에 두고 내렸음에 틀림없다",
+      "지갑을 전철 안에 두고 내릴 생각이다",
+      "지갑을 전철에서 찾았다",
+      "지갑은 전철 안에 없을지도 모른다"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "〜たに違いない 는 과거 사실에 대한 강한 확신입니다.",
+     "id": "JP-N3-59-Q3"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「証拠{しょうこ}」의 뜻은?",
+     "options": [
+      "증거",
+      "실수",
+      "태도",
+      "분실물"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "証拠 → しょうこ, ‘증거’입니다.",
+     "id": "JP-N3-59-Q4"
+    },
+    {
+     "type": "typing",
+     "prompt_ko": "「間違{まちが}い」를 로마자로 입력하세요.",
+     "answer_text": "machigai",
+     "accepted_answers": [
+      "machigai",
+      "matigai"
+     ],
+     "explanation_ko": "間違い → まちがい(machigai), ‘실수’입니다.",
+     "id": "JP-N3-59-Q5"
+    },
+    {
+     "type": "typing",
+     "prompt_ko": "「態度{たいど}」를 로마자로 입력하세요.",
+     "answer_text": "taido",
+     "accepted_answers": [
+      "taido"
+     ],
+     "explanation_ko": "態度 → たいど(taido), ‘태도’입니다.",
+     "id": "JP-N3-59-Q6"
+    }
+   ],
+   "review_offsets_days": [
+    1,
+    3,
+    7,
+    14,
+    30
+   ],
+   "source_refs": [
+    "JLPT_LEVELS",
+    "TADOKU"
+   ],
+   "content_status": "draft",
+   "schema_validation": "passed",
+   "editor_note_ko": "AI 초안: 자동 형식 검사만 통과, 언어 교육자 검수 전. 단계 구분은 사이트 자체 기준이며 JLPT 공식 목록이 아님."
   }
  ]
 }

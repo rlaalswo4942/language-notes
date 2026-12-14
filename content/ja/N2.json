@@ -12696,6 +12696,234 @@
    "content_status": "draft",
    "schema_validation": "passed",
    "editor_note_ko": "AI 초안: 자동 형식 검사만 통과, 언어 교육자 검수 전. 단계 구분은 사이트 자체 기준이며 JLPT 공식 목록이 아님."
+  },
+  {
+   "id": "JP-N2-59",
+   "day_index": 59,
+   "week_index": 9,
+   "level": "N2",
+   "unit_id": "N2-W09",
+   "lesson_type": "new",
+   "title_ko": "〜ようがない: ~할 방법이 없다",
+   "objective_ko": "동사 ます형 + ようがない 로 ‘방법이 없어서 ~할 수 없다’는 뜻을 말한다.",
+   "estimated_minutes": 15,
+   "prerequisite_lesson_ids": [
+    "JP-N2-58"
+   ],
+   "explanation_ko": "동사 ます형 + ようがない(ようもない)는 ‘~할 방법이 없다’는 뜻으로, 사정이 있어서 그 행동을 하려 해도 수단이 없음을 나타냅니다: 連絡{れんらく}しようがない(연락할 방법이 없다), 直{なお}しようがない(고칠 방법이 없다). 단순한 능력 부족이 아니라 정보 부족이나 상황 때문에 불가능하다는 느낌입니다. する 는 しようがない, 来{く}る 는 来{き}ようがない 가 됩니다. ようもない 로 바꿔도 같은 뜻이며 どう〜ようもない 형태로도 자주 쓰입니다. ‘〜わけがない(~할 리가 없다)’는 가능성에 대한 판단이고, 〜ようがない 는 방법의 유무를 말하는 점이 다릅니다.",
+   "usage_notes": [
+    "V(ます형) + ようがない / ようもない: ~할 방법이 없다.",
+    "する → しようがない, 来る → 来ようがない.",
+    "원인·정보·상황 때문에 할 수 없다는 뜻.",
+    "どう〜ようもない 로도 쓴다."
+   ],
+   "common_mistakes": [
+    "食{た}べるようがない(X) → 食{た}べようがない(O) — ます형(어간)에 붙인다",
+    "直{なお}しようがありません 을 ‘고칠 리가 없다’로 이해(X) → 고칠 방법이 없다(O)",
+    "謝{あやま}りようない(X) → 謝{あやま}りようがない / 謝{あやま}りようもない(O)"
+   ],
+   "new_items": [
+    {
+     "kind": "word",
+     "text": "連絡{れんらく}",
+     "reading_kana": "れんらく",
+     "reading_romanized": "renraku",
+     "meaning_ko": "연락",
+     "part_of_speech": "명사",
+     "id": "w-JP-N2-59-01"
+    },
+    {
+     "kind": "word",
+     "text": "修理{しゅうり}",
+     "reading_kana": "しゅうり",
+     "reading_romanized": "shuuri",
+     "meaning_ko": "수리",
+     "part_of_speech": "명사",
+     "id": "w-JP-N2-59-02"
+    },
+    {
+     "kind": "word",
+     "text": "証拠{しょうこ}",
+     "reading_kana": "しょうこ",
+     "reading_romanized": "shouko",
+     "meaning_ko": "증거",
+     "part_of_speech": "명사",
+     "id": "w-JP-N2-59-03"
+    },
+    {
+     "kind": "word",
+     "text": "謝{あやま}る",
+     "reading_kana": "あやまる",
+     "reading_romanized": "ayamaru",
+     "meaning_ko": "사과하다",
+     "part_of_speech": "동사",
+     "id": "w-JP-N2-59-04"
+    },
+    {
+     "kind": "word",
+     "text": "断{ことわ}る",
+     "reading_kana": "ことわる",
+     "reading_romanized": "kotowaru",
+     "meaning_ko": "거절하다",
+     "part_of_speech": "동사",
+     "id": "w-JP-N2-59-05"
+    },
+    {
+     "kind": "word",
+     "text": "慰{なぐさ}める",
+     "reading_kana": "なぐさめる",
+     "reading_romanized": "nagusameru",
+     "meaning_ko": "위로하다",
+     "part_of_speech": "동사",
+     "id": "w-JP-N2-59-06"
+    }
+   ],
+   "examples": [
+    {
+     "japanese": "連絡先{れんらくさき}が分{わ}からないので、連絡{れんらく}しようがない。",
+     "meaning_ko": "연락처를 모르니 연락할 방법이 없다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "こんなに壊{こわ}れては、修理{しゅうり}しようがない。",
+     "meaning_ko": "이렇게 망가져서는 수리할 방법이 없다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "証拠{しょうこ}がないので、確{たし}かめようがない。",
+     "meaning_ko": "증거가 없어서 확인할 방법이 없다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "彼{かれ}が悪{わる}いのは明{あき}らかで、弁護{べんご}しようがない。",
+     "meaning_ko": "그가 잘못한 것은 분명해서 변호할 방법이 없다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "あまりに突然{とつぜん}で、断{ことわ}りようがなかった。",
+     "meaning_ko": "너무 갑작스러워서 거절할 방법이 없었다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "住所{じゅうしょ}を知{し}らないから、手紙{てがみ}の出{だ}しようがない。",
+     "meaning_ko": "주소를 모르니 편지를 부칠 방법이 없다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "悲{かな}しんでいる友人{ゆうじん}を、どう慰{なぐさ}めようもなかった。",
+     "meaning_ko": "슬퍼하는 친구를 어떻게 위로할 방법도 없었다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "謝{あやま}りようがないほど、大{おお}きな失敗{しっぱい}をしてしまった。",
+     "meaning_ko": "사과할 방법이 없을 만큼 큰 실수를 해 버렸다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "原因{げんいん}が分{わ}からず、直{なお}しようがない。",
+     "meaning_ko": "원인을 몰라서 고칠 방법이 없다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "ここまで進{すす}んでしまっては、もう中止{ちゅうし}しようがない。",
+     "meaning_ko": "여기까지 진행되어 버려서는 이제 중지할 방법이 없다.",
+     "explanation_ko": ""
+    }
+   ],
+   "exercises": [
+    {
+     "type": "single_choice",
+     "prompt_ko": "「住所{じゅうしょ}を知{し}らないから、手紙{てがみ}の出{だ}し（　）。」 ‘부칠 방법이 없다’는 뜻이 되도록 ( )에 알맞은 것은?",
+     "options": [
+      "ようがない",
+      "ようだ",
+      "ように",
+      "そうだ"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "‘~할 방법이 없다’는 ます형 + ようがない 입니다.",
+     "id": "JP-N2-59-Q1"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「連絡{れんらく}しようがない」의 뜻으로 알맞은 것은?",
+     "options": [
+      "연락할 방법이 없다",
+      "연락하지 않을 것이다",
+      "연락하는 것 같다",
+      "연락해도 된다"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "〜ようがない 는 방법이 없음을 나타냅니다.",
+     "id": "JP-N2-59-Q2"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「食{た}べる」에 ようがない 를 붙인 올바른 형태는?",
+     "options": [
+      "食{た}べようがない",
+      "食{た}べるようがない",
+      "食{た}べたようがない",
+      "食{た}べてようがない"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "ようがない 는 ます형(어간)에 붙습니다.",
+     "id": "JP-N2-59-Q3"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「謝{あやま}りようがない」의 뜻으로 알맞은 것은?",
+     "options": [
+      "사과할 방법이 없다",
+      "사과하려고 한다",
+      "사과하지 않아도 된다",
+      "사과한 적이 없다"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "謝りようがない 는 ‘사과할 방법이 없다’입니다.",
+     "id": "JP-N2-59-Q4"
+    },
+    {
+     "type": "typing",
+     "prompt_ko": "「証拠{しょうこ}」를 로마자로 입력하세요.",
+     "answer_text": "shouko",
+     "accepted_answers": [
+      "shouko",
+      "syouko",
+      "shoko",
+      "syoko"
+     ],
+     "explanation_ko": "証拠 → しょうこ(shouko), ‘증거’입니다.",
+     "id": "JP-N2-59-Q5"
+    },
+    {
+     "type": "typing",
+     "prompt_ko": "「修理{しゅうり}」를 로마자로 입력하세요.",
+     "answer_text": "shuuri",
+     "accepted_answers": [
+      "shuuri",
+      "syuuri",
+      "shuri",
+      "syuri"
+     ],
+     "explanation_ko": "修理 → しゅうり(shuuri), ‘수리’입니다.",
+     "id": "JP-N2-59-Q6"
+    }
+   ],
+   "review_offsets_days": [
+    1,
+    3,
+    7,
+    14,
+    30
+   ],
+   "source_refs": [
+    "JLPT_LEVELS",
+    "TADOKU"
+   ],
+   "content_status": "draft",
+   "schema_validation": "passed",
+   "editor_note_ko": "AI 초안: 자동 형식 검사만 통과, 언어 교육자 검수 전. 단계 구분은 사이트 자체 기준이며 JLPT 공식 목록이 아님."
   }
  ]
 }

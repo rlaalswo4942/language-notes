@@ -10152,6 +10152,201 @@
     "version": 1,
     "last_revised": "2026-12-14"
    }
+  },
+  {
+   "id": "TOEFL-053",
+   "level": "TOEFL",
+   "track": "toefl",
+   "day": 53,
+   "title_ko": "TOEFL 2026 Take an Interview 4: 가정 질문에 would 로 답하고 이유 두 가지와 예시 더하기",
+   "objective_ko": "If you had ... 같은 가정 질문에 If + 과거형, would + 동사원형으로 직접 답하고 First / Second 이유와 For example 예시를 붙인다.",
+   "reference_sources": [
+    {
+     "url": "https://www.ets.org/content/ets-org/language-master/ko/home/toefl/test-takers/ibt/about/content.html",
+     "publisher": "ETS",
+     "supports": "2026 형식 유형명",
+     "checked_at": "2026-12-15"
+    }
+   ],
+   "grammar": {
+    "explanation_ko": "2026-01-21 이후 TOEFL iBT Speaking에는 Take an Interview 유형이 안내되어 있습니다(공식 안내 유형명). 이 사이트는 녹음 기능이 없으므로 아래는 인터뷰 답변을 글로 읽고 쓰는 비공식 자체 연습이며 점수를 예측하지 않습니다. 이번에는 가정 질문을 다룹니다. ① If you had ..., what would you do? 처럼 질문이 가정이면 답도 If + 과거형, would + 동사원형으로 맞춥니다. ② 첫 문장에서 질문에 바로 답합니다(I would join ...). ③ There are two reasons. First, ... Second, ... 로 이유를 정리합니다. ④ For example, ... 로 짧은 구체적 예시를 더합니다.",
+    "common_mistake_ko": "가정 질문에 If I will have time 처럼 will 을 쓰는 실수 → If I had time, I would ... / 질문에 답하지 않고 일반론만 말하는 실수. / 예시를 이유로 착각하는 실수."
+   },
+   "vocabulary": [
+    {
+     "word": "improve",
+     "part_of_speech": "동사",
+     "meaning_ko": "향상시키다",
+     "example_en": "Clubs can improve your speaking skills.",
+     "example_ko": "동아리는 말하기 실력을 향상시킬 수 있어요."
+    },
+    {
+     "word": "benefit",
+     "part_of_speech": "명사",
+     "meaning_ko": "이점, 도움",
+     "example_en": "One benefit of the club is free practice.",
+     "example_ko": "그 동아리의 이점 하나는 무료 연습이에요."
+    },
+    {
+     "word": "flexible",
+     "part_of_speech": "형용사",
+     "meaning_ko": "융통성 있는, 유연한",
+     "example_en": "The club has a flexible schedule.",
+     "example_ko": "그 동아리는 일정이 유연해요."
+    },
+    {
+     "word": "budget",
+     "part_of_speech": "명사",
+     "meaning_ko": "예산",
+     "example_en": "The club has a small budget.",
+     "example_ko": "그 동아리는 예산이 적어요."
+    },
+    {
+     "word": "challenge",
+     "part_of_speech": "명사",
+     "meaning_ko": "어려운 도전, 과제",
+     "example_en": "Speaking in public is a challenge for me.",
+     "example_ko": "사람들 앞에서 말하는 것은 나에게 어려운 일이에요."
+    },
+    {
+     "word": "whenever",
+     "part_of_speech": "접속사",
+     "meaning_ko": "~할 때마다",
+     "example_en": "Whenever I have time, I take photos.",
+     "example_ko": "시간이 있을 때마다 나는 사진을 찍어요."
+    }
+   ],
+   "examples": [
+    {
+     "en": "If you had more free time, what would you do?",
+     "ko": "시간이 더 있다면 무엇을 하겠느냐는 가정 질문이에요."
+    },
+    {
+     "en": "I would join the photography club.",
+     "ko": "나는 사진 동아리에 가입하겠어요."
+    },
+    {
+     "en": "There are two reasons.",
+     "ko": "이유는 두 가지예요."
+    },
+    {
+     "en": "First, I could learn new skills from older students.",
+     "ko": "첫째, 선배들에게 새로운 기술을 배울 수 있어요."
+    },
+    {
+     "en": "Second, I could make friends outside my major.",
+     "ko": "둘째, 전공 밖의 친구를 사귈 수 있어요."
+    },
+    {
+     "en": "For example, I met a student from the art department.",
+     "ko": "예를 들어 미술학과 학생을 만났어요."
+    },
+    {
+     "en": "If I had a car, I would drive to campus.",
+     "ko": "차가 있다면 학교까지 운전해서 가겠어요."
+    },
+    {
+     "en": "If I joined, I would also take photos for the school newspaper.",
+     "ko": "가입한다면 학교 신문에 실을 사진도 찍겠어요."
+    },
+    {
+     "en": "If I were the class president, I would start a study group.",
+     "ko": "내가 반장이라면 스터디 그룹을 만들겠어요."
+    }
+   ],
+   "questions": [
+    {
+     "type": "single_choice",
+     "stem": "인터뷰 답변(글로 읽는 연습): Interviewer: 'If you had more free time during the semester, what would you do with it?' Student: 'If I had more free time, I would join the photography club. There are two reasons. First, I could learn new skills from older students. Second, I could make friends outside my major. For example, last month I went to one club event, and I met a student from the art department. If I joined, I would also take photos for the school newspaper.' — 인터뷰어가 묻는 것은?",
+     "choices": [
+      "What the student would do with more free time",
+      "Where the student studied last year",
+      "How much the club costs",
+      "Who the club president is"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "If you had more free time ... what would you do with it? 가 질문입니다.",
+     "error_tag": "interview-topic",
+     "id": "TOEFL-053-Q1"
+    },
+    {
+     "type": "single_choice",
+     "stem": "인터뷰 답변(글로 읽는 연습): Interviewer: 'If you had more free time during the semester, what would you do with it?' Student: 'If I had more free time, I would join the photography club. There are two reasons. First, I could learn new skills from older students. Second, I could make friends outside my major. For example, last month I went to one club event, and I met a student from the art department. If I joined, I would also take photos for the school newspaper.' — According to the student, what is the first reason for joining the club?",
+     "choices": [
+      "She could learn new skills from older students.",
+      "She could make friends outside her major.",
+      "She could take photos for the newspaper.",
+      "She could meet the art teacher."
+     ],
+     "answer_index": 0,
+     "explanation_ko": "First, I could learn new skills from older students 가 첫 번째 이유입니다. 전공 밖 친구는 두 번째 이유입니다.",
+     "error_tag": "interview-detail",
+     "id": "TOEFL-053-Q2"
+    },
+    {
+     "type": "single_choice",
+     "stem": "인터뷰 답변(글로 읽는 연습): Interviewer: 'If you had more free time during the semester, what would you do with it?' Student: 'If I had more free time, I would join the photography club. There are two reasons. First, I could learn new skills from older students. Second, I could make friends outside my major. For example, last month I went to one club event, and I met a student from the art department. If I joined, I would also take photos for the school newspaper.' — Why does the student mention a student from the art department?",
+     "choices": [
+      "To give an example of making friends outside her major",
+      "To introduce a third reason",
+      "To complain about the club",
+      "To say the club is too far away"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "For example 뒤의 이야기는 두 번째 이유(전공 밖 친구)를 뒷받침하는 예시입니다.",
+     "error_tag": "speaker-purpose",
+     "id": "TOEFL-053-Q3"
+    },
+    {
+     "type": "single_choice",
+     "stem": "인터뷰 답변(글로 읽는 연습): Interviewer: 'If you had more free time during the semester, what would you do with it?' Student: 'If I had more free time, I would join the photography club. There are two reasons. First, I could learn new skills from older students. Second, I could make friends outside my major. For example, last month I went to one club event, and I met a student from the art department. If I joined, I would also take photos for the school newspaper.' — What would the student also do if she joined the club?",
+     "choices": [
+      "Take photos for the school newspaper",
+      "Become the club president",
+      "Move to the art department",
+      "Buy a new camera"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "If I joined, I would also take photos for the school newspaper 에서 확인할 수 있습니다.",
+     "error_tag": "interview-detail",
+     "id": "TOEFL-053-Q4"
+    },
+    {
+     "type": "typing",
+     "stem": "인터뷰 답변(글로 읽는 연습): Interviewer: 'If you had more free time during the semester, what would you do with it?' Student: 'If I had more free time, I would join the photography club. There are two reasons. First, I could learn new skills from older students. Second, I could make friends outside my major. For example, last month I went to one club event, and I met a student from the art department. If I joined, I would also take photos for the school newspaper.' — 빈칸에 알맞은 한 단어를 쓰세요(지문 속 단어): If I had more free time, I ___ join the photography club.",
+     "answer_text": "would",
+     "accepted_answers": [
+      "would"
+     ],
+     "explanation_ko": "가정 질문에는 would + 동사원형으로 답합니다.",
+     "error_tag": "interview-detail",
+     "id": "TOEFL-053-Q5"
+    },
+    {
+     "type": "typing",
+     "stem": "인터뷰 답변(글로 읽는 연습): Interviewer: 'If you had more free time during the semester, what would you do with it?' Student: 'If I had more free time, I would join the photography club. There are two reasons. First, I could learn new skills from older students. Second, I could make friends outside my major. For example, last month I went to one club event, and I met a student from the art department. If I joined, I would also take photos for the school newspaper.' — 빈칸에 알맞은 한 단어를 쓰세요(지문 속 단어): If I ___ more free time, I would join the photography club. (have 의 과거형)",
+     "answer_text": "had",
+     "accepted_answers": [
+      "had"
+     ],
+     "explanation_ko": "If + 과거형(had), would + 동사원형 구조입니다.",
+     "error_tag": "interview-detail",
+     "id": "TOEFL-053-Q6"
+    }
+   ],
+   "output_task": {
+    "prompt_ko": "If you had a free day, what would you do? 질문에 would 로 답하고 First / Second 이유 두 가지를 영어로 써 보세요.",
+    "example_answer_en": "If I had a free day, I would go hiking. First, I could enjoy fresh air. Second, I could forget my stress.",
+    "note_ko": "예시 정답만 가능한 것은 아닙니다."
+   },
+   "publish_date": "2026-12-15",
+   "estimated_minutes": 15,
+   "content_kind": "original_practice",
+   "review_status": "draft",
+   "revision": {
+    "version": 1,
+    "last_revised": "2026-12-15"
+   }
   }
  ]
 }
