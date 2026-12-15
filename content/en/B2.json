@@ -11610,6 +11610,205 @@
     "version": 1,
     "last_revised": "2026-12-15"
    }
+  },
+  {
+   "id": "B2-060",
+   "level": "B2",
+   "track": "general",
+   "day": 60,
+   "title_ko": "원인과 결과: due to / owing to / because of / lead to / result in / result from",
+   "objective_ko": "원인과 결과를 나타내는 전치사구와 동사를 방향에 맞게 구별해 쓴다.",
+   "reference_sources": [
+    {
+     "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2",
+     "publisher": "British Council",
+     "supports": "문법 학습 주제",
+     "checked_at": "2026-12-16"
+    }
+   ],
+   "grammar": {
+    "explanation_ko": "① 원인을 명사(구)로 말할 때는 because of / due to / owing to + 명사: The flight was delayed because of heavy fog. 절이 오면 because + 주어 + 동사 입니다. ② 원인 → 결과 방향 동사: A leads to B, A results in B, A causes B, A contributes to B. ③ 결과 → 원인 방향 동사: B results from A, B stems from A, B is caused by A, B is due to A. ④ as a result of + 명사(구)는 '~의 결과로', as a result, + 절 / consequently 는 앞 내용의 결과를 이끕니다. ⑤ contribute to 의 to 는 전치사라 뒤에 명사나 -ing 가 옵니다.",
+    "common_mistake_ko": "Because of he was ill(X) → Because he was ill / Because of his illness(O). A results in B 와 B results from A 의 방향을 뒤바꾸지 마세요: Stress results from headaches(X: 원인과 결과 거꾸로)."
+   },
+   "vocabulary": [
+    {
+     "word": "consequence",
+     "part_of_speech": "명사",
+     "meaning_ko": "결과, 영향",
+     "example_en": "The decision had serious consequences.",
+     "example_ko": "그 결정은 심각한 결과를 낳았어요."
+    },
+    {
+     "word": "factor",
+     "part_of_speech": "명사",
+     "meaning_ko": "요인",
+     "example_en": "Several factors contributed to the company's success.",
+     "example_ko": "여러 요인이 회사의 성공에 기여했어요."
+    },
+    {
+     "word": "trigger",
+     "part_of_speech": "동사",
+     "meaning_ko": "일으키다, 촉발하다",
+     "example_en": "The news triggered a wave of protests.",
+     "example_ko": "그 소식이 항의의 물결을 촉발했어요."
+    },
+    {
+     "word": "outcome",
+     "part_of_speech": "명사",
+     "meaning_ko": "결과, 성과",
+     "example_en": "The outcome of the survey surprised everyone.",
+     "example_ko": "설문 조사 결과는 모두를 놀라게 했어요."
+    },
+    {
+     "word": "attribute",
+     "part_of_speech": "동사",
+     "meaning_ko": "~의 탓·덕으로 돌리다",
+     "example_en": "She attributes her success to hard work.",
+     "example_ko": "그녀는 자신의 성공을 노력 덕이라고 봐요."
+    },
+    {
+     "word": "contribute",
+     "part_of_speech": "동사",
+     "meaning_ko": "기여하다, 한몫하다",
+     "example_en": "Regular exercise can contribute to better health.",
+     "example_ko": "규칙적인 운동은 건강 증진에 기여할 수 있어요."
+    }
+   ],
+   "examples": [
+    {
+     "en": "The flight was delayed because of heavy fog.",
+     "ko": "짙은 안개 때문에 항공편이 지연됐어요."
+    },
+    {
+     "en": "Due to the storm, the match was postponed.",
+     "ko": "폭풍 때문에 경기가 연기됐어요."
+    },
+    {
+     "en": "The accident was caused by a faulty brake.",
+     "ko": "그 사고는 결함 있는 브레이크 때문에 일어났어요."
+    },
+    {
+     "en": "Poor sleep can lead to a lack of concentration.",
+     "ko": "수면 부족은 집중력 저하로 이어질 수 있어요."
+    },
+    {
+     "en": "The new policy resulted in a sharp fall in costs.",
+     "ko": "새 정책은 비용의 급격한 감소를 가져왔어요."
+    },
+    {
+     "en": "Many of her problems stem from a lack of confidence.",
+     "ko": "그녀의 문제 중 많은 것은 자신감 부족에서 비롯돼요."
+    },
+    {
+     "en": "Several factors contributed to the company's success.",
+     "ko": "여러 요인이 회사의 성공에 기여했어요."
+    },
+    {
+     "en": "As a result of the strike, hundreds of trains were canceled.",
+     "ko": "파업의 결과로 수백 대의 열차가 취소됐어요."
+    },
+    {
+     "en": "Owing to a staff shortage, the museum closed early.",
+     "ko": "직원 부족 때문에 박물관이 일찍 문을 닫았어요."
+    },
+    {
+     "en": "The outcome of the survey surprised everyone.",
+     "ko": "설문 조사 결과는 모두를 놀라게 했어요."
+    }
+   ],
+   "questions": [
+    {
+     "type": "single_choice",
+     "stem": "The concert was canceled ___ the bad weather.",
+     "choices": [
+      "because",
+      "although",
+      "because of",
+      "so that"
+     ],
+     "answer_index": 2,
+     "explanation_ko": "뒤에 명사구(the bad weather)가 오므로 because of 입니다.",
+     "error_tag": "because-of",
+     "id": "B2-060-Q1"
+    },
+    {
+     "type": "single_choice",
+     "stem": "Heavy traffic ___ a long delay. (원인: heavy traffic / 결과: a long delay)",
+     "choices": [
+      "stemmed from",
+      "resulted in",
+      "was due",
+      "resulted from"
+     ],
+     "answer_index": 1,
+     "explanation_ko": "원인 → 결과 방향은 resulted in 입니다.",
+     "error_tag": "result-direction",
+     "id": "B2-060-Q2"
+    },
+    {
+     "type": "single_choice",
+     "stem": "'Stress causes headaches.' 와 같은 뜻의 문장은?",
+     "choices": [
+      "Stress results from headaches.",
+      "Headaches lead to stress.",
+      "Headaches result from stress.",
+      "Stress is caused by headaches."
+     ],
+     "answer_index": 2,
+     "explanation_ko": "원인은 stress, 결과는 headaches 이므로 Headaches result from stress 입니다. 나머지는 방향이 반대입니다.",
+     "error_tag": "result-direction",
+     "id": "B2-060-Q3"
+    },
+    {
+     "type": "single_choice",
+     "stem": "다음 중 어법상 틀린 문장은?",
+     "choices": [
+      "Because he was ill, he stayed home.",
+      "Because of his illness, he stayed home.",
+      "Because of he was ill, he stayed home.",
+      "Due to his illness, he stayed home."
+     ],
+     "answer_index": 2,
+     "explanation_ko": "because of 뒤에는 절이 아니라 명사(구)가 옵니다.",
+     "error_tag": "because-of-clause",
+     "id": "B2-060-Q4"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 알맞은 한 단어(전치사)를 쓰세요: Regular exercise can contribute ___ better health.",
+     "answer_text": "to",
+     "accepted_answers": [
+      "to"
+     ],
+     "explanation_ko": "contribute to + 명사 입니다. 이때 to 는 전치사입니다.",
+     "error_tag": "contribute-to",
+     "id": "B2-060-Q5"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 알맞은 한 단어를 쓰세요 (d로 시작): Her success was ___ to years of hard work.",
+     "answer_text": "due",
+     "accepted_answers": [
+      "due"
+     ],
+     "explanation_ko": "be due to + 명사: ~ 덕분(때문)이다.",
+     "error_tag": "due-to",
+     "id": "B2-060-Q6"
+    }
+   ],
+   "output_task": {
+    "prompt_ko": "because of 또는 due to 로 원인을, result in 또는 lead to 로 결과를 써서 영어 두 문장을 써 보세요.",
+    "example_answer_en": "Heavy snow led to long delays. The trains were late due to the snow.",
+    "note_ko": "예시 정답만 가능한 것은 아닙니다."
+   },
+   "publish_date": "2026-12-16",
+   "estimated_minutes": 15,
+   "content_kind": "original_practice",
+   "review_status": "draft",
+   "revision": {
+    "version": 1,
+    "last_revised": "2026-12-16"
+   }
   }
  ]
 }

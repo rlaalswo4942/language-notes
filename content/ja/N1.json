@@ -12871,6 +12871,224 @@
    "content_status": "draft",
    "schema_validation": "passed",
    "editor_note_ko": "AI 초안: 자동 형식 검사만 통과, 언어 교육자 검수 전. 단계 구분은 사이트 자체 기준이며 JLPT 공식 목록이 아님."
+  },
+  {
+   "id": "JP-N1-60",
+   "day_index": 60,
+   "week_index": 9,
+   "level": "N1",
+   "unit_id": "N1-W09",
+   "lesson_type": "new",
+   "title_ko": "〜に足{た}る: ~할 만한 (가치가 있는)",
+   "objective_ko": "〜に足る 로 ‘~할 만한 가치가 충분히 있다’는 평가를 말한다.",
+   "estimated_minutes": 15,
+   "prerequisite_lesson_ids": [
+    "JP-N1-59"
+   ],
+   "explanation_ko": "동사 사전형·명사 + に足{た}る 는 ‘~할 만한 가치가 있다, 충분히 ~할 수 있다’는 뜻의 문어체적 표현입니다: 彼{かれ}は信頼{しんらい}するに足{た}る人物{じんぶつ}だ。 信頼する·尊敬する·信じる·評価する·称賛する 처럼 가치를 판단하는 동사와 함께 쓰이고, 뒤에 명사를 이어(〜に足る 人物·根拠·データ) 수식하는 형태가 많습니다. 부정형은 〜に足りない 이며, 取{と}るに足{た}りない(하찮은)처럼 관용구로 굳은 말도 있습니다. 회화보다 글·연설·논문에서 자주 보입니다.",
+   "usage_notes": [
+    "V(사전형) / N + に足る: ~할 만한 가치가 있다.",
+    "信頼する·尊敬する·信じる·評価する 같은 가치 판단 동사와 잘 어울린다.",
+    "〜に足る + 명사 형태로 명사를 수식하는 용법이 많다.",
+    "부정은 〜に足りない. 取るに足りない: 하찮은."
+   ],
+   "common_mistakes": [
+    "信頼{しんらい}したに足{た}る人物{じんぶつ}(X) → 信頼{しんらい}するに足{た}る人物{じんぶつ}(O) — 사전형에 붙인다",
+    "称賛{しょうさん}するを足{た}る(X) → 称賛{しょうさん}するに足{た}る(O) — 조사는 に",
+    "〜に足{た}る 를 ‘다리가 충분하다’로 읽지 않는다. 가치가 있다는 뜻의 문어 표현"
+   ],
+   "new_items": [
+    {
+     "kind": "word",
+     "text": "信頼{しんらい}",
+     "reading_kana": "しんらい",
+     "reading_romanized": "shinrai",
+     "meaning_ko": "신뢰",
+     "part_of_speech": "명사・する동사",
+     "id": "w-JP-N1-60-01"
+    },
+    {
+     "kind": "word",
+     "text": "根拠{こんきょ}",
+     "reading_kana": "こんきょ",
+     "reading_romanized": "konkyo",
+     "meaning_ko": "근거",
+     "part_of_speech": "명사",
+     "id": "w-JP-N1-60-02"
+    },
+    {
+     "kind": "word",
+     "text": "功績{こうせき}",
+     "reading_kana": "こうせき",
+     "reading_romanized": "kouseki",
+     "meaning_ko": "공적, 업적",
+     "part_of_speech": "명사",
+     "id": "w-JP-N1-60-03"
+    },
+    {
+     "kind": "word",
+     "text": "称賛{しょうさん}",
+     "reading_kana": "しょうさん",
+     "reading_romanized": "shousan",
+     "meaning_ko": "칭찬, 찬사",
+     "part_of_speech": "명사・する동사",
+     "id": "w-JP-N1-60-04"
+    },
+    {
+     "kind": "word",
+     "text": "尊敬{そんけい}",
+     "reading_kana": "そんけい",
+     "reading_romanized": "sonkei",
+     "meaning_ko": "존경",
+     "part_of_speech": "명사・する동사",
+     "id": "w-JP-N1-60-05"
+    },
+    {
+     "kind": "word",
+     "text": "引用{いんよう}",
+     "reading_kana": "いんよう",
+     "reading_romanized": "inyou",
+     "meaning_ko": "인용",
+     "part_of_speech": "명사・する동사",
+     "id": "w-JP-N1-60-06"
+    }
+   ],
+   "examples": [
+    {
+     "japanese": "彼{かれ}は信頼{しんらい}するに足{た}る人物{じんぶつ}だ。",
+     "meaning_ko": "그는 신뢰할 만한 인물이다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "この論文{ろんぶん}は、引用{いんよう}するに足{た}る内容{ないよう}を含{ふく}んでいる。",
+     "meaning_ko": "이 논문은 인용할 만한 내용을 담고 있다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "そのような噂{うわさ}には、信{しん}じるに足{た}る根拠{こんきょ}がない。",
+     "meaning_ko": "그런 소문에는 믿을 만한 근거가 없다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "彼{かれ}の功績{こうせき}は、称賛{しょうさん}するに足{た}るものだ。",
+     "meaning_ko": "그의 공적은 칭찬할 만한 것이다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "この調査{ちょうさ}では、結論{けつろん}を出{だ}すに足{た}るデータが集{あつ}まっていない。",
+     "meaning_ko": "이 조사에서는 결론을 낼 만한 데이터가 모이지 않았다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "取{と}るに足{た}りない問題{もんだい}で、時間{じかん}を無駄{むだ}にしたくない。",
+     "meaning_ko": "하찮은 문제로 시간을 낭비하고 싶지 않다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "彼{かれ}が語{かた}る経験{けいけん}は、耳{みみ}を傾{かたむ}けるに足{た}るものだった。",
+     "meaning_ko": "그가 이야기하는 경험은 귀를 기울일 만한 것이었다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "証拠{しょうこ}として採用{さいよう}するに足{た}る資料{しりょう}は、まだ見{み}つかっていない。",
+     "meaning_ko": "증거로 채택할 만한 자료는 아직 발견되지 않았다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "尊敬{そんけい}するに足{た}る先輩{せんぱい}に出会{であ}えたことは、幸運{こううん}だった。",
+     "meaning_ko": "존경할 만한 선배를 만난 것은 행운이었다.",
+     "explanation_ko": ""
+    }
+   ],
+   "exercises": [
+    {
+     "type": "single_choice",
+     "prompt_ko": "「彼{かれ}は信頼{しんらい}する（　）人物{じんぶつ}だ。」 ( )에 알맞은 것은?",
+     "options": [
+      "を足{た}る",
+      "に足{た}る",
+      "で足{た}る",
+      "が足{た}る"
+     ],
+     "answer_index": 1,
+     "explanation_ko": "‘~할 만한’은 〜に足る 입니다.",
+     "id": "JP-N1-60-Q1"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「そのような噂{うわさ}には、信{しん}じるに足{た}る根拠{こんきょ}がない」의 뜻으로 알맞은 것은?",
+     "options": [
+      "그런 소문에는 믿을 만한 근거가 없다",
+      "그런 소문은 믿어도 근거가 충분하다",
+      "그런 소문을 믿어서 근거가 없어졌다",
+      "그런 소문 때문에 근거가 늘었다"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "信じるに足る 는 ‘믿을 만한’입니다.",
+     "id": "JP-N1-60-Q2"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "〜に足る 를 올바르게 쓴 문장은?",
+     "options": [
+      "彼{かれ}の功績{こうせき}は、称賛{しょうさん}したに足{た}るものだ。",
+      "彼{かれ}の功績{こうせき}は、称賛{しょうさん}しないに足{た}るものだ。",
+      "彼{かれ}の功績{こうせき}は、称賛{しょうさん}するに足{た}るものだ。",
+      "彼{かれ}の功績{こうせき}は、称賛{しょうさん}するを足{た}るものだ。"
+     ],
+     "answer_index": 2,
+     "explanation_ko": "사전형 + に足る 형태입니다.",
+     "id": "JP-N1-60-Q3"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「根拠{こんきょ}」의 뜻은?",
+     "options": [
+      "공적",
+      "근거",
+      "인용",
+      "존경"
+     ],
+     "answer_index": 1,
+     "explanation_ko": "根拠 → こんきょ, ‘근거’입니다.",
+     "id": "JP-N1-60-Q4"
+    },
+    {
+     "type": "typing",
+     "prompt_ko": "「信頼{しんらい}」를 로마자로 입력하세요.",
+     "answer_text": "shinrai",
+     "accepted_answers": [
+      "shinrai",
+      "sinrai"
+     ],
+     "explanation_ko": "信頼 → しんらい(shinrai), ‘신뢰’입니다.",
+     "id": "JP-N1-60-Q5"
+    },
+    {
+     "type": "typing",
+     "prompt_ko": "「尊敬{そんけい}」를 로마자로 입력하세요.",
+     "answer_text": "sonkei",
+     "accepted_answers": [
+      "sonkei"
+     ],
+     "explanation_ko": "尊敬 → そんけい(sonkei), ‘존경’입니다.",
+     "id": "JP-N1-60-Q6"
+    }
+   ],
+   "review_offsets_days": [
+    1,
+    3,
+    7,
+    14,
+    30
+   ],
+   "source_refs": [
+    "JLPT_LEVELS",
+    "JLPT_FORMAT"
+   ],
+   "content_status": "draft",
+   "schema_validation": "passed",
+   "editor_note_ko": "AI 초안: 자동 형식 검사만 통과, 언어 교육자 검수 전. 단계 구분은 사이트 자체 기준이며 JLPT 공식 목록이 아님."
   }
  ]
 }

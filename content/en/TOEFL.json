@@ -10347,6 +10347,205 @@
     "version": 1,
     "last_revised": "2026-12-15"
    }
+  },
+  {
+   "id": "TOEFL-054",
+   "level": "TOEFL",
+   "track": "toefl",
+   "day": 54,
+   "title_ko": "TOEFL 2026 Read in Daily Life 5: 도서관 이용 안내에서 운영 시간·대출·예약 규칙 찾기",
+   "objective_ko": "안내문에서 허용·금지·기한·조건을 찾고, unless / at least / within 같은 표현을 정확히 해석한다.",
+   "reference_sources": [
+    {
+     "url": "https://www.ets.org/content/ets-org/language-master/ko/home/toefl/test-takers/ibt/about/content.html",
+     "publisher": "ETS",
+     "supports": "2026 형식 유형명",
+     "checked_at": "2026-12-16"
+    }
+   ],
+   "grammar": {
+    "explanation_ko": "Read in Daily Life는 2026-01-21 이후 TOEFL iBT Reading에 포함된 유형명입니다(비공식 자체 연습이며 점수를 예측하지 않습니다). 규칙 안내문은 ① 소제목(Hours, Borrowing, Late fees, Study rooms)으로 질문이 묻는 부분을 먼저 찾고 ② 숫자(5 books, 14 days, 15 minutes)가 무엇에 붙어 있는지 확인하고 ③ unless(~하지 않는 한), at least(적어도), within(~ 이내에), is not allowed(금지), is permitted(허용), is waived(면제) 같은 조건 표현을 따로 읽는 순서로 풉니다. 대상이 undergraduate 인지 graduate 인지에 따라 숫자가 다릅니다.",
+    "common_mistake_ko": "graduate 학생의 5권(undergraduate)과 10권을 섞는 실수 / 대출 기간(14일·28일)을 권수로 읽는 실수 / waived(면제)를 '부과된다'로 읽는 실수 / not allowed(금지)와 permitted(허용)를 뒤바꾸는 실수."
+   },
+   "vocabulary": [
+    {
+     "word": "renew",
+     "part_of_speech": "동사",
+     "meaning_ko": "갱신하다, 연장하다",
+     "example_en": "Books may be renewed once online.",
+     "example_ko": "책은 온라인으로 한 번 연장할 수 있어요."
+    },
+    {
+     "word": "overdue",
+     "part_of_speech": "형용사",
+     "meaning_ko": "기한이 지난, 연체된",
+     "example_en": "The fee is $0.25 per day for each overdue book.",
+     "example_ko": "연체된 책 한 권당 하루 0.25달러예요."
+    },
+    {
+     "word": "waive",
+     "part_of_speech": "동사",
+     "meaning_ko": "(요금·규칙을) 면제하다",
+     "example_en": "Late fees are waived during winter break.",
+     "example_ko": "겨울 방학 동안 연체료는 면제돼요."
+    },
+    {
+     "word": "reservation",
+     "part_of_speech": "명사",
+     "meaning_ko": "예약",
+     "example_en": "Please arrive within 15 minutes of your reservation time.",
+     "example_ko": "예약 시간 15분 이내에 도착해 주세요."
+    },
+    {
+     "word": "permit",
+     "part_of_speech": "동사",
+     "meaning_ko": "허용하다",
+     "example_en": "Covered drinks are permitted in study rooms.",
+     "example_ko": "뚜껑 있는 음료는 스터디룸에서 허용돼요."
+    },
+    {
+     "word": "undergraduate",
+     "part_of_speech": "명사",
+     "meaning_ko": "학부생",
+     "example_en": "Undergraduate students may borrow up to five books.",
+     "example_ko": "학부생은 최대 다섯 권을 빌릴 수 있어요."
+    }
+   ],
+   "examples": [
+    {
+     "en": "The library is closed on weekends.",
+     "ko": "도서관은 주말에 문을 닫아요."
+    },
+    {
+     "en": "Undergraduate students may borrow up to five books for 14 days.",
+     "ko": "학부생은 최대 다섯 권을 14일 동안 빌릴 수 있어요."
+    },
+    {
+     "en": "Graduate students may borrow up to ten books for 28 days.",
+     "ko": "대학원생은 최대 열 권을 28일 동안 빌릴 수 있어요."
+    },
+    {
+     "en": "Books may be renewed once online.",
+     "ko": "책은 온라인으로 한 번 연장할 수 있어요."
+    },
+    {
+     "en": "A book cannot be renewed if another student has requested it.",
+     "ko": "다른 학생이 신청한 책은 연장할 수 없어요."
+    },
+    {
+     "en": "The late fee is $0.25 per day for each overdue book.",
+     "ko": "연체료는 연체된 책 한 권당 하루 0.25달러예요."
+    },
+    {
+     "en": "Late fees are waived during winter break.",
+     "ko": "겨울 방학 동안 연체료는 면제돼요."
+    },
+    {
+     "en": "Reserve a study room at least one day in advance.",
+     "ko": "스터디룸은 적어도 하루 전에 예약하세요."
+    },
+    {
+     "en": "Food is not allowed in study rooms.",
+     "ko": "스터디룸에서는 음식이 허용되지 않아요."
+    },
+    {
+     "en": "Covered drinks are permitted.",
+     "ko": "뚜껑 있는 음료는 허용돼요."
+    }
+   ],
+   "questions": [
+    {
+     "type": "single_choice",
+     "stem": "Hillside University Library — Winter Break Notice\nHours: Monday–Friday, 9:00 a.m.–5:00 p.m. The library is closed on Saturdays, Sundays, and from December 24 to January 1.\nBorrowing: Undergraduate students may borrow up to 5 books for 14 days. Graduate students may borrow up to 10 books for 28 days. Books may be renewed once online, unless another student has requested them.\nLate fees: $0.25 per day for each overdue book. Late fees are waived during winter break.\nStudy rooms: Reserve a room at least one day in advance. A room must be released if no one arrives within 15 minutes of the reservation time. Food is not allowed in study rooms, but covered drinks are permitted.\n\nWhen is the library closed?",
+     "choices": [
+      "Only on Sundays",
+      "On weekends and from December 24 to January 1",
+      "Every evening after 3:00 p.m.",
+      "Only during exam week"
+     ],
+     "answer_index": 1,
+     "explanation_ko": "Saturdays, Sundays, and from December 24 to January 1 에 문을 닫습니다.",
+     "error_tag": "rules-detail",
+     "id": "TOEFL-054-Q1"
+    },
+    {
+     "type": "single_choice",
+     "stem": "Hillside University Library — Winter Break Notice\nHours: Monday–Friday, 9:00 a.m.–5:00 p.m. The library is closed on Saturdays, Sundays, and from December 24 to January 1.\nBorrowing: Undergraduate students may borrow up to 5 books for 14 days. Graduate students may borrow up to 10 books for 28 days. Books may be renewed once online, unless another student has requested them.\nLate fees: $0.25 per day for each overdue book. Late fees are waived during winter break.\nStudy rooms: Reserve a room at least one day in advance. A room must be released if no one arrives within 15 minutes of the reservation time. Food is not allowed in study rooms, but covered drinks are permitted.\n\nHow many books may a graduate student borrow?",
+     "choices": [
+      "5",
+      "14",
+      "10",
+      "28"
+     ],
+     "answer_index": 2,
+     "explanation_ko": "Graduate students may borrow up to 10 books 입니다. 14·28 은 일수입니다.",
+     "error_tag": "rules-number",
+     "id": "TOEFL-054-Q2"
+    },
+    {
+     "type": "single_choice",
+     "stem": "Hillside University Library — Winter Break Notice\nHours: Monday–Friday, 9:00 a.m.–5:00 p.m. The library is closed on Saturdays, Sundays, and from December 24 to January 1.\nBorrowing: Undergraduate students may borrow up to 5 books for 14 days. Graduate students may borrow up to 10 books for 28 days. Books may be renewed once online, unless another student has requested them.\nLate fees: $0.25 per day for each overdue book. Late fees are waived during winter break.\nStudy rooms: Reserve a room at least one day in advance. A room must be released if no one arrives within 15 minutes of the reservation time. Food is not allowed in study rooms, but covered drinks are permitted.\n\nWhat must happen if no one arrives within 15 minutes of a study room reservation?",
+     "choices": [
+      "The student pays a late fee.",
+      "The reservation is renewed.",
+      "Food is allowed in the room.",
+      "The room must be released."
+     ],
+     "answer_index": 3,
+     "explanation_ko": "A room must be released if no one arrives within 15 minutes 입니다.",
+     "error_tag": "rules-condition",
+     "id": "TOEFL-054-Q3"
+    },
+    {
+     "type": "single_choice",
+     "stem": "Hillside University Library — Winter Break Notice\nHours: Monday–Friday, 9:00 a.m.–5:00 p.m. The library is closed on Saturdays, Sundays, and from December 24 to January 1.\nBorrowing: Undergraduate students may borrow up to 5 books for 14 days. Graduate students may borrow up to 10 books for 28 days. Books may be renewed once online, unless another student has requested them.\nLate fees: $0.25 per day for each overdue book. Late fees are waived during winter break.\nStudy rooms: Reserve a room at least one day in advance. A room must be released if no one arrives within 15 minutes of the reservation time. Food is not allowed in study rooms, but covered drinks are permitted.\n\nWhich of the following is NOT allowed in a study room?",
+     "choices": [
+      "Food",
+      "A covered drink",
+      "A reservation made one day ahead",
+      "Arriving on time"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "Food is not allowed in study rooms 입니다. 나머지는 허용되거나 규칙에 맞는 행동입니다.",
+     "error_tag": "rules-not",
+     "id": "TOEFL-054-Q4"
+    },
+    {
+     "type": "typing",
+     "stem": "Hillside University Library — Winter Break Notice\nHours: Monday–Friday, 9:00 a.m.–5:00 p.m. The library is closed on Saturdays, Sundays, and from December 24 to January 1.\nBorrowing: Undergraduate students may borrow up to 5 books for 14 days. Graduate students may borrow up to 10 books for 28 days. Books may be renewed once online, unless another student has requested them.\nLate fees: $0.25 per day for each overdue book. Late fees are waived during winter break.\nStudy rooms: Reserve a room at least one day in advance. A room must be released if no one arrives within 15 minutes of the reservation time. Food is not allowed in study rooms, but covered drinks are permitted.\n\n빈칸에 알맞은 한 단어를 쓰세요(지문 속 단어): Books may be renewed ___ online, unless another student has requested them.",
+     "answer_text": "once",
+     "accepted_answers": [
+      "once"
+     ],
+     "explanation_ko": "Books may be renewed once online 입니다. 연장은 한 번만 가능합니다.",
+     "error_tag": "rules-detail",
+     "id": "TOEFL-054-Q5"
+    },
+    {
+     "type": "typing",
+     "stem": "Hillside University Library — Winter Break Notice\nHours: Monday–Friday, 9:00 a.m.–5:00 p.m. The library is closed on Saturdays, Sundays, and from December 24 to January 1.\nBorrowing: Undergraduate students may borrow up to 5 books for 14 days. Graduate students may borrow up to 10 books for 28 days. Books may be renewed once online, unless another student has requested them.\nLate fees: $0.25 per day for each overdue book. Late fees are waived during winter break.\nStudy rooms: Reserve a room at least one day in advance. A room must be released if no one arrives within 15 minutes of the reservation time. Food is not allowed in study rooms, but covered drinks are permitted.\n\n빈칸에 알맞은 한 단어를 쓰세요(지문 속 단어): Late fees are ___ during winter break.",
+     "answer_text": "waived",
+     "accepted_answers": [
+      "waived"
+     ],
+     "explanation_ko": "waived 는 '면제된'이라는 뜻입니다.",
+     "error_tag": "rules-vocab",
+     "id": "TOEFL-054-Q6"
+    }
+   ],
+   "output_task": {
+    "prompt_ko": "도서관이나 학교 시설의 이용 규칙을 may / must / is not allowed 중 하나 이상으로 영어 두 문장으로 써 보세요.",
+    "example_answer_en": "Students may borrow five books. Food is not allowed in the library.",
+    "note_ko": "예시 정답만 가능한 것은 아닙니다."
+   },
+   "publish_date": "2026-12-16",
+   "estimated_minutes": 15,
+   "content_kind": "original_practice",
+   "review_status": "draft",
+   "revision": {
+    "version": 1,
+    "last_revised": "2026-12-16"
+   }
   }
  ]
 }

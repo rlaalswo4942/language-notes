@@ -12924,6 +12924,228 @@
    "content_status": "draft",
    "schema_validation": "passed",
    "editor_note_ko": "AI 초안: 자동 형식 검사만 통과, 언어 교육자 검수 전. 단계 구분은 사이트 자체 기준이며 JLPT 공식 목록이 아님."
+  },
+  {
+   "id": "JP-N2-60",
+   "day_index": 60,
+   "week_index": 9,
+   "level": "N2",
+   "unit_id": "N2-W09",
+   "lesson_type": "new",
+   "title_ko": "〜ものがある: ~하는 면이 있다 (인상·평가)",
+   "objective_ko": "〜ものがある 로 대상에게서 느끼는 성질·인상을 ‘~하는 데가 있다’고 평가해 말한다.",
+   "estimated_minutes": 15,
+   "prerequisite_lesson_ids": [
+    "JP-N2-59"
+   ],
+   "explanation_ko": "〜ものがある 는 ‘~하는 데가 있다, ~한 면이 있다’라는 뜻으로, 말하는 사람이 느낀 인상이나 평가를 말합니다: 彼{かれ}の演奏{えんそう}には、聞{き}く人{ひと}の心{こころ}を動{うご}かすものがある。 접속은 동사·い형용사는 보통형(현재), な형용사는 な + ものがある 입니다. 「〜には 〜ものがある」 형태로 자주 쓰이고, 感動·驚き·魅力 같은 느낌을 나타내는 말과 어울립니다. 目{め}を見張{みは}るものがある(눈이 휘둥그레질 만한 면이 있다)는 자주 쓰는 관용적인 말입니다.",
+   "usage_notes": [
+    "V·い형 보통형 / な형 な + ものがある: ~하는 면이 있다.",
+    "〜には 〜ものがある 형태로 대상(には)을 먼저 말한다.",
+    "주관적인 인상·평가를 말하는 표현이며 객관적 사실 설명에는 쓰지 않는다.",
+    "目を見張るものがある·心を動かすものがある 같은 관용적인 말이 많다."
+   ],
+   "common_mistakes": [
+    "彼{かれ}の技術{ぎじゅつ}は目{め}を見張{みは}るものがある(X: 보통 に + は) → 彼{かれ}の技術{ぎじゅつ}には目{め}を見張{みは}るものがある(O)",
+    "もの 를 ‘물건’으로만 읽지 않는다. ここでは ‘느껴지는 어떤 면’ 이라는 추상적인 뜻",
+    "な형용사 뒤에는 な 를 쓴다: 感心{かんしん}させられるものがある"
+   ],
+   "new_items": [
+    {
+     "kind": "word",
+     "text": "熱意{ねつい}",
+     "reading_kana": "ねつい",
+     "reading_romanized": "netsui",
+     "meaning_ko": "열의",
+     "part_of_speech": "명사",
+     "id": "w-JP-N2-60-01"
+    },
+    {
+     "kind": "word",
+     "text": "技術{ぎじゅつ}",
+     "reading_kana": "ぎじゅつ",
+     "reading_romanized": "gijutsu",
+     "meaning_ko": "기술",
+     "part_of_speech": "명사",
+     "id": "w-JP-N2-60-02"
+    },
+    {
+     "kind": "word",
+     "text": "成長{せいちょう}",
+     "reading_kana": "せいちょう",
+     "reading_romanized": "seichou",
+     "meaning_ko": "성장",
+     "part_of_speech": "명사・する동사",
+     "id": "w-JP-N2-60-03"
+    },
+    {
+     "kind": "word",
+     "text": "目覚{めざ}ましい",
+     "reading_kana": "めざましい",
+     "reading_romanized": "mezamashii",
+     "meaning_ko": "눈부시다, 놀랍다",
+     "part_of_speech": "い형용사",
+     "id": "w-JP-N2-60-04"
+    },
+    {
+     "kind": "word",
+     "text": "見張{みは}る",
+     "reading_kana": "みはる",
+     "reading_romanized": "miharu",
+     "meaning_ko": "(눈을) 크게 뜨다, 망보다",
+     "part_of_speech": "동사",
+     "id": "w-JP-N2-60-05"
+    },
+    {
+     "kind": "word",
+     "text": "感心{かんしん}",
+     "reading_kana": "かんしん",
+     "reading_romanized": "kanshin",
+     "meaning_ko": "감탄·감복",
+     "part_of_speech": "명사・する동사",
+     "id": "w-JP-N2-60-06"
+    }
+   ],
+   "examples": [
+    {
+     "japanese": "彼{かれ}の演奏{えんそう}には、聞{き}く人{ひと}の心{こころ}を動{うご}かすものがある。",
+     "meaning_ko": "그의 연주에는 듣는 사람의 마음을 움직이는 데가 있다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "この小説{しょうせつ}には、読{よ}む人{ひと}を引{ひ}きつけるものがある。",
+     "meaning_ko": "이 소설에는 읽는 사람을 끌어당기는 데가 있다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "彼女{かのじょ}の言葉{ことば}には、考{かんが}えさせられるものがある。",
+     "meaning_ko": "그녀의 말에는 생각하게 만드는 데가 있다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "この絵{え}には、見{み}る人{ひと}を落{お}ち着{つ}かせるものがある。",
+     "meaning_ko": "이 그림에는 보는 사람을 차분하게 하는 데가 있다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "新人{しんじん}ながら、彼{かれ}の技術{ぎじゅつ}には目{め}を見張{みは}るものがある。",
+     "meaning_ko": "신인이지만 그의 기술에는 눈이 휘둥그레질 만한 데가 있다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "若{わか}い人{ひと}の熱意{ねつい}には、感心{かんしん}させられるものがある。",
+     "meaning_ko": "젊은 사람의 열의에는 감탄하게 되는 데가 있다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "この町{まち}の変化{へんか}には、驚{おどろ}くべきものがある。",
+     "meaning_ko": "이 도시의 변화에는 놀랄 만한 데가 있다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "彼{かれ}の話{はなし}には、聞{き}いていて胸{むね}に迫{せま}るものがある。",
+     "meaning_ko": "그의 이야기에는 듣고 있으면 가슴에 와닿는 데가 있다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "その選手{せんしゅ}の成長{せいちょう}には、目覚{めざ}ましいものがある。",
+     "meaning_ko": "그 선수의 성장에는 눈부신 데가 있다.",
+     "explanation_ko": ""
+    }
+   ],
+   "exercises": [
+    {
+     "type": "single_choice",
+     "prompt_ko": "「彼女{かのじょ}の歌{うた}には、人{ひと}を感動{かんどう}させる（　）がある。」 ( )에 알맞은 것은?",
+     "options": [
+      "こと",
+      "わけ",
+      "もの",
+      "はず"
+     ],
+     "answer_index": 2,
+     "explanation_ko": "‘~하는 면이 있다’는 〜ものがある 입니다.",
+     "id": "JP-N2-60-Q1"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「新人{しんじん}ながら、彼{かれ}の技術{ぎじゅつ}には目{め}を見張{みは}るものがある」의 뜻으로 알맞은 것은?",
+     "options": [
+      "신인이라서 기술이 부족하다",
+      "신인이지만 그의 기술에는 눈이 휘둥그레질 만한 데가 있다",
+      "신인이므로 기술을 가르쳐야 한다",
+      "신인인데 기술이 전혀 없다"
+     ],
+     "answer_index": 1,
+     "explanation_ko": "目を見張るものがある 는 감탄할 만한 면이 있다는 뜻입니다.",
+     "id": "JP-N2-60-Q2"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「感心{かんしん}」의 뜻은?",
+     "options": [
+      "관심",
+      "감정",
+      "감탄·감복",
+      "감동하여 울다"
+     ],
+     "answer_index": 2,
+     "explanation_ko": "感心 → かんしん, 훌륭하다고 느껴 감탄하는 것입니다. ‘관심’은 関心 입니다.",
+     "id": "JP-N2-60-Q3"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「熱意{ねつい}」의 뜻은?",
+     "options": [
+      "온도",
+      "열의",
+      "절약",
+      "열기구"
+     ],
+     "answer_index": 1,
+     "explanation_ko": "熱意 → ねつい, ‘열의’입니다.",
+     "id": "JP-N2-60-Q4"
+    },
+    {
+     "type": "typing",
+     "prompt_ko": "「技術{ぎじゅつ}」를 로마자로 입력하세요.",
+     "answer_text": "gijutsu",
+     "accepted_answers": [
+      "gijutsu",
+      "gizyutu",
+      "gijutu",
+      "gizyutsu"
+     ],
+     "explanation_ko": "技術 → ぎじゅつ(gijutsu), ‘기술’입니다.",
+     "id": "JP-N2-60-Q5"
+    },
+    {
+     "type": "typing",
+     "prompt_ko": "「成長{せいちょう}」를 로마자로 입력하세요.",
+     "answer_text": "seichou",
+     "accepted_answers": [
+      "seichou",
+      "seityou",
+      "seicho"
+     ],
+     "explanation_ko": "成長 → せいちょう(seichou), ‘성장’입니다.",
+     "id": "JP-N2-60-Q6"
+    }
+   ],
+   "review_offsets_days": [
+    1,
+    3,
+    7,
+    14,
+    30
+   ],
+   "source_refs": [
+    "JLPT_LEVELS",
+    "JLPT_FORMAT"
+   ],
+   "content_status": "draft",
+   "schema_validation": "passed",
+   "editor_note_ko": "AI 초안: 자동 형식 검사만 통과, 언어 교육자 검수 전. 단계 구분은 사이트 자체 기준이며 JLPT 공식 목록이 아님."
   }
  ]
 }

@@ -1,12 +1,12 @@
 {
  "courses": {
   "PRE-A1": 30,
-  "A1": 60,
-  "A2": 59,
-  "B1": 54,
-  "B2": 59,
-  "TOEIC": 53,
-  "TOEFL": 53
+  "A1": 61,
+  "A2": 60,
+  "B1": 55,
+  "B2": 60,
+  "TOEIC": 54,
+  "TOEFL": 54
  },
  "sources": false,
  "plus": [

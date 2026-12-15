@@ -13194,6 +13194,234 @@
    "content_status": "draft",
    "schema_validation": "passed",
    "editor_note_ko": "AI 초안: 자동 형식 검사만 통과, 언어 교육자 검수 전. 단계 구분은 사이트 자체 기준이며 JLPT 공식 목록이 아님."
+  },
+  {
+   "id": "JP-N5-61",
+   "day_index": 61,
+   "week_index": 9,
+   "level": "N5",
+   "unit_id": "N5-W09",
+   "lesson_type": "new",
+   "title_ko": "〜の 中{なか}で 一番{いちばん}: 가장 ~한 것 말하기",
+   "objective_ko": "「〜の 中で 〜が 一番 〜です」 로 여럿 중에서 가장 ~한 것을 묻고 답한다.",
+   "estimated_minutes": 15,
+   "prerequisite_lesson_ids": [
+    "JP-N5-60"
+   ],
+   "explanation_ko": "여럿 중에서 가장 ~한 것은 「범위 + の 中{なか}で + 〜が + 一番{いちばん} + 형용사·좋아함」으로 말합니다: 果物{くだもの}の 中{なか}で りんごが 一番{いちばん} 好{す}きです。 범위가 장소·단체이면 「日本{にほん}では」「クラスで」 처럼 で 를 씁니다. 묻는 말은 「何{なに}が 一番{いちばん} 好{す}きですか」「どこが 一番{いちばん} 寒{さむ}いですか」「だれが 一番{いちばん} 上手{じょうず}ですか」 처럼 의문사 + が 입니다. 一番 은 형용사 앞에 그대로 놓으며 い형용사의 형태는 바뀌지 않습니다.",
+   "usage_notes": [
+    "범위 + の 中で + 〜が 一番 〜です: ~ 중에서 ~가 가장 ~하다.",
+    "범위가 장소·단체이면 では·で: 日本では / クラスで.",
+    "묻는 말은 何が・どこが・だれが 一番 〜ですか.",
+    "一番 은 형용사·좋아함·잘함 표현 앞에 쓴다."
+   ],
+   "common_mistakes": [
+    "果物{くだもの}の 中{なか}に 何{なに}が 一番{いちばん} 好{す}きですか(X) → 果物{くだもの}の 中{なか}で(O) — 범위를 나타낼 때는 で",
+    "これを 一番{いちばん} 安{やす}いです(X) → これが 一番{いちばん} 安{やす}いです(O) — 비교되는 대상은 が",
+    "一番{いちばん} 安{やす}いです 의 형용사를 一番{いちばん} 安{やす}くです 로 바꾸지 않는다"
+   ],
+   "new_items": [
+    {
+     "kind": "word",
+     "text": "果物{くだもの}",
+     "reading_kana": "くだもの",
+     "reading_romanized": "kudamono",
+     "meaning_ko": "과일",
+     "part_of_speech": "명사",
+     "id": "w-JP-N5-61-01"
+    },
+    {
+     "kind": "word",
+     "text": "野菜{やさい}",
+     "reading_kana": "やさい",
+     "reading_romanized": "yasai",
+     "meaning_ko": "채소",
+     "part_of_speech": "명사",
+     "id": "w-JP-N5-61-02"
+    },
+    {
+     "kind": "word",
+     "text": "動物{どうぶつ}",
+     "reading_kana": "どうぶつ",
+     "reading_romanized": "doubutsu",
+     "meaning_ko": "동물",
+     "part_of_speech": "명사",
+     "id": "w-JP-N5-61-03"
+    },
+    {
+     "kind": "word",
+     "text": "料理{りょうり}",
+     "reading_kana": "りょうり",
+     "reading_romanized": "ryouri",
+     "meaning_ko": "요리, 음식",
+     "part_of_speech": "명사",
+     "id": "w-JP-N5-61-04"
+    },
+    {
+     "kind": "word",
+     "text": "歌{うた}",
+     "reading_kana": "うた",
+     "reading_romanized": "uta",
+     "meaning_ko": "노래",
+     "part_of_speech": "명사",
+     "id": "w-JP-N5-61-05"
+    },
+    {
+     "kind": "word",
+     "text": "一番{いちばん}",
+     "reading_kana": "いちばん",
+     "reading_romanized": "ichiban",
+     "meaning_ko": "가장, 제일",
+     "part_of_speech": "부사",
+     "id": "w-JP-N5-61-06"
+    }
+   ],
+   "examples": [
+    {
+     "japanese": "果物{くだもの}の 中{なか}で 何{なに}が 一番{いちばん} 好{す}きですか。",
+     "meaning_ko": "과일 중에서 무엇을 가장 좋아해요?",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "りんごが 一番{いちばん} 好{す}きです。",
+     "meaning_ko": "사과를 가장 좋아해요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "この 店{みせ}では これが 一番{いちばん} 安{やす}いです。",
+     "meaning_ko": "이 가게에서는 이것이 가장 싸요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "クラスで だれが 一番{いちばん} 日本語{にほんご}が 上手{じょうず}ですか。",
+     "meaning_ko": "반에서 누가 일본어를 가장 잘해요?",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "動物{どうぶつ}の 中{なか}で 犬{いぬ}が 一番{いちばん} 好{す}きです。",
+     "meaning_ko": "동물 중에서 개를 가장 좋아해요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "日本{にほん}では どこが 一番{いちばん} 寒{さむ}いですか。",
+     "meaning_ko": "일본에서는 어디가 가장 추워요?",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "北海道{ほっかいどう}が 一番{いちばん} 寒{さむ}いです。",
+     "meaning_ko": "홋카이도가 가장 추워요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "野菜{やさい}の 中{なか}で 何{なに}が 一番{いちばん} 好{す}きですか。",
+     "meaning_ko": "채소 중에서 무엇을 가장 좋아해요?",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "スポーツの 中{なか}で サッカーが 一番{いちばん} 好{す}きです。",
+     "meaning_ko": "스포츠 중에서 축구를 가장 좋아해요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "この 料理{りょうり}が 一番{いちばん} おいしいです。",
+     "meaning_ko": "이 요리가 가장 맛있어요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "どの 歌{うた}が 一番{いちばん} 好{す}きですか。",
+     "meaning_ko": "어느 노래를 가장 좋아해요?",
+     "explanation_ko": ""
+    }
+   ],
+   "exercises": [
+    {
+     "type": "single_choice",
+     "prompt_ko": "「果物{くだもの}の 中{なか}（　）何{なに}が 一番{いちばん} 好{す}きですか。」 ( )에 알맞은 것은?",
+     "options": [
+      "を",
+      "に",
+      "で",
+      "が"
+     ],
+     "answer_index": 2,
+     "explanation_ko": "여럿 중에서 고를 때 범위는 「〜の 中で」 로 말합니다.",
+     "id": "JP-N5-61-Q1"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "‘이 가게에서는 이것이 가장 싸요’를 일본어로 바르게 말한 것은?",
+     "options": [
+      "この 店{みせ}では これを 一番{いちばん} 安{やす}いです。",
+      "この 店{みせ}では これが 一番{いちばん} 安{やす}いです。",
+      "この 店{みせ}では これは 一番{いちばん}の 安{やす}いです。",
+      "この 店{みせ}では これが 一番{いちばん} 安{やす}く です。"
+     ],
+     "answer_index": 1,
+     "explanation_ko": "비교되는 대상은 が, 형용사는 そのまま 安いです 입니다.",
+     "id": "JP-N5-61-Q2"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「北海道{ほっかいどう}が 一番{いちばん} 寒{さむ}いです。」의 뜻으로 알맞은 것은?",
+     "options": [
+      "홋카이도가 가장 좋아요",
+      "홋카이도는 한 번도 춥지 않아요",
+      "홋카이도가 가장 추워요",
+      "홋카이도에 처음 가요"
+     ],
+     "answer_index": 2,
+     "explanation_ko": "一番 寒い 는 ‘가장 춥다’입니다.",
+     "id": "JP-N5-61-Q3"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「野菜{やさい}」의 뜻은?",
+     "options": [
+      "과일",
+      "동물",
+      "요리",
+      "채소"
+     ],
+     "answer_index": 3,
+     "explanation_ko": "野菜 → やさい, ‘채소’입니다.",
+     "id": "JP-N5-61-Q4"
+    },
+    {
+     "type": "typing",
+     "prompt_ko": "「果物{くだもの}」를 로마자로 입력하세요.",
+     "answer_text": "kudamono",
+     "accepted_answers": [
+      "kudamono"
+     ],
+     "explanation_ko": "果物 → くだもの(kudamono).",
+     "id": "JP-N5-61-Q5"
+    },
+    {
+     "type": "typing",
+     "prompt_ko": "「一番{いちばん}」을 로마자로 입력하세요.",
+     "answer_text": "ichiban",
+     "accepted_answers": [
+      "ichiban",
+      "itiban"
+     ],
+     "explanation_ko": "一番 → いちばん(ichiban).",
+     "id": "JP-N5-61-Q6"
+    }
+   ],
+   "review_offsets_days": [
+    1,
+    3,
+    7,
+    14,
+    30
+   ],
+   "source_refs": [
+    "JF_IRODORI",
+    "JLPT_LEVELS"
+   ],
+   "content_status": "draft",
+   "schema_validation": "passed",
+   "editor_note_ko": "AI 초안: 자동 형식 검사만 통과, 언어 교육자 검수 전. 단계 구분은 사이트 자체 기준이며 JLPT 공식 목록이 아님."
   }
  ]
 }
