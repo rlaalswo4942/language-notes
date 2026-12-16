@@ -11809,6 +11809,205 @@
     "version": 1,
     "last_revised": "2026-12-16"
    }
+  },
+  {
+   "id": "B2-061",
+   "level": "B2",
+   "track": "general",
+   "day": 61,
+   "title_ko": "헤징 표현: tend to / may / to some extent / It could be argued that — 단정을 피해 신중하게 쓰기",
+   "objective_ko": "주장을 지나치게 단정하지 않고 tend to, may, to some extent 등으로 정도와 가능성을 조절해 쓴다.",
+   "reference_sources": [
+    {
+     "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2",
+     "publisher": "British Council",
+     "supports": "문법 학습 주제",
+     "checked_at": "2026-12-17"
+    }
+   ],
+   "grammar": {
+    "explanation_ko": "학술 글쓰기와 토론에서는 모든 경우에 맞는 것처럼 단정하지 않고 정도를 조절합니다(헤징). ① tend to + 동사원형: 경향 — Young people tend to spend more time online. ② may / might / could, seem / appear to, probably / possibly: 가능성 — This may explain the result. ③ to some extent / to a certain degree / in most cases / generally / on the whole / by and large: 범위 한정 — The plan was successful to some extent. ④ It could be argued that ... / It is often said that ...: 주장을 완곡하게 제시. ⑤ 동사 강도: prove / show 대신 suggest / indicate 를 쓰면 증거를 과장하지 않습니다 — The data suggest that ...",
+    "common_mistake_ko": "This proves that all students learn faster online.(X: 지나친 단정) → This suggests that many students may learn faster online.(O) / People tends to prefer ...(X) → People tend to prefer ...(O) / to some extend(X) → to some extent(O)"
+   },
+   "vocabulary": [
+    {
+     "word": "tendency",
+     "part_of_speech": "명사",
+     "meaning_ko": "경향",
+     "example_en": "There is a tendency to buy things online.",
+     "example_ko": "온라인으로 물건을 사는 경향이 있어요."
+    },
+    {
+     "word": "extent",
+     "part_of_speech": "명사",
+     "meaning_ko": "정도, 범위",
+     "example_en": "To some extent, I agree with you.",
+     "example_ko": "어느 정도는 당신 말에 동의해요."
+    },
+    {
+     "word": "arguably",
+     "part_of_speech": "부사",
+     "meaning_ko": "~라고 주장할 수 있을 만큼",
+     "example_en": "It is arguably the best museum in the city.",
+     "example_ko": "그곳은 아마 이 도시 최고의 박물관이라고 할 수 있어요."
+    },
+    {
+     "word": "indicate",
+     "part_of_speech": "동사",
+     "meaning_ko": "나타내다, 시사하다",
+     "example_en": "The data indicate a small increase.",
+     "example_ko": "자료는 소폭 증가를 시사해요."
+    },
+    {
+     "word": "assume",
+     "part_of_speech": "동사",
+     "meaning_ko": "가정하다, 추정하다",
+     "example_en": "We should not assume that everyone agrees.",
+     "example_ko": "모두가 동의한다고 가정해서는 안 돼요."
+    },
+    {
+     "word": "largely",
+     "part_of_speech": "부사",
+     "meaning_ko": "대체로, 주로",
+     "example_en": "The results are largely reliable.",
+     "example_ko": "결과는 대체로 신뢰할 수 있어요."
+    }
+   ],
+   "examples": [
+    {
+     "en": "Young people tend to spend more time online than older people.",
+     "ko": "젊은 사람들은 나이 든 사람들보다 온라인에서 더 많은 시간을 보내는 경향이 있다."
+    },
+    {
+     "en": "This may explain why sales fell last year.",
+     "ko": "이것은 지난해 매출이 떨어진 이유를 설명해 줄 수도 있다."
+    },
+    {
+     "en": "The plan has been successful to some extent.",
+     "ko": "그 계획은 어느 정도 성공했다."
+    },
+    {
+     "en": "In most cases, the system works without problems.",
+     "ko": "대부분의 경우 그 시스템은 문제없이 작동한다."
+    },
+    {
+     "en": "On the whole, the survey results are encouraging.",
+     "ko": "전반적으로 설문 결과는 고무적이다."
+    },
+    {
+     "en": "It could be argued that remote work is more productive.",
+     "ko": "재택근무가 더 생산적이라고 주장할 수도 있다."
+    },
+    {
+     "en": "The data suggest that sleep affects memory.",
+     "ko": "자료는 수면이 기억에 영향을 준다는 것을 시사한다."
+    },
+    {
+     "en": "We should not assume that everyone agrees.",
+     "ko": "모두가 동의한다고 가정해서는 안 된다."
+    },
+    {
+     "en": "The results are largely reliable, but more research is needed.",
+     "ko": "결과는 대체로 신뢰할 수 있지만 더 많은 연구가 필요하다."
+    },
+    {
+     "en": "It is arguably the most important change in recent years.",
+     "ko": "그것은 최근 몇 년간 가장 중요한 변화라고 할 수 있을 것이다."
+    }
+   ],
+   "questions": [
+    {
+     "type": "single_choice",
+     "stem": "다음 중 가장 신중하게(완곡하게) 말한 문장은?",
+     "choices": [
+      "Sleep improves memory in everyone.",
+      "Sleep tends to improve memory.",
+      "Sleep always improves memory.",
+      "Sleep will definitely improve memory."
+     ],
+     "answer_index": 1,
+     "explanation_ko": "tend to 는 '그런 경향이 있다'로 단정을 피합니다. always·definitely·in everyone 은 지나친 단정입니다.",
+     "error_tag": "hedging-tend",
+     "id": "B2-061-Q1"
+    },
+    {
+     "type": "single_choice",
+     "stem": "To some ___, the plan has been successful.",
+     "choices": [
+      "extent",
+      "amount",
+      "number",
+      "level"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "'어느 정도'는 to some extent 입니다.",
+     "error_tag": "hedging-extent",
+     "id": "B2-061-Q2"
+    },
+    {
+     "type": "single_choice",
+     "stem": "Young people ___ to spend more time online than older people.",
+     "choices": [
+      "tend",
+      "tends",
+      "are tended",
+      "tending"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "복수 주어 people 과 함께 tend to + 동사원형을 씁니다.",
+     "error_tag": "tend-to",
+     "id": "B2-061-Q3"
+    },
+    {
+     "type": "single_choice",
+     "stem": "'It could be argued that remote work is more productive.' 에 가장 가까운 뜻은?",
+     "choices": [
+      "재택근무가 더 생산적이라고 주장할 수도 있다.",
+      "재택근무는 반드시 더 생산적이다.",
+      "재택근무가 더 생산적이지 않다고 증명되었다.",
+      "아무도 재택근무가 생산적이라고 하지 않는다."
+     ],
+     "answer_index": 0,
+     "explanation_ko": "It could be argued that ... 은 주장을 단정하지 않고 제시하는 완곡한 표현입니다.",
+     "error_tag": "hedging-argued",
+     "id": "B2-061-Q4"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 알맞은 한 단어를 쓰세요 (t로 시작): People ___ to prefer familiar brands. (경향이 있다)",
+     "answer_text": "tend",
+     "accepted_answers": [
+      "tend"
+     ],
+     "explanation_ko": "복수 주어 뒤의 tend to 입니다.",
+     "error_tag": "tend-to",
+     "id": "B2-061-Q5"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 알맞은 한 단어를 쓰세요 (l로 시작): The results are ___ reliable, but we should check them again. (대체로)",
+     "answer_text": "largely",
+     "accepted_answers": [
+      "largely"
+     ],
+     "explanation_ko": "largely 는 '대체로, 주로'라는 뜻의 완화 부사입니다.",
+     "error_tag": "hedging-adverb",
+     "id": "B2-061-Q6"
+    }
+   ],
+   "output_task": {
+    "prompt_ko": "tend to 나 to some extent 를 써서 내 생각을 단정하지 않고 두 문장으로 써 보세요.",
+    "example_answer_en": "Students tend to study harder before exams. To some extent, this helps them learn.",
+    "note_ko": "예시 정답만 가능한 것은 아닙니다."
+   },
+   "publish_date": "2026-12-17",
+   "estimated_minutes": 15,
+   "content_kind": "original_practice",
+   "review_status": "draft",
+   "revision": {
+    "version": 1,
+    "last_revised": "2026-12-17"
+   }
   }
  ]
 }

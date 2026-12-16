@@ -11828,6 +11828,205 @@
     "version": 1,
     "last_revised": "2026-12-16"
    }
+  },
+  {
+   "id": "A2-061",
+   "level": "A2",
+   "track": "general",
+   "day": 61,
+   "title_ko": "just / already / yet: 방금 끝낸 일과 아직 하지 않은 일 말하기 (현재완료와 함께)",
+   "objective_ko": "현재완료에서 just(방금), already(이미), yet(아직·벌써)를 알맞은 자리에 써서 일이 끝났는지 말한다.",
+   "reference_sources": [
+    {
+     "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2",
+     "publisher": "British Council",
+     "supports": "문법 학습 주제",
+     "checked_at": "2026-12-17"
+    }
+   ],
+   "grammar": {
+    "explanation_ko": "현재완료(have/has + 과거분사)와 함께 쓰는 세 부사입니다. ① just = 방금: have/has 와 과거분사 사이에 둡니다 — I've just finished my homework. ② already = 이미(예상보다 빨리): 주로 긍정문에서 have/has 뒤에 둡니다 — She has already left. ③ yet = 아직·벌써: 부정문과 의문문에서 문장 끝에 둡니다 — I haven't called him yet. / Have you finished yet? 부정문의 yet 은 '아직 ~하지 않았다(곧 할 것이다)'는 느낌입니다.",
+    "common_mistake_ko": "I haven't finished already.(X) → I haven't finished yet.(O) / I have yet called her.(X) → I haven't called her yet.(O) / She has finished just.(X) → She has just finished.(O) / yet 은 긍정문에서 쓰지 않습니다: I have yet seen the film.(X)"
+   },
+   "vocabulary": [
+    {
+     "word": "just",
+     "part_of_speech": "부사",
+     "meaning_ko": "방금",
+     "example_en": "The bus has just left.",
+     "example_ko": "버스가 방금 떠났어요."
+    },
+    {
+     "word": "already",
+     "part_of_speech": "부사",
+     "meaning_ko": "이미",
+     "example_en": "I have already eaten lunch.",
+     "example_ko": "저는 이미 점심을 먹었어요."
+    },
+    {
+     "word": "yet",
+     "part_of_speech": "부사",
+     "meaning_ko": "아직, 벌써",
+     "example_en": "Have you finished yet?",
+     "example_ko": "벌써 끝냈어요?"
+    },
+    {
+     "word": "finish",
+     "part_of_speech": "동사",
+     "meaning_ko": "끝내다",
+     "example_en": "I have finished my homework.",
+     "example_ko": "저는 숙제를 끝냈어요."
+    },
+    {
+     "word": "arrive",
+     "part_of_speech": "동사",
+     "meaning_ko": "도착하다",
+     "example_en": "The guests have arrived.",
+     "example_ko": "손님들이 도착했어요."
+    },
+    {
+     "word": "receive",
+     "part_of_speech": "동사",
+     "meaning_ko": "받다",
+     "example_en": "I haven't received your email yet.",
+     "example_ko": "당신의 이메일을 아직 받지 못했어요."
+    }
+   ],
+   "examples": [
+    {
+     "en": "I've just finished my homework.",
+     "ko": "저는 방금 숙제를 끝냈어요."
+    },
+    {
+     "en": "The bus has just left.",
+     "ko": "버스가 방금 떠났어요."
+    },
+    {
+     "en": "She has already left the office.",
+     "ko": "그녀는 이미 사무실을 떠났어요."
+    },
+    {
+     "en": "We've already booked the tickets.",
+     "ko": "우리는 이미 표를 예약했어요."
+    },
+    {
+     "en": "I haven't called him yet.",
+     "ko": "저는 그에게 아직 전화하지 않았어요."
+    },
+    {
+     "en": "Have you finished your report yet?",
+     "ko": "보고서를 벌써 끝냈어요?"
+    },
+    {
+     "en": "No, I haven't finished it yet.",
+     "ko": "아니요, 아직 끝내지 못했어요."
+    },
+    {
+     "en": "The guests have just arrived.",
+     "ko": "손님들이 방금 도착했어요."
+    },
+    {
+     "en": "I haven't received your email yet.",
+     "ko": "당신의 이메일을 아직 받지 못했어요."
+    },
+    {
+     "en": "Has the film started yet?",
+     "ko": "영화가 벌써 시작했어요?"
+    }
+   ],
+   "questions": [
+    {
+     "type": "single_choice",
+     "stem": "I have ___ finished my homework. I finished it a minute ago.",
+     "choices": [
+      "just",
+      "yet",
+      "ever",
+      "since"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "방금 끝낸 일은 have just + 과거분사로 말합니다.",
+     "error_tag": "just",
+     "id": "A2-061-Q1"
+    },
+    {
+     "type": "single_choice",
+     "stem": "I haven't read the message ___.",
+     "choices": [
+      "yet",
+      "already",
+      "just",
+      "ever"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "부정문에서 '아직'은 문장 끝의 yet 으로 말합니다.",
+     "error_tag": "yet",
+     "id": "A2-061-Q2"
+    },
+    {
+     "type": "single_choice",
+     "stem": "The train has ___ left. We are too late.",
+     "choices": [
+      "already",
+      "yet",
+      "ago",
+      "since"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "이미 떠난 일은 has already left 로 말합니다.",
+     "error_tag": "already",
+     "id": "A2-061-Q3"
+    },
+    {
+     "type": "single_choice",
+     "stem": "'I haven't called him yet.' 알맞은 뜻은?",
+     "choices": [
+      "나는 아직 그에게 전화하지 않았어요.",
+      "나는 방금 그에게 전화했어요.",
+      "나는 이미 그에게 전화했어요.",
+      "나는 그에게 전화할 수 없어요."
+     ],
+     "answer_index": 0,
+     "explanation_ko": "부정문의 yet 은 '아직 ~하지 않았다'입니다.",
+     "error_tag": "yet-meaning",
+     "id": "A2-061-Q4"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 알맞은 한 단어를 쓰세요 (j로 시작): She has ___ left the office. (방금)",
+     "answer_text": "just",
+     "accepted_answers": [
+      "just"
+     ],
+     "explanation_ko": "have/has 와 과거분사 사이의 just 는 '방금'입니다.",
+     "error_tag": "just",
+     "id": "A2-061-Q5"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 알맞은 한 단어를 쓰세요 (y로 시작): We haven't decided ___. (아직)",
+     "answer_text": "yet",
+     "accepted_answers": [
+      "yet"
+     ],
+     "explanation_ko": "부정문 끝의 yet 은 '아직'입니다.",
+     "error_tag": "yet",
+     "id": "A2-061-Q6"
+    }
+   ],
+   "output_task": {
+    "prompt_ko": "just, already, yet 중 두 개를 써서 오늘 한 일이나 아직 못 한 일을 영어로 써 보세요.",
+    "example_answer_en": "I've already had breakfast. I haven't done my homework yet.",
+    "note_ko": "예시 정답만 가능한 것은 아닙니다."
+   },
+   "publish_date": "2026-12-17",
+   "estimated_minutes": 15,
+   "content_kind": "original_practice",
+   "review_status": "draft",
+   "revision": {
+    "version": 1,
+    "last_revised": "2026-12-17"
+   }
   }
  ]
 }

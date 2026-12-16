@@ -13089,6 +13089,230 @@
    "content_status": "draft",
    "schema_validation": "passed",
    "editor_note_ko": "AI 초안: 자동 형식 검사만 통과, 언어 교육자 검수 전. 단계 구분은 사이트 자체 기준이며 JLPT 공식 목록이 아님."
+  },
+  {
+   "id": "JP-N1-61",
+   "day_index": 61,
+   "week_index": 9,
+   "level": "N1",
+   "unit_id": "N1-W09",
+   "lesson_type": "new",
+   "title_ko": "〜ときたら: ~로 말할 것 같으면 (화제로 삼아 불만·놀람 말하기)",
+   "objective_ko": "〜ときたら 로 사람이나 사물을 화제로 꺼내 그에 대한 불만·놀람·평가를 말한다.",
+   "estimated_minutes": 15,
+   "prerequisite_lesson_ids": [
+    "JP-N1-60"
+   ],
+   "explanation_ko": "명사 + ときたら 는 ‘~로 말할 것 같으면, ~는(정말)’이라는 뜻으로, 화제로 삼은 사람이나 사물에 대해 말하는 사람의 불만·어이없음·놀람을 말할 때 씁니다: うちの息子{むすこ}ときたら、毎日{まいにち}ゲームばかりしている。 주로 가족·후배·자기 쪽 사람·가까운 사물처럼 말하는 사람과 가까운 대상을 화제로 삼고, 뒤에는 그에 대한 평가나 상황을 나타내는 문장이 옵니다. 불만이 많지만 ‘프로도 놀랄 맛이다’처럼 감탄을 나타낼 때도 쓰입니다. 말하는 사람의 의지·명령·희망은 뒤에 잘 오지 않으며, 윗사람에게는 쓰지 않습니다.",
+   "usage_notes": [
+    "명사 + ときたら、평가·상황: ~로 말할 것 같으면.",
+    "주로 불만·어이없음, 때로 감탄.",
+    "화제는 말하는 사람과 가까운 사람·사물이 많다.",
+    "뒤에 의지·명령·희망은 오지 않는다."
+   ],
+   "common_mistakes": [
+    "うちの息子{むすこ}と きたら(X) → 息子{むすこ}ときたら(O) — ときたら 는 한 덩어리로 쓴다",
+    "〜ときたら、早{はや}く 寝{ね}なさい(X) — 뒤에 명령·의지는 오지 않고 평가·상황을 쓴다",
+    "화제가 되는 윗사람에게 ときたら 로 불만을 말하면 실례가 되므로 가까운 사람·사물에 쓴다"
+   ],
+   "new_items": [
+    {
+     "kind": "word",
+     "text": "挨拶{あいさつ}",
+     "reading_kana": "あいさつ",
+     "reading_romanized": "aisatsu",
+     "meaning_ko": "인사",
+     "part_of_speech": "명사・する동사",
+     "id": "w-JP-N1-61-01"
+    },
+    {
+     "kind": "word",
+     "text": "散{ち}らかる",
+     "reading_kana": "ちらかる",
+     "reading_romanized": "chirakaru",
+     "meaning_ko": "어질러지다",
+     "part_of_speech": "동사",
+     "id": "w-JP-N1-61-02"
+    },
+    {
+     "kind": "word",
+     "text": "食欲{しょくよく}",
+     "reading_kana": "しょくよく",
+     "reading_romanized": "shokuyoku",
+     "meaning_ko": "식욕",
+     "part_of_speech": "명사",
+     "id": "w-JP-N1-61-03"
+    },
+    {
+     "kind": "word",
+     "text": "喧嘩{けんか}",
+     "reading_kana": "けんか",
+     "reading_romanized": "kenka",
+     "meaning_ko": "싸움, 다툼",
+     "part_of_speech": "명사・する동사",
+     "id": "w-JP-N1-61-04"
+    },
+    {
+     "kind": "word",
+     "text": "平{たい}らげる",
+     "reading_kana": "たいらげる",
+     "reading_romanized": "tairageru",
+     "meaning_ko": "먹어치우다",
+     "part_of_speech": "동사",
+     "id": "w-JP-N1-61-05"
+    },
+    {
+     "kind": "word",
+     "text": "社員{しゃいん}",
+     "reading_kana": "しゃいん",
+     "reading_romanized": "shain",
+     "meaning_ko": "사원",
+     "part_of_speech": "명사",
+     "id": "w-JP-N1-61-06"
+    }
+   ],
+   "examples": [
+    {
+     "japanese": "うちの息子{むすこ}ときたら、毎日{まいにち}ゲームばかりしている。",
+     "meaning_ko": "우리 아들로 말할 것 같으면 매일 게임만 하고 있다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "あの店{みせ}の店員{てんいん}ときたら、客{きゃく}が来{き}ても挨拶{あいさつ}一{ひと}つしない。",
+     "meaning_ko": "저 가게 점원으로 말할 것 같으면 손님이 와도 인사 한마디 하지 않는다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "最近{さいきん}の天気{てんき}ときたら、昨日{きのう}は夏{なつ}のように暑{あつ}く、今日{きょう}は冬{ふゆ}のように寒{さむ}い。",
+     "meaning_ko": "요즘 날씨로 말할 것 같으면 어제는 여름처럼 덥고 오늘은 겨울처럼 춥다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "うちの弟{おとうと}ときたら、自分{じぶん}で片付{かたづ}けるということを知{し}らない。",
+     "meaning_ko": "우리 동생으로 말할 것 같으면 스스로 정리한다는 것을 모른다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "この部屋{へや}ときたら、足{あし}の踏{ふ}み場{ば}もないほど散{ち}らかっている。",
+     "meaning_ko": "이 방으로 말할 것 같으면 발 디딜 틈도 없을 만큼 어질러져 있다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "彼{かれ}の食欲{しょくよく}ときたら、大人{おとな}三人分{さんにんぶん}を一人{ひとり}で平{たい}らげてしまうほどだ。",
+     "meaning_ko": "그의 식욕으로 말할 것 같으면 어른 세 명 몫을 혼자 먹어치울 정도다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "あの二人{ふたり}の喧嘩{けんか}ときたら、見{み}ているこっちが疲{つか}れてくる。",
+     "meaning_ko": "저 두 사람의 싸움으로 말할 것 같으면 보고 있는 이쪽이 지쳐 온다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "最近{さいきん}の若{わか}い社員{しゃいん}ときたら、電話{でんわ}の取{と}り方{かた}も知{し}らない。",
+     "meaning_ko": "요즘 젊은 사원으로 말할 것 같으면 전화 받는 법도 모른다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "うちの犬{いぬ}ときたら、散歩{さんぽ}に行{い}くと言{い}っただけで大騒{おおさわ}ぎだ。",
+     "meaning_ko": "우리 개로 말할 것 같으면 산책 간다고 말했을 뿐인데 큰 소동이다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "彼{かれ}の作{つく}る料理{りょうり}ときたら、プロも驚{おどろ}くほどの味{あじ}だ。",
+     "meaning_ko": "그가 만드는 요리로 말할 것 같으면 프로도 놀랄 만한 맛이다.",
+     "explanation_ko": ""
+    }
+   ],
+   "exercises": [
+    {
+     "type": "single_choice",
+     "prompt_ko": "「うちの息子{むすこ}（　）、毎日{まいにち}ゲームばかりしている。」 ( )에 알맞은 것은?",
+     "options": [
+      "ときたら",
+      "とあって",
+      "ながらも",
+      "をよそに"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "화제로 꺼낸 대상에 대한 불만을 말할 때는 〜ときたら 입니다.",
+     "id": "JP-N1-61-Q1"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "〜ときたら 의 쓰임으로 알맞은 것은?",
+     "options": [
+      "화제로 삼은 대상에 대한 불만·놀람을 말한다",
+      "일이 일어난 원인을 설명한다",
+      "시간 순서를 나타낸다",
+      "가정 조건을 나타낸다"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "〜ときたら 는 화제로 삼은 대상에 대한 말하는 사람의 불만·놀람·평가를 나타냅니다.",
+     "id": "JP-N1-61-Q2"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「あの店{みせ}の店員{てんいん}ときたら、客{きゃく}が来{き}ても挨拶{あいさつ}一{ひと}つしない」의 뜻으로 알맞은 것은?",
+     "options": [
+      "저 가게 점원은 손님이 와도 인사 한마디 하지 않는다(불만).",
+      "저 가게 점원은 손님이 오면 반드시 인사한다.",
+      "저 가게 점원이 오자 손님이 인사했다.",
+      "저 가게 점원이 인사해서 손님이 왔다."
+     ],
+     "answer_index": 0,
+     "explanation_ko": "挨拶一つしない 는 ‘인사 한마디도 하지 않는다’이며, ときたら 로 불만을 나타냅니다.",
+     "id": "JP-N1-61-Q3"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「喧嘩{けんか}」의 뜻은?",
+     "options": [
+      "싸움, 다툼",
+      "식사",
+      "인사",
+      "공사"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "喧嘩 → けんか, ‘싸움’입니다.",
+     "id": "JP-N1-61-Q4"
+    },
+    {
+     "type": "typing",
+     "prompt_ko": "「挨拶{あいさつ}」를 로마자로 입력하세요.",
+     "answer_text": "aisatsu",
+     "accepted_answers": [
+      "aisatsu",
+      "aisatu"
+     ],
+     "explanation_ko": "挨拶 → あいさつ(aisatsu), ‘인사’입니다.",
+     "id": "JP-N1-61-Q5"
+    },
+    {
+     "type": "typing",
+     "prompt_ko": "「食欲{しょくよく}」를 로마자로 입력하세요.",
+     "answer_text": "shokuyoku",
+     "accepted_answers": [
+      "shokuyoku",
+      "syokuyoku"
+     ],
+     "explanation_ko": "食欲 → しょくよく(shokuyoku), ‘식욕’입니다.",
+     "id": "JP-N1-61-Q6"
+    }
+   ],
+   "review_offsets_days": [
+    1,
+    3,
+    7,
+    14,
+    30
+   ],
+   "source_refs": [
+    "JLPT_LEVELS",
+    "JLPT_FORMAT"
+   ],
+   "content_status": "draft",
+   "schema_validation": "passed",
+   "editor_note_ko": "AI 초안: 자동 형식 검사만 통과, 언어 교육자 검수 전. 단계 구분은 사이트 자체 기준이며 JLPT 공식 목록이 아님."
   }
  ]
 }

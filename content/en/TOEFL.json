@@ -10546,6 +10546,205 @@
     "version": 1,
     "last_revised": "2026-12-16"
    }
+  },
+  {
+   "id": "TOEFL-055",
+   "level": "TOEFL",
+   "track": "toefl",
+   "day": 55,
+   "title_ko": "TOEFL 2026 Build a Sentence 5: because / although / if 부사절이 들어간 문장의 어순",
+   "objective_ko": "because·although·if 로 시작하는 부사절과 주절을 알맞은 어순과 쉼표로 배열한다.",
+   "reference_sources": [
+    {
+     "url": "https://www.ets.org/content/ets-org/language-master/ko/home/toefl/test-takers/ibt/about/content.html",
+     "publisher": "ETS",
+     "supports": "2026 형식 유형명",
+     "checked_at": "2026-12-17"
+    }
+   ],
+   "grammar": {
+    "explanation_ko": "Build a Sentence는 2026-01-21 이후 TOEFL iBT Writing에 포함된 유형명입니다(비공식 자체 연습이며 점수를 예측하지 않습니다). 이번에는 부사절이 들어간 문장의 어순을 확인합니다. ① 부사절이 앞에 오면 쉼표 뒤에 주절: Because the library was closed, we studied at home. ② 주절이 앞에 오면 보통 쉼표 없이 부사절: We studied at home because the library was closed. ③ 부사절 안은 평서문 어순(접속사 + 주어 + 동사)입니다: Although the exam was difficult, most students passed. ④ 조건절 if 는 현재형으로 미래를 말합니다: If you submit the form early, you will receive a reply. 접속사 바로 뒤에 동사를 먼저 쓰거나 부사절 안의 주어를 빼지 않도록 주의합니다.",
+    "common_mistake_ko": "Because was the library closed, we studied at home.(X) → Because the library was closed, we studied at home.(O) / Although difficult was the exam, ...(X) → Although the exam was difficult, ...(O) / If you will submit the form early, you will receive a reply.(X) → If you submit ...(O)"
+   },
+   "vocabulary": [
+    {
+     "word": "cancel",
+     "part_of_speech": "동사",
+     "meaning_ko": "취소하다",
+     "example_en": "The class was canceled because of the storm.",
+     "example_ko": "폭풍 때문에 수업이 취소됐어요."
+    },
+    {
+     "word": "register",
+     "part_of_speech": "동사",
+     "meaning_ko": "등록하다",
+     "example_en": "Students must register before the deadline.",
+     "example_ko": "학생들은 마감 전에 등록해야 해요."
+    },
+    {
+     "word": "attend",
+     "part_of_speech": "동사",
+     "meaning_ko": "참석하다",
+     "example_en": "Most students attend the weekly lecture.",
+     "example_ko": "대부분의 학생들이 주간 강의에 참석해요."
+    },
+    {
+     "word": "assignment",
+     "part_of_speech": "명사",
+     "meaning_ko": "과제",
+     "example_en": "The assignment is due on Monday.",
+     "example_ko": "과제 마감은 월요일이에요."
+    },
+    {
+     "word": "available",
+     "part_of_speech": "형용사",
+     "meaning_ko": "이용할 수 있는",
+     "example_en": "The study room is not available today.",
+     "example_ko": "스터디룸은 오늘 이용할 수 없어요."
+    },
+    {
+     "word": "postpone",
+     "part_of_speech": "동사",
+     "meaning_ko": "미루다, 연기하다",
+     "example_en": "The professor postponed the exam.",
+     "example_ko": "교수님이 시험을 연기했어요."
+    }
+   ],
+   "examples": [
+    {
+     "en": "Because the library was closed, we studied at home.",
+     "ko": "도서관이 문을 닫아서 우리는 집에서 공부했어요."
+    },
+    {
+     "en": "We studied at home because the library was closed.",
+     "ko": "도서관이 문을 닫았기 때문에 우리는 집에서 공부했어요."
+    },
+    {
+     "en": "Although the exam was difficult, most students passed.",
+     "ko": "시험은 어려웠지만 대부분의 학생이 통과했어요."
+    },
+    {
+     "en": "If you submit the form early, you will receive a reply.",
+     "ko": "양식을 일찍 제출하면 답변을 받게 될 거예요."
+    },
+    {
+     "en": "The class was canceled because the professor was ill.",
+     "ko": "교수님이 아파서 수업이 취소됐어요."
+    },
+    {
+     "en": "The exam was postponed because many students were absent.",
+     "ko": "많은 학생이 결석해서 시험이 연기됐어요."
+    },
+    {
+     "en": "If the study room is not available, you can use the library.",
+     "ko": "스터디룸을 이용할 수 없으면 도서관을 이용할 수 있어요."
+    },
+    {
+     "en": "Although the assignment was long, she finished it on time.",
+     "ko": "과제가 길었지만 그녀는 제때 끝냈어요."
+    },
+    {
+     "en": "Students must register before the deadline if they want to attend.",
+     "ko": "참석하려면 학생들은 마감 전에 등록해야 해요."
+    }
+   ],
+   "questions": [
+    {
+     "type": "single_choice",
+     "stem": "어순이 올바른 문장은?",
+     "choices": [
+      "Because the library was closed, we studied at home.",
+      "Because was the library closed, we studied at home.",
+      "Because the library closed was, we studied at home.",
+      "Because we studied at home, the library was closed."
+     ],
+     "answer_index": 0,
+     "explanation_ko": "because 절 안은 주어 + 동사 어순이고, 앞에 오면 쉼표 뒤에 주절이 옵니다. 마지막 보기는 원인과 결과가 뒤바뀌어 뜻이 달라집니다.",
+     "error_tag": "because-order",
+     "id": "TOEFL-055-Q1"
+    },
+    {
+     "type": "single_choice",
+     "stem": "어순이 올바른 문장은?",
+     "choices": [
+      "Although the exam was difficult, most students passed.",
+      "Although difficult was the exam, most students passed.",
+      "Although the exam difficult was, most students passed.",
+      "Although was the exam difficult, most students passed."
+     ],
+     "answer_index": 0,
+     "explanation_ko": "although 절도 평서문 어순(주어 + be동사 + 보어)입니다.",
+     "error_tag": "although-order",
+     "id": "TOEFL-055-Q2"
+    },
+    {
+     "type": "single_choice",
+     "stem": "어순이 올바른 문장은?",
+     "choices": [
+      "The class was canceled because the professor was ill.",
+      "The class was canceled the professor because was ill.",
+      "The class because was canceled the professor was ill.",
+      "The class was canceled because was the professor ill."
+     ],
+     "answer_index": 0,
+     "explanation_ko": "주절 뒤에 because + 주어 + 동사 순서로 이어집니다.",
+     "error_tag": "because-end",
+     "id": "TOEFL-055-Q3"
+    },
+    {
+     "type": "single_choice",
+     "stem": "올바른 문장은?",
+     "choices": [
+      "If you submit the form early, you will receive a reply.",
+      "If you will submit the form early, you will receive a reply.",
+      "If you submit the form early you, will receive a reply.",
+      "If submit you the form early, you will receive a reply."
+     ],
+     "answer_index": 0,
+     "explanation_ko": "조건절 if 안에서는 미래를 현재형으로 말합니다(will 을 쓰지 않음).",
+     "error_tag": "if-clause",
+     "id": "TOEFL-055-Q4"
+    },
+    {
+     "type": "typing",
+     "stem": "단어를 알맞은 순서로 배열해 한 문장을 쓰세요(Although 로 시작, 쉼표와 마침표는 생략 가능). 뜻: 시험은 어려웠지만 우리는 통과했다. [ passed / the / difficult / was / Although / test / we ]",
+     "answer_text": "Although the test was difficult, we passed",
+     "accepted_answers": [
+      "Although the test was difficult, we passed",
+      "Although the test was difficult we passed",
+      "Although the test was difficult, we passed.",
+      "Although the test was difficult we passed."
+     ],
+     "explanation_ko": "although 절(주어 + was + difficult) 뒤에 주절 we passed 가 옵니다.",
+     "error_tag": "order-typing-although",
+     "id": "TOEFL-055-Q5"
+    },
+    {
+     "type": "typing",
+     "stem": "단어를 알맞은 순서로 배열해 한 문장을 쓰세요(We 로 시작, 마침표는 생략 가능). 뜻: 우리는 방이 가득 찼기 때문에 떠났다. [ because / left / the / was / We / room / full ]",
+     "answer_text": "We left because the room was full",
+     "accepted_answers": [
+      "We left because the room was full",
+      "We left because the room was full."
+     ],
+     "explanation_ko": "주절 We left 뒤에 because + 주어 + 동사 순서로 이어집니다.",
+     "error_tag": "order-typing-because",
+     "id": "TOEFL-055-Q6"
+    }
+   ],
+   "output_task": {
+    "prompt_ko": "because, although, if 중 하나로 시작하는 문장을 영어로 한 개 써 보세요.",
+    "example_answer_en": "Because I had an exam, I studied all night.",
+    "note_ko": "예시 정답만 가능한 것은 아닙니다."
+   },
+   "publish_date": "2026-12-17",
+   "estimated_minutes": 15,
+   "content_kind": "original_practice",
+   "review_status": "draft",
+   "revision": {
+    "version": 1,
+    "last_revised": "2026-12-17"
+   }
   }
  ]
 }

@@ -13146,6 +13146,230 @@
    "content_status": "draft",
    "schema_validation": "passed",
    "editor_note_ko": "AI 초안: 자동 형식 검사만 통과, 언어 교육자 검수 전. 단계 구분은 사이트 자체 기준이며 JLPT 공식 목록이 아님."
+  },
+  {
+   "id": "JP-N2-61",
+   "day_index": 61,
+   "week_index": 9,
+   "level": "N2",
+   "unit_id": "N2-W09",
+   "lesson_type": "new",
+   "title_ko": "〜てならない: 저절로 ~해서 견딜 수 없다 (감정·감각)",
+   "objective_ko": "〜てならない 로 억누르기 어려울 만큼 저절로 강해지는 감정·감각·생각을 말한다.",
+   "estimated_minutes": 15,
+   "prerequisite_lesson_ids": [
+    "JP-N2-60"
+   ],
+   "explanation_ko": "「い형용사 어간 + くて / な형용사 어간 + で / 동사 て형 + ならない」는 ‘~해서 견딜 수 없다, 자꾸 ~하다’라는 뜻으로, 스스로 억누르기 어려운 감정이나 감각이 저절로 강해질 때 씁니다: 試験{しけん}の結果{けっか}が気{き}になってならない。 嬉{うれ}しい·悔{くや}しい·心配{しんぱい}·不安{ふあん}·不思議{ふしぎ}처럼 감정·감각을 나타내는 말과, 気{き}になる·思{おも}える 같은 저절로 생기는 생각 표현과 함께 씁니다. 意志로 하는 동작(走る·食べる 등)에는 쓰지 않습니다. 〜てたまらない 와 비슷하지만, 〜てならない 는 조금 딱딱한 표현입니다.",
+   "usage_notes": [
+    "い형용사 어간 + くてならない: 嬉しくてならない.",
+    "な형용사 어간 + でならない: 心配でならない.",
+    "동사 て형 + ならない: 気になってならない・思えてならない.",
+    "의지적 동작에는 쓰지 않는다."
+   ],
+   "common_mistakes": [
+    "嬉{うれ}しいてならない(X) → 嬉{うれ}しくてならない(O) — い형용사는 く",
+    "心配{しんぱい}くてならない(X) → 心配{しんぱい}でならない(O) — な형용사는 で",
+    "走{はし}ってならない(X) — 의지로 하는 동작에는 쓰지 않는다"
+   ],
+   "new_items": [
+    {
+     "kind": "word",
+     "text": "不安{ふあん}",
+     "reading_kana": "ふあん",
+     "reading_romanized": "fuan",
+     "meaning_ko": "불안",
+     "part_of_speech": "명사・な형용사",
+     "id": "w-JP-N2-61-01"
+    },
+    {
+     "kind": "word",
+     "text": "悔{くや}しい",
+     "reading_kana": "くやしい",
+     "reading_romanized": "kuyashii",
+     "meaning_ko": "분하다, 아쉽다",
+     "part_of_speech": "い형용사",
+     "id": "w-JP-N2-61-02"
+    },
+    {
+     "kind": "word",
+     "text": "不思議{ふしぎ}",
+     "reading_kana": "ふしぎ",
+     "reading_romanized": "fushigi",
+     "meaning_ko": "이상함, 신기함",
+     "part_of_speech": "명사・な형용사",
+     "id": "w-JP-N2-61-03"
+    },
+    {
+     "kind": "word",
+     "text": "誇{ほこ}らしい",
+     "reading_kana": "ほこらしい",
+     "reading_romanized": "hokorashii",
+     "meaning_ko": "자랑스럽다",
+     "part_of_speech": "い형용사",
+     "id": "w-JP-N2-61-04"
+    },
+    {
+     "kind": "word",
+     "text": "工事{こうじ}",
+     "reading_kana": "こうじ",
+     "reading_romanized": "kouji",
+     "meaning_ko": "공사",
+     "part_of_speech": "명사",
+     "id": "w-JP-N2-61-05"
+    },
+    {
+     "kind": "word",
+     "text": "故郷{こきょう}",
+     "reading_kana": "こきょう",
+     "reading_romanized": "kokyou",
+     "meaning_ko": "고향",
+     "part_of_speech": "명사",
+     "id": "w-JP-N2-61-06"
+    }
+   ],
+   "examples": [
+    {
+     "japanese": "試験{しけん}の結果{けっか}が気{き}になってならない。",
+     "meaning_ko": "시험 결과가 신경 쓰여 견딜 수 없다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "一人暮{ひとりぐ}らしを始{はじ}めた娘{むすめ}のことが心配{しんぱい}でならない。",
+     "meaning_ko": "자취를 시작한 딸이 걱정되어 견딜 수 없다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "合格{ごうかく}の知{し}らせを聞{き}いて、嬉{うれ}しくてならなかった。",
+     "meaning_ko": "합격 소식을 듣고 기뻐서 견딜 수 없었다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "試合{しあい}に負{ま}けたことが悔{くや}しくてならない。",
+     "meaning_ko": "시합에 진 것이 분해서 견딜 수 없다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "初{はじ}めての海外出張{かいがいしゅっちょう}が不安{ふあん}でならない。",
+     "meaning_ko": "첫 해외 출장이 불안해서 견딜 수 없다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "彼{かれ}の話{はなし}は嘘{うそ}だと思{おも}えてならない。",
+     "meaning_ko": "그의 이야기는 거짓말이라는 생각이 자꾸 든다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "夜遅{よるおそ}くまで続{つづ}く工事{こうじ}の音{おと}がうるさくてならない。",
+     "meaning_ko": "밤늦게까지 이어지는 공사 소리가 시끄러워서 견딜 수 없다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "久{ひさ}しぶりに故郷{こきょう}へ帰{かえ}れると思{おも}うと、楽{たの}しみでならない。",
+     "meaning_ko": "오랜만에 고향에 돌아갈 수 있다고 생각하니 기대되어 견딜 수 없다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "彼{かれ}がなぜ突然{とつぜん}辞{や}めたのか、不思議{ふしぎ}でならない。",
+     "meaning_ko": "그가 왜 갑자기 그만두었는지 이상해서 견딜 수 없다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "娘{むすめ}の成長{せいちょう}が誇{ほこ}らしくてならない。",
+     "meaning_ko": "딸의 성장이 자랑스러워서 견딜 수 없다.",
+     "explanation_ko": ""
+    }
+   ],
+   "exercises": [
+    {
+     "type": "single_choice",
+     "prompt_ko": "「合格{ごうかく}の知{し}らせを聞{き}いて、嬉{うれ}し（　）ならなかった。」 ( )에 알맞은 것은?",
+     "options": [
+      "くて",
+      "で",
+      "に",
+      "を"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "い형용사는 어간 + くて + ならない 입니다.",
+     "id": "JP-N2-61-Q1"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「心配{しんぱい}（　）ならない」 ( )에 알맞은 것은?",
+     "options": [
+      "で",
+      "くて",
+      "に",
+      "を"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "な형용사 어간에는 で 를 붙여 〜でならない 로 씁니다.",
+     "id": "JP-N2-61-Q2"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「彼{かれ}の話{はなし}は嘘{うそ}だと思{おも}えてならない」의 뜻으로 알맞은 것은?",
+     "options": [
+      "그의 이야기가 거짓말이라는 생각이 자꾸 든다.",
+      "그의 이야기가 거짓말일 리가 없다.",
+      "그의 이야기는 사실이라고 믿는다.",
+      "그의 이야기를 듣고 싶지 않다."
+     ],
+     "answer_index": 0,
+     "explanation_ko": "思えてならない 는 ‘그렇게 생각되어 견딜 수 없다(자꾸 그런 생각이 든다)’입니다.",
+     "id": "JP-N2-61-Q3"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "다음 중 부자연스러운 문장은?",
+     "options": [
+      "寂{さび}しくてならない。",
+      "不安{ふあん}でならない。",
+      "走{はし}ってならない。",
+      "気{き}になってならない。"
+     ],
+     "answer_index": 2,
+     "explanation_ko": "〜てならない 는 저절로 생기는 감정·감각에 쓰며, 意志로 하는 동작(走る)에는 쓰지 않습니다.",
+     "id": "JP-N2-61-Q4"
+    },
+    {
+     "type": "typing",
+     "prompt_ko": "「不安{ふあん}」을 로마자로 입력하세요.",
+     "answer_text": "fuan",
+     "accepted_answers": [
+      "fuan",
+      "fuann"
+     ],
+     "explanation_ko": "不安 → ふあん(fuan), ‘불안’입니다.",
+     "id": "JP-N2-61-Q5"
+    },
+    {
+     "type": "typing",
+     "prompt_ko": "「悔{くや}しい」를 로마자로 입력하세요.",
+     "answer_text": "kuyashii",
+     "accepted_answers": [
+      "kuyashii",
+      "kuyasii"
+     ],
+     "explanation_ko": "悔しい → くやしい(kuyashii), ‘분하다’입니다.",
+     "id": "JP-N2-61-Q6"
+    }
+   ],
+   "review_offsets_days": [
+    1,
+    3,
+    7,
+    14,
+    30
+   ],
+   "source_refs": [
+    "JLPT_LEVELS",
+    "JLPT_FORMAT"
+   ],
+   "content_status": "draft",
+   "schema_validation": "passed",
+   "editor_note_ko": "AI 초안: 자동 형식 검사만 통과, 언어 교육자 검수 전. 단계 구분은 사이트 자체 기준이며 JLPT 공식 목록이 아님."
   }
  ]
 }

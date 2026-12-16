@@ -12061,6 +12061,205 @@
     "version": 1,
     "last_revised": "2026-12-16"
    }
+  },
+  {
+   "id": "A1-062",
+   "level": "A1",
+   "track": "foundation",
+   "day": 62,
+   "title_ko": "예절 표현: Excuse me / Sorry / Thank you / You're welcome / Can I ...?",
+   "objective_ko": "말을 걸 때, 사과할 때, 고마울 때, 부탁하거나 허락을 구할 때 쓰는 기본 예절 표현을 구별해 말한다.",
+   "reference_sources": [
+    {
+     "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2",
+     "publisher": "British Council",
+     "supports": "문법 학습 주제",
+     "checked_at": "2026-12-17"
+    }
+   ],
+   "grammar": {
+    "explanation_ko": "① 모르는 사람에게 말을 걸거나 길을 비켜 달라고 할 때는 Excuse me. 로 시작합니다: Excuse me. Where is the station? ② 잘못했거나 늦었을 때는 Sorry. / I'm sorry. 라고 하고, 이유는 I'm sorry I'm late. 처럼 뒤에 문장으로 붙입니다. ③ 고마울 때는 Thank you. / Thanks. 라고 하고, 답은 You're welcome. / No problem. 입니다. ④ 허락을 구할 때는 Can I + 동사원형 ...? 로 묻습니다: Can I borrow your pen? 답은 Sure. / Sorry, I need it. 입니다. ⑤ 정중하게 부탁할 때는 문장 끝에 please 를 붙입니다: Close the door, please.",
+    "common_mistake_ko": "Thanks you.(X) → Thank you. 또는 Thanks.(O) / I'm sorry for late.(X) → I'm sorry I'm late.(O) / Can I borrowing your pen?(X) → Can I borrow your pen?(O) / 길을 물을 때 Sorry. 보다 Excuse me. 가 자연스럽습니다."
+   },
+   "vocabulary": [
+    {
+     "word": "excuse",
+     "part_of_speech": "동사",
+     "meaning_ko": "용서하다, 양해를 구하다",
+     "example_en": "Excuse me. Can I sit here?",
+     "example_ko": "실례합니다. 여기 앉아도 될까요?"
+    },
+    {
+     "word": "sorry",
+     "part_of_speech": "형용사",
+     "meaning_ko": "미안한",
+     "example_en": "I'm sorry I'm late.",
+     "example_ko": "늦어서 미안해요."
+    },
+    {
+     "word": "thanks",
+     "part_of_speech": "명사/감탄사",
+     "meaning_ko": "고마움, 고마워요",
+     "example_en": "Thanks for your help.",
+     "example_ko": "도와줘서 고마워요."
+    },
+    {
+     "word": "welcome",
+     "part_of_speech": "형용사",
+     "meaning_ko": "환영받는",
+     "example_en": "You're welcome.",
+     "example_ko": "천만에요."
+    },
+    {
+     "word": "borrow",
+     "part_of_speech": "동사",
+     "meaning_ko": "빌리다",
+     "example_en": "Can I borrow your pen?",
+     "example_ko": "펜 좀 빌려도 될까요?"
+    },
+    {
+     "word": "late",
+     "part_of_speech": "형용사/부사",
+     "meaning_ko": "늦은, 늦게",
+     "example_en": "Sorry, I'm late.",
+     "example_ko": "미안해요, 제가 늦었어요."
+    }
+   ],
+   "examples": [
+    {
+     "en": "Excuse me. Where is the bus stop?",
+     "ko": "실례합니다. 버스 정류장이 어디예요?"
+    },
+    {
+     "en": "Excuse me. Can I sit here?",
+     "ko": "실례합니다. 여기 앉아도 될까요?"
+    },
+    {
+     "en": "I'm sorry. I'm late.",
+     "ko": "미안해요. 제가 늦었어요."
+    },
+    {
+     "en": "Sorry, I don't understand.",
+     "ko": "미안해요, 이해하지 못했어요."
+    },
+    {
+     "en": "Thank you for your help.",
+     "ko": "도와줘서 고마워요."
+    },
+    {
+     "en": "Thanks! — You're welcome.",
+     "ko": "고마워요! — 천만에요."
+    },
+    {
+     "en": "Can I borrow your pen?",
+     "ko": "펜 좀 빌려도 될까요?"
+    },
+    {
+     "en": "Yes, sure. Here you are.",
+     "ko": "네, 그럼요. 여기 있어요."
+    },
+    {
+     "en": "Can I open the window, please?",
+     "ko": "창문을 열어도 될까요?"
+    },
+    {
+     "en": "Sorry, it's cold in here.",
+     "ko": "미안해요, 여기 안이 추워서요."
+    }
+   ],
+   "questions": [
+    {
+     "type": "single_choice",
+     "stem": "___ me. Where is the station?",
+     "choices": [
+      "Excuse",
+      "Sorry",
+      "Thank",
+      "Please"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "모르는 사람에게 말을 걸 때는 Excuse me. 로 시작합니다.",
+     "error_tag": "excuse-me",
+     "id": "A1-062-Q1"
+    },
+    {
+     "type": "single_choice",
+     "stem": "A: Thank you. B: ___",
+     "choices": [
+      "You're welcome.",
+      "Excuse me.",
+      "I'm late.",
+      "Yes, please."
+     ],
+     "answer_index": 0,
+     "explanation_ko": "Thank you. 에 대한 대답은 You're welcome. 입니다.",
+     "error_tag": "youre-welcome",
+     "id": "A1-062-Q2"
+    },
+    {
+     "type": "single_choice",
+     "stem": "I'm ___ I'm late.",
+     "choices": [
+      "sorry",
+      "thanks",
+      "welcome",
+      "please"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "사과할 때는 I'm sorry 뒤에 이유를 문장으로 붙입니다.",
+     "error_tag": "sorry",
+     "id": "A1-062-Q3"
+    },
+    {
+     "type": "single_choice",
+     "stem": "___ I borrow your pen?",
+     "choices": [
+      "Can",
+      "Do",
+      "Are",
+      "Is"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "허락을 구할 때는 Can I + 동사원형 ...? 로 묻습니다.",
+     "error_tag": "can-i",
+     "id": "A1-062-Q4"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 알맞은 한 단어를 쓰세요: Excuse ___. Is this seat free? (실례합니다)",
+     "answer_text": "me",
+     "accepted_answers": [
+      "me"
+     ],
+     "explanation_ko": "말을 걸 때는 Excuse me. 입니다.",
+     "error_tag": "excuse-me",
+     "id": "A1-062-Q5"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 알맞은 한 단어를 쓰세요: A: Thanks! B: You're ___. (천만에요)",
+     "answer_text": "welcome",
+     "accepted_answers": [
+      "welcome"
+     ],
+     "explanation_ko": "고맙다는 말에는 You're welcome. 이라고 답합니다.",
+     "error_tag": "youre-welcome",
+     "id": "A1-062-Q6"
+    }
+   ],
+   "output_task": {
+    "prompt_ko": "처음 만난 사람에게 Excuse me 로 말을 걸고 Can I ...? 로 부탁하는 대화를 두 문장으로 써 보세요.",
+    "example_answer_en": "Excuse me. Can I borrow your pen?",
+    "note_ko": "예시 정답만 가능한 것은 아닙니다."
+   },
+   "publish_date": "2026-12-17",
+   "estimated_minutes": 15,
+   "content_kind": "original_practice",
+   "review_status": "draft",
+   "revision": {
+    "version": 1,
+    "last_revised": "2026-12-17"
+   }
   }
  ]
 }
