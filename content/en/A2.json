@@ -12027,6 +12027,207 @@
     "version": 1,
     "last_revised": "2026-12-17"
    }
+  },
+  {
+   "id": "A2-062",
+   "level": "A2",
+   "track": "general",
+   "day": 62,
+   "title_ko": "제1조건문: If + 현재형, will + 동사원형 (일어날 수 있는 일 말하기)",
+   "objective_ko": "If 절에는 현재형, 주절에는 will + 동사원형을 써서 앞으로 일어날 수 있는 일과 그 결과를 말한다.",
+   "reference_sources": [
+    {
+     "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2",
+     "publisher": "British Council",
+     "supports": "문법 학습 주제",
+     "checked_at": "2026-12-18"
+    }
+   ],
+   "grammar": {
+    "explanation_ko": "앞으로 실제로 일어날 수 있는 일과 그 결과를 말할 때 If + 현재형, will + 동사원형을 씁니다. If it rains tomorrow, we will stay at home. If 절은 문장 앞에도 뒤에도 올 수 있고, 앞에 오면 쉼표를 씁니다: We will stay at home if it rains. If 절에는 미래의 일이어도 will 을 쓰지 않고 현재형을 씁니다. 부정은 If you don't hurry, you will be late. 처럼 합니다.",
+    "common_mistake_ko": "If it will rain, we will stay home.(X) → If it rains, we will stay home. / If I will see her, I will tell her.(X) → If I see her, I will tell her. / If you will study hard, you pass.(X) → If you study hard, you will pass."
+   },
+   "vocabulary": [
+    {
+     "word": "if",
+     "part_of_speech": "접속사",
+     "meaning_ko": "만약 ~라면",
+     "example_en": "If you call me, I will answer.",
+     "example_ko": "네가 전화하면 내가 받을게."
+    },
+    {
+     "word": "miss",
+     "part_of_speech": "동사",
+     "meaning_ko": "놓치다",
+     "example_en": "If you hurry, you won't miss the bus.",
+     "example_ko": "서두르면 버스를 놓치지 않을 거예요."
+    },
+    {
+     "word": "pass",
+     "part_of_speech": "동사",
+     "meaning_ko": "합격하다, 통과하다",
+     "example_en": "If you study, you will pass the test.",
+     "example_ko": "공부하면 시험에 합격할 거예요."
+    },
+    {
+     "word": "cancel",
+     "part_of_speech": "동사",
+     "meaning_ko": "취소하다",
+     "example_en": "They will cancel the match if it rains.",
+     "example_ko": "비가 오면 그들은 경기를 취소할 거예요."
+    },
+    {
+     "word": "wet",
+     "part_of_speech": "형용사",
+     "meaning_ko": "젖은",
+     "example_en": "You will get wet if you go out.",
+     "example_ko": "나가면 젖을 거예요."
+    },
+    {
+     "word": "hurry",
+     "part_of_speech": "동사",
+     "meaning_ko": "서두르다",
+     "example_en": "If you hurry, you will be on time.",
+     "example_ko": "서두르면 제시간에 도착할 거예요."
+    }
+   ],
+   "examples": [
+    {
+     "en": "If it rains tomorrow, we will stay at home.",
+     "ko": "내일 비가 오면 우리는 집에 있을 거예요."
+    },
+    {
+     "en": "If you hurry, you won't miss the bus.",
+     "ko": "서두르면 버스를 놓치지 않을 거예요."
+    },
+    {
+     "en": "If you study hard, you will pass the test.",
+     "ko": "열심히 공부하면 시험에 합격할 거예요."
+    },
+    {
+     "en": "I will call you if I have time.",
+     "ko": "시간이 있으면 전화할게요."
+    },
+    {
+     "en": "If you don't hurry, you will be late.",
+     "ko": "서두르지 않으면 늦을 거예요."
+    },
+    {
+     "en": "She will be happy if you visit her.",
+     "ko": "네가 찾아가면 그녀는 기뻐할 거예요."
+    },
+    {
+     "en": "If we go out now, we will get wet.",
+     "ko": "지금 나가면 우리는 젖을 거예요."
+    },
+    {
+     "en": "They will cancel the match if it snows.",
+     "ko": "눈이 오면 그들은 경기를 취소할 거예요."
+    },
+    {
+     "en": "If you are hungry, I will make some soup.",
+     "ko": "배고프면 내가 수프를 만들어 줄게요."
+    },
+    {
+     "en": "What will you do if you miss the train?",
+     "ko": "기차를 놓치면 무엇을 할 거예요?"
+    }
+   ],
+   "questions": [
+    {
+     "type": "single_choice",
+     "stem": "If it ___ tomorrow, we will stay at home.",
+     "choices": [
+      "rains",
+      "will rain",
+      "rained",
+      "is raining"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "If 절에는 미래의 일이어도 현재형을 씁니다: If it rains.",
+     "error_tag": "first-conditional",
+     "id": "A2-062-Q1"
+    },
+    {
+     "type": "single_choice",
+     "stem": "If you study hard, you ___ the test.",
+     "choices": [
+      "will pass",
+      "pass",
+      "passed",
+      "are passing"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "주절에는 will + 동사원형을 씁니다.",
+     "error_tag": "first-conditional-main",
+     "id": "A2-062-Q2"
+    },
+    {
+     "type": "single_choice",
+     "stem": "I ___ you if I have time tonight.",
+     "choices": [
+      "will call",
+      "called",
+      "am calling",
+      "calling"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "조건이 충족되면 일어날 일을 will + 동사원형으로 말합니다.",
+     "error_tag": "will-result",
+     "id": "A2-062-Q3"
+    },
+    {
+     "type": "single_choice",
+     "stem": "'If you don't hurry, you will be late.' 알맞은 뜻은?",
+     "choices": [
+      "서두르지 않으면 늦을 거예요.",
+      "서두르면 늦을 거예요.",
+      "서두르지 않아서 늦었어요.",
+      "늦어도 서두르지 마세요."
+     ],
+     "answer_index": 0,
+     "explanation_ko": "If you don't hurry 는 '서두르지 않으면'입니다.",
+     "error_tag": "negative-if",
+     "id": "A2-062-Q4"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 알맞은 말을 쓰세요: If you hurry, you ___ miss the bus. (will not 의 줄임말)",
+     "answer_text": "won't",
+     "accepted_answers": [
+      "won't",
+      "wont",
+      "will not"
+     ],
+     "explanation_ko": "will not 의 줄임형은 won't 입니다.",
+     "error_tag": "wont",
+     "id": "A2-062-Q5"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 알맞은 한 단어를 쓰세요: If it ___ tomorrow, we will stay home. (비가 오다, r로 시작)",
+     "answer_text": "rains",
+     "accepted_answers": [
+      "rains"
+     ],
+     "explanation_ko": "If 절은 현재형이고 it 은 3인칭 단수이므로 rains 입니다.",
+     "error_tag": "if-present",
+     "id": "A2-062-Q6"
+    }
+   ],
+   "output_task": {
+    "prompt_ko": "If 를 써서 내일 날씨에 따라 무엇을 할지 한 문장으로 써 보세요.",
+    "example_answer_en": "If it is sunny tomorrow, I will go to the park.",
+    "note_ko": "예시 정답만 가능한 것은 아닙니다."
+   },
+   "publish_date": "2026-12-18",
+   "estimated_minutes": 15,
+   "content_kind": "original_practice",
+   "review_status": "draft",
+   "revision": {
+    "version": 1,
+    "last_revised": "2026-12-18"
+   }
   }
  ]
 }

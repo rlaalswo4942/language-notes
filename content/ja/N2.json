@@ -13370,6 +13370,231 @@
    "content_status": "draft",
    "schema_validation": "passed",
    "editor_note_ko": "AI 초안: 자동 형식 검사만 통과, 언어 교육자 검수 전. 단계 구분은 사이트 자체 기준이며 JLPT 공식 목록이 아님."
+  },
+  {
+   "id": "JP-N2-62",
+   "day_index": 62,
+   "week_index": 9,
+   "level": "N2",
+   "unit_id": "N2-W09",
+   "lesson_type": "practice",
+   "title_ko": "적용: 마을 방재 훈련 소식 읽기",
+   "objective_ko": "9주차에 배운 문형(〜得る・〜きる・〜ようがない・〜ものがある・〜てならない)이 들어 있는 방재 훈련 소식을 읽고 뜻을 확인한다.",
+   "estimated_minutes": 15,
+   "prerequisite_lesson_ids": [
+    "JP-N2-61"
+   ],
+   "explanation_ko": "〜得{う}る・〜得{え}ない, 〜きる・〜きれない, 〜ようがない, 〜ものがある, 〜てならない 를 마을 방재 훈련 소식에서 복습합니다. 〜得{う}る 는 ‘~할 가능성이 있다’, 〜得{え}ない 는 ‘~할 수 없다’이며 起{お}こり得{う}る・あり得{え}ない 처럼 굳어진 말이 많습니다. 〜きる 는 끝까지 다 해내는 것, 〜きれない 는 다 ~할 수 없음을 나타냅니다. 〜ようがない 는 방법이 없어 할 수 없을 때, 〜ものがある 는 인상·평가를 나타내고, 〜てならない 는 저절로 생기는 감정·감각을 강조합니다.",
+   "usage_notes": [
+    "V ます형 + 得{う}る / 得{え}ない: 가능성이 있다 / 있을 수 없다(得る 는 う로도 읽는다).",
+    "V ます형 + 切{き}る / 切{き}れない: 끝까지 다 하다 / 다 하지 못하다.",
+    "V ます형 + ようがない: 방법이 없어 할 수 없다.",
+    "V 사전형 + ものがある / 감정 て형 + ならない: 인상 / 견딜 수 없는 감정."
+   ],
+   "common_mistakes": [
+    "起{お}こり得{え}る(X: 가능성) → 起{お}こり得{う}る(O) — 긍정은 う, 부정은 え",
+    "知{し}らせるようがない(X) → 知{し}らせようがない(O) — ます형에 붙는다",
+    "不安{ふあん}にならない(X: 같은 뜻이 아님) → 不安{ふあん}でならない(O) — 견딜 수 없는 감정"
+   ],
+   "new_items": [
+    {
+     "kind": "word",
+     "text": "避難",
+     "reading_kana": "ひなん",
+     "reading_romanized": "hinan",
+     "meaning_ko": "피난, 대피",
+     "part_of_speech": "명사・する동사",
+     "id": "w-JP-N2-62-01"
+    },
+    {
+     "kind": "word",
+     "text": "訓練",
+     "reading_kana": "くんれん",
+     "reading_romanized": "kunren",
+     "meaning_ko": "훈련",
+     "part_of_speech": "명사・する동사",
+     "id": "w-JP-N2-62-02"
+    },
+    {
+     "kind": "word",
+     "text": "想定",
+     "reading_kana": "そうてい",
+     "reading_romanized": "soutei",
+     "meaning_ko": "상정",
+     "part_of_speech": "명사・する동사",
+     "id": "w-JP-N2-62-03"
+    },
+    {
+     "kind": "word",
+     "text": "備蓄",
+     "reading_kana": "びちく",
+     "reading_romanized": "bichiku",
+     "meaning_ko": "비축",
+     "part_of_speech": "명사・する동사",
+     "id": "w-JP-N2-62-04"
+    },
+    {
+     "kind": "word",
+     "text": "参加者",
+     "reading_kana": "さんかしゃ",
+     "reading_romanized": "sankasha",
+     "meaning_ko": "참가자",
+     "part_of_speech": "명사",
+     "id": "w-JP-N2-62-05"
+    },
+    {
+     "kind": "word",
+     "text": "誘導",
+     "reading_kana": "ゆうどう",
+     "reading_romanized": "yuudou",
+     "meaning_ko": "유도, 안내",
+     "part_of_speech": "명사・する동사",
+     "id": "w-JP-N2-62-06"
+    }
+   ],
+   "examples": [
+    {
+     "japanese": "市{し}の防災訓練{ぼうさいくんれん}が、先週{せんしゅう}の日曜日{にちようび}に行{おこな}われた。",
+     "meaning_ko": "시의 방재 훈련이 지난주 일요일에 실시되었다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "大地震{おおじしん}はいつ起{お}こり得{う}ると想定{そうてい}して、避難{ひなん}の手順{てじゅん}を確{たし}かめた。",
+     "meaning_ko": "큰 지진은 언제든 일어날 수 있다고 상정하고 대피 절차를 확인했다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "係員{かかりいん}の誘導{ゆうどう}に従{したが}って、参加者{さんかしゃ}は落{お}ち着{つ}いて避難{ひなん}した。",
+     "meaning_ko": "담당자의 안내에 따라 참가자들은 침착하게 대피했다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "訓練{くんれん}中{ちゅう}に火{ひ}を使{つか}うなど、あり得{え}ないことだ。",
+     "meaning_ko": "훈련 중에 불을 쓰다니 있을 수 없는 일이다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "備蓄{びちく}していた水{みず}は、参加者{さんかしゃ}全員{ぜんいん}には配{くば}り切{き}れなかった。",
+     "meaning_ko": "비축해 둔 물은 참가자 전원에게는 다 나눠 주지 못했다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "子{こ}どもたちは長{なが}い避難{ひなん}の道{みち}を最後{さいご}まで歩{ある}き切{き}った。",
+     "meaning_ko": "아이들은 긴 대피 길을 끝까지 다 걸었다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "道{みち}が通{とお}れない状態{じょうたい}では、救助{きゅうじょ}に向{む}かいようがない。",
+     "meaning_ko": "길이 지나갈 수 없는 상태에서는 구조하러 갈 방법이 없다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "連絡先{れんらくさき}が分{わ}からなければ、知{し}らせようがない。",
+     "meaning_ko": "연락처를 모르면 알릴 방법이 없다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "隊員{たいいん}たちの真剣{しんけん}な姿{すがた}には、心{こころ}を打{う}つものがあった。",
+     "meaning_ko": "대원들의 진지한 모습에는 마음을 울리는 데가 있었다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "本番{ほんばん}で役{やく}に立{た}つのかと思{おも}うと、不安{ふあん}でならない。",
+     "meaning_ko": "실전에서 도움이 될까 생각하면 불안해서 견딜 수 없다.",
+     "explanation_ko": ""
+    }
+   ],
+   "exercises": [
+    {
+     "type": "single_choice",
+     "prompt_ko": "「大地震{おおじしん}はいつ起{お}こり（　）ので、備{そな}えが必要{ひつよう}だ」 ( )에 알맞은 말은?",
+     "options": [
+      "きれない",
+      "ようがない",
+      "得{う}る",
+      "てならない"
+     ],
+     "answer_index": 2,
+     "explanation_ko": "‘일어날 가능성이 있다’는 뜻이므로 起{お}こり得{う}る 입니다.",
+     "id": "JP-N2-62-Q1"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「用意{ようい}した非常食{ひじょうしょく}は、午前中{ごぜんちゅう}に全部{ぜんぶ}配{くば}り（　）た」 ( )에 알맞은 말은?",
+     "options": [
+      "ようが",
+      "てなら",
+      "がち",
+      "きっ"
+     ],
+     "answer_index": 3,
+     "explanation_ko": "끝까지 다 해냈다는 뜻이므로 配{くば}りきった 입니다.",
+     "id": "JP-N2-62-Q2"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「連絡先{れんらくさき}が分{わ}からないので、知{し}らせ（　）」 ( )에 알맞은 말은?",
+     "options": [
+      "てならない",
+      "ようがない",
+      "ものがある",
+      "きれた"
+     ],
+     "answer_index": 1,
+     "explanation_ko": "방법이 없어 할 수 없다는 뜻이므로 知{し}らせようがない 입니다.",
+     "id": "JP-N2-62-Q3"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「若{わか}い隊員{たいいん}の真剣{しんけん}な姿{すがた}には、心{こころ}を打{う}つ（　）」 ( )에 알맞은 말은?",
+     "options": [
+      "ようがなかった",
+      "てならなかった",
+      "得{え}なかった",
+      "ものがあった"
+     ],
+     "answer_index": 3,
+     "explanation_ko": "인상·평가를 나타내는 말은 動詞{どうし} 사전형 + ものがある 입니다. 나머지는 사전형에 이어지지 않습니다.",
+     "id": "JP-N2-62-Q4"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「本番{ほんばん}で役{やく}に立{た}つのかと思{おも}うと、不安{ふあん}（　）」 ( )에 알맞은 말은?",
+     "options": [
+      "ようがない",
+      "きれない",
+      "でもある",
+      "でならない"
+     ],
+     "answer_index": 3,
+     "explanation_ko": "저절로 생기는 감정을 강조하는 〜てならない 는 な형용사·명사에는 〜でならない 로 씁니다.",
+     "id": "JP-N2-62-Q5"
+    },
+    {
+     "type": "typing",
+     "prompt_ko": "「避難{ひなん}」의 읽기를 로마자로 입력하세요.",
+     "answer_text": "hinan",
+     "accepted_answers": [
+      "hinan"
+     ],
+     "explanation_ko": "避難 은 ひなん(hinan), ‘피난, 대피’입니다.",
+     "id": "JP-N2-62-Q6"
+    }
+   ],
+   "review_offsets_days": [
+    1,
+    3,
+    7,
+    14,
+    30
+   ],
+   "source_refs": [
+    "JLPT_LEVELS",
+    "TADOKU"
+   ],
+   "content_status": "draft",
+   "schema_validation": "passed",
+   "editor_note_ko": "AI 초안: 자동 형식 검사만 통과, 언어 교육자 검수 전. 단계 구분은 사이트 자체 기준이며 JLPT 공식 목록이 아님."
   }
  ]
 }

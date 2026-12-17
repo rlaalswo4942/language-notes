@@ -12260,6 +12260,205 @@
     "version": 1,
     "last_revised": "2026-12-17"
    }
+  },
+  {
+   "id": "A1-063",
+   "level": "A1",
+   "track": "foundation",
+   "day": 63,
+   "title_ko": "9주 복습: 몸 상태·집과 방·음식의 맛·and/but/or/so·아플 때·예절 표현",
+   "objective_ko": "A1 아홉째 주에 배운 여섯 가지(A1-057~062)를 섞어서 문제에 적용한다.",
+   "reference_sources": [
+    {
+     "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2",
+     "publisher": "British Council",
+     "supports": "문법 학습 주제",
+     "checked_at": "2026-12-18"
+    }
+   ],
+   "grammar": {
+    "explanation_ko": "이번 주에 배운 것을 한 번에 복습합니다. ① 몸 상태와 기분: I'm hungry / thirsty / tired / cold. ② 집과 방: living room, bathroom, sofa, lamp. ③ 음식의 맛: sweet, salty, spicy, sour, delicious. ④ 문장 연결: and(그리고), but(그러나), or(또는), so(그래서). ⑤ 아플 때: I have a headache. / My back hurts. / What's wrong? ⑥ 예절: Excuse me(말을 걸 때), Sorry(사과), Thank you — You're welcome.",
+    "common_mistake_ko": "I have tired.(X) → I'm tired. / My back hurt.(X, 지금 아플 때) → My back hurts. / I'm hungry, but I want food.(X) → I'm hungry, so I want food. / Sorry me, where is the bathroom?(X) → Excuse me, where is the bathroom?"
+   },
+   "vocabulary": [
+    {
+     "word": "tired",
+     "part_of_speech": "형용사",
+     "meaning_ko": "피곤한",
+     "example_en": "I'm tired after work.",
+     "example_ko": "저는 퇴근 후에 피곤해요."
+    },
+    {
+     "word": "headache",
+     "part_of_speech": "명사",
+     "meaning_ko": "두통",
+     "example_en": "I have a headache.",
+     "example_ko": "저는 머리가 아파요."
+    },
+    {
+     "word": "delicious",
+     "part_of_speech": "형용사",
+     "meaning_ko": "맛있는",
+     "example_en": "This soup is delicious.",
+     "example_ko": "이 수프는 맛있어요."
+    },
+    {
+     "word": "sofa",
+     "part_of_speech": "명사",
+     "meaning_ko": "소파",
+     "example_en": "The cat is on the sofa.",
+     "example_ko": "고양이가 소파 위에 있어요."
+    },
+    {
+     "word": "but",
+     "part_of_speech": "접속사",
+     "meaning_ko": "그러나",
+     "example_en": "I like tea, but I don't like coffee.",
+     "example_ko": "저는 차는 좋아하지만 커피는 안 좋아해요."
+    },
+    {
+     "word": "welcome",
+     "part_of_speech": "형용사",
+     "meaning_ko": "(You're welcome) 천만에요",
+     "example_en": "Thank you. — You're welcome.",
+     "example_ko": "고마워요. — 천만에요."
+    }
+   ],
+   "examples": [
+    {
+     "en": "I'm hungry and thirsty.",
+     "ko": "저는 배고프고 목말라요."
+    },
+    {
+     "en": "I'm cold, so I want a warm coat.",
+     "ko": "저는 추워서 따뜻한 코트가 필요해요."
+    },
+    {
+     "en": "The lamp is next to the sofa in the living room.",
+     "ko": "램프는 거실 소파 옆에 있어요."
+    },
+    {
+     "en": "There is a mirror in the bathroom.",
+     "ko": "욕실에 거울이 있어요."
+    },
+    {
+     "en": "This soup is salty, but it is delicious.",
+     "ko": "이 수프는 짜지만 맛있어요."
+    },
+    {
+     "en": "Do you want tea or coffee?",
+     "ko": "차를 드시겠어요, 커피를 드시겠어요?"
+    },
+    {
+     "en": "What's wrong? — I have a headache.",
+     "ko": "무슨 일이에요? — 머리가 아파요."
+    },
+    {
+     "en": "My back hurts, so I'm going to rest.",
+     "ko": "허리가 아파서 쉴 거예요."
+    },
+    {
+     "en": "Excuse me, can I sit here?",
+     "ko": "실례합니다, 여기 앉아도 될까요?"
+    },
+    {
+     "en": "Thank you for your help. — You're welcome.",
+     "ko": "도와주셔서 고마워요. — 천만에요."
+    }
+   ],
+   "questions": [
+    {
+     "type": "single_choice",
+     "stem": "I'm tired, ___ I can't sleep.",
+     "choices": [
+      "but",
+      "so",
+      "or",
+      "because"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "'피곤하지만 잠을 못 잔다'는 반대 내용이므로 but 을 씁니다.",
+     "error_tag": "but-so",
+     "id": "A1-063-Q1"
+    },
+    {
+     "type": "single_choice",
+     "stem": "What's wrong? — I have a ___.",
+     "choices": [
+      "headache",
+      "delicious",
+      "sofa",
+      "tired"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "아픈 곳을 말할 때 I have a headache. 처럼 명사를 씁니다. tired 는 형용사이고 I'm tired 로 씁니다.",
+     "error_tag": "illness",
+     "id": "A1-063-Q2"
+    },
+    {
+     "type": "single_choice",
+     "stem": "Mmm, this cake is very ___. I want more.",
+     "choices": [
+      "delicious",
+      "headache",
+      "sofa",
+      "hurts"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "맛을 말하는 형용사는 delicious 입니다.",
+     "error_tag": "taste",
+     "id": "A1-063-Q3"
+    },
+    {
+     "type": "single_choice",
+     "stem": "___ me, where is the bathroom? (처음 말을 걸 때)",
+     "choices": [
+      "Excuse",
+      "Sorry",
+      "Thank",
+      "Welcome"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "모르는 사람에게 말을 걸 때는 Excuse me 를 씁니다.",
+     "error_tag": "polite",
+     "id": "A1-063-Q4"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 알맞은 한 단어를 쓰세요: Thank you. — You're ___.",
+     "answer_text": "welcome",
+     "accepted_answers": [
+      "welcome"
+     ],
+     "explanation_ko": "고마움에 답하는 말은 You're welcome. 입니다.",
+     "error_tag": "polite-typing",
+     "id": "A1-063-Q5"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 알맞은 한 단어를 쓰세요: My back ___. (아프다, h로 시작)",
+     "answer_text": "hurts",
+     "accepted_answers": [
+      "hurts"
+     ],
+     "explanation_ko": "back 은 3인칭 단수이므로 hurts 입니다.",
+     "error_tag": "hurt-typing",
+     "id": "A1-063-Q6"
+    }
+   ],
+   "output_task": {
+    "prompt_ko": "이번 주에 배운 표현 중 두 개를 골라 오늘의 몸 상태나 기분을 두 문장으로 써 보세요.",
+    "example_answer_en": "I'm tired, so I want to rest. My back hurts.",
+    "note_ko": "예시 정답만 가능한 것은 아닙니다."
+   },
+   "publish_date": "2026-12-18",
+   "estimated_minutes": 15,
+   "content_kind": "original_practice",
+   "review_status": "draft",
+   "revision": {
+    "version": 1,
+    "last_revised": "2026-12-18"
+   }
   }
  ]
 }

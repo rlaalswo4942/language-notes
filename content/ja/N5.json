@@ -13650,6 +13650,237 @@
    "content_status": "draft",
    "schema_validation": "passed",
    "editor_note_ko": "AI 초안: 자동 형식 검사만 통과, 언어 교육자 검수 전. 단계 구분은 사이트 자체 기준이며 JLPT 공식 목록이 아님."
+  },
+  {
+   "id": "JP-N5-63",
+   "day_index": 63,
+   "week_index": 9,
+   "level": "N5",
+   "unit_id": "N5-W09",
+   "lesson_type": "checkpoint",
+   "title_ko": "9주 점검: 일본 여행 이야기",
+   "objective_ko": "N5 아홉째 주 문형(〜から・どうして・〜が・〜より ほうが・〜た ことが あります・〜の 中で 一番)을 일본 여행 이야기 속에서 종합 점검한다.",
+   "estimated_minutes": 15,
+   "prerequisite_lesson_ids": [
+    "JP-N5-62"
+   ],
+   "explanation_ko": "9주 차에 배운 〜から(이유), どうして(이유 묻기), 〜が(~이지만, 대조), 〜より 〜の ほうが(비교), 〜た ことが あります(경험), 〜の 中{なか}で 一番{いちばん}(가장 ~한 것)을 여행 이야기에서 한 번에 점검합니다. 이유는 ‘〜ですから、…’로 말하고, ‘〜ですが、…’는 앞뒤 내용이 반대일 때 씁니다. 경험은 동사 た형 + ことが あります 로 말합니다.",
+   "usage_notes": [
+    "〜から: ~이므로 (이유) / どうして: 왜",
+    "〜が: ~이지만 (대조)",
+    "A より Bの ほうが ~: A보다 B가 더 ~",
+    "동사 た형 + ことが あります: ~한 적이 있다",
+    "범위 + の 中で + 一番: ~중에서 가장"
+   ],
+   "common_mistakes": [
+    "日本へ 行く ことが あります(X) → 日本へ 行った ことが あります(O) — 경험은 た형",
+    "寿司を 天ぷらより ほうが 好きです(X) → 寿司より 天ぷらの ほうが 好きです(O)",
+    "高いですから、おいしいです(X, ‘비싸지만 맛있다’의 뜻이면) → 高いですが、おいしいです(O)"
+   ],
+   "new_items": [
+    {
+     "kind": "word",
+     "text": "去年{きょねん}",
+     "reading_kana": "きょねん",
+     "reading_romanized": "kyonen",
+     "meaning_ko": "작년",
+     "part_of_speech": "명사",
+     "id": "w-JP-N5-63-01"
+    },
+    {
+     "kind": "word",
+     "text": "旅行{りょこう}",
+     "reading_kana": "りょこう",
+     "reading_romanized": "ryokou",
+     "meaning_ko": "여행",
+     "part_of_speech": "명사",
+     "id": "w-JP-N5-63-02"
+    },
+    {
+     "kind": "word",
+     "text": "有名{ゆうめい}",
+     "reading_kana": "ゆうめい",
+     "reading_romanized": "yuumei",
+     "meaning_ko": "유명하다",
+     "part_of_speech": "な형용사",
+     "id": "w-JP-N5-63-03"
+    },
+    {
+     "kind": "word",
+     "text": "寿司{すし}",
+     "reading_kana": "すし",
+     "reading_romanized": "sushi",
+     "meaning_ko": "초밥",
+     "part_of_speech": "명사",
+     "id": "w-JP-N5-63-04"
+    },
+    {
+     "kind": "word",
+     "text": "高{たか}い",
+     "reading_kana": "たかい",
+     "reading_romanized": "takai",
+     "meaning_ko": "비싸다",
+     "part_of_speech": "い형용사",
+     "id": "w-JP-N5-63-05"
+    },
+    {
+     "kind": "word",
+     "text": "食{た}べる",
+     "reading_kana": "たべる",
+     "reading_romanized": "taberu",
+     "meaning_ko": "먹다",
+     "part_of_speech": "동사",
+     "id": "w-JP-N5-63-06"
+    }
+   ],
+   "examples": [
+    {
+     "japanese": "私{わたし}は 日本{にほん}へ 行{い}った ことが あります。",
+     "meaning_ko": "저는 일본에 간 적이 있어요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "去年{きょねん}の 旅行{りょこう}は とても 楽{たの}しかったです。",
+     "meaning_ko": "작년 여행은 매우 즐거웠어요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "寿司{すし}を 食{た}べた ことが ありますか。",
+     "meaning_ko": "초밥을 먹어 본 적이 있어요?",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "はい、あります。でも、寿司{すし}は 高{たか}いですから、あまり 食{た}べません。",
+     "meaning_ko": "네, 있어요. 하지만 초밥은 비싸서 별로 먹지 않아요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "どうして 京都{きょうと}へ 行{い}きましたか。",
+     "meaning_ko": "왜 교토에 갔어요?",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "京都{きょうと}は 有名{ゆうめい}ですから、行{い}きました。",
+     "meaning_ko": "교토는 유명해서 갔어요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "京都{きょうと}は 有名{ゆうめい}ですが、人{ひと}が 多{おお}いです。",
+     "meaning_ko": "교토는 유명하지만 사람이 많아요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "寿司{すし}より 天{てん}ぷらの ほうが 好{す}きです。",
+     "meaning_ko": "초밥보다 튀김이 더 좋아요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "日本{にほん}の 食{た}べ物{もの}の 中{なか}で 寿司{すし}が 一番{いちばん} 好{す}きです。",
+     "meaning_ko": "일본 음식 중에서 초밥을 가장 좋아해요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "旅行{りょこう}は 楽{たの}しいですが、ホテルは 高{たか}かったです。",
+     "meaning_ko": "여행은 즐겁지만 호텔은 비쌌어요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "来年{らいねん}も 日本{にほん}へ 行{い}きたいです。",
+     "meaning_ko": "내년에도 일본에 가고 싶어요.",
+     "explanation_ko": ""
+    }
+   ],
+   "exercises": [
+    {
+     "type": "single_choice",
+     "prompt_ko": "「日本{にほん}へ 行{い}った（　）が あります。」 ( )에 알맞은 말은?",
+     "options": [
+      "こと",
+      "の",
+      "もの",
+      "ところ"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "경험은 た형 + ことが あります 로 말합니다.",
+     "id": "JP-N5-63-Q1"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「寿司{すし}は 高{たか}いです（　）、おいしいです。」 (비싸지만 맛있어요) ( )에 알맞은 말은?",
+     "options": [
+      "が",
+      "から",
+      "より",
+      "まで"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "앞뒤 내용이 반대일 때는 が(~이지만)를 씁니다.",
+     "id": "JP-N5-63-Q2"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「寿司{すし}より 天{てん}ぷら（　）ほうが 好{す}きです。」 ( )에 알맞은 말은?",
+     "options": [
+      "の",
+      "が",
+      "を",
+      "に"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "〜より 〜の ほうが 는 비교하는 말에 の ほうが 를 씁니다.",
+     "id": "JP-N5-63-Q3"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「果物{くだもの}の 中{なか}で りんごが（　）好{す}きです。」 (가장 좋아해요) ( )에 알맞은 말은?",
+     "options": [
+      "一番{いちばん}",
+      "あまり",
+      "ぜんぜん",
+      "まだ"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "범위 안에서 가장 ~할 때는 一番 를 씁니다. あまり·ぜんぜん 은 부정과 함께 씁니다.",
+     "id": "JP-N5-63-Q4"
+    },
+    {
+     "type": "typing",
+     "prompt_ko": "「寿司{すし}」를 로마자로 입력하세요.",
+     "answer_text": "sushi",
+     "accepted_answers": [
+      "sushi",
+      "susi"
+     ],
+     "explanation_ko": "寿司 → すし(sushi), ‘초밥’입니다.",
+     "id": "JP-N5-63-Q5"
+    },
+    {
+     "type": "typing",
+     "prompt_ko": "「旅行{りょこう}」를 로마자로 입력하세요.",
+     "answer_text": "ryokou",
+     "accepted_answers": [
+      "ryokou",
+      "ryoko",
+      "ryouko"
+     ],
+     "explanation_ko": "旅行 → りょこう(ryokou), ‘여행’입니다.",
+     "id": "JP-N5-63-Q6"
+    }
+   ],
+   "review_offsets_days": [
+    1,
+    3,
+    7,
+    14,
+    30
+   ],
+   "source_refs": [
+    "JF_IRODORI",
+    "JLPT_LEVELS"
+   ],
+   "content_status": "draft",
+   "schema_validation": "passed",
+   "editor_note_ko": "AI 초안: 자동 형식 검사만 통과, 언어 교육자 검수 전. 단계 구분은 사이트 자체 기준이며 JLPT 공식 목록이 아님."
   }
  ]
 }

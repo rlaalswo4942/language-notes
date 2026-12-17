@@ -10745,6 +10745,201 @@
     "version": 1,
     "last_revised": "2026-12-17"
    }
+  },
+  {
+   "id": "TOEFL-056",
+   "level": "TOEFL",
+   "track": "toefl",
+   "day": 56,
+   "title_ko": "TOEFL 2026 8주 복습: 대화·학술 지문·강의·인터뷰·일상 읽기·문장 만들기",
+   "objective_ko": "TOEFL 50~55일차(Listen to a Conversation, Read an Academic Passage, Listen to an Academic Talk, Take an Interview, Read in Daily Life, Build a Sentence)를 섞어 다시 확인한다.",
+   "reference_sources": [
+    {
+     "url": "https://www.ets.org/content/ets-org/language-master/ko/home/toefl/test-takers/ibt/about/content.html",
+     "publisher": "ETS",
+     "supports": "2026 형식 유형명",
+     "checked_at": "2026-12-18"
+    }
+   ],
+   "grammar": {
+    "explanation_ko": "이번 주에 배운 여섯 가지를 복습합니다(2026-01-21 이후 TOEFL iBT 유형명을 쓴 비공식 자체 연습이며 점수를 예측하지 않습니다). ① 대화: 교수가 That is quite a broad topic, isn't it? 처럼 돌려 말하면 질문이 아니라 '주제가 넓다'는 지적입니다(TOEFL-050). ② 학술 지문: this + 명사, they, themselves 는 바로 앞의 내용을 가리키므로 그 말을 대입해 읽습니다(TOEFL-051). ③ 강의: First, Second 는 이유의 순서, in other words 는 재진술, for instance 는 예시입니다(TOEFL-052). ④ 인터뷰: 가정 질문에는 would + 동사원형으로 답하고 이유와 예시를 덧붙입니다(TOEFL-053). ⑤ 일상 읽기: 소제목으로 위치를 찾고 unless, within 같은 조건 표현을 따로 읽습니다(TOEFL-054). ⑥ 문장 만들기: 부사절은 접속사 + 주어 + 동사 어순이고 앞에 오면 쉼표를 둡니다(TOEFL-055).",
+    "common_mistake_ko": "돌려 말한 지적을 단순 질문으로 읽는다 → 말한 의도를 묻는 문제는 앞뒤 흐름으로 판단합니다. / this 가 가리키는 대상을 지문의 아무 명사로 고른다 → 바로 앞 문장의 내용을 확인합니다. / 가정 질문에 I will 로 답한다 → I would 로 맞춥니다. / Because was the library closed, ...(X) → Because the library was closed, ...(O)"
+   },
+   "vocabulary": [
+    {
+     "word": "broad",
+     "part_of_speech": "형용사",
+     "meaning_ko": "넓은, 광범위한",
+     "example_en": "That topic is too broad for a short paper.",
+     "example_ko": "그 주제는 짧은 보고서에는 너무 넓어요."
+    },
+    {
+     "word": "feedback",
+     "part_of_speech": "명사",
+     "meaning_ko": "피드백, 의견",
+     "example_en": "The professor gave me helpful feedback.",
+     "example_ko": "교수님이 도움이 되는 피드백을 주셨어요."
+    },
+    {
+     "word": "absorb",
+     "part_of_speech": "동사",
+     "meaning_ko": "흡수하다",
+     "example_en": "Dark surfaces absorb more heat.",
+     "example_ko": "어두운 표면은 열을 더 많이 흡수해요."
+    },
+    {
+     "word": "benefit",
+     "part_of_speech": "명사",
+     "meaning_ko": "이점, 혜택",
+     "example_en": "One benefit of the class is flexible hours.",
+     "example_ko": "그 수업의 한 가지 이점은 시간이 유연하다는 거예요."
+    },
+    {
+     "word": "renew",
+     "part_of_speech": "동사",
+     "meaning_ko": "갱신하다, 연장하다",
+     "example_en": "You can renew a book online.",
+     "example_ko": "책을 온라인으로 연장할 수 있어요."
+    },
+    {
+     "word": "overdue",
+     "part_of_speech": "형용사",
+     "meaning_ko": "기한이 지난",
+     "example_en": "Overdue books have a daily fee.",
+     "example_ko": "반납 기한이 지난 책에는 하루 단위 연체료가 있어요."
+    }
+   ],
+   "examples": [
+    {
+     "en": "That is quite a broad topic, isn't it? Maybe you could narrow it down.",
+     "ko": "꽤 넓은 주제네요. 범위를 좁혀 보면 어때요?"
+    },
+    {
+     "en": "I would start with a smaller question and read two or three sources.",
+     "ko": "저라면 더 작은 질문으로 시작해서 자료를 두세 개 읽겠어요."
+    },
+    {
+     "en": "Honeybees communicate the location of food by dancing.",
+     "ko": "꿀벌은 춤으로 먹이의 위치를 전달한다."
+    },
+    {
+     "en": "Dark surfaces absorb more sunlight. In other words, a black roof gets hotter than a white one.",
+     "ko": "어두운 표면은 햇빛을 더 많이 흡수한다. 다시 말해 검은 지붕은 흰 지붕보다 더 뜨거워진다."
+    },
+    {
+     "en": "If I could add one class, I would add photography because I want to learn a new skill.",
+     "ko": "수업을 하나 추가할 수 있다면 새 기술을 배우고 싶어서 사진 수업을 추가하겠어요."
+    },
+    {
+     "en": "Undergraduates may borrow up to five books for 14 days.",
+     "ko": "학부생은 최대 다섯 권을 14일 동안 빌릴 수 있다."
+    },
+    {
+     "en": "Books can be renewed once unless another student has reserved them.",
+     "ko": "다른 학생이 예약해 두지 않았다면 책은 한 번 연장할 수 있다."
+    },
+    {
+     "en": "Because the library was closed, we studied at home.",
+     "ko": "도서관이 닫혀 있었기 때문에 우리는 집에서 공부했다."
+    },
+    {
+     "en": "Although the exam was difficult, most students passed.",
+     "ko": "시험은 어려웠지만 대부분의 학생이 통과했다."
+    }
+   ],
+   "questions": [
+    {
+     "type": "single_choice",
+     "stem": "교수가 \"That is quite a broad topic, isn't it?\" 라고 말한 의도로 가장 알맞은 것은?",
+     "choices": [
+      "주제가 너무 넓다고 돌려 지적하려고",
+      "주제를 칭찬하려고",
+      "수업 시간을 물어보려고",
+      "도서관 위치를 묻기 위해"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "isn't it? 이 붙었지만 정보를 묻는 질문이 아니라 주제가 너무 넓다는 완곡한 지적입니다.",
+     "error_tag": "indirect-intent",
+     "id": "TOEFL-056-Q1"
+    },
+    {
+     "type": "single_choice",
+     "stem": "Honeybees communicate the location of food by dancing. The angle of the dance shows the direction. This behavior helps the hive save energy. 'This behavior' 가 가리키는 것은?",
+     "choices": [
+      "춤으로 먹이의 위치를 알리는 행동",
+      "벌집의 크기를 재는 일",
+      "먹이를 먹는 일",
+      "겨울에 벌집에 머무는 일"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "This behavior 는 바로 앞 문장들의 내용, 곧 춤으로 먹이 위치를 알리는 행동을 요약해 가리킵니다.",
+     "error_tag": "this-reference",
+     "id": "TOEFL-056-Q2"
+    },
+    {
+     "type": "single_choice",
+     "stem": "Dark surfaces absorb more sunlight. In other words, a black roof gets hotter than a white one. 'In other words' 가 하는 역할은?",
+     "choices": [
+      "앞 내용을 쉬운 말로 다시 설명한다",
+      "전혀 다른 주제로 넘어간다",
+      "과제를 안내한다",
+      "앞 내용에 반대한다"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "in other words 는 앞 내용의 재진술입니다. 새 정보나 반대 의견이 아닙니다.",
+     "error_tag": "talk-restate",
+     "id": "TOEFL-056-Q3"
+    },
+    {
+     "type": "single_choice",
+     "stem": "\"If you could add one class to your schedule, what would you add?\" 에 첫 문장으로 가장 알맞은 것은?",
+     "choices": [
+      "I would add a photography class.",
+      "I adding a photography class.",
+      "I would to add a photography class.",
+      "I am add a photography class."
+     ],
+     "answer_index": 0,
+     "explanation_ko": "가정 질문에는 would + 동사원형으로 바로 답합니다. 나머지는 형태가 틀립니다.",
+     "error_tag": "interview-would",
+     "id": "TOEFL-056-Q4"
+    },
+    {
+     "type": "typing",
+     "stem": "도서관 안내: \"Books can be renewed once ___ another student has reserved them.\" 빈칸에 알맞은 한 단어를 쓰세요 (u로 시작, ~하지 않는 한)",
+     "answer_text": "unless",
+     "accepted_answers": [
+      "unless"
+     ],
+     "explanation_ko": "'예약이 있지 않는 한 한 번 연장 가능'이라는 조건이므로 unless 입니다.",
+     "error_tag": "condition-typing",
+     "id": "TOEFL-056-Q5"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 알맞은 한 단어를 쓰세요 (b로 시작): We studied at home ___ the library was closed. (~했기 때문에)",
+     "answer_text": "because",
+     "accepted_answers": [
+      "because"
+     ],
+     "explanation_ko": "이유를 나타내는 부사절 접속사 because 뒤에 주어 + 동사 어순이 옵니다.",
+     "error_tag": "adverbial-typing",
+     "id": "TOEFL-056-Q6"
+    }
+   ],
+   "output_task": {
+    "prompt_ko": "because 또는 although 를 사용해 문장 하나를 영어로 써 보세요.",
+    "example_answer_en": "Although the class was difficult, I learned a lot.",
+    "note_ko": "예시 정답만 가능한 것은 아닙니다."
+   },
+   "publish_date": "2026-12-18",
+   "estimated_minutes": 15,
+   "content_kind": "original_practice",
+   "review_status": "draft",
+   "revision": {
+    "version": 1,
+    "last_revised": "2026-12-18"
+   }
   }
  ]
 }

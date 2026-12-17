@@ -13420,6 +13420,235 @@
    "content_status": "draft",
    "schema_validation": "passed",
    "editor_note_ko": "AI 초안: 자동 형식 검사만 통과, 언어 교육자 검수 전. 단계 구분은 사이트 자체 기준이며 JLPT 공식 목록이 아님."
+  },
+  {
+   "id": "JP-N4-62",
+   "day_index": 62,
+   "week_index": 9,
+   "level": "N4",
+   "unit_id": "N4-W09",
+   "lesson_type": "practice",
+   "title_ko": "적용: 이사한 친구의 집에 가는 이야기 읽기",
+   "objective_ko": "9주차에 배운 문형(〜て あります・〜はずです・〜ところです・〜ようです・〜みたいです・〜た ばかりです)이 들어 있는 이사한 친구 이야기를 읽고 내용을 확인한다.",
+   "estimated_minutes": 15,
+   "prerequisite_lesson_ids": [
+    "JP-N4-61"
+   ],
+   "explanation_ko": "이번 주에 배운 〜て あります(누군가 해 둔 결과의 상태), 〜はずです(당연히 ~일 것이다), 〜ところです(지금 하려는 참·하는 중·막 끝난 참), 〜ようです・〜みたいです(보고 들은 근거로 한 추측), 〜た ばかりです(막 ~했다)를 이사한 친구의 집에 가는 이야기에서 복습합니다. 〜て あります 는 타동사 + て + あります 로 쓰고 を 대신 が 도 씁니다(窓{まど}が 開{あ}けて あります). 〜ところです 는 앞 동사의 모양(사전형·ている·た)에 따라 시점이 달라집니다.",
+   "usage_notes": [
+    "타동사 て형 + あります: 누군가 해 둔 결과가 남아 있다.",
+    "〜はずです: 근거가 있어 당연히 그럴 것이라고 말한다.",
+    "사전형 + ところです: 하려는 참 / ている + ところです: 하는 중 / た + ところです: 막 끝난 참.",
+    "보통형 + ようです・みたいです: 보고 들은 근거로 추측한다.",
+    "た형 + ばかりです: 막 ~했다."
+   ],
+   "common_mistakes": [
+    "窓{まど}が 開{あ}いて あります(X) → 窓{まど}が 開{あ}けて あります(O) — あります 앞에는 타동사",
+    "友達{ともだち}は 家{いえ}に いる はずでした(X, 현재 추측이면) → いる はずです(O)",
+    "引{ひ}っ越{こ}す ばかりです(X) → 引{ひ}っ越{こ}した ばかりです(O) — た형"
+   ],
+   "new_items": [
+    {
+     "kind": "word",
+     "text": "荷物{にもつ}",
+     "reading_kana": "にもつ",
+     "reading_romanized": "nimotsu",
+     "meaning_ko": "짐",
+     "part_of_speech": "명사",
+     "id": "w-JP-N4-62-01"
+    },
+    {
+     "kind": "word",
+     "text": "部屋{へや}",
+     "reading_kana": "へや",
+     "reading_romanized": "heya",
+     "meaning_ko": "방",
+     "part_of_speech": "명사",
+     "id": "w-JP-N4-62-02"
+    },
+    {
+     "kind": "word",
+     "text": "片付{かたづ}ける",
+     "reading_kana": "かたづける",
+     "reading_romanized": "katazukeru",
+     "meaning_ko": "정리하다",
+     "part_of_speech": "동사",
+     "id": "w-JP-N4-62-03"
+    },
+    {
+     "kind": "word",
+     "text": "届{とど}く",
+     "reading_kana": "とどく",
+     "reading_romanized": "todoku",
+     "meaning_ko": "도착하다",
+     "part_of_speech": "동사",
+     "id": "w-JP-N4-62-04"
+    },
+    {
+     "kind": "word",
+     "text": "暇{ひま}",
+     "reading_kana": "ひま",
+     "reading_romanized": "hima",
+     "meaning_ko": "한가하다",
+     "part_of_speech": "な형용사",
+     "id": "w-JP-N4-62-05"
+    },
+    {
+     "kind": "word",
+     "text": "掃除{そうじ}",
+     "reading_kana": "そうじ",
+     "reading_romanized": "souji",
+     "meaning_ko": "청소",
+     "part_of_speech": "명사",
+     "id": "w-JP-N4-62-06"
+    }
+   ],
+   "examples": [
+    {
+     "japanese": "友達{ともだち}は 先週{せんしゅう} 新{あたら}しい 部屋{へや}に 引{ひ}っ越{こ}しました。",
+     "meaning_ko": "친구는 지난주에 새 방으로 이사했어요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "引{ひ}っ越{こ}しの 荷物{にもつ}は もう 届{とど}いた はずです。",
+     "meaning_ko": "이사 짐은 벌써 도착했을 거예요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "机{つくえ}の 上{うえ}に 鍵{かぎ}が 置{お}いて あります。",
+     "meaning_ko": "책상 위에 열쇠가 놓여 있어요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "部屋{へや}の 窓{まど}は 開{あ}けて あります。",
+     "meaning_ko": "방의 창문은 열려 있어요(누가 열어 두었어요).",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "友達{ともだち}は ちょうど 部屋{へや}を 掃除{そうじ}して いる ところです。",
+     "meaning_ko": "친구는 마침 방을 청소하고 있는 중이에요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "これから 一緒{いっしょ}に 昼{ひる}ご飯{はん}を 食{た}べる ところです。",
+     "meaning_ko": "이제부터 함께 점심을 먹으려는 참이에요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "電気{でんき}が ついて いますから、友達{ともだち}は 家{いえ}に いる ようです。",
+     "meaning_ko": "불이 켜져 있으니 친구는 집에 있는 것 같아요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "友達{ともだち}は 引{ひ}っ越{こ}した ばかりですから、まだ 部屋{へや}に 荷物{にもつ}が 多{おお}いです。",
+     "meaning_ko": "친구는 막 이사했으니 아직 방에 짐이 많아요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "今日{きょう}は 日曜日{にちようび}ですから、友達{ともだち}は 暇{ひま}な はずです。",
+     "meaning_ko": "오늘은 일요일이니 친구는 한가할 거예요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "隣{となり}の 部屋{へや}から 音楽{おんがく}が 聞{き}こえます。誰{だれ}か いる みたいです。",
+     "meaning_ko": "옆방에서 음악이 들려요. 누군가 있는 것 같아요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "手伝{てつだ}って、荷物{にもつ}を 片付{かたづ}けました。",
+     "meaning_ko": "도와서 짐을 정리했어요.",
+     "explanation_ko": ""
+    }
+   ],
+   "exercises": [
+    {
+     "type": "single_choice",
+     "prompt_ko": "「窓{まど}が 開{あ}けて（　）。」 (누군가 열어 둔 상태) ( )에 알맞은 말은?",
+     "options": [
+      "あります",
+      "います",
+      "おきます",
+      "しまいます"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "타동사 て형 + あります 로 누군가 해 둔 결과의 상태를 나타냅니다.",
+     "id": "JP-N4-62-Q1"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「荷物{にもつ}は もう 届{とど}いた（　）です。」 (당연히 도착했을 거예요) ( )에 알맞은 말은?",
+     "options": [
+      "はず",
+      "ところ",
+      "ばかり",
+      "よう"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "근거가 있어 당연히 그럴 것이라고 할 때는 〜はずです 입니다.",
+     "id": "JP-N4-62-Q2"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「友達{ともだち}は 今{いま} 部屋{へや}を 掃除{そうじ}して いる（　）です。」 (지금 하는 중) ( )에 알맞은 말은?",
+     "options": [
+      "ところ",
+      "ばかり",
+      "はず",
+      "ので"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "〜て いる ところです 는 지금 하는 중임을 나타냅니다.",
+     "id": "JP-N4-62-Q3"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「引{ひ}っ越{こ}した（　）ですから、まだ 荷物{にもつ}が 多{おお}いです。」 (이사한 지 얼마 안 됐으니) ( )에 알맞은 말은?",
+     "options": [
+      "ばかり",
+      "ながら",
+      "すぎ",
+      "やすい"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "た형 + ばかりです 는 ‘막 ~했다’는 뜻입니다.",
+     "id": "JP-N4-62-Q4"
+    },
+    {
+     "type": "typing",
+     "prompt_ko": "「荷物{にもつ}」를 로마자로 입력하세요.",
+     "answer_text": "nimotsu",
+     "accepted_answers": [
+      "nimotsu"
+     ],
+     "explanation_ko": "荷物 → にもつ(nimotsu), ‘짐’입니다.",
+     "id": "JP-N4-62-Q5"
+    },
+    {
+     "type": "typing",
+     "prompt_ko": "「掃除{そうじ}」를 로마자로 입력하세요.",
+     "answer_text": "souji",
+     "accepted_answers": [
+      "souji",
+      "soji"
+     ],
+     "explanation_ko": "掃除 → そうじ(souji), ‘청소’입니다.",
+     "id": "JP-N4-62-Q6"
+    }
+   ],
+   "review_offsets_days": [
+    1,
+    3,
+    7,
+    14,
+    30
+   ],
+   "source_refs": [
+    "JF_IRODORI",
+    "JLPT_LEVELS"
+   ],
+   "content_status": "draft",
+   "schema_validation": "passed",
+   "editor_note_ko": "AI 초안: 자동 형식 검사만 통과, 언어 교육자 검수 전. 단계 구분은 사이트 자체 기준이며 JLPT 공식 목록이 아님."
   }
  ]
 }
