@@ -12203,6 +12203,206 @@
     "version": 1,
     "last_revised": "2026-12-18"
    }
+  },
+  {
+   "id": "B2-063",
+   "level": "B2",
+   "track": "general",
+   "day": 63,
+   "title_ko": "9주 복습: be to·But for/Without·No sooner ... than·원인과 결과·헤징 표현·Only + 부사구 도치",
+   "objective_ko": "이번 주에 배운 여섯 가지 격식 있는 구문을 서로 구별해 문장 속에서 알맞게 고른다.",
+   "reference_sources": [
+    {
+     "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2",
+     "publisher": "British Council",
+     "supports": "문법 학습 주제",
+     "checked_at": "2026-12-19"
+    }
+   ],
+   "grammar": {
+    "explanation_ko": "이번 주 여섯 가지를 복습합니다. ① be to + 동사원형: 공식 예정·지시 — The president is to visit Japan next month. (B2-057) ② But for / Without + 명사: ~이 없다면/없었다면 — But for your help, we would have failed. (B2-058) ③ No sooner + had + 주어 + 과거분사 + than ... / Hardly + had + 주어 + 과거분사 + when ...: ~하자마자 — No sooner had he left than it began to rain. (B2-059) ④ 원인과 결과: due to / owing to / because of + 명사 = 원인, lead to / result in = ~을 낳다, result from = ~에서 비롯되다. (B2-060) ⑤ 헤징: tend to / may / to some extent / It could be argued that — 단정을 피해 신중하게 말합니다. (B2-061) ⑥ Only + 부사구 + 조동사 + 주어 + 동사: Only after the test did she realize her mistake. (B2-062)",
+    "common_mistake_ko": "The president is to visits Japan.(X) → is to visit(O) / Without your help, we would fail last year.(X) → But for your help, we would have failed.(O) / No sooner he had left than ...(X) → No sooner had he left than ...(O) / The delay was due to because of the storm.(X) → due to the storm(O) / Poor planning resulted from a failure.(X, 원인과 결과가 거꾸로) → Poor planning resulted in a failure.(O) / Only after the test she realized ...(X) → Only after the test did she realize ...(O)"
+   },
+   "vocabulary": [
+    {
+     "word": "announce",
+     "part_of_speech": "동사",
+     "meaning_ko": "발표하다, 알리다",
+     "example_en": "The company will announce its plan on Monday.",
+     "example_ko": "회사는 월요일에 계획을 발표할 것이다."
+    },
+    {
+     "word": "assistance",
+     "part_of_speech": "명사",
+     "meaning_ko": "도움, 지원",
+     "example_en": "But for your assistance, we would have failed.",
+     "example_ko": "당신의 도움이 없었다면 우리는 실패했을 것이다."
+    },
+    {
+     "word": "lightning",
+     "part_of_speech": "명사",
+     "meaning_ko": "번개",
+     "example_en": "No sooner had we sat down than lightning struck.",
+     "example_ko": "우리가 앉자마자 번개가 쳤다."
+    },
+    {
+     "word": "consequence",
+     "part_of_speech": "명사",
+     "meaning_ko": "결과, 영향",
+     "example_en": "The delay had serious consequences.",
+     "example_ko": "그 지연은 심각한 결과를 낳았다."
+    },
+    {
+     "word": "tendency",
+     "part_of_speech": "명사",
+     "meaning_ko": "경향",
+     "example_en": "There is a tendency to underestimate the cost.",
+     "example_ko": "비용을 낮게 보는 경향이 있다."
+    },
+    {
+     "word": "realize",
+     "part_of_speech": "동사",
+     "meaning_ko": "깨닫다",
+     "example_en": "Only then did I realize my mistake.",
+     "example_ko": "그때서야 나는 내 실수를 깨달았다."
+    }
+   ],
+   "examples": [
+    {
+     "en": "The prime minister is to announce the new policy next week.",
+     "ko": "총리는 다음 주에 새 정책을 발표할 예정이다."
+    },
+    {
+     "en": "All visitors are to report to the front desk on arrival.",
+     "ko": "모든 방문객은 도착하면 안내 데스크에 알려야 한다."
+    },
+    {
+     "en": "But for the heavy rain, the match would have gone ahead.",
+     "ko": "폭우가 없었다면 경기는 진행되었을 것이다."
+    },
+    {
+     "en": "Without your assistance, we could not have finished on time.",
+     "ko": "당신의 도움이 없었다면 우리는 제시간에 끝낼 수 없었을 것이다."
+    },
+    {
+     "en": "No sooner had the meeting started than the power went out.",
+     "ko": "회의가 시작되자마자 정전이 되었다."
+    },
+    {
+     "en": "Hardly had she arrived when the phone rang.",
+     "ko": "그녀가 도착하자마자 전화가 울렸다."
+    },
+    {
+     "en": "The flight was cancelled owing to the storm.",
+     "ko": "폭풍 때문에 항공편이 취소되었다."
+    },
+    {
+     "en": "Poor planning led to serious delays.",
+     "ko": "부실한 계획은 심각한 지연을 낳았다."
+    },
+    {
+     "en": "Young people tend to spend more time online, to some extent because of social media.",
+     "ko": "젊은 사람들은 어느 정도는 소셜 미디어 때문에 온라인에서 더 많은 시간을 보내는 경향이 있다."
+    },
+    {
+     "en": "Only after the results came out did she realize her mistake.",
+     "ko": "결과가 나오고 나서야 그녀는 자신의 실수를 깨달았다."
+    }
+   ],
+   "questions": [
+    {
+     "type": "single_choice",
+     "stem": "The president ___ visit three countries next month, according to the schedule.",
+     "choices": [
+      "is to",
+      "is for",
+      "will to",
+      "is going"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "공식 예정은 be to + 동사원형 입니다: is to visit.",
+     "error_tag": "be-to",
+     "id": "B2-063-Q1"
+    },
+    {
+     "type": "single_choice",
+     "stem": "___ your advice, I would have made a terrible mistake.",
+     "choices": [
+      "But for",
+      "Because",
+      "Although",
+      "Instead"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "‘~이 없었다면’은 But for + 명사 입니다. 뒤의 would have made 와 호응합니다.",
+     "error_tag": "but-for",
+     "id": "B2-063-Q2"
+    },
+    {
+     "type": "single_choice",
+     "stem": "No sooner ___ the door than the alarm went off.",
+     "choices": [
+      "had he opened",
+      "he had opened",
+      "did he open",
+      "he opened"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "No sooner 가 앞에 오면 주어와 had 가 도치됩니다: No sooner had he opened ... than ...",
+     "error_tag": "no-sooner",
+     "id": "B2-063-Q3"
+    },
+    {
+     "type": "single_choice",
+     "stem": "The long delay ___ the loss of several customers. (긴 지연이 원인, 고객 손실이 결과)",
+     "choices": [
+      "resulted in",
+      "resulted from",
+      "was due to",
+      "was owing to"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "지연이 고객 손실이라는 결과를 낳았으므로 resulted in 입니다. due to / owing to 는 뒤에 원인이 옵니다.",
+     "error_tag": "result-in",
+     "id": "B2-063-Q4"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 알맞은 한 단어를 쓰세요: Only after the test ___ she realize her mistake. (그녀는 시험 후에야 실수를 깨달았다)",
+     "answer_text": "did",
+     "accepted_answers": [
+      "did"
+     ],
+     "explanation_ko": "Only + 부사구가 문장 앞에 오면 조동사가 주어 앞으로 나옵니다: Only after the test did she realize ...",
+     "error_tag": "only-inversion",
+     "id": "B2-063-Q5"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 알맞은 한 단어를 쓰세요: Hardly had we sat down ___ the film started. (우리가 앉자마자 영화가 시작됐다)",
+     "answer_text": "when",
+     "accepted_answers": [
+      "when",
+      "before"
+     ],
+     "explanation_ko": "Hardly ... when 은 ‘~하자마자’입니다. (No sooner ... than 과 짝이 다릅니다.)",
+     "error_tag": "hardly-when",
+     "id": "B2-063-Q6"
+    }
+   ],
+   "output_task": {
+    "prompt_ko": "이번 주 구문 중 두 개를 골라 지난 한 주 동안의 일에 맞게 한 문장씩 써 보세요.",
+    "example_answer_en": "No sooner had I got home than it started to rain. Only after I checked the list did I realize I had forgotten the milk.",
+    "note_ko": "예시 정답만 가능한 것은 아닙니다."
+   },
+   "publish_date": "2026-12-19",
+   "estimated_minutes": 15,
+   "content_kind": "original_practice",
+   "review_status": "draft",
+   "revision": {
+    "version": 1,
+    "last_revised": "2026-12-19"
+   }
   }
  ]
 }

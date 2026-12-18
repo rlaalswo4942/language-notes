@@ -12228,6 +12228,205 @@
     "version": 1,
     "last_revised": "2026-12-18"
    }
+  },
+  {
+   "id": "A2-063",
+   "level": "A2",
+   "track": "general",
+   "day": 63,
+   "title_ko": "9주 복습: 예약하기·Have you ever ...?·for/since·might·just/already/yet·제1조건문",
+   "objective_ko": "이번 주에 배운 예약 표현, 경험·기간을 말하는 현재완료, might, just/already/yet, 제1조건문을 섞어서 구별해 쓴다.",
+   "reference_sources": [
+    {
+     "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2",
+     "publisher": "British Council",
+     "supports": "문법 학습 주제",
+     "checked_at": "2026-12-19"
+    }
+   ],
+   "grammar": {
+    "explanation_ko": "이번 주 여섯 가지를 복습합니다. ① 예약: I'd like to book a table for two. / Do you have a room available? / It's 80 dollars per night. (A2-057) ② 경험: Have you ever been to Japan? — Yes, I have. / No, I've never been there. (A2-058) ③ 기간: for + 기간(for two years), since + 시작 시점(since 2020). How long have you lived here? (A2-059) ④ might + 동사원형: 확실하지 않은 일 — It might rain tomorrow. (A2-060) ⑤ just(방금) / already(이미) / yet(아직, 의문문·부정문 끝): I've just finished. / I've already eaten. / I haven't called him yet. (A2-061) ⑥ 제1조건문: If + 현재형, will + 동사원형 — If it rains, we will stay home. (A2-062)",
+    "common_mistake_ko": "I'd like book a table.(X) → I'd like to book a table.(O) / Have you ever went there?(X) → Have you ever been there?(O) / I have lived here since three years.(X) → for three years(O) / It might to rain.(X) → It might rain.(O) / I have already finished it yet.(X) → I haven't finished it yet. / I've already finished it.(O) / If it will rain, we stay home.(X) → If it rains, we will stay home.(O)"
+   },
+   "vocabulary": [
+    {
+     "word": "available",
+     "part_of_speech": "형용사",
+     "meaning_ko": "이용할 수 있는, 비어 있는",
+     "example_en": "Do you have a room available?",
+     "example_ko": "이용할 수 있는 방이 있나요?"
+    },
+    {
+     "word": "ever",
+     "part_of_speech": "부사",
+     "meaning_ko": "지금까지, 한 번이라도",
+     "example_en": "Have you ever tried sushi?",
+     "example_ko": "초밥을 먹어 본 적 있어요?"
+    },
+    {
+     "word": "since",
+     "part_of_speech": "전치사",
+     "meaning_ko": "~ 이후로, ~부터",
+     "example_en": "I have lived here since 2020.",
+     "example_ko": "저는 2020년부터 여기 살고 있어요."
+    },
+    {
+     "word": "might",
+     "part_of_speech": "조동사",
+     "meaning_ko": "~일지도 모른다",
+     "example_en": "It might rain this afternoon.",
+     "example_ko": "오늘 오후에 비가 올지도 몰라요."
+    },
+    {
+     "word": "yet",
+     "part_of_speech": "부사",
+     "meaning_ko": "아직, 벌써(의문문)",
+     "example_en": "I haven't called him yet.",
+     "example_ko": "저는 아직 그에게 전화하지 않았어요."
+    },
+    {
+     "word": "already",
+     "part_of_speech": "부사",
+     "meaning_ko": "이미, 벌써",
+     "example_en": "She has already left.",
+     "example_ko": "그녀는 이미 떠났어요."
+    }
+   ],
+   "examples": [
+    {
+     "en": "I'd like to book a table for two at seven.",
+     "ko": "7시에 두 명 자리를 예약하고 싶어요."
+    },
+    {
+     "en": "Do you have a double room available this weekend?",
+     "ko": "이번 주말에 이용할 수 있는 2인실이 있나요?"
+    },
+    {
+     "en": "Have you ever been to Japan?",
+     "ko": "일본에 가 본 적 있어요?"
+    },
+    {
+     "en": "No, I've never been there.",
+     "ko": "아니요, 거기 가 본 적 없어요."
+    },
+    {
+     "en": "I have lived in this city for five years.",
+     "ko": "저는 이 도시에 5년째 살고 있어요."
+    },
+    {
+     "en": "She has worked here since 2021.",
+     "ko": "그녀는 2021년부터 여기서 일하고 있어요."
+    },
+    {
+     "en": "It might rain tomorrow, so take an umbrella.",
+     "ko": "내일 비가 올지도 모르니 우산을 가져가세요."
+    },
+    {
+     "en": "I've just finished my homework.",
+     "ko": "저는 방금 숙제를 끝냈어요."
+    },
+    {
+     "en": "Have you eaten lunch yet? — Yes, I've already eaten.",
+     "ko": "점심 먹었어요? — 네, 이미 먹었어요."
+    },
+    {
+     "en": "If you hurry, you will catch the bus.",
+     "ko": "서두르면 버스를 탈 수 있을 거예요."
+    }
+   ],
+   "questions": [
+    {
+     "type": "single_choice",
+     "stem": "I'd like ___ a table for two.",
+     "choices": [
+      "to book",
+      "book",
+      "booking",
+      "booked"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "I'd like + to부정사 입니다: I'd like to book a table.",
+     "error_tag": "would-like-to",
+     "id": "A2-063-Q1"
+    },
+    {
+     "type": "single_choice",
+     "stem": "I have lived here ___ three years.",
+     "choices": [
+      "for",
+      "since",
+      "from",
+      "during"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "기간의 길이(three years) 앞에는 for 를 씁니다. since 뒤에는 시작 시점이 옵니다.",
+     "error_tag": "for-since",
+     "id": "A2-063-Q2"
+    },
+    {
+     "type": "single_choice",
+     "stem": "Have you ever ___ to Italy?",
+     "choices": [
+      "been",
+      "went",
+      "go",
+      "being"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "Have you ever + 과거분사 입니다. been to 는 ‘가 본 적 있다’입니다.",
+     "error_tag": "present-perfect-ever",
+     "id": "A2-063-Q3"
+    },
+    {
+     "type": "single_choice",
+     "stem": "If it ___ tomorrow, we will stay at home.",
+     "choices": [
+      "rains",
+      "will rain",
+      "rained",
+      "is raining"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "제1조건문에서 if 절은 미래의 일도 현재형으로 씁니다: If it rains, ...",
+     "error_tag": "first-conditional",
+     "id": "A2-063-Q4"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 알맞은 한 단어를 쓰세요: I haven't finished the report ___. (아직)",
+     "answer_text": "yet",
+     "accepted_answers": [
+      "yet"
+     ],
+     "explanation_ko": "부정문 끝에서 ‘아직’은 yet 입니다.",
+     "error_tag": "just-already-yet",
+     "id": "A2-063-Q5"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 알맞은 한 단어를 쓰세요: It ___ snow tonight. (눈이 올지도 몰라요)",
+     "answer_text": "might",
+     "accepted_answers": [
+      "might"
+     ],
+     "explanation_ko": "확실하지 않은 일은 might + 동사원형 으로 말합니다.",
+     "error_tag": "might",
+     "id": "A2-063-Q6"
+    }
+   ],
+   "output_task": {
+    "prompt_ko": "이번 주에 배운 표현 중 두 가지를 골라, 예약하는 문장 하나와 If 를 쓴 문장 하나를 써 보세요.",
+    "example_answer_en": "I'd like to book a room for two nights. If it rains, we will stay at the hotel.",
+    "note_ko": "예시 정답만 가능한 것은 아닙니다."
+   },
+   "publish_date": "2026-12-19",
+   "estimated_minutes": 15,
+   "content_kind": "original_practice",
+   "review_status": "draft",
+   "revision": {
+    "version": 1,
+    "last_revised": "2026-12-19"
+   }
   }
  ]
 }

@@ -13649,6 +13649,229 @@
    "content_status": "draft",
    "schema_validation": "passed",
    "editor_note_ko": "AI 초안: 자동 형식 검사만 통과, 언어 교육자 검수 전. 단계 구분은 사이트 자체 기준이며 JLPT 공식 목록이 아님."
+  },
+  {
+   "id": "JP-N4-63",
+   "day_index": 63,
+   "week_index": 9,
+   "level": "N4",
+   "unit_id": "N4-W09",
+   "lesson_type": "checkpoint",
+   "title_ko": "9주 점검: 출장 전날의 다나카 씨 이야기",
+   "objective_ko": "N4 아홉째 주 문형(〜て あります・〜はずです・〜ところです・〜ようです・〜みたいです・〜た ばかりです)을 출장 전날 이야기 속에서 종합 점검한다.",
+   "estimated_minutes": 15,
+   "prerequisite_lesson_ids": [
+    "JP-N4-62"
+   ],
+   "explanation_ko": "9주 차에 배운 〜て あります(해 둔 결과의 상태), 〜はずです(당연히 그럴 것이다), 〜ところです(하려는 참·하는 중·막 끝난 참), 〜ようです・〜みたいです(보고 들은 근거로 추측), 〜た ばかりです(막 ~했다)를 출장 전날 이야기에서 한 번에 점검합니다. 호텔이 예약해 둔 상태는 予約{よやく}して あります, 당연히 도착했을 것이라는 확신은 届{とど}く はずです, 지금 준비하는 중은 準備{じゅんび}を して いる ところです, 근거 있는 추측은 留守{るす}の ようです, 막 일어난 일은 届{とど}いた ばかりです 처럼 씁니다.",
+   "usage_notes": [
+    "〜て あります: 타동사 て형 + あります, 누군가 해 둔 결과.",
+    "〜はずです: 근거가 있어 당연히 그럴 것이라고 생각할 때.",
+    "〜ところです: する ところ(하려는 참) / して いる ところ(하는 중) / した ところ(막 끝남).",
+    "〜ようです・〜みたいです: 보고 들은 것을 근거로 한 추측. 〜た ばかりです: 막 ~했다."
+   ],
+   "common_mistakes": [
+    "本{ほん}が 届{とど}く ところです(곧 도착하려는 참)와 届{とど}く はずです(도착할 거예요)는 뜻이 다르다",
+    "準備{じゅんび}を して いる ばかりです(X) → して いる ところです(O) — ばかり 는 た형에 붙는다",
+    "窓{まど}が 開{あ}いて あります(X) → 開{あ}けて あります(O) — あります 앞에는 타동사 て형"
+   ],
+   "new_items": [
+    {
+     "kind": "word",
+     "text": "予定{よてい}",
+     "reading_kana": "よてい",
+     "reading_romanized": "yotei",
+     "meaning_ko": "예정",
+     "part_of_speech": "명사",
+     "id": "w-JP-N4-63-01"
+    },
+    {
+     "kind": "word",
+     "text": "荷物{にもつ}",
+     "reading_kana": "にもつ",
+     "reading_romanized": "nimotsu",
+     "meaning_ko": "짐",
+     "part_of_speech": "명사",
+     "id": "w-JP-N4-63-02"
+    },
+    {
+     "kind": "word",
+     "text": "準備{じゅんび}",
+     "reading_kana": "じゅんび",
+     "reading_romanized": "junbi",
+     "meaning_ko": "준비",
+     "part_of_speech": "명사・する동사",
+     "id": "w-JP-N4-63-03"
+    },
+    {
+     "kind": "word",
+     "text": "届{とど}く",
+     "reading_kana": "とどく",
+     "reading_romanized": "todoku",
+     "meaning_ko": "도착하다, 닿다",
+     "part_of_speech": "동사",
+     "id": "w-JP-N4-63-04"
+    },
+    {
+     "kind": "word",
+     "text": "出{で}かける",
+     "reading_kana": "でかける",
+     "reading_romanized": "dekakeru",
+     "meaning_ko": "외출하다, 나가다",
+     "part_of_speech": "동사",
+     "id": "w-JP-N4-63-05"
+    },
+    {
+     "kind": "word",
+     "text": "留守{るす}",
+     "reading_kana": "るす",
+     "reading_romanized": "rusu",
+     "meaning_ko": "부재중, 집을 비움",
+     "part_of_speech": "명사",
+     "id": "w-JP-N4-63-06"
+    }
+   ],
+   "examples": [
+    {
+     "japanese": "田中{たなか}さんは 明日{あした}から 大阪{おおさか}へ 出張{しゅっちょう}に 行{い}きます。",
+     "meaning_ko": "다나카 씨는 내일부터 오사카로 출장을 가요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "今{いま}、出張{しゅっちょう}の 準備{じゅんび}を して いる ところです。",
+     "meaning_ko": "지금 출장 준비를 하는 중이에요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "かばんの 中{なか}に 新{あたら}しい 靴{くつ}が 入{い}れて あります。",
+     "meaning_ko": "가방 안에 새 신발이 넣어져 있어요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "ホテルは 会社{かいしゃ}が 予約{よやく}して あります。",
+     "meaning_ko": "호텔은 회사가 예약해 두었어요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "昨日{きのう} 注文{ちゅうもん}した 本{ほん}は もう 届{とど}く はずです。",
+     "meaning_ko": "어제 주문한 책은 벌써 도착할 거예요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "本{ほん}は さっき 届{とど}いた ばかりです。",
+     "meaning_ko": "책은 방금 막 도착했어요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "友{とも}だちの 家{いえ}は 電気{でんき}が 消{き}えて いるので、留守{るす}の ようです。",
+     "meaning_ko": "친구 집은 불이 꺼져 있어서 집에 없는 것 같아요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "田中{たなか}さんは 今{いま}、荷物{にもつ}を 持{も}って 出{で}かける ところです。",
+     "meaning_ko": "다나카 씨는 지금 짐을 들고 막 나가려는 참이에요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "明日{あした}は 天気{てんき}が いい はずですから、傘{かさ}は いりません。",
+     "meaning_ko": "내일은 날씨가 좋을 테니 우산은 필요 없어요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "駅{えき}で 会{あ}った 人{ひと}は 疲{つか}れて いる みたいです。",
+     "meaning_ko": "역에서 만난 사람은 피곤한 것 같아요.",
+     "explanation_ko": ""
+    }
+   ],
+   "exercises": [
+    {
+     "type": "single_choice",
+     "prompt_ko": "「ホテルは 会社{かいしゃ}が 予約{よやく}して（　）。」 ( )에 알맞은 것은? (누군가 미리 해 둔 결과의 상태)",
+     "options": [
+      "あります",
+      "います",
+      "ください",
+      "ません"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "누군가 의도적으로 해 둔 결과가 남아 있는 상태는 타동사 て형 + あります 입니다.",
+     "id": "JP-N4-63-Q1"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「昨日{きのう} 注文{ちゅうもん}した 本{ほん}は もう 届{とど}く（　）。」 ( )에 알맞은 것은? (당연히 그럴 것이라는 확신)",
+     "options": [
+      "はずです",
+      "ばかりです",
+      "ことです",
+      "ためです"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "근거가 있어 당연히 그럴 것이라고 생각할 때는 〜はずです 입니다.",
+     "id": "JP-N4-63-Q2"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「電気{でんき}が 消{き}えて いるので、留守{るす}の ようです。」의 뜻으로 알맞은 것은?",
+     "options": [
+      "불이 꺼져 있으니 집에 없는 것 같아요",
+      "집에 없을 리가 없어요",
+      "집에 막 돌아왔어요",
+      "집을 지키고 있어요"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "〜ようです 는 보고 들은 근거로 한 추측 ‘~인 것 같다’입니다. 留守 는 ‘부재중’입니다.",
+     "id": "JP-N4-63-Q3"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「出張{しゅっちょう}の 準備{じゅんび}を して いる（　）です。」 ( )에 알맞은 것은? (지금 하는 중)",
+     "options": [
+      "ところ",
+      "ばかり",
+      "はず",
+      "よう"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "して いる ところです 는 ‘하는 중이다’입니다.",
+     "id": "JP-N4-63-Q4"
+    },
+    {
+     "type": "typing",
+     "prompt_ko": "「荷物{にもつ}」를 로마자로 입력하세요.",
+     "answer_text": "nimotsu",
+     "accepted_answers": [
+      "nimotsu",
+      "nimotu"
+     ],
+     "explanation_ko": "荷物 → にもつ(nimotsu).",
+     "id": "JP-N4-63-Q5"
+    },
+    {
+     "type": "typing",
+     "prompt_ko": "「留守{るす}」를 로마자로 입력하세요.",
+     "answer_text": "rusu",
+     "accepted_answers": [
+      "rusu"
+     ],
+     "explanation_ko": "留守 → るす(rusu).",
+     "id": "JP-N4-63-Q6"
+    }
+   ],
+   "review_offsets_days": [
+    1,
+    3,
+    7,
+    14,
+    30
+   ],
+   "source_refs": [
+    "JF_IRODORI",
+    "JLPT_LEVELS"
+   ],
+   "content_status": "draft",
+   "schema_validation": "passed",
+   "editor_note_ko": "AI 초안: 자동 형식 검사만 통과, 언어 교육자 검수 전. 단계 구분은 사이트 자체 기준이며 JLPT 공식 목록이 아님."
   }
  ]
 }

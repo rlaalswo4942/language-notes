@@ -13881,6 +13881,230 @@
    "content_status": "draft",
    "schema_validation": "passed",
    "editor_note_ko": "AI 초안: 자동 형식 검사만 통과, 언어 교육자 검수 전. 단계 구분은 사이트 자체 기준이며 JLPT 공식 목록이 아님."
+  },
+  {
+   "id": "JP-N5-64",
+   "day_index": 64,
+   "week_index": 10,
+   "level": "N5",
+   "unit_id": "N5-W10",
+   "lesson_type": "new",
+   "title_ko": "〜ても いいです・〜ては いけません: 허락과 금지",
+   "objective_ko": "「〜ても いいですか」로 허락을 구하고, 「〜ても いいです」「〜ては いけません」으로 허락과 금지를 말한다.",
+   "estimated_minutes": 15,
+   "prerequisite_lesson_ids": [
+    "JP-N5-63"
+   ],
+   "explanation_ko": "동사 て형 + も いいですか 는 ‘~해도 돼요?’라고 허락을 구하는 말입니다: ここで 写真{しゃしん}を 撮{と}っても いいですか。 허락할 때는 「はい、いいです」「ええ、どうぞ」, 허락하지 않을 때는 「いいえ、いけません」이라고 합니다. 금지는 동사 て형 + は いけません (~하면 안 돼요) 로 말합니다: ここで たばこを 吸{す}っては いけません。 허락(〜ても いいです)과 금지(〜ては いけません)는 て형 뒤에 붙는 조사가 も 와 は 로 다릅니다. 도서관·교실·가게의 규칙을 말할 때 자주 쓰며, 〜ては いけません 은 강한 금지이므로 윗사람에게 직접 쓰기보다 규칙을 알릴 때 씁니다.",
+   "usage_notes": [
+    "동사 て형 + も いいですか: ~해도 돼요? (허락을 구함)",
+    "허락: はい、いいです / ええ、どうぞ. 거절: いいえ、いけません.",
+    "동사 て형 + は いけません: ~하면 안 돼요 (금지)",
+    "て형 만들기: 撮る → 撮って / 吸う → 吸って / 入る → 入って / 使う → 使って"
+   ],
+   "common_mistakes": [
+    "ここで たばこを 吸{す}っても いけません(X) → 吸{す}っては いけません(O) — 금지는 ては",
+    "写真{しゃしん}を 撮{と}ても いいですか(X) → 撮{と}っても(O) — 撮る 의 て형은 撮って",
+    "ここで 食{た}べて いけません(X) → 食{た}べては いけません(O) — は 를 빠뜨리지 않는다"
+   ],
+   "new_items": [
+    {
+     "kind": "word",
+     "text": "写真{しゃしん}",
+     "reading_kana": "しゃしん",
+     "reading_romanized": "shashin",
+     "meaning_ko": "사진",
+     "part_of_speech": "명사",
+     "id": "w-JP-N5-64-01"
+    },
+    {
+     "kind": "word",
+     "text": "たばこ",
+     "reading_kana": "たばこ",
+     "reading_romanized": "tabako",
+     "meaning_ko": "담배",
+     "part_of_speech": "명사",
+     "id": "w-JP-N5-64-02"
+    },
+    {
+     "kind": "word",
+     "text": "撮{と}ります",
+     "reading_kana": "とります",
+     "reading_romanized": "torimasu",
+     "meaning_ko": "(사진을) 찍다",
+     "part_of_speech": "동사",
+     "id": "w-JP-N5-64-03"
+    },
+    {
+     "kind": "word",
+     "text": "吸{す}います",
+     "reading_kana": "すいます",
+     "reading_romanized": "suimasu",
+     "meaning_ko": "(담배를) 피우다",
+     "part_of_speech": "동사",
+     "id": "w-JP-N5-64-04"
+    },
+    {
+     "kind": "word",
+     "text": "入{はい}ります",
+     "reading_kana": "はいります",
+     "reading_romanized": "hairimasu",
+     "meaning_ko": "들어가다, 들어오다",
+     "part_of_speech": "동사",
+     "id": "w-JP-N5-64-05"
+    },
+    {
+     "kind": "word",
+     "text": "使{つか}います",
+     "reading_kana": "つかいます",
+     "reading_romanized": "tsukaimasu",
+     "meaning_ko": "사용하다, 쓰다",
+     "part_of_speech": "동사",
+     "id": "w-JP-N5-64-06"
+    }
+   ],
+   "examples": [
+    {
+     "japanese": "ここで 写真{しゃしん}を 撮{と}っても いいですか。",
+     "meaning_ko": "여기서 사진을 찍어도 돼요?",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "はい、撮{と}っても いいです。",
+     "meaning_ko": "네, 찍어도 돼요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "ここで たばこを 吸{す}っては いけません。",
+     "meaning_ko": "여기서 담배를 피우면 안 돼요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "この 部屋{へや}に 入{はい}っても いいですか。",
+     "meaning_ko": "이 방에 들어가도 돼요?",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "いいえ、入{はい}っては いけません。",
+     "meaning_ko": "아니요, 들어가면 안 돼요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "電話{でんわ}を 使{つか}っても いいですか。",
+     "meaning_ko": "전화를 써도 돼요?",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "図書館{としょかん}で 話{はな}しては いけません。",
+     "meaning_ko": "도서관에서 이야기하면 안 돼요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "ここに 座{すわ}っても いいですよ。",
+     "meaning_ko": "여기에 앉아도 돼요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "教室{きょうしつ}で ごはんを 食{た}べては いけません。",
+     "meaning_ko": "교실에서 밥을 먹으면 안 돼요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "窓{まど}を 開{あ}けても いいですか。",
+     "meaning_ko": "창문을 열어도 돼요?",
+     "explanation_ko": ""
+    }
+   ],
+   "exercises": [
+    {
+     "type": "single_choice",
+     "prompt_ko": "「ここで 写真{しゃしん}を 撮{と}っ（　）いいですか。」 ( )에 알맞은 것은?",
+     "options": [
+      "ても",
+      "ては",
+      "たり",
+      "ないで"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "허락을 구할 때는 동사 て형 + も いいですか 입니다.",
+     "id": "JP-N5-64-Q1"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "‘여기서 담배를 피우면 안 돼요’를 일본어로 바르게 말한 것은?",
+     "options": [
+      "ここで たばこを 吸{す}っても いいです。",
+      "ここで たばこを 吸{す}っては いけません。",
+      "ここで たばこを 吸{す}いたいです。",
+      "ここで たばこを 吸{す}って ください。"
+     ],
+     "answer_index": 1,
+     "explanation_ko": "금지는 동사 て형 + は いけません 입니다.",
+     "id": "JP-N5-64-Q2"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「この 部屋{へや}に 入{はい}っても いいですか。」의 뜻으로 알맞은 것은?",
+     "options": [
+      "이 방에 들어가도 돼요?",
+      "이 방에 들어가야 해요?",
+      "이 방에 들어가지 마세요",
+      "이 방에 들어갔어요?"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "〜ても いいですか 는 ‘~해도 돼요?’라고 허락을 구하는 말입니다.",
+     "id": "JP-N5-64-Q3"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「たばこ」의 뜻은?",
+     "options": [
+      "담배",
+      "사탕",
+      "차",
+      "약"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "たばこ 는 ‘담배’입니다.",
+     "id": "JP-N5-64-Q4"
+    },
+    {
+     "type": "typing",
+     "prompt_ko": "「写真{しゃしん}」을 로마자로 입력하세요.",
+     "answer_text": "shashin",
+     "accepted_answers": [
+      "shashin",
+      "syasin"
+     ],
+     "explanation_ko": "写真 → しゃしん(shashin).",
+     "id": "JP-N5-64-Q5"
+    },
+    {
+     "type": "typing",
+     "prompt_ko": "「使{つか}います」를 로마자로 입력하세요.",
+     "answer_text": "tsukaimasu",
+     "accepted_answers": [
+      "tsukaimasu",
+      "tukaimasu"
+     ],
+     "explanation_ko": "使います → つかいます(tsukaimasu).",
+     "id": "JP-N5-64-Q6"
+    }
+   ],
+   "review_offsets_days": [
+    1,
+    3,
+    7,
+    14,
+    30
+   ],
+   "source_refs": [
+    "JF_IRODORI",
+    "JLPT_LEVELS"
+   ],
+   "content_status": "draft",
+   "schema_validation": "passed",
+   "editor_note_ko": "AI 초안: 자동 형식 검사만 통과, 언어 교육자 검수 전. 단계 구분은 사이트 자체 기준이며 JLPT 공식 목록이 아님."
   }
  ]
 }

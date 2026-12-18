@@ -13595,6 +13595,230 @@
    "content_status": "draft",
    "schema_validation": "passed",
    "editor_note_ko": "AI 초안: 자동 형식 검사만 통과, 언어 교육자 검수 전. 단계 구분은 사이트 자체 기준이며 JLPT 공식 목록이 아님."
+  },
+  {
+   "id": "JP-N2-63",
+   "day_index": 63,
+   "week_index": 9,
+   "level": "N2",
+   "unit_id": "N2-W09",
+   "lesson_type": "checkpoint",
+   "title_ko": "9주 점검: 고교 로봇부의 전국 대회 이야기",
+   "objective_ko": "N2 아홉째 주 문형(〜得{う}る・〜得{え}ない・〜きる・〜きれない・〜ようがない・〜ものがある・〜てならない)을 로봇부 대회 이야기 속에서 종합 점검한다.",
+   "estimated_minutes": 15,
+   "prerequisite_lesson_ids": [
+    "JP-N2-62"
+   ],
+   "explanation_ko": "9주 차에 배운 〜得{う}る・〜得{え}ない(~할 수 있다/없다), 〜きる・〜きれない(끝까지 ~하다/다 ~할 수 없다), 〜ようがない(~할 방법이 없다), 〜ものがある(~하는 면이 있다), 〜てならない(저절로 ~해서 견딜 수 없다)를 로봇부 이야기에서 한 번에 점검합니다. 원인을 알 수 없어 방법이 없는 상황은 手{て}の付{つ}けようがない, 끝내 다 하지 못한 일은 直{なお}し切{き}れなかった, 가능성은 あり得{う}る, 눈에 띄는 인상은 目{め}を見張{みは}るものがある, 감정은 不安{ふあん}でならなかった 처럼 씁니다.",
+   "usage_notes": [
+    "〜得{う}る・〜得{え}ない: 동사 ます형 + 得る(가능), 得ない(불가능). 起こり得る / あり得ない.",
+    "〜きる・〜きれない: ます형 + 切る(끝까지 다 ~하다), 切れない(다 ~할 수 없다).",
+    "〜ようがない: ます형 + ようがない, 방법이 전혀 없다. 〜ものがある: 인상·평가를 말하는 표현.",
+    "〜てならない: い형용사·な형용사 て형 + ならない, 저절로 생기는 감정·감각."
+   ],
+   "common_mistakes": [
+    "手{て}の付{つ}けるようがない(X) → 手{て}の付{つ}けようがない(O) — ます형(付け)에 붙는다",
+    "直{なお}す切{き}れなかった(X) → 直{なお}し切{き}れなかった(O) — ます형에 붙는다",
+    "不安{ふあん}くてならない(X) → 不安{ふあん}でならない(O) — な형용사는 で / 悔{くや}しくてならない(O) — い형용사는 くて"
+   ],
+   "new_items": [
+    {
+     "kind": "word",
+     "text": "可能性{かのうせい}",
+     "reading_kana": "かのうせい",
+     "reading_romanized": "kanousei",
+     "meaning_ko": "가능성",
+     "part_of_speech": "명사",
+     "id": "w-JP-N2-63-01"
+    },
+    {
+     "kind": "word",
+     "text": "修理{しゅうり}",
+     "reading_kana": "しゅうり",
+     "reading_romanized": "shuuri",
+     "meaning_ko": "수리",
+     "part_of_speech": "명사・する동사",
+     "id": "w-JP-N2-63-02"
+    },
+    {
+     "kind": "word",
+     "text": "熱意{ねつい}",
+     "reading_kana": "ねつい",
+     "reading_romanized": "netsui",
+     "meaning_ko": "열의",
+     "part_of_speech": "명사",
+     "id": "w-JP-N2-63-03"
+    },
+    {
+     "kind": "word",
+     "text": "不安{ふあん}",
+     "reading_kana": "ふあん",
+     "reading_romanized": "fuan",
+     "meaning_ko": "불안",
+     "part_of_speech": "명사・な형용사",
+     "id": "w-JP-N2-63-04"
+    },
+    {
+     "kind": "word",
+     "text": "悔{くや}しい",
+     "reading_kana": "くやしい",
+     "reading_romanized": "kuyashii",
+     "meaning_ko": "분하다, 억울하다",
+     "part_of_speech": "い형용사",
+     "id": "w-JP-N2-63-05"
+    },
+    {
+     "kind": "word",
+     "text": "成長{せいちょう}",
+     "reading_kana": "せいちょう",
+     "reading_romanized": "seichou",
+     "meaning_ko": "성장",
+     "part_of_speech": "명사・する동사",
+     "id": "w-JP-N2-63-06"
+    }
+   ],
+   "examples": [
+    {
+     "japanese": "高校{こうこう}のロボット部{ぶ}が、初{はじ}めて全国大会{ぜんこくたいかい}に出場{しゅつじょう}することになった。",
+     "meaning_ko": "고교 로봇부가 처음으로 전국 대회에 출전하게 되었다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "大会{たいかい}の前日{ぜんじつ}、ロボットが突然{とつぜん}動{うご}かなくなった。",
+     "meaning_ko": "대회 전날, 로봇이 갑자기 움직이지 않게 되었다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "原因{げんいん}が分{わ}からず、手{て}の付{つ}けようがなかった。",
+     "meaning_ko": "원인을 알 수 없어서 손쓸 방법이 없었다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "部員{ぶいん}たちは徹夜{てつや}で修理{しゅうり}を続{つづ}けたが、朝{あさ}までに直{なお}し切{き}れなかった。",
+     "meaning_ko": "부원들은 밤을 새워 수리를 계속했지만 아침까지 다 고치지 못했다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "顧問{こもん}の先生{せんせい}は「この部品{ぶひん}が原因{げんいん}である可能性{かのうせい}は十分{じゅうぶん}あり得{う}る」と言{い}った。",
+     "meaning_ko": "지도 교사는 「이 부품이 원인일 가능성은 충분히 있을 수 있다」고 말했다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "その部品{ぶひん}を交換{こうかん}すると、ロボットはまた動{うご}き出{だ}した。",
+     "meaning_ko": "그 부품을 교체하자 로봇은 다시 움직이기 시작했다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "失敗{しっぱい}は起{お}こり得{う}ると分{わ}かっていても、本番{ほんばん}の前{まえ}は不安{ふあん}でならなかった。",
+     "meaning_ko": "실패는 일어날 수 있다고 알고 있어도 본무대 전에는 불안해서 견딜 수 없었다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "後輩{こうはい}たちの熱意{ねつい}には、目{め}を見張{みは}るものがある。",
+     "meaning_ko": "후배들의 열의에는 눈이 휘둥그레질 만한 면이 있다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "二位{にい}という結果{けっか}に、部長{ぶちょう}は悔{くや}しくてならない様子{ようす}だった。",
+     "meaning_ko": "2위라는 결과에 부장은 분해서 견딜 수 없는 모습이었다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "それでも、全力{ぜんりょく}を出{だ}し切{き}った部員{ぶいん}たちの顔{かお}は、誇{ほこ}らしそうだった。",
+     "meaning_ko": "그래도 전력을 다 쏟은 부원들의 얼굴은 자랑스러워 보였다.",
+     "explanation_ko": ""
+    }
+   ],
+   "exercises": [
+    {
+     "type": "single_choice",
+     "prompt_ko": "「後輩{こうはい}たちの熱意{ねつい}には、目{め}を見張{みは}る（　）。」 ( )에 알맞은 것은?",
+     "options": [
+      "ものがある",
+      "ようがない",
+      "てならない",
+      "きれない"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "감탄할 만한 인상을 말할 때는 〜ものがある 입니다.",
+     "id": "JP-N2-63-Q1"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「原因{げんいん}が分{わ}からず、手{て}の付{つ}けようがなかった」의 뜻으로 알맞은 것은?",
+     "options": [
+      "손쓸 방법이 없었다",
+      "손을 대지 않아도 되었다",
+      "손쓸 필요가 없었다",
+      "손쓰고 싶지 않았다"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "〜ようがない 는 ‘~할 방법이 없다’입니다.",
+     "id": "JP-N2-63-Q2"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「朝{あさ}までに直{なお}し切{き}れなかった」의 뜻으로 알맞은 것은?",
+     "options": [
+      "아침까지 다 고치지 못했다",
+      "아침까지 고칠 수 있었다",
+      "아침에는 고치고 싶지 않았다",
+      "아침에 처음 고쳤다"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "〜きれない 는 ‘다 ~할 수 없다’입니다.",
+     "id": "JP-N2-63-Q3"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「本番{ほんばん}の前{まえ}は不安{ふあん}（　）。」 ( )에 알맞은 것은? (저절로 불안해서 견딜 수 없었다)",
+     "options": [
+      "でならなかった",
+      "ようがなかった",
+      "切{き}れなかった",
+      "得{え}なかった"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "감정을 나타내는 말 + で + ならない 는 ‘견딜 수 없다’입니다.",
+     "id": "JP-N2-63-Q4"
+    },
+    {
+     "type": "typing",
+     "prompt_ko": "「可能性{かのうせい}」를 로마자로 입력하세요.",
+     "answer_text": "kanousei",
+     "accepted_answers": [
+      "kanousei",
+      "kanosei"
+     ],
+     "explanation_ko": "可能性 → かのうせい(kanousei).",
+     "id": "JP-N2-63-Q5"
+    },
+    {
+     "type": "typing",
+     "prompt_ko": "「熱意{ねつい}」를 로마자로 입력하세요.",
+     "answer_text": "netsui",
+     "accepted_answers": [
+      "netsui",
+      "netui"
+     ],
+     "explanation_ko": "熱意 → ねつい(netsui).",
+     "id": "JP-N2-63-Q6"
+    }
+   ],
+   "review_offsets_days": [
+    1,
+    3,
+    7,
+    14,
+    30
+   ],
+   "source_refs": [
+    "JLPT_LEVELS",
+    "TADOKU"
+   ],
+   "content_status": "draft",
+   "schema_validation": "passed",
+   "editor_note_ko": "AI 초안: 자동 형식 검사만 통과, 언어 교육자 검수 전. 단계 구분은 사이트 자체 기준이며 JLPT 공식 목록이 아님."
   }
  ]
 }

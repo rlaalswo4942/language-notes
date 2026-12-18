@@ -10940,6 +10940,207 @@
     "version": 1,
     "last_revised": "2026-12-18"
    }
+  },
+  {
+   "id": "TOEFL-057",
+   "level": "TOEFL",
+   "track": "toefl",
+   "day": 57,
+   "title_ko": "TOEFL 2026 Listen to an Announcement 4: 운영 시간 변경·이유·결제 조건·이용 제한 찾기",
+   "objective_ko": "식당 이용 공지에서 바뀐 운영 시간과 변경 이유, 다른 이용 장소, 결제 조건, 손님 이용 제한을 구별해 찾는다.",
+   "reference_sources": [
+    {
+     "url": "https://www.ets.org/content/ets-org/language-master/ko/home/toefl/test-takers/ibt/about/content.html",
+     "publisher": "ETS",
+     "supports": "2026 형식 유형명",
+     "checked_at": "2026-12-19"
+    }
+   ],
+   "grammar": {
+    "explanation_ko": "2026-01-21 이후 TOEFL iBT Listening에는 Listen to an Announcement 유형이 안내되어 있습니다(공식 안내 유형명). 이 사이트는 소리가 없으므로 아래는 공지문을 글로 읽는 비공식 자체 연습입니다. 이번에는 학생 식당 공지에서 다섯 가지를 차례로 찾습니다. ① 목적: 무엇이 바뀌었는가. ② 변경: instead of 앞이 새 시간입니다(eight o'clock instead of nine o'clock). ③ 이유: because 뒤. ④ 대안·조건: can use ... / must show ... because cash is not accepted. ⑤ 제한: only on weekends. 시간 숫자(eight, nine, eleven)가 여러 개 나오므로 '어느 장소의 시간인가'를 구별하세요. 점수를 예측하는 자료가 아닙니다.",
+    "common_mistake_ko": "바뀌기 전 시간(nine)을 새 닫는 시간으로 착각하는 실수 → instead of 앞의 eight 가 새 시간입니다. / 카페(eleven)와 Garden Hall(eight)의 시간을 섞는 실수 / 손님이 평일에도 가능하다고 읽는 실수 → only on weekends 입니다. / 아침 시간까지 바뀐다고 읽는 실수 → Breakfast hours will not change."
+   },
+   "vocabulary": [
+    {
+     "word": "dining",
+     "part_of_speech": "명사",
+     "meaning_ko": "식사, 식사하는 것",
+     "example_en": "The dining room is on the first floor.",
+     "example_ko": "식당(식사 공간)은 1층에 있어요."
+    },
+    {
+     "word": "cash",
+     "part_of_speech": "명사",
+     "meaning_ko": "현금",
+     "example_en": "Cash is not accepted at the café.",
+     "example_ko": "카페에서는 현금을 받지 않아요."
+    },
+    {
+     "word": "guest",
+     "part_of_speech": "명사",
+     "meaning_ko": "손님",
+     "example_en": "Guests may eat here only on weekends.",
+     "example_ko": "손님은 주말에만 여기서 식사할 수 있어요."
+    },
+    {
+     "word": "accept",
+     "part_of_speech": "동사",
+     "meaning_ko": "받아들이다, (결제를) 받다",
+     "example_en": "The café accepts student cards.",
+     "example_ko": "카페는 학생증 결제를 받아요."
+    },
+    {
+     "word": "meal",
+     "part_of_speech": "명사",
+     "meaning_ko": "식사",
+     "example_en": "Students can buy a late meal at the café.",
+     "example_ko": "학생들은 카페에서 늦은 식사를 살 수 있어요."
+    },
+    {
+     "word": "fewer",
+     "part_of_speech": "형용사",
+     "meaning_ko": "더 적은(셀 수 있는 것)",
+     "example_en": "Fewer students eat dinner late.",
+     "example_ko": "늦게 저녁을 먹는 학생이 줄었어요."
+    }
+   ],
+   "examples": [
+    {
+     "en": "The announcement is about a change in the hours of a dining room.",
+     "ko": "공지는 식당 운영 시간의 변경에 대한 거예요."
+    },
+    {
+     "en": "The Garden Hall dining room will close at eight o'clock instead of nine o'clock.",
+     "ko": "가든 홀 식당은 9시 대신 8시에 닫아요."
+    },
+    {
+     "en": "Fewer students have been eating dinner late in the evening.",
+     "ko": "저녁 늦게 식사하는 학생이 줄었어요."
+    },
+    {
+     "en": "Breakfast hours will not change.",
+     "ko": "아침 식사 시간은 바뀌지 않아요."
+    },
+    {
+     "en": "Students who want a late meal can use the Student Center café.",
+     "ko": "늦은 식사를 원하는 학생은 학생회관 카페를 이용할 수 있어요."
+    },
+    {
+     "en": "The café will stay open until eleven.",
+     "ko": "카페는 11시까지 열어요."
+    },
+    {
+     "en": "To pay at the café, students must show their student card.",
+     "ko": "카페에서 결제하려면 학생증을 보여 줘야 해요."
+    },
+    {
+     "en": "Cash is not accepted at the café.",
+     "ko": "카페에서는 현금을 받지 않아요."
+    },
+    {
+     "en": "Guests may eat at Garden Hall only on weekends.",
+     "ko": "손님은 주말에만 가든 홀에서 식사할 수 있어요."
+    },
+    {
+     "en": "The speaker uses 'please note' to point out an important rule.",
+     "ko": "화자는 'please note' 로 중요한 규칙을 짚어요."
+    }
+   ],
+   "questions": [
+    {
+     "type": "single_choice",
+     "stem": "공지(글로 읽는 연습): 'Attention students. This is a message from Dining Services. Starting next Monday, the Garden Hall dining room will close at eight o'clock instead of nine o'clock, because fewer students have been eating dinner there late in the evening. Breakfast hours will not change. Students who still want a late meal can use the Student Center café, which will stay open until eleven. To pay at the café, you must show your student card, because cash is not accepted. Please note that guests may eat at Garden Hall only on weekends. If you have questions about your meal plan, visit the Dining Services office on the second floor of the Student Center. Thank you.' 질문: What is the main purpose of the announcement?",
+     "choices": [
+      "To announce an earlier closing time for a dining room",
+      "To introduce a new breakfast menu",
+      "To explain how to apply for a meal plan",
+      "To ask students to pay with cash"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "공지의 중심 내용은 Garden Hall 식당이 9시 대신 8시에 닫는다는 변경입니다.",
+     "error_tag": "main-purpose",
+     "id": "TOEFL-057-Q1"
+    },
+    {
+     "type": "single_choice",
+     "stem": "공지(글로 읽는 연습): 'Attention students. This is a message from Dining Services. Starting next Monday, the Garden Hall dining room will close at eight o'clock instead of nine o'clock, because fewer students have been eating dinner there late in the evening. Breakfast hours will not change. Students who still want a late meal can use the Student Center café, which will stay open until eleven. To pay at the café, you must show your student card, because cash is not accepted. Please note that guests may eat at Garden Hall only on weekends. If you have questions about your meal plan, visit the Dining Services office on the second floor of the Student Center. Thank you.' 질문: Why is the dining room closing earlier?",
+     "choices": [
+      "Fewer students eat dinner there late in the evening.",
+      "The building needs repairs.",
+      "The staff will move to the café.",
+      "Breakfast will start earlier."
+     ],
+     "answer_index": 0,
+     "explanation_ko": "because 뒤에 이유가 나옵니다: fewer students have been eating dinner there late.",
+     "error_tag": "reason",
+     "id": "TOEFL-057-Q2"
+    },
+    {
+     "type": "single_choice",
+     "stem": "공지(글로 읽는 연습): 'Attention students. This is a message from Dining Services. Starting next Monday, the Garden Hall dining room will close at eight o'clock instead of nine o'clock, because fewer students have been eating dinner there late in the evening. Breakfast hours will not change. Students who still want a late meal can use the Student Center café, which will stay open until eleven. To pay at the café, you must show your student card, because cash is not accepted. Please note that guests may eat at Garden Hall only on weekends. If you have questions about your meal plan, visit the Dining Services office on the second floor of the Student Center. Thank you.' 질문: Where can students get a meal after the dining room closes?",
+     "choices": [
+      "At the Student Center café",
+      "At the Dining Services office",
+      "At the Garden Hall guest room",
+      "Nowhere on campus"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "늦은 식사를 원하는 학생은 Student Center café 를 쓸 수 있고, 카페는 11시까지 엽니다.",
+     "error_tag": "detail-place",
+     "id": "TOEFL-057-Q3"
+    },
+    {
+     "type": "single_choice",
+     "stem": "공지(글로 읽는 연습): 'Attention students. This is a message from Dining Services. Starting next Monday, the Garden Hall dining room will close at eight o'clock instead of nine o'clock, because fewer students have been eating dinner there late in the evening. Breakfast hours will not change. Students who still want a late meal can use the Student Center café, which will stay open until eleven. To pay at the café, you must show your student card, because cash is not accepted. Please note that guests may eat at Garden Hall only on weekends. If you have questions about your meal plan, visit the Dining Services office on the second floor of the Student Center. Thank you.' 질문: What must students do to pay at the café?",
+     "choices": [
+      "Show their student card",
+      "Pay in cash",
+      "Bring a guest",
+      "Visit the office first"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "결제하려면 학생증(student card)을 보여야 하고 현금은 받지 않습니다.",
+     "error_tag": "detail-condition",
+     "id": "TOEFL-057-Q4"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 알맞은 한 단어를 쓰세요: 공지(글로 읽는 연습): 'Attention students. This is a message from Dining Services. Starting next Monday, the Garden Hall dining room will close at eight o'clock instead of nine o'clock, because fewer students have been eating dinner there late in the evening. Breakfast hours will not change. Students who still want a late meal can use the Student Center café, which will stay open until eleven. To pay at the café, you must show your student card, because cash is not accepted. Please note that guests may eat at Garden Hall only on weekends. If you have questions about your meal plan, visit the Dining Services office on the second floor of the Student Center. Thank you.' 질문: Garden Hall will close at ___ o'clock after the change. (숫자 단어 하나)",
+     "answer_text": "eight",
+     "accepted_answers": [
+      "eight",
+      "8"
+     ],
+     "explanation_ko": "instead of 앞의 eight 가 새 닫는 시간입니다.",
+     "error_tag": "detail-number",
+     "id": "TOEFL-057-Q5"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 알맞은 한 단어를 쓰세요: 공지(글로 읽는 연습): 'Attention students. This is a message from Dining Services. Starting next Monday, the Garden Hall dining room will close at eight o'clock instead of nine o'clock, because fewer students have been eating dinner there late in the evening. Breakfast hours will not change. Students who still want a late meal can use the Student Center café, which will stay open until eleven. To pay at the café, you must show your student card, because cash is not accepted. Please note that guests may eat at Garden Hall only on weekends. If you have questions about your meal plan, visit the Dining Services office on the second floor of the Student Center. Thank you.' 질문: Guests may eat at Garden Hall only on ___. (복수형 한 단어)",
+     "answer_text": "weekends",
+     "accepted_answers": [
+      "weekends",
+      "the weekends"
+     ],
+     "explanation_ko": "제한 조건은 only on weekends 입니다.",
+     "error_tag": "detail-restriction",
+     "id": "TOEFL-057-Q6"
+    }
+   ],
+   "output_task": {
+    "prompt_ko": "공지에서 바뀐 시간과 이유를 because 를 써서 한 문장으로 영어로 써 보세요.",
+    "example_answer_en": "The dining room will close earlier because fewer students eat late dinner.",
+    "note_ko": "예시 정답만 가능한 것은 아닙니다."
+   },
+   "publish_date": "2026-12-19",
+   "estimated_minutes": 15,
+   "content_kind": "original_practice",
+   "review_status": "draft",
+   "revision": {
+    "version": 1,
+    "last_revised": "2026-12-19"
+   }
   }
  ]
 }
