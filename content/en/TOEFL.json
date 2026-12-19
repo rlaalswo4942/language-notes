@@ -11141,6 +11141,203 @@
     "version": 1,
     "last_revised": "2026-12-19"
    }
+  },
+  {
+   "id": "TOEFL-058",
+   "level": "TOEFL",
+   "track": "toefl",
+   "day": 58,
+   "title_ko": "TOEFL 2026 Read in Daily Life 6: 기숙사 공지에서 기간·이유·변경 시간·요청 찾기",
+   "objective_ko": "기숙사 공지문을 읽고 기간, 이유, 바뀐 시간, 요청 사항을 정확히 찾는다.",
+   "reference_sources": [
+    {
+     "url": "https://www.ets.org/content/ets-org/language-master/ko/home/toefl/test-takers/ibt/about/content.html",
+     "publisher": "ETS",
+     "supports": "2026 형식 유형명",
+     "checked_at": "2026-12-20"
+    }
+   ],
+   "grammar": {
+    "explanation_ko": "2026-01-21 이후 TOEFL iBT Reading에는 Read in Daily Life 유형이 안내되어 있습니다(공식 안내 유형명). 아래는 공지문을 읽고 세부 정보를 찾는 비공식 자체 연습이며, 점수를 예측하는 자료가 아닙니다. 이번에는 기숙사 공지에서 다섯 가지를 차례로 찾습니다. ① 대상: Residents(거주자). ② 기간: from Monday, March 3, through Wednesday, March 5 에서 through 는 수요일까지 포함합니다. ③ 이유: so that workers can replace the motor, because ... cleaning 처럼 so that / because / since 뒤를 봅니다. ④ 변경: instead of 뒤의 값(8 p.m.)이 아니라 그 앞에 놓인 값(9 p.m.)이 새 시간입니다. ⑤ 요청: Please do not ... / should use ... / may ask ... 같은 표현이 해야 할 일·가능한 일을 나눕니다.",
+    "common_mistake_ko": "through Wednesday 를 화요일까지로 읽는 실수 → through 는 Wednesday 를 포함합니다. / instead of 8 p.m. 의 8 p.m. 을 새 시작 시간으로 읽는 실수 → 새 시간은 9 p.m. 입니다. / 엘리베이터 수리 이유(motor)와 서쪽 계단이 닫히는 이유(cleaning)를 섞는 실수 / may ask the front desk 를 반드시 해야 하는 일로 읽는 실수"
+   },
+   "vocabulary": [
+    {
+     "word": "resident",
+     "part_of_speech": "명사",
+     "meaning_ko": "거주자, 입주자",
+     "example_en": "Residents on floors four to six should use the east stairs.",
+     "example_ko": "4~6층 거주자는 동쪽 계단을 이용해야 해요."
+    },
+    {
+     "word": "replace",
+     "part_of_speech": "동사",
+     "meaning_ko": "교체하다",
+     "example_en": "Workers will replace the motor.",
+     "example_ko": "작업자들이 모터를 교체할 거예요."
+    },
+    {
+     "word": "hallway",
+     "part_of_speech": "명사",
+     "meaning_ko": "복도",
+     "example_en": "Please do not leave bags in the hallways.",
+     "example_ko": "복도에 가방을 두지 마세요."
+    },
+    {
+     "word": "block",
+     "part_of_speech": "동사",
+     "meaning_ko": "막다",
+     "example_en": "Boxes in the hallway block the exits.",
+     "example_ko": "복도의 상자가 출구를 막아요."
+    },
+    {
+     "word": "motor",
+     "part_of_speech": "명사",
+     "meaning_ko": "모터, 전동기",
+     "example_en": "The elevator needs a new motor.",
+     "example_ko": "엘리베이터에는 새 모터가 필요해요."
+    },
+    {
+     "word": "out of service",
+     "part_of_speech": "구",
+     "meaning_ko": "운행하지 않는, 사용할 수 없는",
+     "example_en": "The elevator will be out of service for three days.",
+     "example_ko": "엘리베이터는 3일간 운행하지 않아요."
+    }
+   ],
+   "examples": [
+    {
+     "en": "The notice is about a repair to an elevator in a residence hall.",
+     "ko": "공지는 기숙사 엘리베이터 수리에 대한 거예요."
+    },
+    {
+     "en": "The elevator will be out of service from Monday through Wednesday.",
+     "ko": "엘리베이터는 월요일부터 수요일까지 운행하지 않아요."
+    },
+    {
+     "en": "Workers will replace the motor.",
+     "ko": "작업자들이 모터를 교체할 거예요."
+    },
+    {
+     "en": "Residents on floors four to six should use the stairs at the east end.",
+     "ko": "4~6층 거주자는 동쪽 끝 계단을 이용해야 해요."
+    },
+    {
+     "en": "The west stairs will be closed for cleaning.",
+     "ko": "서쪽 계단은 청소 때문에 닫혀요."
+    },
+    {
+     "en": "Quiet hours will start at 9 p.m. instead of 8 p.m.",
+     "ko": "정숙 시간은 8시 대신 9시에 시작해요."
+    },
+    {
+     "en": "Repair work will continue until 8:30 p.m.",
+     "ko": "수리 작업은 8시 30분까지 계속돼요."
+    },
+    {
+     "en": "Residents may ask the front desk for help with heavy items.",
+     "ko": "거주자는 무거운 짐 때문에 안내 데스크에 도움을 청할 수 있어요."
+    },
+    {
+     "en": "Boxes and bags in the hallways block the exits.",
+     "ko": "복도의 상자와 가방은 출구를 막아요."
+    }
+   ],
+   "questions": [
+    {
+     "type": "single_choice",
+     "stem": "공지(글로 읽는 연습): 'Notice for Maple Hall residents. The elevator will be out of service from Monday, March 3, through Wednesday, March 5, so that workers can replace the motor. Residents on floors four to six should use the stairs at the east end of the building, because the west stairs will be closed for cleaning. Quiet hours will start at 9 p.m. instead of 8 p.m. on those three days, because repair work will continue until 8:30 p.m. Residents who need help carrying heavy items may ask the front desk, which is open until 5 p.m. Please do not leave boxes or bags in the hallways, since they block the exits. Send any questions to the housing office by email before Friday.' 질문: What is the main purpose of the notice?",
+     "choices": [
+      "To tell residents about an elevator repair and what to do during it",
+      "To announce a new rule for guests",
+      "To explain how to apply for a room",
+      "To ask residents to clean the stairs"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "공지의 중심 내용은 엘리베이터 수리 기간과 그동안 거주자가 할 일입니다.",
+     "error_tag": "main-purpose",
+     "id": "TOEFL-058-Q1"
+    },
+    {
+     "type": "single_choice",
+     "stem": "공지(글로 읽는 연습): 'Notice for Maple Hall residents. The elevator will be out of service from Monday, March 3, through Wednesday, March 5, so that workers can replace the motor. Residents on floors four to six should use the stairs at the east end of the building, because the west stairs will be closed for cleaning. Quiet hours will start at 9 p.m. instead of 8 p.m. on those three days, because repair work will continue until 8:30 p.m. Residents who need help carrying heavy items may ask the front desk, which is open until 5 p.m. Please do not leave boxes or bags in the hallways, since they block the exits. Send any questions to the housing office by email before Friday.' 질문: Which stairs should residents on floors four to six use?",
+     "choices": [
+      "The stairs at the east end",
+      "The stairs at the west end",
+      "The stairs behind the front desk",
+      "The elevator stairs on the roof"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "서쪽 계단은 청소로 닫히므로 동쪽 끝 계단을 써야 합니다.",
+     "error_tag": "detail-location",
+     "id": "TOEFL-058-Q2"
+    },
+    {
+     "type": "single_choice",
+     "stem": "공지(글로 읽는 연습): 'Notice for Maple Hall residents. The elevator will be out of service from Monday, March 3, through Wednesday, March 5, so that workers can replace the motor. Residents on floors four to six should use the stairs at the east end of the building, because the west stairs will be closed for cleaning. Quiet hours will start at 9 p.m. instead of 8 p.m. on those three days, because repair work will continue until 8:30 p.m. Residents who need help carrying heavy items may ask the front desk, which is open until 5 p.m. Please do not leave boxes or bags in the hallways, since they block the exits. Send any questions to the housing office by email before Friday.' 질문: Why will the west stairs be closed?",
+     "choices": [
+      "They will be cleaned.",
+      "The motor will be replaced there.",
+      "Workers will leave boxes there.",
+      "Quiet hours will start there."
+     ],
+     "answer_index": 0,
+     "explanation_ko": "because the west stairs will be closed for cleaning 에서 이유는 청소입니다. 모터 교체는 엘리베이터의 이유입니다.",
+     "error_tag": "detail-reason",
+     "id": "TOEFL-058-Q3"
+    },
+    {
+     "type": "single_choice",
+     "stem": "공지(글로 읽는 연습): 'Notice for Maple Hall residents. The elevator will be out of service from Monday, March 3, through Wednesday, March 5, so that workers can replace the motor. Residents on floors four to six should use the stairs at the east end of the building, because the west stairs will be closed for cleaning. Quiet hours will start at 9 p.m. instead of 8 p.m. on those three days, because repair work will continue until 8:30 p.m. Residents who need help carrying heavy items may ask the front desk, which is open until 5 p.m. Please do not leave boxes or bags in the hallways, since they block the exits. Send any questions to the housing office by email before Friday.' 질문: When will quiet hours start on those three days?",
+     "choices": [
+      "At 9 p.m.",
+      "At 8 p.m.",
+      "At 8:30 p.m.",
+      "At 5 p.m."
+     ],
+     "answer_index": 0,
+     "explanation_ko": "instead of 8 p.m. 이므로 새 시작 시간은 9 p.m. 입니다. 8:30 은 수리 종료 시간입니다.",
+     "error_tag": "detail-time",
+     "id": "TOEFL-058-Q4"
+    },
+    {
+     "type": "typing",
+     "stem": "공지(글로 읽는 연습): 'Notice for Maple Hall residents. The elevator will be out of service from Monday, March 3, through Wednesday, March 5, so that workers can replace the motor. Residents on floors four to six should use the stairs at the east end of the building, because the west stairs will be closed for cleaning. Quiet hours will start at 9 p.m. instead of 8 p.m. on those three days, because repair work will continue until 8:30 p.m. Residents who need help carrying heavy items may ask the front desk, which is open until 5 p.m. Please do not leave boxes or bags in the hallways, since they block the exits. Send any questions to the housing office by email before Friday.' 질문: Until which day will the elevator be out of service? (영어 요일 한 단어로 쓰세요)",
+     "answer_text": "Wednesday",
+     "accepted_answers": [
+      "Wednesday",
+      "wednesday"
+     ],
+     "explanation_ko": "through Wednesday 는 수요일까지 포함하므로 운행하지 않는 마지막 날은 Wednesday 입니다.",
+     "error_tag": "through",
+     "id": "TOEFL-058-Q5"
+    },
+    {
+     "type": "typing",
+     "stem": "공지(글로 읽는 연습): 'Notice for Maple Hall residents. The elevator will be out of service from Monday, March 3, through Wednesday, March 5, so that workers can replace the motor. Residents on floors four to six should use the stairs at the east end of the building, because the west stairs will be closed for cleaning. Quiet hours will start at 9 p.m. instead of 8 p.m. on those three days, because repair work will continue until 8:30 p.m. Residents who need help carrying heavy items may ask the front desk, which is open until 5 p.m. Please do not leave boxes or bags in the hallways, since they block the exits. Send any questions to the housing office by email before Friday.' 질문: What will workers replace? (영어 한 단어로 쓰세요)",
+     "answer_text": "motor",
+     "accepted_answers": [
+      "motor",
+      "the motor"
+     ],
+     "explanation_ko": "so that workers can replace the motor 에서 교체하는 것은 motor 입니다.",
+     "error_tag": "detail-object",
+     "id": "TOEFL-058-Q6"
+    }
+   ],
+   "output_task": {
+    "prompt_ko": "공지에서 엘리베이터 수리 기간과 이유를 because 를 써서 한 문장으로 영어로 써 보세요.",
+    "example_answer_en": "The elevator will be out of service for three days because workers will replace the motor.",
+    "note_ko": "예시 정답만 가능한 것은 아닙니다."
+   },
+   "publish_date": "2026-12-20",
+   "estimated_minutes": 15,
+   "content_kind": "original_practice",
+   "review_status": "draft",
+   "revision": {
+    "version": 1,
+    "last_revised": "2026-12-20"
+   }
   }
  ]
 }

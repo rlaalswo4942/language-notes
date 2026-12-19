@@ -11245,6 +11245,205 @@
     "version": 1,
     "last_revised": "2026-12-19"
    }
+  },
+  {
+   "id": "B1-059",
+   "level": "B1",
+   "track": "general",
+   "day": 59,
+   "title_ko": "지각동사 see / hear / watch / notice / feel + 목적어 + 동사원형·-ing",
+   "objective_ko": "보고 듣고 느낀 것을 지각동사 + 목적어 + 동사원형 / -ing 로 말하고, 두 형태의 차이를 구별한다.",
+   "reference_sources": [
+    {
+     "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2",
+     "publisher": "British Council",
+     "supports": "문법 학습 주제",
+     "checked_at": "2026-12-20"
+    }
+   ],
+   "grammar": {
+    "explanation_ko": "see, hear, watch, notice, feel 같은 지각동사는 ‘지각동사 + 목적어 + 동사원형 / -ing’ 형태로 쓰고, to 는 붙이지 않습니다. ① 동사원형: 동작을 처음부터 끝까지 전체로 보거나 들었다는 느낌입니다: I saw him cross the road and enter the bank. / Did you hear her sing the whole song? ② -ing: 동작이 진행되는 한 장면을 보거나 들었다는 느낌입니다: I saw him crossing the road when the bus arrived. / I can hear someone whistling in the next room. ③ 계속 일어나는 일이나 지금 일어나고 있는 일은 -ing 가 자연스럽습니다: I felt something crawling up my arm. ④ 같은 동사에 to 부정사를 붙이는 He saw me to leave 같은 형태는 쓰지 않습니다. ⑤ 목적어는 보고 들은 대상(him, her, someone)이고, 그 대상이 하는 동작을 뒤에 둡니다.",
+    "common_mistake_ko": "I saw him to cross the road.(X) → I saw him cross / crossing the road.(O) / We heard the neighbour shouted at night.(X) → shout / shouting(O) / I noticed him left the room.(X) → leave(O)"
+   },
+   "vocabulary": [
+    {
+     "word": "notice",
+     "part_of_speech": "동사",
+     "meaning_ko": "알아차리다, 눈치채다",
+     "example_en": "I noticed a stranger standing outside the door.",
+     "example_ko": "저는 낯선 사람이 문 밖에 서 있는 것을 알아챘어요."
+    },
+    {
+     "word": "footsteps",
+     "part_of_speech": "명사",
+     "meaning_ko": "발소리",
+     "example_en": "I heard footsteps coming closer.",
+     "example_ko": "저는 발소리가 가까워지는 것을 들었어요."
+    },
+    {
+     "word": "neighbour",
+     "part_of_speech": "명사",
+     "meaning_ko": "이웃",
+     "example_en": "We heard the neighbour shouting at 2 a.m.",
+     "example_ko": "우리는 새벽 2시에 이웃이 소리치는 것을 들었어요."
+    },
+    {
+     "word": "shout",
+     "part_of_speech": "동사",
+     "meaning_ko": "소리치다",
+     "example_en": "I heard someone shout my name.",
+     "example_ko": "저는 누군가 제 이름을 외치는 소리를 들었어요."
+    },
+    {
+     "word": "whistle",
+     "part_of_speech": "동사",
+     "meaning_ko": "휘파람을 불다",
+     "example_en": "I can hear someone whistling in the next room.",
+     "example_ko": "옆방에서 누군가 휘파람 부는 소리가 들려요."
+    },
+    {
+     "word": "stranger",
+     "part_of_speech": "명사",
+     "meaning_ko": "낯선 사람",
+     "example_en": "Nobody saw the stranger enter the building.",
+     "example_ko": "아무도 그 낯선 사람이 건물에 들어가는 것을 보지 못했어요."
+    }
+   ],
+   "examples": [
+    {
+     "en": "I noticed a stranger standing outside the door.",
+     "ko": "저는 낯선 사람이 문 밖에 서 있는 것을 알아챘어요."
+    },
+    {
+     "en": "We heard the neighbour shouting at 2 a.m.",
+     "ko": "우리는 새벽 2시에 이웃이 소리치는 것을 들었어요."
+    },
+    {
+     "en": "She watched the children play in the garden until it got dark.",
+     "ko": "그녀는 어두워질 때까지 아이들이 정원에서 노는 것을 지켜봤어요."
+    },
+    {
+     "en": "I saw him cross the road and enter the bank.",
+     "ko": "저는 그가 길을 건너 은행에 들어가는 것을 봤어요."
+    },
+    {
+     "en": "I saw him crossing the road when the bus arrived.",
+     "ko": "버스가 도착했을 때 저는 그가 길을 건너고 있는 것을 봤어요."
+    },
+    {
+     "en": "Did you hear her sing the whole song?",
+     "ko": "그녀가 노래 전체를 부르는 것을 들었어요?"
+    },
+    {
+     "en": "I can hear someone whistling in the next room.",
+     "ko": "옆방에서 누군가 휘파람 부는 소리가 들려요."
+    },
+    {
+     "en": "I felt something crawling up my arm.",
+     "ko": "팔 위로 뭔가 기어오르는 것이 느껴졌어요."
+    },
+    {
+     "en": "They noticed the light go out.",
+     "ko": "그들은 불이 꺼지는 것을 알아챘어요."
+    },
+    {
+     "en": "Nobody saw the stranger enter the building.",
+     "ko": "아무도 그 낯선 사람이 건물에 들어가는 것을 보지 못했어요."
+    }
+   ],
+   "questions": [
+    {
+     "type": "single_choice",
+     "stem": "I noticed a stranger ___ outside the door.",
+     "choices": [
+      "standing",
+      "to stand",
+      "stands",
+      "to standing"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "지각동사 + 목적어 뒤에는 동사원형이나 -ing 가 옵니다. to stand 는 쓰지 않습니다.",
+     "error_tag": "see-ing",
+     "id": "B1-059-Q1"
+    },
+    {
+     "type": "single_choice",
+     "stem": "We heard the neighbour ___ at two in the morning.",
+     "choices": [
+      "shouting",
+      "to shout",
+      "shouted",
+      "shouts"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "heard + 목적어 뒤에는 shout 또는 shouting 입니다. 선택지 중에서는 shouting 만 알맞습니다.",
+     "error_tag": "hear-ing",
+     "id": "B1-059-Q2"
+    },
+    {
+     "type": "single_choice",
+     "stem": "'I saw him cross the road.' 의 뜻으로 알맞은 것은?",
+     "choices": [
+      "그가 길을 건너는 것을 처음부터 끝까지 봤다",
+      "그가 길을 건너는 도중의 한 장면만 봤다",
+      "그가 길을 건너지 않았다",
+      "내가 그에게 길을 건너라고 말했다"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "동사원형은 동작 전체를 보거나 들었다는 느낌을 줍니다.",
+     "error_tag": "bare-infinitive",
+     "id": "B1-059-Q3"
+    },
+    {
+     "type": "single_choice",
+     "stem": "다음 중 올바른 문장은?",
+     "choices": [
+      "I noticed him leave the room.",
+      "I noticed him to leave the room.",
+      "I noticed him left the room.",
+      "I noticed him leaves the room."
+     ],
+     "answer_index": 0,
+     "explanation_ko": "noticed + 목적어 + 동사원형입니다. to 를 붙이지 않고 과거형도 쓰지 않습니다.",
+     "error_tag": "no-to",
+     "id": "B1-059-Q4"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 알맞은 형태를 쓰세요: I can hear a baby ___ (cry) now. (지금 울고 있는 소리)",
+     "answer_text": "crying",
+     "accepted_answers": [
+      "crying"
+     ],
+     "explanation_ko": "지금 진행 중인 소리이므로 -ing 가 자연스럽습니다.",
+     "error_tag": "hear-ing",
+     "id": "B1-059-Q5"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 알맞은 형태를 쓰세요: She watched him ___ (open) the box and take out the letter.",
+     "answer_text": "open",
+     "accepted_answers": [
+      "open"
+     ],
+     "explanation_ko": "and take out 과 같은 원형으로 이어지며, 동작을 차례로 전체를 지켜봤으므로 동사원형 open 입니다.",
+     "error_tag": "bare-infinitive",
+     "id": "B1-059-Q6"
+    }
+   ],
+   "output_task": {
+    "prompt_ko": "지각동사를 써서 오늘 보거나 들은 일을 한 문장으로 써 보세요.",
+    "example_answer_en": "I heard my neighbour playing the piano this morning.",
+    "note_ko": "예시 정답만 가능한 것은 아닙니다."
+   },
+   "publish_date": "2026-12-20",
+   "estimated_minutes": 15,
+   "content_kind": "original_practice",
+   "review_status": "draft",
+   "revision": {
+    "version": 1,
+    "last_revised": "2026-12-20"
+   }
   }
  ]
 }

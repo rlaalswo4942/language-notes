@@ -12403,6 +12403,201 @@
     "version": 1,
     "last_revised": "2026-12-19"
    }
+  },
+  {
+   "id": "B2-064",
+   "level": "B2",
+   "track": "general",
+   "day": 64,
+   "title_ko": "So / Such 도치: So difficult was the exam that ... / Such was the noise that ...",
+   "objective_ko": "결과를 강조하는 so ... that / such ... that 문장에서 So·Such 를 문두에 두고 주어와 동사 순서를 바꿔 쓴다.",
+   "reference_sources": [
+    {
+     "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2",
+     "publisher": "British Council",
+     "supports": "문법 학습 주제",
+     "checked_at": "2026-12-20"
+    }
+   ],
+   "grammar": {
+    "explanation_ko": "B2-054 의 so ... that / such ... that 결과절을 더 격식 있고 강하게 말할 때, so + 형용사·부사 또는 such 를 문장 앞에 두고 도치합니다. ① So + 형용사 + be동사 + 주어 + that절: So difficult was the exam that fewer than half of the students passed. ② So + 부사 + 조동사/do·did + 주어 + 동사원형 + that절: So quickly did the news spread that the company had no time to respond. 일반동사에는 do/does/did 를 넣고, 조동사가 있으면 그 조동사가 주어 앞으로 갑니다. ③ Such + be동사 + 주어 + that절: Such was the noise that we couldn't hold a conversation. 이때 Such 뒤에는 a/an 이나 명사를 붙이지 않고 be 동사가 바로 옵니다. ④ 주로 글말·연설 같은 격식 있는 문장에서 쓰며, 일상 대화에서는 The exam was so difficult that ... 이 자연스럽습니다.",
+    "common_mistake_ko": "So difficult the exam was that many failed.(X) → So difficult was the exam that ...(O) / So quickly he ran that nobody could catch him.(X) → So quickly did he run that ...(O) / Such a noise was that we couldn't sleep.(X) → Such was the noise that ...(O) / So difficult was the exam, many students failed.(X) → ... that many students failed(O)"
+   },
+   "vocabulary": [
+    {
+     "word": "severe",
+     "part_of_speech": "형용사",
+     "meaning_ko": "심각한, 극심한",
+     "example_en": "So severe was the storm that all flights were cancelled.",
+     "example_ko": "폭풍이 너무 심해서 모든 항공편이 취소되었다."
+    },
+    {
+     "word": "complexity",
+     "part_of_speech": "명사",
+     "meaning_ko": "복잡함, 복잡성",
+     "example_en": "Such was the complexity of the problem that nobody could solve it alone.",
+     "example_ko": "문제가 너무 복잡해서 아무도 혼자서는 풀 수 없었다."
+    },
+    {
+     "word": "overwhelming",
+     "part_of_speech": "형용사",
+     "meaning_ko": "압도적인",
+     "example_en": "So overwhelming was the response that the website crashed.",
+     "example_ko": "반응이 너무 압도적이어서 웹사이트가 다운되었다."
+    },
+    {
+     "word": "persuasive",
+     "part_of_speech": "형용사",
+     "meaning_ko": "설득력 있는",
+     "example_en": "So persuasive was her speech that even the critics changed their minds.",
+     "example_ko": "그녀의 연설이 너무 설득력 있어서 비판하던 사람들도 마음을 바꿨다."
+    },
+    {
+     "word": "demand",
+     "part_of_speech": "명사",
+     "meaning_ko": "수요, 요구",
+     "example_en": "Such was the demand for the product that the factory ran day and night.",
+     "example_ko": "그 제품의 수요가 너무 많아 공장이 밤낮으로 돌아갔다."
+    },
+    {
+     "word": "spread",
+     "part_of_speech": "동사",
+     "meaning_ko": "퍼지다, 확산되다",
+     "example_en": "So quickly did the news spread that the company had no time to respond.",
+     "example_ko": "소식이 너무 빨리 퍼져서 회사는 대응할 시간이 없었다."
+    }
+   ],
+   "examples": [
+    {
+     "en": "So difficult was the exam that fewer than half of the students passed.",
+     "ko": "시험이 너무 어려워서 절반도 안 되는 학생이 합격했다."
+    },
+    {
+     "en": "So quickly did the news spread that the company had no time to respond.",
+     "ko": "소식이 너무 빨리 퍼져서 회사는 대응할 시간이 없었다."
+    },
+    {
+     "en": "Such was the noise from the construction site that we couldn't hold a conversation.",
+     "ko": "공사장 소음이 너무 커서 우리는 대화를 나눌 수 없었다."
+    },
+    {
+     "en": "So severe was the storm that all flights were cancelled.",
+     "ko": "폭풍이 너무 심해서 모든 항공편이 취소되었다."
+    },
+    {
+     "en": "Such was the complexity of the problem that nobody could solve it alone.",
+     "ko": "문제가 너무 복잡해서 아무도 혼자서는 풀 수 없었다."
+    },
+    {
+     "en": "So persuasive was her speech that even the critics changed their minds.",
+     "ko": "그녀의 연설이 너무 설득력 있어서 비판하던 사람들도 마음을 바꿨다."
+    },
+    {
+     "en": "So little did he know about the risk that he signed the contract immediately.",
+     "ko": "그는 위험을 너무 몰랐기 때문에 곧바로 계약서에 서명했다."
+    },
+    {
+     "en": "Such was the demand for the product that the factory had to run day and night.",
+     "ko": "그 제품의 수요가 너무 많아 공장은 밤낮으로 돌아가야 했다."
+    },
+    {
+     "en": "So overwhelming was the response that the website crashed.",
+     "ko": "반응이 너무 압도적이어서 웹사이트가 다운되었다."
+    }
+   ],
+   "questions": [
+    {
+     "type": "single_choice",
+     "stem": "So difficult ___ the exam that many students failed.",
+     "choices": [
+      "was",
+      "did",
+      "has",
+      "would"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "So + 형용사 뒤에서는 be동사가 주어 앞으로 옵니다: So difficult was the exam.",
+     "error_tag": "so-inversion",
+     "id": "B2-064-Q1"
+    },
+    {
+     "type": "single_choice",
+     "stem": "So quickly ___ the news spread that the company had no time to respond.",
+     "choices": [
+      "did",
+      "were",
+      "to",
+      "is"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "부사 so quickly 뒤에는 일반동사의 과거를 do 의 과거형 did 로 앞에 내고 동사는 원형(spread)으로 둡니다.",
+     "error_tag": "so-did",
+     "id": "B2-064-Q2"
+    },
+    {
+     "type": "single_choice",
+     "stem": "___ was the noise that we couldn't sleep.",
+     "choices": [
+      "Such",
+      "So",
+      "Very",
+      "Too"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "Such + be동사 + 주어(명사) + that절 형태입니다.",
+     "error_tag": "such-be",
+     "id": "B2-064-Q3"
+    },
+    {
+     "type": "single_choice",
+     "stem": "다음 중 올바른 문장은?",
+     "choices": [
+      "So severe was the storm that all flights were cancelled.",
+      "So severe the storm was that all flights were cancelled.",
+      "Such severe was the storm that all flights were cancelled.",
+      "So was severe the storm that all flights were cancelled."
+     ],
+     "answer_index": 0,
+     "explanation_ko": "So + 형용사 + be + 주어 + that절 의 어순입니다.",
+     "error_tag": "word-order",
+     "id": "B2-064-Q4"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 알맞은 한 단어를 쓰세요: Such ___ his anger that he left the room. (be동사 과거형)",
+     "answer_text": "was",
+     "accepted_answers": [
+      "was"
+     ],
+     "explanation_ko": "Such 바로 뒤에 be동사가 옵니다. 주어 his anger 가 단수이므로 was 입니다.",
+     "error_tag": "such-be",
+     "id": "B2-064-Q5"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 알맞은 한 단어를 쓰세요: So loudly ___ they sing that the neighbours complained. (과거)",
+     "answer_text": "did",
+     "accepted_answers": [
+      "did"
+     ],
+     "explanation_ko": "부사 so loudly 뒤에서 도치하며 일반동사 과거에는 did 를 씁니다: did they sing.",
+     "error_tag": "so-did",
+     "id": "B2-064-Q6"
+    }
+   ],
+   "output_task": {
+    "prompt_ko": "So + 형용사 + be동사 + 주어 + that 구조로 최근에 겪은 일을 한 문장으로 써 보세요.",
+    "example_answer_en": "So crowded was the train that I could not find a seat.",
+    "note_ko": "예시 정답만 가능한 것은 아닙니다."
+   },
+   "publish_date": "2026-12-20",
+   "estimated_minutes": 15,
+   "content_kind": "original_practice",
+   "review_status": "draft",
+   "revision": {
+    "version": 1,
+    "last_revised": "2026-12-20"
+   }
   }
  ]
 }

@@ -13872,6 +13872,226 @@
    "content_status": "draft",
    "schema_validation": "passed",
    "editor_note_ko": "AI 초안: 자동 형식 검사만 통과, 언어 교육자 검수 전. 단계 구분은 사이트 자체 기준이며 JLPT 공식 목록이 아님."
+  },
+  {
+   "id": "JP-N4-64",
+   "day_index": 64,
+   "week_index": 10,
+   "level": "N4",
+   "unit_id": "N4-W10",
+   "lesson_type": "new",
+   "title_ko": "命令形・禁止形: 止まれ・走るな (강한 명령과 금지)",
+   "objective_ko": "동사의 명령형(行け・食べろ)과 금지형(行くな)을 만들고, 표지·구호·인용문에서 뜻을 알아본다.",
+   "estimated_minutes": 15,
+   "prerequisite_lesson_ids": [
+    "JP-N4-63"
+   ],
+   "explanation_ko": "명령형은 강하게 시키는 말이고, 금지형은 강하게 말리는 말입니다. ① 5단 동사(1그룹): 어미를 え단으로 바꿉니다: 書{か}く → 書{か}け, 行{い}く → 行{い}け, 飲{の}む → 飲{の}め, 走{はし}る → 走{はし}れ, 止{と}まる → 止{と}まれ. ② 1단 동사(2그룹): る 를 ろ 로 바꿉니다: 食{た}べる → 食{た}べろ, 逃{に}げる → 逃{に}げろ. ③ する → しろ, 来{く}る → 来{こ}い. 금지형은 모든 동사의 사전형 + な 입니다: 行{い}くな, 食{た}べるな, 走{はし}るな. 명령형은 거친 느낌이라 일상 대화에서 윗사람이나 모르는 사람에게 쓰지 않고, 표지(止{と}まれ)·구호·긴급 상황·인용(「立{た}て」と 言{い}いました)에서 주로 봅니다. 부모가 아이에게 하는 부드러운 명령은 ます형 + なさい 입니다: 早{はや}く 寝{ね}なさい。 정중하게 부탁할 때는 〜て ください 를 씁니다.",
+   "usage_notes": [
+    "5단 동사: 어미를 え단으로 (行く → 行け, 止まる → 止まれ)",
+    "1단 동사: る → ろ (食べる → 食べろ)",
+    "する → しろ, 来る → 来い",
+    "금지형: 사전형 + な (走るな)",
+    "정중한 말로는 쓰지 않고 〜て ください 를 쓴다"
+   ],
+   "common_mistakes": [
+    "食{た}べれ(X) → 食{た}べろ(O) — 1단 동사는 る 를 ろ 로 바꾼다",
+    "走{はし}らな(X) → 走{はし}るな(O) — 금지형은 사전형 + な",
+    "来{く}れ(X) → 来{こ}い(O) — 来る 의 명령형은 来い",
+    "선생님께 「教{おし}えろ」(X) → 「教{おし}えて ください」(O) — 명령형은 윗사람에게 쓰지 않는다"
+   ],
+   "new_items": [
+    {
+     "kind": "word",
+     "text": "止{と}まる",
+     "reading_kana": "とまる",
+     "reading_romanized": "tomaru",
+     "meaning_ko": "멈추다, 서다",
+     "part_of_speech": "동사",
+     "id": "w-JP-N4-64-01"
+    },
+    {
+     "kind": "word",
+     "text": "走{はし}る",
+     "reading_kana": "はしる",
+     "reading_romanized": "hashiru",
+     "meaning_ko": "달리다",
+     "part_of_speech": "동사",
+     "id": "w-JP-N4-64-02"
+    },
+    {
+     "kind": "word",
+     "text": "逃{に}げる",
+     "reading_kana": "にげる",
+     "reading_romanized": "nigeru",
+     "meaning_ko": "도망치다",
+     "part_of_speech": "동사",
+     "id": "w-JP-N4-64-03"
+    },
+    {
+     "kind": "word",
+     "text": "危{あぶ}ない",
+     "reading_kana": "あぶない",
+     "reading_romanized": "abunai",
+     "meaning_ko": "위험하다",
+     "part_of_speech": "い형용사",
+     "id": "w-JP-N4-64-04"
+    },
+    {
+     "kind": "word",
+     "text": "急{いそ}ぐ",
+     "reading_kana": "いそぐ",
+     "reading_romanized": "isogu",
+     "meaning_ko": "서두르다",
+     "part_of_speech": "동사",
+     "id": "w-JP-N4-64-05"
+    },
+    {
+     "kind": "word",
+     "text": "立{た}つ",
+     "reading_kana": "たつ",
+     "reading_romanized": "tatsu",
+     "meaning_ko": "서다, 일어서다",
+     "part_of_speech": "동사",
+     "id": "w-JP-N4-64-06"
+    }
+   ],
+   "examples": [
+    {
+     "japanese": "止{と}まれ！",
+     "meaning_ko": "멈춰!",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "ここで 走{はし}るな！",
+     "meaning_ko": "여기서 뛰지 마!",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "危{あぶ}ない！ 逃{に}げろ！",
+     "meaning_ko": "위험해! 도망쳐!",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "早{はや}く 来{こ}い。",
+     "meaning_ko": "빨리 와.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "急{いそ}げ！ もう 時間{じかん}が ない。",
+     "meaning_ko": "서둘러! 이제 시간이 없어.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "先生{せんせい}は 「立{た}て」と 言{い}いました。",
+     "meaning_ko": "선생님은 ‘일어서’라고 말했어요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "「ここに 入{はい}るな」と 書{か}いて あります。",
+     "meaning_ko": "‘여기에 들어가지 마’라고 쓰여 있어요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "「早{はや}く 食{た}べなさい」と 母{はは}は 言{い}いました。",
+     "meaning_ko": "어머니는 ‘빨리 먹으렴’이라고 말했어요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "道{みち}に 「止{と}まれ」と 書{か}いて あります。",
+     "meaning_ko": "길에 ‘멈춤’이라고 쓰여 있어요.",
+     "explanation_ko": ""
+    }
+   ],
+   "exercises": [
+    {
+     "type": "single_choice",
+     "prompt_ko": "「食{た}べる」의 명령형은?",
+     "options": [
+      "食{た}べろ",
+      "食{た}べれ",
+      "食{た}べな",
+      "食{た}べて"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "1단 동사는 る 를 ろ 로 바꿉니다: 食べる → 食べろ.",
+     "id": "JP-N4-64-Q1"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「行{い}く」의 금지형은?",
+     "options": [
+      "行{い}くな",
+      "行{い}かな",
+      "行{い}きな",
+      "行{い}けな"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "금지형은 사전형 + な 입니다: 行く → 行くな.",
+     "id": "JP-N4-64-Q2"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「来{く}る」의 명령형은?",
+     "options": [
+      "来{こ}い",
+      "来{く}れ",
+      "来{こ}ない",
+      "来{き}て"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "来る 의 명령형은 来{こ}い 입니다.",
+     "id": "JP-N4-64-Q3"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「止{と}まれ」의 뜻으로 알맞은 것은?",
+     "options": [
+      "멈춰라",
+      "멈추지 마라",
+      "멈췄다",
+      "멈추고 싶다"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "止まる 의 명령형 止まれ 는 ‘멈춰라(멈춤)’입니다.",
+     "id": "JP-N4-64-Q4"
+    },
+    {
+     "type": "typing",
+     "prompt_ko": "「危{あぶ}ない」를 로마자로 입력하세요.",
+     "answer_text": "abunai",
+     "accepted_answers": [
+      "abunai"
+     ],
+     "explanation_ko": "危ない → あぶない(abunai), ‘위험하다’입니다.",
+     "id": "JP-N4-64-Q5"
+    },
+    {
+     "type": "typing",
+     "prompt_ko": "「走{はし}る」를 로마자로 입력하세요.",
+     "answer_text": "hashiru",
+     "accepted_answers": [
+      "hashiru",
+      "hasiru"
+     ],
+     "explanation_ko": "走る → はしる(hashiru), ‘달리다’입니다.",
+     "id": "JP-N4-64-Q6"
+    }
+   ],
+   "review_offsets_days": [
+    1,
+    3,
+    7,
+    14,
+    30
+   ],
+   "source_refs": [
+    "JF_IRODORI",
+    "JLPT_LEVELS"
+   ],
+   "content_status": "draft",
+   "schema_validation": "passed",
+   "editor_note_ko": "AI 초안: 자동 형식 검사만 통과, 언어 교육자 검수 전. 단계 구분은 사이트 자체 기준이며 JLPT 공식 목록이 아님."
   }
  ]
 }

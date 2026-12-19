@@ -13869,6 +13869,226 @@
    "content_status": "draft",
    "schema_validation": "passed",
    "editor_note_ko": "AI 초안: 자동 형식 검사만 통과, 언어 교육자 검수 전. 단계 구분은 사이트 자체 기준이며 JLPT 공식 목록이 아님."
+  },
+  {
+   "id": "JP-N3-64",
+   "day_index": 64,
+   "week_index": 10,
+   "level": "N3",
+   "unit_id": "N3-W10",
+   "lesson_type": "new",
+   "title_ko": "〜ものだから・〜もので: 사정을 설명하며 이유 말하기",
+   "objective_ko": "〜ものだから・〜もので 로 자신의 사정을 변명하거나 설명하듯 이유를 말하고, 뒤에 올 수 없는 표현을 구별한다.",
+   "estimated_minutes": 15,
+   "prerequisite_lesson_ids": [
+    "JP-N3-63"
+   ],
+   "explanation_ko": "보통형 + ものだから 는 ‘~했기 때문에, ~해서’라는 뜻으로, 말하는 사람이 자신의 어쩔 수 없는 사정을 설명하거나 변명할 때 씁니다: 寝坊{ねぼう}したものだから、会議{かいぎ}に遅刻{ちこく}してしまいました。 말투가 부드러운 〜もので, 정중한 〜ものですから 도 같은 뜻입니다. 명사·な형용사는 〜な 로 이어 〜なものだから 가 됩니다(静{しず}かなものだから). 앞에는 이유가 되는 사정이, 뒤에는 그 결과로 일어난 사실(주로 좋지 않은 일)이 옵니다. 〜ために 처럼 객관적으로 원인을 말하는 글말과 달리, 감정·사정을 담은 말투입니다. 뒤에는 의지·명령·부탁·권유 표현이 오기 어렵습니다.",
+   "usage_notes": [
+    "보통형 + ものだから / もので / ものですから: ~해서 (사정 설명)",
+    "명사·な형용사 + な + ものだから",
+    "뒤에는 결과(주로 곤란한 일)가 온다",
+    "뒤에 명령·부탁·권유·의지 표현은 어색하다"
+   ],
+   "common_mistakes": [
+    "寝坊{ねぼう}したものだから、早{はや}く 来{き}てください(X) — 뒤에 부탁·명령은 오지 않는다",
+    "静{しず}かだものだから(X) → 静{しず}かなものだから(O) — な형용사는 な 로 잇는다",
+    "もの だから 처럼 띄어 쓰면 안 된다 — ものだから 는 한 덩어리로 쓴다"
+   ],
+   "new_items": [
+    {
+     "kind": "word",
+     "text": "寝坊{ねぼう}",
+     "reading_kana": "ねぼう",
+     "reading_romanized": "nebou",
+     "meaning_ko": "늦잠",
+     "part_of_speech": "명사・する동사",
+     "id": "w-JP-N3-64-01"
+    },
+    {
+     "kind": "word",
+     "text": "渋滞{じゅうたい}",
+     "reading_kana": "じゅうたい",
+     "reading_romanized": "juutai",
+     "meaning_ko": "정체(교통)",
+     "part_of_speech": "명사・する동사",
+     "id": "w-JP-N3-64-02"
+    },
+    {
+     "kind": "word",
+     "text": "遅刻{ちこく}",
+     "reading_kana": "ちこく",
+     "reading_romanized": "chikoku",
+     "meaning_ko": "지각",
+     "part_of_speech": "명사・する동사",
+     "id": "w-JP-N3-64-03"
+    },
+    {
+     "kind": "word",
+     "text": "慌{あわ}てる",
+     "reading_kana": "あわてる",
+     "reading_romanized": "awateru",
+     "meaning_ko": "당황하다, 허둥대다",
+     "part_of_speech": "동사",
+     "id": "w-JP-N3-64-04"
+    },
+    {
+     "kind": "word",
+     "text": "事情{じじょう}",
+     "reading_kana": "じじょう",
+     "reading_romanized": "jijou",
+     "meaning_ko": "사정",
+     "part_of_speech": "명사",
+     "id": "w-JP-N3-64-05"
+    },
+    {
+     "kind": "word",
+     "text": "夢中{むちゅう}",
+     "reading_kana": "むちゅう",
+     "reading_romanized": "muchuu",
+     "meaning_ko": "열중함, 정신이 팔림",
+     "part_of_speech": "명사・な형용사",
+     "id": "w-JP-N3-64-06"
+    }
+   ],
+   "examples": [
+    {
+     "japanese": "寝坊{ねぼう}したものだから、会議{かいぎ}に遅刻{ちこく}してしまいました。",
+     "meaning_ko": "늦잠을 자서 회의에 지각하고 말았습니다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "道{みち}が渋滞{じゅうたい}していたもので、約束{やくそく}の時間{じかん}に間{ま}に合{あ}いませんでした。",
+     "meaning_ko": "길이 막혔던 터라 약속 시간에 맞추지 못했습니다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "慌{あわ}てていたものだから、傘{かさ}を忘{わす}れてきてしまった。",
+     "meaning_ko": "허둥대다가 우산을 두고 와 버렸다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "子{こ}どもが熱{ねつ}を出{だ}したものですから、会社{かいしゃ}を休{やす}みました。",
+     "meaning_ko": "아이가 열이 나서 회사를 쉬었습니다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "あまりに話{はなし}がおもしろいものだから、時間{じかん}がたつのを忘{わす}れてしまった。",
+     "meaning_ko": "이야기가 너무 재미있어서 시간 가는 줄 몰랐다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "映画{えいが}に夢中{むちゅう}になっていたものだから、電話{でんわ}が鳴{な}ったのに気{き}がつかなかった。",
+     "meaning_ko": "영화에 푹 빠져 있어서 전화가 울렸는데도 알아채지 못했다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "事情{じじょう}をよく知{し}らなかったもので、失礼{しつれい}なことを言{い}ってしまいました。",
+     "meaning_ko": "사정을 잘 몰랐던 터라 실례되는 말을 하고 말았습니다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "急{いそ}いでいたものだから、財布{さいふ}を持{も}たずに家{いえ}を出{で}てしまった。",
+     "meaning_ko": "서두르다가 지갑을 들지 않고 집을 나서 버렸다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "彼{かれ}があまりにも真剣{しんけん}に頼{たの}むものだから、断{ことわ}れなかった。",
+     "meaning_ko": "그가 너무나 진지하게 부탁해서 거절할 수 없었다.",
+     "explanation_ko": ""
+    }
+   ],
+   "exercises": [
+    {
+     "type": "single_choice",
+     "prompt_ko": "「寝坊{ねぼう}した（　）、遅刻{ちこく}してしまいました。」 ( )에 알맞은 것은?",
+     "options": [
+      "ものだから",
+      "ことなく",
+      "とはいえ",
+      "ながらも"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "자신의 사정을 설명하며 이유를 말할 때는 〜ものだから 입니다.",
+     "id": "JP-N3-64-Q1"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "〜ものだから 의 쓰임으로 알맞은 것은?",
+     "options": [
+      "자신의 사정을 설명·변명하며 이유를 말한다",
+      "상대에게 명령한다",
+      "가정 조건을 말한다",
+      "시간 순서를 말한다"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "〜ものだから 는 사정을 설명하거나 변명하듯 이유를 말하는 표현입니다.",
+     "id": "JP-N3-64-Q2"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "〜ものだから 의 뒤에 자연스럽게 오기 어려운 것은?",
+     "options": [
+      "부탁 (「早{はや}く 来{き}てください」)",
+      "과거의 결과 (「遅刻{ちこく}してしまいました」)",
+      "곤란했던 일 (「困{こま}りました」)",
+      "그만 해 버린 일 (「忘{わす}れてしまった」)"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "〜ものだから 뒤에는 결과를 말하며, 부탁·명령·권유·의지 표현은 오기 어렵습니다.",
+     "id": "JP-N3-64-Q3"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「渋滞{じゅうたい}」의 뜻은?",
+     "options": [
+      "정체(교통)",
+      "사고",
+      "공사",
+      "출발"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "渋滞 → じゅうたい, ‘정체’입니다.",
+     "id": "JP-N3-64-Q4"
+    },
+    {
+     "type": "typing",
+     "prompt_ko": "「寝坊{ねぼう}」를 로마자로 입력하세요.",
+     "answer_text": "nebou",
+     "accepted_answers": [
+      "nebou",
+      "nebo",
+      "neboh"
+     ],
+     "explanation_ko": "寝坊 → ねぼう(nebou), ‘늦잠’입니다.",
+     "id": "JP-N3-64-Q5"
+    },
+    {
+     "type": "typing",
+     "prompt_ko": "「遅刻{ちこく}」를 로마자로 입력하세요.",
+     "answer_text": "chikoku",
+     "accepted_answers": [
+      "chikoku",
+      "tikoku"
+     ],
+     "explanation_ko": "遅刻 → ちこく(chikoku), ‘지각’입니다.",
+     "id": "JP-N3-64-Q6"
+    }
+   ],
+   "review_offsets_days": [
+    1,
+    3,
+    7,
+    14,
+    30
+   ],
+   "source_refs": [
+    "JLPT_LEVELS",
+    "TADOKU"
+   ],
+   "content_status": "draft",
+   "schema_validation": "passed",
+   "editor_note_ko": "AI 초안: 자동 형식 검사만 통과, 언어 교육자 검수 전. 단계 구분은 사이트 자체 기준이며 JLPT 공식 목록이 아님."
   }
  ]
 }

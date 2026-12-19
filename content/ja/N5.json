@@ -14105,6 +14105,224 @@
    "content_status": "draft",
    "schema_validation": "passed",
    "editor_note_ko": "AI 초안: 자동 형식 검사만 통과, 언어 교육자 검수 전. 단계 구분은 사이트 자체 기준이며 JLPT 공식 목록이 아님."
+  },
+  {
+   "id": "JP-N5-65",
+   "day_index": 65,
+   "week_index": 10,
+   "level": "N5",
+   "unit_id": "N5-W10",
+   "lesson_type": "new",
+   "title_ko": "〜ながら: 두 가지 동작을 동시에 말하기",
+   "objective_ko": "동사 ます형 + ながら 로 ‘~하면서 …한다’처럼 한 사람이 두 동작을 동시에 하는 것을 말한다.",
+   "estimated_minutes": 15,
+   "prerequisite_lesson_ids": [
+    "JP-N5-64"
+   ],
+   "explanation_ko": "동사의 ます형에서 ます 를 빼고 ながら 를 붙이면 ‘~하면서’라는 뜻입니다: 音楽{おんがく}を 聞{き}きながら、勉強{べんきょう}します。 (음악을 들으면서 공부해요.) 두 동작을 같은 사람이 동시에 하며, 문장의 중심이 되는 동작(주된 동작)은 뒤에 옵니다. 앞의 ながら 동작은 곁들이는 동작입니다. 歌{うた}いながら 料理{りょうり}を します 는 ‘요리가 주, 노래가 곁들임’입니다. 두 동작의 주어가 다르면 쓰지 않고, 계속되는 동작에만 붙입니다. 〜ては いけません 과 함께 쓰면 ‘~하면서 …하면 안 돼요’라는 주의도 말할 수 있습니다.",
+   "usage_notes": [
+    "동사 ます형(ます 를 뺀 형) + ながら: ~하면서",
+    "같은 사람이 하는 두 동작에만 쓴다 (주어가 같다)",
+    "주된 동작은 문장 뒤쪽에 온다",
+    "〜ながら 앞에는 て형이 아니라 ます형을 쓴다"
+   ],
+   "common_mistakes": [
+    "聞{き}いて ながら 勉強{べんきょう}します(X) → 聞{き}きながら(O) — て형이 아니라 ます형",
+    "聞{き}きますながら(X) → 聞{き}きながら(O) — ます 를 빼고 붙인다",
+    "私{わたし}が 歌{うた}いながら、妹{いもうと}が 料理{りょうり}を します(X) — 주어가 다르면 ながら 를 쓰지 않는다"
+   ],
+   "new_items": [
+    {
+     "kind": "word",
+     "text": "歩{ある}きます",
+     "reading_kana": "あるきます",
+     "reading_romanized": "arukimasu",
+     "meaning_ko": "걷다",
+     "part_of_speech": "동사",
+     "id": "w-JP-N5-65-01"
+    },
+    {
+     "kind": "word",
+     "text": "歌{うた}います",
+     "reading_kana": "うたいます",
+     "reading_romanized": "utaimasu",
+     "meaning_ko": "노래하다",
+     "part_of_speech": "동사",
+     "id": "w-JP-N5-65-02"
+    },
+    {
+     "kind": "word",
+     "text": "洗{あら}います",
+     "reading_kana": "あらいます",
+     "reading_romanized": "araimasu",
+     "meaning_ko": "씻다",
+     "part_of_speech": "동사",
+     "id": "w-JP-N5-65-03"
+    },
+    {
+     "kind": "word",
+     "text": "運転{うんてん}します",
+     "reading_kana": "うんてんします",
+     "reading_romanized": "unten shimasu",
+     "meaning_ko": "운전하다",
+     "part_of_speech": "동사",
+     "id": "w-JP-N5-65-04"
+    },
+    {
+     "kind": "word",
+     "text": "音楽{おんがく}",
+     "reading_kana": "おんがく",
+     "reading_romanized": "ongaku",
+     "meaning_ko": "음악",
+     "part_of_speech": "명사",
+     "id": "w-JP-N5-65-05"
+    },
+    {
+     "kind": "word",
+     "text": "ラジオ",
+     "reading_kana": "ラジオ",
+     "reading_romanized": "rajio",
+     "meaning_ko": "라디오",
+     "part_of_speech": "명사",
+     "id": "w-JP-N5-65-06"
+    }
+   ],
+   "examples": [
+    {
+     "japanese": "音楽{おんがく}を 聞{き}きながら、勉強{べんきょう}します。",
+     "meaning_ko": "음악을 들으면서 공부해요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "歌{うた}いながら、料理{りょうり}を します。",
+     "meaning_ko": "노래하면서 요리를 해요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "ラジオを 聞{き}きながら、朝{あさ}ごはんを 食{た}べます。",
+     "meaning_ko": "라디오를 들으면서 아침밥을 먹어요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "テレビを 見{み}ながら、ごはんを 食{た}べます。",
+     "meaning_ko": "텔레비전을 보면서 밥을 먹어요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "友{とも}だちと 話{はな}しながら、歩{ある}きます。",
+     "meaning_ko": "친구와 이야기하면서 걸어요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "コーヒーを 飲{の}みながら、新聞{しんぶん}を 読{よ}みます。",
+     "meaning_ko": "커피를 마시면서 신문을 읽어요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "運転{うんてん}しながら、話{はな}しては いけません。",
+     "meaning_ko": "운전하면서 이야기하면 안 돼요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "歩{ある}きながら、電話{でんわ}を しないで ください。",
+     "meaning_ko": "걸으면서 전화를 하지 마세요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "毎日{まいにち}、音楽{おんがく}を 聞{き}きながら 歩{ある}いて 学校{がっこう}へ 行{い}きます。",
+     "meaning_ko": "매일 음악을 들으면서 걸어서 학교에 가요.",
+     "explanation_ko": ""
+    }
+   ],
+   "exercises": [
+    {
+     "type": "single_choice",
+     "prompt_ko": "「音楽{おんがく}を 聞{き}き（　）、勉強{べんきょう}します。」 ( )에 알맞은 것은?",
+     "options": [
+      "ながら",
+      "ないで",
+      "ても",
+      "ましょう"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "‘~하면서’는 동사 ます형 + ながら 입니다.",
+     "id": "JP-N5-65-Q1"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "‘노래하면서 요리를 해요’를 일본어로 바르게 말한 것은?",
+     "options": [
+      "歌{うた}いながら、料理{りょうり}を します。",
+      "歌{うた}いますながら、料理{りょうり}を します。",
+      "歌{うた}って ながら、料理{りょうり}を します。",
+      "歌{うた}わながら、料理{りょうり}を します。"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "ます 를 뺀 ます형 歌い 에 ながら 를 붙입니다.",
+     "id": "JP-N5-65-Q2"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「歩{ある}きながら、食{た}べます」의 뜻으로 알맞은 것은?",
+     "options": [
+      "걸으면서 먹어요",
+      "걸은 뒤에 먹어요",
+      "걷지 않고 먹어요",
+      "걷고 싶어서 먹어요"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "〜ながら 는 두 동작을 동시에 한다는 뜻입니다.",
+     "id": "JP-N5-65-Q3"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「洗{あら}います」의 뜻은?",
+     "options": [
+      "씻다",
+      "걷다",
+      "노래하다",
+      "운전하다"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "洗います 는 ‘씻다, 빨다’입니다.",
+     "id": "JP-N5-65-Q4"
+    },
+    {
+     "type": "typing",
+     "prompt_ko": "「歩{ある}きます」를 로마자로 입력하세요.",
+     "answer_text": "arukimasu",
+     "accepted_answers": [
+      "arukimasu"
+     ],
+     "explanation_ko": "歩きます → あるきます(arukimasu).",
+     "id": "JP-N5-65-Q5"
+    },
+    {
+     "type": "typing",
+     "prompt_ko": "「音楽{おんがく}」를 로마자로 입력하세요.",
+     "answer_text": "ongaku",
+     "accepted_answers": [
+      "ongaku",
+      "onngaku"
+     ],
+     "explanation_ko": "音楽 → おんがく(ongaku), ‘음악’입니다.",
+     "id": "JP-N5-65-Q6"
+    }
+   ],
+   "review_offsets_days": [
+    1,
+    3,
+    7,
+    14,
+    30
+   ],
+   "source_refs": [
+    "JF_IRODORI",
+    "JLPT_LEVELS"
+   ],
+   "content_status": "draft",
+   "schema_validation": "passed",
+   "editor_note_ko": "AI 초안: 자동 형식 검사만 통과, 언어 교육자 검수 전. 단계 구분은 사이트 자체 기준이며 JLPT 공식 목록이 아님."
   }
  ]
 }

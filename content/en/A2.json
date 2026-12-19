@@ -12427,6 +12427,205 @@
     "version": 1,
     "last_revised": "2026-12-19"
    }
+  },
+  {
+   "id": "A2-064",
+   "level": "A2",
+   "track": "general",
+   "day": 64,
+   "title_ko": "have been to / have gone to: 갔다 온 것과 가 버린 것 구별하기",
+   "objective_ko": "have been to 와 have gone to 의 뜻 차이를 알고, 다녀온 곳과 지금 가 있는 곳을 올바르게 말한다.",
+   "reference_sources": [
+    {
+     "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2",
+     "publisher": "British Council",
+     "supports": "문법 학습 주제",
+     "checked_at": "2026-12-20"
+    }
+   ],
+   "grammar": {
+    "explanation_ko": "① have been to + 장소: 갔다가 지금은 돌아와 있다는 뜻으로, 경험이나 방금 다녀온 일을 말합니다: I have been to Japan twice. / I've just been to the pharmacy. ② have gone to + 장소: 그곳에 가고 지금 여기에 없다는 뜻입니다: Tom has gone to the bank. (그래서 지금 여기 없어요.) 그래서 I have gone to ... 로 ‘다녀왔다’고 말하지 않습니다. ③ abroad, home, there, here 같은 부사 앞에는 to 를 쓰지 않습니다: Have you ever been abroad? ④ 한곳에 머물렀다는 뜻은 have been in + 장소 + for/since 로 말합니다: My aunt has been in Canada for ten years. ⑤ 묻는 말: Have you ever been to ...? / Where have you been?",
+    "common_mistake_ko": "I have gone to Japan twice.(X: 다녀온 경험) → I have been to Japan twice.(O) / Tom has been to the bank. 그래서 지금 여기 없어요.(X) → Tom has gone to the bank.(O) / Have you ever been to abroad?(X) → been abroad(O) / She has been to there.(X) → been there(O)"
+   },
+   "vocabulary": [
+    {
+     "word": "abroad",
+     "part_of_speech": "부사",
+     "meaning_ko": "해외로, 해외에서",
+     "example_en": "Have you ever been abroad?",
+     "example_ko": "해외에 가 본 적이 있어요?"
+    },
+    {
+     "word": "twice",
+     "part_of_speech": "부사",
+     "meaning_ko": "두 번",
+     "example_en": "I have been to Japan twice.",
+     "example_ko": "저는 일본에 두 번 가 봤어요."
+    },
+    {
+     "word": "museum",
+     "part_of_speech": "명사",
+     "meaning_ko": "박물관",
+     "example_en": "She has never been to a museum.",
+     "example_ko": "그녀는 박물관에 가 본 적이 없어요."
+    },
+    {
+     "word": "pharmacy",
+     "part_of_speech": "명사",
+     "meaning_ko": "약국",
+     "example_en": "I've just been to the pharmacy.",
+     "example_ko": "저는 방금 약국에 다녀왔어요."
+    },
+    {
+     "word": "gone",
+     "part_of_speech": "형용사/과거분사",
+     "meaning_ko": "가 버린, 가고 없는",
+     "example_en": "Tom has gone to the bank.",
+     "example_ko": "톰은 은행에 가고 없어요."
+    },
+    {
+     "word": "empty",
+     "part_of_speech": "형용사",
+     "meaning_ko": "비어 있는",
+     "example_en": "The house is empty because they have gone to Busan.",
+     "example_ko": "그들이 부산에 가서 집이 비어 있어요."
+    }
+   ],
+   "examples": [
+    {
+     "en": "I have been to Japan twice.",
+     "ko": "저는 일본에 두 번 가 봤어요."
+    },
+    {
+     "en": "She has never been to a museum.",
+     "ko": "그녀는 박물관에 가 본 적이 없어요."
+    },
+    {
+     "en": "Have you ever been abroad?",
+     "ko": "해외에 가 본 적이 있어요?"
+    },
+    {
+     "en": "Tom isn't here. He has gone to the pharmacy.",
+     "ko": "톰은 여기 없어요. 약국에 가고 없어요."
+    },
+    {
+     "en": "I've just been to the pharmacy. Now I'm home.",
+     "ko": "저는 방금 약국에 다녀왔어요. 지금은 집에 있어요."
+    },
+    {
+     "en": "Where have you been? — I've been to the library.",
+     "ko": "어디 갔다 왔어요? — 도서관에 갔다 왔어요."
+    },
+    {
+     "en": "They have gone to Busan, so the house is empty.",
+     "ko": "그들은 부산에 가고 없어서 집이 비어 있어요."
+    },
+    {
+     "en": "We have been to the beach three times this summer.",
+     "ko": "우리는 이번 여름에 해변에 세 번 갔어요."
+    },
+    {
+     "en": "My aunt has been in Canada for ten years.",
+     "ko": "이모는 캐나다에 10년째 살고 계세요."
+    },
+    {
+     "en": "Has your brother gone to school yet?",
+     "ko": "남동생은 벌써 학교에 갔어요?"
+    }
+   ],
+   "questions": [
+    {
+     "type": "single_choice",
+     "stem": "I have ___ to Japan twice. (지금은 돌아와 있어요)",
+     "choices": [
+      "been",
+      "gone",
+      "went",
+      "go"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "다녀온 경험은 have been to 로 말합니다.",
+     "error_tag": "been-to",
+     "id": "A2-064-Q1"
+    },
+    {
+     "type": "single_choice",
+     "stem": "A: Where's Jin? B: He ___ to the bank. He'll be back soon.",
+     "choices": [
+      "has gone",
+      "has been",
+      "was been",
+      "is gone been"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "지금 여기 없고 곧 돌아온다는 뜻이므로 has gone to 입니다.",
+     "error_tag": "gone-to",
+     "id": "A2-064-Q2"
+    },
+    {
+     "type": "single_choice",
+     "stem": "Have you ever been ___?",
+     "choices": [
+      "abroad",
+      "to abroad",
+      "in abroad",
+      "at abroad"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "abroad 는 부사라서 앞에 to 를 쓰지 않습니다.",
+     "error_tag": "abroad",
+     "id": "A2-064-Q3"
+    },
+    {
+     "type": "single_choice",
+     "stem": "'She has gone to Paris.' 의 뜻으로 알맞은 것은?",
+     "choices": [
+      "파리에 가서 지금 여기 없다",
+      "파리에 다녀왔고 지금은 여기 있다",
+      "파리에 가 본 적이 없다",
+      "파리에서 10년째 살고 있다"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "have gone to 는 가서 지금 그곳에 있거나 오는 중이라는 뜻입니다.",
+     "error_tag": "gone-meaning",
+     "id": "A2-064-Q4"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 알맞은 한 단어를 쓰세요: I'm back now. I have just ___ to the supermarket. (다녀왔어요)",
+     "answer_text": "been",
+     "accepted_answers": [
+      "been"
+     ],
+     "explanation_ko": "돌아와 있는 상태이므로 have been to 입니다. gone 은 ‘가고 없음’이라 어울리지 않습니다.",
+     "error_tag": "been-to",
+     "id": "A2-064-Q5"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 알맞은 한 단어를 쓰세요: My uncle isn't home. He has ___ to work. (일하러 가고 없어요)",
+     "answer_text": "gone",
+     "accepted_answers": [
+      "gone"
+     ],
+     "explanation_ko": "지금 집에 없으므로 have gone to 입니다.",
+     "error_tag": "gone-to",
+     "id": "A2-064-Q6"
+    }
+   ],
+   "output_task": {
+    "prompt_ko": "have been to 를 써서 가 본 적이 있는 나라나 장소를 한 문장으로 써 보세요.",
+    "example_answer_en": "I have been to Japan twice.",
+    "note_ko": "예시 정답만 가능한 것은 아닙니다."
+   },
+   "publish_date": "2026-12-20",
+   "estimated_minutes": 15,
+   "content_kind": "original_practice",
+   "review_status": "draft",
+   "revision": {
+    "version": 1,
+    "last_revised": "2026-12-20"
+   }
   }
  ]
 }
