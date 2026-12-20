@@ -12626,6 +12626,205 @@
     "version": 1,
     "last_revised": "2026-12-20"
    }
+  },
+  {
+   "id": "A2-065",
+   "level": "A2",
+   "track": "general",
+   "day": 65,
+   "title_ko": "get 의 여러 뜻: get a letter / get home / get to the station / get on · get off",
+   "objective_ko": "get 을 ‘받다·사다·도착하다·타다/내리다·일어나다’의 뜻으로 구별해 쓴다.",
+   "reference_sources": [
+    {
+     "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2",
+     "publisher": "British Council",
+     "supports": "문법 학습 주제",
+     "checked_at": "2026-12-21"
+    }
+   ],
+   "grammar": {
+    "explanation_ko": "get 은 문맥에 따라 뜻이 달라지는 아주 흔한 동사입니다(과거형 got). ① 받다: I got a parcel from my sister. / I didn't get your message. ② 사다·구해 오다: Can you get some milk on your way home? / I need to get a ticket. ③ 도착하다: get to + 장소 — How do I get to the station? / We got to the airport at six. home, here, there 앞에는 to 를 쓰지 않습니다: get home / get here / get there. ④ 타다·내리다: get on the bus / get off the bus (버스·기차처럼 탈 수 있는 큰 탈것), get in a taxi / get out of a taxi (택시·자동차). ⑤ 일어나다: get up — I get up at seven every day. 같은 get 이라도 뒤에 오는 말을 보고 뜻을 정합니다.",
+    "common_mistake_ko": "I got to home at nine.(X) → I got home at nine.(O) / How can I arrive the station?(X: arrive 는 뒤에 at/in 이 필요) → How do I get to the station?(O) / I get a letter yesterday.(X) → I got a letter yesterday.(O: 과거형 got) / Please get on at the next stop.(X: 내릴 때) → Please get off at the next stop.(O)"
+   },
+   "vocabulary": [
+    {
+     "word": "parcel",
+     "part_of_speech": "명사",
+     "meaning_ko": "소포, 택배",
+     "example_en": "I got a parcel from my sister yesterday.",
+     "example_ko": "어제 언니에게서 소포를 받았어요."
+    },
+    {
+     "word": "ticket",
+     "part_of_speech": "명사",
+     "meaning_ko": "표, 티켓",
+     "example_en": "I need to get a ticket for the train.",
+     "example_ko": "기차표를 사야 해요."
+    },
+    {
+     "word": "arrive",
+     "part_of_speech": "동사",
+     "meaning_ko": "도착하다",
+     "example_en": "The train arrives at six, so we get home at seven.",
+     "example_ko": "기차는 6시에 도착하니까 우리는 7시에 집에 와요."
+    },
+    {
+     "word": "platform",
+     "part_of_speech": "명사",
+     "meaning_ko": "승강장",
+     "example_en": "You can get on the train at platform two.",
+     "example_ko": "2번 승강장에서 기차를 탈 수 있어요."
+    },
+    {
+     "word": "taxi",
+     "part_of_speech": "명사",
+     "meaning_ko": "택시",
+     "example_en": "She got in a taxi outside the hotel.",
+     "example_ko": "그녀는 호텔 앞에서 택시를 탔어요."
+    },
+    {
+     "word": "message",
+     "part_of_speech": "명사",
+     "meaning_ko": "메시지, 전갈",
+     "example_en": "I didn't get your message.",
+     "example_ko": "메시지를 받지 못했어요."
+    }
+   ],
+   "examples": [
+    {
+     "en": "I got a letter from my friend this morning.",
+     "ko": "오늘 아침 친구에게서 편지를 받았어요."
+    },
+    {
+     "en": "Can you get some milk on your way home?",
+     "ko": "집에 오는 길에 우유 좀 사다 줄래요?"
+    },
+    {
+     "en": "How do I get to the station?",
+     "ko": "역에는 어떻게 가나요?"
+    },
+    {
+     "en": "What time did you get home last night?",
+     "ko": "어젯밤 몇 시에 집에 도착했어요?"
+    },
+    {
+     "en": "We got to the airport at six.",
+     "ko": "우리는 6시에 공항에 도착했어요."
+    },
+    {
+     "en": "You can get on the train at platform two.",
+     "ko": "2번 승강장에서 기차를 탈 수 있어요."
+    },
+    {
+     "en": "Please get off at the next stop.",
+     "ko": "다음 정류장에서 내리세요."
+    },
+    {
+     "en": "She got in a taxi outside the hotel.",
+     "ko": "그녀는 호텔 앞에서 택시를 탔어요."
+    },
+    {
+     "en": "I get up at seven every day.",
+     "ko": "저는 매일 7시에 일어나요."
+    },
+    {
+     "en": "I didn't get your message.",
+     "ko": "메시지를 받지 못했어요."
+    }
+   ],
+   "questions": [
+    {
+     "type": "single_choice",
+     "stem": "Can you ___ some milk on your way home?",
+     "choices": [
+      "get",
+      "put",
+      "open",
+      "spend"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "‘우유를 사다 주다’는 get some milk 입니다.",
+     "error_tag": "get-buy",
+     "id": "A2-065-Q1"
+    },
+    {
+     "type": "single_choice",
+     "stem": "What time do you ___ home on Fridays?",
+     "choices": [
+      "get",
+      "get to",
+      "go to",
+      "arrive to"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "home 앞에는 to 를 쓰지 않습니다: get home.",
+     "error_tag": "get-home",
+     "id": "A2-065-Q2"
+    },
+    {
+     "type": "single_choice",
+     "stem": "How do I ___ the museum?",
+     "choices": [
+      "get to",
+      "get",
+      "arrive",
+      "reach to"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "장소로 가는 방법은 get to + 장소 입니다. arrive 는 뒤에 at 이 필요하고, reach 는 바로 장소가 옵니다(reach to 는 틀림).",
+     "error_tag": "get-to",
+     "id": "A2-065-Q3"
+    },
+    {
+     "type": "single_choice",
+     "stem": "You must ___ the bus at the next stop. That's the museum.",
+     "choices": [
+      "get off",
+      "get on",
+      "get up",
+      "get home"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "버스에서 내릴 때는 get off 입니다.",
+     "error_tag": "get-off",
+     "id": "A2-065-Q4"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 알맞은 한 단어를 쓰세요: I ___ up at seven every day. (일어나다)",
+     "answer_text": "get",
+     "accepted_answers": [
+      "get"
+     ],
+     "explanation_ko": "‘일어나다’는 get up 입니다. 주어가 I 이므로 get 입니다.",
+     "error_tag": "get-up",
+     "id": "A2-065-Q5"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 알맞은 한 단어를 쓰세요: I ___ an email from Tom this morning. (받았다, get 의 과거형)",
+     "answer_text": "got",
+     "accepted_answers": [
+      "got"
+     ],
+     "explanation_ko": "get 의 과거형은 got 입니다.",
+     "error_tag": "got",
+     "id": "A2-065-Q6"
+    }
+   ],
+   "output_task": {
+    "prompt_ko": "get 을 써서 오늘 아침에 한 일(일어난 시간, 학교·직장에 도착한 시간 등)을 영어 두 문장으로 써 보세요.",
+    "example_answer_en": "I got up at seven. I got to the office at nine.",
+    "note_ko": "예시 정답만 가능한 것은 아닙니다."
+   },
+   "publish_date": "2026-12-21",
+   "estimated_minutes": 15,
+   "content_kind": "original_practice",
+   "review_status": "draft",
+   "revision": {
+    "version": 1,
+    "last_revised": "2026-12-21"
+   }
   }
  ]
 }

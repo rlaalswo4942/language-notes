@@ -14089,6 +14089,231 @@
    "content_status": "draft",
    "schema_validation": "passed",
    "editor_note_ko": "AI 초안: 자동 형식 검사만 통과, 언어 교육자 검수 전. 단계 구분은 사이트 자체 기준이며 JLPT 공식 목록이 아님."
+  },
+  {
+   "id": "JP-N3-65",
+   "day_index": 65,
+   "week_index": 10,
+   "level": "N3",
+   "unit_id": "N3-W10",
+   "lesson_type": "new",
+   "title_ko": "〜ふりをする: ~인 척하다",
+   "objective_ko": "동사·형용사·명사 + ふりをする 로 실제와 다른 모습을 일부러 꾸미는 것을 말한다.",
+   "estimated_minutes": 15,
+   "prerequisite_lesson_ids": [
+    "JP-N3-64"
+   ],
+   "explanation_ko": "ふり 는 ‘~인 척’이라는 뜻으로, 사실은 그렇지 않은데 일부러 그렇게 보이게 하는 행동을 말합니다. 보통 〜ふりをする 의 형태로 씁니다: 彼{かれ}は私{わたし}に気{き}づいているのに、気{き}づかないふりをした。 접속은 동사·い형용사는 보통형, な형용사는 〜な, 명사는 〜の 입니다: 寝{ね}たふり / 元気{げんき}なふり / 病気{びょうき}のふり. 이미 한 것처럼 꾸밀 때는 た형·ている를 쓰기도 합니다: 知{し}っていたふり. 뒤에는 をする 외에 をして 로 이어 다음 동작을 말할 수 있습니다. 실제로 그런 상태를 말하는 〜ようだ 와 달리, 말하는 사람이 ‘거짓으로 꾸미고 있다’고 알고 있다는 점이 핵심입니다.",
+   "usage_notes": [
+    "보통형 + ふりをする: ~인 척하다",
+    "な형용사 + な ふり / 명사 + の ふり",
+    "사실이 아닌데 일부러 꾸민다는 뜻이다",
+    "ふりをして + 다음 동작 으로 이어 말할 수 있다"
+   ],
+   "common_mistakes": [
+    "病気{びょうき}なふり(X) → 病気{びょうき}のふり(O) — 명사는 の",
+    "元気{げんき}のふり(X) → 元気{げんき}なふり(O) — な형용사는 な",
+    "寝{ね}るふりを した(X 어색) → 寝{ね}たふりを した(O) — ‘이미 잠든 척’은 た형",
+    "本当{ほんとう}に 眠{ねむ}いのに 眠{ねむ}いふりを する(X 어색) — 사실 그대로를 말할 때는 ふり 를 쓰지 않는다"
+   ],
+   "new_items": [
+    {
+     "kind": "word",
+     "text": "気{き}づく",
+     "reading_kana": "きづく",
+     "reading_romanized": "kizuku",
+     "meaning_ko": "알아차리다",
+     "part_of_speech": "동사",
+     "id": "w-JP-N3-65-01"
+    },
+    {
+     "kind": "word",
+     "text": "無視{むし}する",
+     "reading_kana": "むしする",
+     "reading_romanized": "mushi suru",
+     "meaning_ko": "무시하다",
+     "part_of_speech": "동사",
+     "id": "w-JP-N3-65-02"
+    },
+    {
+     "kind": "word",
+     "text": "平気{へいき}",
+     "reading_kana": "へいき",
+     "reading_romanized": "heiki",
+     "meaning_ko": "태연함, 아무렇지도 않음",
+     "part_of_speech": "な형용사・명사",
+     "id": "w-JP-N3-65-03"
+    },
+    {
+     "kind": "word",
+     "text": "仮病{けびょう}",
+     "reading_kana": "けびょう",
+     "reading_romanized": "kebyou",
+     "meaning_ko": "꾀병",
+     "part_of_speech": "명사",
+     "id": "w-JP-N3-65-04"
+    },
+    {
+     "kind": "word",
+     "text": "居眠{いねむ}り",
+     "reading_kana": "いねむり",
+     "reading_romanized": "inemuri",
+     "meaning_ko": "졸음, 앉아서 조는 것",
+     "part_of_speech": "명사・する동사",
+     "id": "w-JP-N3-65-05"
+    },
+    {
+     "kind": "word",
+     "text": "断{ことわ}る",
+     "reading_kana": "ことわる",
+     "reading_romanized": "kotowaru",
+     "meaning_ko": "거절하다",
+     "part_of_speech": "동사",
+     "id": "w-JP-N3-65-06"
+    }
+   ],
+   "examples": [
+    {
+     "japanese": "彼{かれ}は私{わたし}に気{き}づいているのに、気{き}づかないふりをした。",
+     "meaning_ko": "그는 나를 알아차렸으면서 못 알아본 척했다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "眠{ねむ}いのに、授業{じゅぎょう}中{ちゅう}は起{お}きているふりをしていた。",
+     "meaning_ko": "졸리는데도 수업 중에는 깨어 있는 척하고 있었다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "弟{おとうと}は母{はは}が来{く}ると、寝{ね}たふりをした。",
+     "meaning_ko": "동생은 어머니가 오자 자는 척했다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "本当{ほんとう}は痛{いた}いのに、平気{へいき}なふりをして歩{ある}いた。",
+     "meaning_ko": "사실은 아픈데 아무렇지 않은 척하며 걸었다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "彼女{かのじょ}は病気{びょうき}のふりをして、会社{かいしゃ}を休{やす}んだ。それは仮病{けびょう}だった。",
+     "meaning_ko": "그녀는 아픈 척하며 회사를 쉬었다. 그것은 꾀병이었다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "何{なに}も知{し}らないふりをして、彼{かれ}の話{はなし}を最後{さいご}まで聞{き}いた。",
+     "meaning_ko": "아무것도 모르는 척하며 그의 이야기를 끝까지 들었다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "私{わたし}は元気{げんき}なふりをしていたが、本当{ほんとう}はとても疲{つか}れていた。",
+     "meaning_ko": "나는 건강한 척하고 있었지만 사실은 몹시 지쳐 있었다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "彼{かれ}は忙{いそが}しいふりをして、私{わたし}の頼{たの}みを断{ことわ}った。",
+     "meaning_ko": "그는 바쁜 척하며 나의 부탁을 거절했다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "会議{かいぎ}中{ちゅう}に居眠{いねむ}りをしていたが、起{お}きていたふりをした。",
+     "meaning_ko": "회의 중에 졸았지만 깨어 있었던 척했다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "彼女{かのじょ}は怒{おこ}っているふりをして、私{わたし}の話{はなし}を無視{むし}した。",
+     "meaning_ko": "그녀는 화난 척하며 내 이야기를 무시했다.",
+     "explanation_ko": ""
+    }
+   ],
+   "exercises": [
+    {
+     "type": "single_choice",
+     "prompt_ko": "「彼{かれ}は私{わたし}に気{き}づいているのに、気{き}づかない（　）をした。」 ( )에 알맞은 것은?",
+     "options": [
+      "ふり",
+      "つもり",
+      "はず",
+      "わけ"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "‘~인 척하다’는 〜ふりをする 입니다.",
+     "id": "JP-N3-65-Q1"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「病気{びょうき}（　）ふりをして、休{やす}んだ。」 ( )에 알맞은 것은?",
+     "options": [
+      "の",
+      "な",
+      "に",
+      "だ"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "명사 + の + ふり 입니다.",
+     "id": "JP-N3-65-Q2"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「弟{おとうと}は寝{ね}たふりをした」의 뜻으로 알맞은 것은?",
+     "options": [
+      "동생은 자는 척했다",
+      "동생은 잠들어 버렸다",
+      "동생은 자고 싶어 했다",
+      "동생은 자려고 했지만 못 잤다"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "〜ふりをする 는 실제와 다르게 꾸미는 것이므로 ‘자는 척했다’입니다.",
+     "id": "JP-N3-65-Q3"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「断{ことわ}る」의 뜻은?",
+     "options": [
+      "거절하다",
+      "알아차리다",
+      "무시하다",
+      "졸다"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "断る 는 ‘거절하다’입니다.",
+     "id": "JP-N3-65-Q4"
+    },
+    {
+     "type": "typing",
+     "prompt_ko": "「仮病{けびょう}」를 로마자로 입력하세요.",
+     "answer_text": "kebyou",
+     "accepted_answers": [
+      "kebyou",
+      "kebyo",
+      "kebyoh"
+     ],
+     "explanation_ko": "仮病 → けびょう(kebyou), ‘꾀병’입니다.",
+     "id": "JP-N3-65-Q5"
+    },
+    {
+     "type": "typing",
+     "prompt_ko": "「居眠{いねむ}り」를 로마자로 입력하세요.",
+     "answer_text": "inemuri",
+     "accepted_answers": [
+      "inemuri"
+     ],
+     "explanation_ko": "居眠り → いねむり(inemuri), ‘앉아서 조는 것’입니다.",
+     "id": "JP-N3-65-Q6"
+    }
+   ],
+   "review_offsets_days": [
+    1,
+    3,
+    7,
+    14,
+    30
+   ],
+   "source_refs": [
+    "JLPT_LEVELS",
+    "TADOKU"
+   ],
+   "content_status": "draft",
+   "schema_validation": "passed",
+   "editor_note_ko": "AI 초안: 자동 형식 검사만 통과, 언어 교육자 검수 전. 단계 구분은 사이트 자체 기준이며 JLPT 공식 목록이 아님."
   }
  ]
 }

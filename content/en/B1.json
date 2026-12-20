@@ -11444,6 +11444,201 @@
     "version": 1,
     "last_revised": "2026-12-20"
    }
+  },
+  {
+   "id": "B1-060",
+   "level": "B1",
+   "track": "general",
+   "day": 60,
+   "title_ko": "형용사 순서: a beautiful old house / a small black leather bag",
+   "objective_ko": "명사 앞에 형용사를 여러 개 쓸 때 자연스러운 순서를 지켜 말한다.",
+   "reference_sources": [
+    {
+     "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2",
+     "publisher": "British Council",
+     "supports": "문법 학습 주제",
+     "checked_at": "2026-12-21"
+    }
+   ],
+   "grammar": {
+    "explanation_ko": "명사 앞에 형용사를 둘 이상 쓸 때는 대략 다음 순서를 따릅니다: ① 의견·느낌(lovely, nice) → ② 크기(big, small, tiny) → ③ 나이·새것/낡은 것(old, new, antique) → ④ 모양(round, square) → ⑤ 색(red, black) → ⑥ 출신(Italian, Korean) → ⑦ 재료(wooden, leather, plastic) → 명사. 예: a lovely little Italian restaurant / a big round wooden table / a small black leather bag. 관사 a / an 은 첫 번째 형용사의 소리를 보고 정합니다: an old wooden table (old 가 모음 소리). 실제로는 형용사를 두세 개 이상 쌓는 일이 드물고, 명사 앞에 길게 두기보다 문장을 나누기도 합니다. 반면 be 동사 뒤에 쓰면 and 로 잇습니다: The room was large and bright.",
+    "common_mistake_ko": "a wooden old table(X) → an old wooden table(O) / a red big car(X) → a big red car(O) / a leather black small bag(X) → a small black leather bag(O) / a old house(X) → an old house(O)"
+   },
+   "vocabulary": [
+    {
+     "word": "wooden",
+     "part_of_speech": "형용사",
+     "meaning_ko": "나무로 만든",
+     "example_en": "My grandmother has an antique wooden clock.",
+     "example_ko": "할머니는 오래된 나무 시계를 가지고 계세요."
+    },
+    {
+     "word": "leather",
+     "part_of_speech": "명사·형용사",
+     "meaning_ko": "가죽(으로 된)",
+     "example_en": "He bought a small black leather bag.",
+     "example_ko": "그는 작은 검은색 가죽 가방을 샀어요."
+    },
+    {
+     "word": "round",
+     "part_of_speech": "형용사",
+     "meaning_ko": "둥근",
+     "example_en": "I love my big round wooden table.",
+     "example_ko": "저는 크고 둥근 나무 식탁이 정말 좋아요."
+    },
+    {
+     "word": "tiny",
+     "part_of_speech": "형용사",
+     "meaning_ko": "아주 작은",
+     "example_en": "They have a tiny white dog.",
+     "example_ko": "그들은 아주 작은 하얀 강아지를 키워요."
+    },
+    {
+     "word": "antique",
+     "part_of_speech": "형용사",
+     "meaning_ko": "골동품의, 오래된 귀중한",
+     "example_en": "My grandmother has an antique wooden clock.",
+     "example_ko": "할머니는 오래된 나무 시계를 가지고 계세요."
+    },
+    {
+     "word": "plastic",
+     "part_of_speech": "명사·형용사",
+     "meaning_ko": "플라스틱(으로 된)",
+     "example_en": "I need a small plastic bottle for the trip.",
+     "example_ko": "여행에 쓸 작은 플라스틱 병이 필요해요."
+    }
+   ],
+   "examples": [
+    {
+     "en": "She lives in a beautiful old house.",
+     "ko": "그녀는 아름답고 오래된 집에 살아요."
+    },
+    {
+     "en": "He bought a small black leather bag.",
+     "ko": "그는 작은 검은색 가죽 가방을 샀어요."
+    },
+    {
+     "en": "I love my big round wooden table.",
+     "ko": "저는 크고 둥근 나무 식탁이 정말 좋아요."
+    },
+    {
+     "en": "We found a lovely little Italian restaurant.",
+     "ko": "우리는 작고 멋진 이탈리아 식당을 찾았어요."
+    },
+    {
+     "en": "My grandmother has an antique wooden clock.",
+     "ko": "할머니는 오래된 나무 시계를 가지고 계세요."
+    },
+    {
+     "en": "They have a tiny white dog.",
+     "ko": "그들은 아주 작은 하얀 강아지를 키워요."
+    },
+    {
+     "en": "I need a new blue notebook.",
+     "ko": "저는 새 파란색 공책이 필요해요."
+    },
+    {
+     "en": "She wore a long red silk dress.",
+     "ko": "그녀는 긴 빨간색 비단 드레스를 입었어요."
+    },
+    {
+     "en": "The room was large and bright.",
+     "ko": "방은 넓고 밝았어요."
+    }
+   ],
+   "questions": [
+    {
+     "type": "single_choice",
+     "stem": "I bought a ___ bag yesterday.",
+     "choices": [
+      "small black leather",
+      "leather small black",
+      "black leather small",
+      "small leather black"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "크기(small) → 색(black) → 재료(leather) 순서입니다.",
+     "error_tag": "order-size-colour-material",
+     "id": "B1-060-Q1"
+    },
+    {
+     "type": "single_choice",
+     "stem": "My grandfather has ___ wooden chair.",
+     "choices": [
+      "an old",
+      "a old",
+      "an oldest",
+      "a older"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "old 는 모음 소리로 시작하므로 an old 입니다.",
+     "error_tag": "article-adjective",
+     "id": "B1-060-Q2"
+    },
+    {
+     "type": "single_choice",
+     "stem": "Which sentence is correct?",
+     "choices": [
+      "He drives a big red car.",
+      "He drives a red big car.",
+      "He drives red a big car.",
+      "He drives a car big red."
+     ],
+     "answer_index": 0,
+     "explanation_ko": "크기(big)가 색(red)보다 앞에 옵니다.",
+     "error_tag": "order-size-colour",
+     "id": "B1-060-Q3"
+    },
+    {
+     "type": "single_choice",
+     "stem": "Which is the natural order?",
+     "choices": [
+      "a lovely little Italian restaurant",
+      "an Italian lovely little restaurant",
+      "a little Italian lovely restaurant",
+      "a little lovely Italian restaurant"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "의견(lovely) → 크기(little) → 출신(Italian) 순서입니다.",
+     "error_tag": "order-opinion-size-origin",
+     "id": "B1-060-Q4"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 알맞은 한 단어(형용사)를 쓰세요: an old ___ table (나무로 만든)",
+     "answer_text": "wooden",
+     "accepted_answers": [
+      "wooden"
+     ],
+     "explanation_ko": "‘나무로 만든’을 뜻하는 형용사는 wooden 입니다. 재료 형용사는 명사 바로 앞에 옵니다.",
+     "error_tag": "wooden",
+     "id": "B1-060-Q5"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 알맞은 한 단어를 쓰세요: a small black ___ bag (가죽으로 만든)",
+     "answer_text": "leather",
+     "accepted_answers": [
+      "leather"
+     ],
+     "explanation_ko": "‘가죽’은 leather 이며 재료를 나타내므로 명사 바로 앞에 옵니다.",
+     "error_tag": "leather",
+     "id": "B1-060-Q6"
+    }
+   ],
+   "output_task": {
+    "prompt_ko": "가지고 있는 물건 하나를 형용사 두 개 이상으로 묘사하는 문장을 영어로 써 보세요.",
+    "example_answer_en": "I have a small brown leather wallet.",
+    "note_ko": "예시 정답만 가능한 것은 아닙니다."
+   },
+   "publish_date": "2026-12-21",
+   "estimated_minutes": 15,
+   "content_kind": "original_practice",
+   "review_status": "draft",
+   "revision": {
+    "version": 1,
+    "last_revised": "2026-12-21"
+   }
   }
  ]
 }

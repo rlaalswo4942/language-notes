@@ -14036,6 +14036,226 @@
    "content_status": "draft",
    "schema_validation": "passed",
    "editor_note_ko": "AI 초안: 자동 형식 검사만 통과, 언어 교육자 검수 전. 단계 구분은 사이트 자체 기준이며 JLPT 공식 목록이 아님."
+  },
+  {
+   "id": "JP-N2-65",
+   "day_index": 65,
+   "week_index": 10,
+   "level": "N2",
+   "unit_id": "N2-W10",
+   "lesson_type": "new",
+   "title_ko": "〜とともに: ~와 함께, ~에 따라, ~인 동시에",
+   "objective_ko": "名詞・動詞 + とともに 로 ‘함께’, ‘~에 따라 변화’, ‘~인 동시에 …이기도 하다’의 세 뜻을 구별해 말한다.",
+   "estimated_minutes": 15,
+   "prerequisite_lesson_ids": [
+    "JP-N2-64"
+   ],
+   "explanation_ko": "とともに 는 앞의 내용과 ‘함께’ 또는 ‘동시에’ 일어나거나 있는 것을 나타냅니다. 접속은 명사 + とともに, 동사 辞書形 + とともに, 뒤에 い형용사·な형용사·명사가 올 때는 〜(で)あるとともに 의 형태입니다. ① 함께: 家族{かぞく}とともに過{す}ごす時間{じかん}は、何{なに}よりも大切{たいせつ}だ。 ② ~에 따라(한쪽이 변하면 다른 쪽도 변함): 年{とし}を取{と}るとともに、体力{たいりょく}は衰{おとろ}えていく。 뒤에는 増{ふ}える・減{へ}る・変{か}わる 같은 변화 표현이 옵니다. ③ ~인 동시에 …이기도 하다(한 사람·사물의 두 면): 彼{かれ}は医者{いしゃ}であるとともに、作家{さっか}でもある。 앞서 배운 〜に伴{ともな}って 는 변화에 쓰고, 〜とともに 는 ‘함께·동시에’까지 폭넓게 씁니다.",
+   "usage_notes": [
+    "명사 + とともに: ~와 함께 / ~에 따라",
+    "동사 辞書形 + とともに: ~함에 따라, ~하는 동시에",
+    "〜であるとともに、〜でもある: ~이면서 …이기도 하다",
+    "변화 표현이 뒤에 오면 ‘~에 따라’의 뜻이 된다"
+   ],
+   "common_mistakes": [
+    "年{とし}を取{と}ったとともに(X) → 年{とし}を取{と}るとともに(O) — 변화를 말할 때는 辞書形",
+    "彼{かれ}は医者{いしゃ}とともに作家{さっか}だ(X 어색) → 医者{いしゃ}であるとともに作家{さっか}でもある(O) — 두 면을 말할 때",
+    "관련 없는 두 일을 とともに 로 잇는 것(X) — 서로 관련 있는 변화나 두 가지 면을 말할 때 쓴다"
+   ],
+   "new_items": [
+    {
+     "kind": "word",
+     "text": "衰{おとろ}える",
+     "reading_kana": "おとろえる",
+     "reading_romanized": "otoroeru",
+     "meaning_ko": "쇠퇴하다, 약해지다",
+     "part_of_speech": "동사",
+     "id": "w-JP-N2-65-01"
+    },
+    {
+     "kind": "word",
+     "text": "進歩{しんぽ}",
+     "reading_kana": "しんぽ",
+     "reading_romanized": "shinpo",
+     "meaning_ko": "진보",
+     "part_of_speech": "명사・する동사",
+     "id": "w-JP-N2-65-02"
+    },
+    {
+     "kind": "word",
+     "text": "職場{しょくば}",
+     "reading_kana": "しょくば",
+     "reading_romanized": "shokuba",
+     "meaning_ko": "직장",
+     "part_of_speech": "명사",
+     "id": "w-JP-N2-65-03"
+    },
+    {
+     "kind": "word",
+     "text": "回復{かいふく}",
+     "reading_kana": "かいふく",
+     "reading_romanized": "kaifuku",
+     "meaning_ko": "회복",
+     "part_of_speech": "명사・する동사",
+     "id": "w-JP-N2-65-04"
+    },
+    {
+     "kind": "word",
+     "text": "求人{きゅうじん}",
+     "reading_kana": "きゅうじん",
+     "reading_romanized": "kyuujin",
+     "meaning_ko": "구인",
+     "part_of_speech": "명사",
+     "id": "w-JP-N2-65-05"
+    },
+    {
+     "kind": "word",
+     "text": "訪{おとず}れる",
+     "reading_kana": "おとずれる",
+     "reading_romanized": "otozureru",
+     "meaning_ko": "찾아오다, 방문하다",
+     "part_of_speech": "동사",
+     "id": "w-JP-N2-65-06"
+    }
+   ],
+   "examples": [
+    {
+     "japanese": "年{とし}を取{と}るとともに、体力{たいりょく}は少{すこ}しずつ衰{おとろ}えていく。",
+     "meaning_ko": "나이를 먹음에 따라 체력은 조금씩 약해져 간다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "技術{ぎじゅつ}の進歩{しんぽ}とともに、人々{ひとびと}の生活{せいかつ}は便利{べんり}になった。",
+     "meaning_ko": "기술의 진보와 함께 사람들의 생활은 편리해졌다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "スマートフォンの普及{ふきゅう}とともに、公衆{こうしゅう}電話{でんわ}を見{み}かけなくなった。",
+     "meaning_ko": "스마트폰의 보급과 함께 공중전화를 보기 어려워졌다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "彼{かれ}は医者{いしゃ}であるとともに、作家{さっか}でもある。",
+     "meaning_ko": "그는 의사이면서 작가이기도 하다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "彼女{かのじょ}は母親{ははおや}であるとともに、会社{かいしゃ}の社長{しゃちょう}でもある。",
+     "meaning_ko": "그녀는 어머니이면서 회사의 사장이기도 하다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "春{はる}の訪{おとず}れとともに、公園{こうえん}には花見{はなみ}客{きゃく}が増{ふ}えてきた。",
+     "meaning_ko": "봄이 찾아옴과 함께 공원에는 꽃구경 손님이 늘어났다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "世代{せだい}が変{か}わるとともに、人々{ひとびと}の考{かんが}え方{かた}も変{か}わっていく。",
+     "meaning_ko": "세대가 바뀜에 따라 사람들의 사고방식도 바뀌어 간다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "家族{かぞく}とともに過{す}ごす時間{じかん}は、何{なに}よりも大切{たいせつ}だ。",
+     "meaning_ko": "가족과 함께 보내는 시간은 무엇보다 소중하다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "景気{けいき}の回復{かいふく}とともに、求人{きゅうじん}も増{ふ}え始{はじ}めた。",
+     "meaning_ko": "경기 회복과 함께 구인도 늘기 시작했다.",
+     "explanation_ko": ""
+    }
+   ],
+   "exercises": [
+    {
+     "type": "single_choice",
+     "prompt_ko": "「年{とし}を取{と}る（　）、体力{たいりょく}は衰{おとろ}えていく。」 ( )에 알맞은 것은?",
+     "options": [
+      "とともに",
+      "にもかかわらず",
+      "かわりに",
+      "わけではない"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "한쪽의 변화에 따라 다른 쪽도 변할 때는 〜とともに 입니다.",
+     "id": "JP-N2-65-Q1"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「彼{かれ}は医者{いしゃ}であるとともに、作家{さっか}でもある」의 뜻으로 알맞은 것은?",
+     "options": [
+      "그는 의사이면서 작가이기도 하다",
+      "그는 의사가 된 뒤에 작가가 되었다",
+      "그는 의사 때문에 작가가 되었다",
+      "그는 의사가 아니라 작가이다"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "〜であるとともに、〜でもある 는 한 사람의 두 가지 면을 말합니다.",
+     "id": "JP-N2-65-Q2"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「技術{ぎじゅつ}の進歩{しんぽ}（　）、生活{せいかつ}は便利{べんり}になった。」 ( )에 알맞은 것은?",
+     "options": [
+      "とともに",
+      "にもかかわらず",
+      "かわりに",
+      "わけではない"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "기술의 진보와 함께 생활이 바뀐 것이므로 〜とともに 입니다.",
+     "id": "JP-N2-65-Q3"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「職場{しょくば}」의 뜻은?",
+     "options": [
+      "직장",
+      "쇠퇴",
+      "구인",
+      "회복"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "職場 는 ‘직장(일하는 곳)’입니다.",
+     "id": "JP-N2-65-Q4"
+    },
+    {
+     "type": "typing",
+     "prompt_ko": "「進歩{しんぽ}」를 로마자로 입력하세요.",
+     "answer_text": "shinpo",
+     "accepted_answers": [
+      "shinpo",
+      "shimpo",
+      "sinpo"
+     ],
+     "explanation_ko": "進歩 → しんぽ(shinpo), ‘진보’입니다.",
+     "id": "JP-N2-65-Q5"
+    },
+    {
+     "type": "typing",
+     "prompt_ko": "「回復{かいふく}」를 로마자로 입력하세요.",
+     "answer_text": "kaifuku",
+     "accepted_answers": [
+      "kaifuku",
+      "kaihuku"
+     ],
+     "explanation_ko": "回復 → かいふく(kaifuku), ‘회복’입니다.",
+     "id": "JP-N2-65-Q6"
+    }
+   ],
+   "review_offsets_days": [
+    1,
+    3,
+    7,
+    14,
+    30
+   ],
+   "source_refs": [
+    "JLPT_LEVELS",
+    "TADOKU"
+   ],
+   "content_status": "draft",
+   "schema_validation": "passed",
+   "editor_note_ko": "AI 초안: 자동 형식 검사만 통과, 언어 교육자 검수 전. 단계 구분은 사이트 자체 기준이며 JLPT 공식 목록이 아님."
   }
  ]
 }
