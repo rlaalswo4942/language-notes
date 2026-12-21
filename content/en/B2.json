@@ -12793,6 +12793,205 @@
     "version": 1,
     "last_revised": "2026-12-21"
    }
+  },
+  {
+   "id": "B2-066",
+   "level": "B2",
+   "track": "general",
+   "day": 66,
+   "title_ko": "과거완료 진행형: had been + -ing 로 과거 어느 시점까지 이어진 동작 말하기",
+   "objective_ko": "과거의 어느 시점 이전부터 계속되던 동작과 그 시점에 보이던 결과를 had been + -ing 로 말하고, 과거완료·과거진행과 구별한다.",
+   "reference_sources": [
+    {
+     "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2",
+     "publisher": "British Council",
+     "supports": "문법 학습 주제",
+     "checked_at": "2026-12-22"
+    }
+   ],
+   "grammar": {
+    "explanation_ko": "과거완료 진행형은 had been + 동사 -ing 입니다. ① 과거의 어느 시점(기준 시점)까지 계속 이어지던 동작: We had been waiting for forty minutes when the bus finally arrived. 보통 for + 기간, since + 시점과 함께 쓰며, 기준 시점은 when / by the time / before 절이나 문맥으로 나타냅니다. ② 기준 시점에 눈에 보이던 원인·결과: Her clothes were soaked because she had been walking in the rain. ③ 현재완료 진행형(have been -ing)의 시제를 한 단계 과거로 옮긴 것입니다: He is tired because he has been working. → He was tired because he had been working. ④ 과거완료(had + p.p.)는 끝난 일이나 횟수·결과에, 과거완료 진행형은 계속된 기간과 과정에 초점을 둡니다: She had read three chapters. / She had been reading for hours. ⑤ know, own, belong 같은 상태 동사는 진행형을 쓰지 않고 had known 처럼 씁니다. ⑥ 부정은 hadn't been + -ing, 의문은 Had + 주어 + been + -ing ~? 입니다.",
+    "common_mistake_ko": "We have been waiting for forty minutes when the bus arrived.(X) → We had been waiting ... when the bus arrived.(O) / She had been wait for hours.(X) → She had been waiting for hours.(O) / I had been knowing Mina for years.(X: 상태 동사) → I had known Mina for years.(O) / They were been rehearsing.(X) → They had been rehearsing.(O)"
+   },
+   "vocabulary": [
+    {
+     "word": "soaked",
+     "part_of_speech": "형용사",
+     "meaning_ko": "흠뻑 젖은",
+     "example_en": "We were soaked after we had been standing in the rain.",
+     "example_ko": "우리는 빗속에 서 있던 터라 흠뻑 젖었다."
+    },
+    {
+     "word": "queue",
+     "part_of_speech": "동사",
+     "meaning_ko": "줄을 서다",
+     "example_en": "They had been queueing for tickets since dawn.",
+     "example_ko": "그들은 새벽부터 표를 사려고 줄을 서 있었다."
+    },
+    {
+     "word": "struggle",
+     "part_of_speech": "동사",
+     "meaning_ko": "애쓰다, 고군분투하다",
+     "example_en": "He had been struggling with the software all week.",
+     "example_ko": "그는 한 주 내내 그 소프트웨어와 씨름하고 있었다."
+    },
+    {
+     "word": "rehearse",
+     "part_of_speech": "동사",
+     "meaning_ko": "리허설하다, 예행연습하다",
+     "example_en": "The band had been rehearsing for two hours when the power went out.",
+     "example_ko": "밴드가 두 시간째 리허설을 하고 있을 때 전기가 나갔다."
+    },
+    {
+     "word": "stare",
+     "part_of_speech": "동사",
+     "meaning_ko": "빤히 쳐다보다",
+     "example_en": "The child had been staring at the cake for a while.",
+     "example_ko": "아이는 한동안 그 케이크를 빤히 쳐다보고 있었다."
+    },
+    {
+     "word": "wander",
+     "part_of_speech": "동사",
+     "meaning_ko": "거닐다, 헤매다",
+     "example_en": "We had been wandering around the old town before we found the café.",
+     "example_ko": "우리는 그 카페를 찾기 전까지 구시가지를 이리저리 거닐고 있었다."
+    }
+   ],
+   "examples": [
+    {
+     "en": "We had been waiting for forty minutes when the bus finally arrived.",
+     "ko": "우리가 40분째 기다리고 있을 때 버스가 마침내 도착했다."
+    },
+    {
+     "en": "Her clothes were soaked because she had been walking in the rain.",
+     "ko": "그녀는 빗속을 걷고 있었기 때문에 옷이 흠뻑 젖어 있었다."
+    },
+    {
+     "en": "By the time the manager arrived, the customers had been queueing for an hour.",
+     "ko": "매니저가 도착했을 즈음 손님들은 한 시간째 줄을 서 있었다."
+    },
+    {
+     "en": "Tom was out of breath because he had been running.",
+     "ko": "톰은 달리고 있었기 때문에 숨이 차 있었다."
+    },
+    {
+     "en": "I had been studying since seven o'clock, so my eyes were tired.",
+     "ko": "나는 7시부터 공부하고 있었기 때문에 눈이 피곤했다."
+    },
+    {
+     "en": "She had been working at the company for ten years before she changed jobs.",
+     "ko": "그녀는 직장을 옮기기 전까지 10년 동안 그 회사에서 일하고 있었다."
+    },
+    {
+     "en": "Had they been rehearsing long before the power went out?",
+     "ko": "전기가 나가기 전에 그들은 오래 리허설을 하고 있었나요?"
+    },
+    {
+     "en": "We hadn't been paying attention, so we missed the announcement.",
+     "ko": "우리는 주의를 기울이지 않고 있었기 때문에 안내 방송을 놓쳤다."
+    },
+    {
+     "en": "She had read three chapters, but she had been reading for only twenty minutes.",
+     "ko": "그녀는 세 장을 읽었지만, 읽은 시간은 20분밖에 되지 않았다."
+    },
+    {
+     "en": "I had known Mina for years before we became colleagues.",
+     "ko": "우리가 동료가 되기 전부터 나는 미나를 몇 년 동안 알고 있었다."
+    }
+   ],
+   "questions": [
+    {
+     "type": "single_choice",
+     "stem": "By the time the bus arrived, we ___ for forty minutes.",
+     "choices": [
+      "had been waiting",
+      "have been waiting",
+      "are waiting",
+      "will have been waiting"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "기준 시점이 과거(버스가 도착한 때)이고 그때까지 40분간 이어진 동작이므로 had been waiting 입니다.",
+     "error_tag": "past-perfect-continuous",
+     "id": "B2-066-Q1"
+    },
+    {
+     "type": "single_choice",
+     "stem": "Her clothes were soaked because she ___ in the rain.",
+     "choices": [
+      "had been walking",
+      "has been walking",
+      "would walk",
+      "walks"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "과거 시점에 보이던 결과의 원인이 그 전부터 이어진 동작이므로 had been walking 입니다. has been walking 은 현재 기준입니다.",
+     "error_tag": "pp-continuous-result",
+     "id": "B2-066-Q2"
+    },
+    {
+     "type": "single_choice",
+     "stem": "I ___ Mina for years before we became colleagues.",
+     "choices": [
+      "had known",
+      "had been knowing",
+      "have known",
+      "was knowing"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "know 는 상태 동사라 진행형을 쓰지 않습니다. 과거 기준 시점 이전부터의 상태이므로 had known 입니다.",
+     "error_tag": "stative-verb",
+     "id": "B2-066-Q3"
+    },
+    {
+     "type": "single_choice",
+     "stem": "Which sentence is correct?",
+     "choices": [
+      "They had been rehearsing for two hours when the power went out.",
+      "They have been rehearsing for two hours when the power went out.",
+      "They had been rehearse for two hours when the power went out.",
+      "They were been rehearsing for two hours when the power went out."
+     ],
+     "answer_index": 0,
+     "explanation_ko": "과거의 일(power went out)이 기준이므로 had been + -ing 입니다. have been 은 시제가 맞지 않고, been 뒤에는 원형이 아니라 -ing 형이 옵니다.",
+     "error_tag": "form",
+     "id": "B2-066-Q4"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 알맞은 한 단어를 쓰세요: She had been ___ for the results since morning. (wait)",
+     "answer_text": "waiting",
+     "accepted_answers": [
+      "waiting"
+     ],
+     "explanation_ko": "had been 뒤에는 동사의 -ing 형이 오므로 waiting 입니다.",
+     "error_tag": "ing-form",
+     "id": "B2-066-Q5"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 알맞은 한 단어를 쓰세요: Tom was out of breath because he ___ been running.",
+     "answer_text": "had",
+     "accepted_answers": [
+      "had"
+     ],
+     "explanation_ko": "과거 시점 이전부터 이어진 동작이므로 had been running 입니다.",
+     "error_tag": "aux-had",
+     "id": "B2-066-Q6"
+    }
+   ],
+   "output_task": {
+    "prompt_ko": "had been + -ing 를 써서, 어제 어떤 일이 일어났을 때 이미 한동안 하고 있던 일을 한 문장으로 영어로 써 보세요.",
+    "example_answer_en": "I had been cooking for an hour when my friend called me.",
+    "note_ko": "예시 정답만 가능한 것은 아닙니다."
+   },
+   "publish_date": "2026-12-22",
+   "estimated_minutes": 15,
+   "content_kind": "original_practice",
+   "review_status": "draft",
+   "revision": {
+    "version": 1,
+    "last_revised": "2026-12-22"
+   }
   }
  ]
 }

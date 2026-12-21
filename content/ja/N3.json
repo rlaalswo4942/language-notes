@@ -14314,6 +14314,230 @@
    "content_status": "draft",
    "schema_validation": "passed",
    "editor_note_ko": "AI 초안: 자동 형식 검사만 통과, 언어 교육자 검수 전. 단계 구분은 사이트 자체 기준이며 JLPT 공식 목록이 아님."
+  },
+  {
+   "id": "JP-N3-66",
+   "day_index": 66,
+   "week_index": 10,
+   "level": "N3",
+   "unit_id": "N3-W10",
+   "lesson_type": "new",
+   "title_ko": "〜だらけ: ~투성이, 온통 ~",
+   "objective_ko": "명사 + だらけ 로 좋지 않은 것이 온통 가득한 상태를 말하고, 좋은 것이나 적은 양에는 쓰지 않음을 구별한다.",
+   "estimated_minutes": 15,
+   "prerequisite_lesson_ids": [
+    "JP-N3-65"
+   ],
+   "explanation_ko": "명사 + だらけ 는 ‘~투성이, 온통 ~’라는 뜻으로, 말하는 사람이 달갑지 않게 여기는 것이 곳곳에 가득한 모습을 나타냅니다: 服{ふく}が泥{どろ}だらけになった。 명사에 바로 붙이며, 〜だらけだ(서술) · 〜だらけの + 명사(수식) · 〜だらけになる(변화) 의 형태로 씁니다: 傷{きず}だらけの車{くるま}. 泥{どろ}・ごみ・間違{まちが}い・傷{きず}・借金{しゃっきん}처럼 좋지 않은 것에 쓰는 것이 기본이며, 汗{あせ}・砂{すな}처럼 몸이나 물건을 뒤덮어 불쾌한 것에도 씁니다. 반대로 花{はな}나 友達{ともだち}처럼 좋은 것에는 보통 쓰지 않습니다. 또 한두 개뿐인 적은 양이 아니라, 여기저기 많이 있을 때 씁니다.",
+   "usage_notes": [
+    "명사 + だらけ: ~투성이 (좋지 않은 것이 가득)",
+    "〜だらけだ / 〜だらけの + 명사 / 〜だらけになる",
+    "좋은 것·바람직한 것에는 보통 쓰지 않는다",
+    "한두 개가 아니라 곳곳에 많이 있을 때 쓴다"
+   ],
+   "common_mistakes": [
+    "傷{きず}だらけな車{くるま}(X) → 傷{きず}だらけの車{くるま}(O) — 명사를 꾸밀 때는 の",
+    "庭{にわ}が花{はな}だらけだ(X 어색) — 좋은 것에는 보통 だらけ 를 쓰지 않는다",
+    "傷{きず}が一{ひと}つあるだけなのに傷{きず}だらけだ(X) — 한두 개에는 쓰지 않는다",
+    "泥{どろ}にだらけ(X) → 泥{どろ}だらけ(O) — 조사를 넣지 않고 명사에 바로 붙인다"
+   ],
+   "new_items": [
+    {
+     "kind": "word",
+     "text": "間違{まちが}い",
+     "reading_kana": "まちがい",
+     "reading_romanized": "machigai",
+     "meaning_ko": "틀림, 실수",
+     "part_of_speech": "명사",
+     "id": "w-JP-N3-66-01"
+    },
+    {
+     "kind": "word",
+     "text": "傷{きず}",
+     "reading_kana": "きず",
+     "reading_romanized": "kizu",
+     "meaning_ko": "상처, 흠집",
+     "part_of_speech": "명사",
+     "id": "w-JP-N3-66-02"
+    },
+    {
+     "kind": "word",
+     "text": "借金{しゃっきん}",
+     "reading_kana": "しゃっきん",
+     "reading_romanized": "shakkin",
+     "meaning_ko": "빚",
+     "part_of_speech": "명사・する동사",
+     "id": "w-JP-N3-66-03"
+    },
+    {
+     "kind": "word",
+     "text": "泥{どろ}",
+     "reading_kana": "どろ",
+     "reading_romanized": "doro",
+     "meaning_ko": "진흙",
+     "part_of_speech": "명사",
+     "id": "w-JP-N3-66-04"
+    },
+    {
+     "kind": "word",
+     "text": "汗{あせ}",
+     "reading_kana": "あせ",
+     "reading_romanized": "ase",
+     "meaning_ko": "땀",
+     "part_of_speech": "명사",
+     "id": "w-JP-N3-66-05"
+    },
+    {
+     "kind": "word",
+     "text": "砂{すな}",
+     "reading_kana": "すな",
+     "reading_romanized": "suna",
+     "meaning_ko": "모래",
+     "part_of_speech": "명사",
+     "id": "w-JP-N3-66-06"
+    }
+   ],
+   "examples": [
+    {
+     "japanese": "子{こ}どもが外{そと}で遊{あそ}んで、服{ふく}が泥{どろ}だらけになった。",
+     "meaning_ko": "아이가 밖에서 놀아서 옷이 진흙투성이가 되었다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "このレポートは間違{まちが}いだらけで、読{よ}む気{き}がしない。",
+     "meaning_ko": "이 리포트는 틀린 곳투성이라 읽을 마음이 들지 않는다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "古{ふる}い車{くるま}は傷{きず}だらけだったが、まだ走{はし}る。",
+     "meaning_ko": "낡은 차는 흠집투성이였지만 아직 달린다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "彼{かれ}は借金{しゃっきん}だらけで、毎日{まいにち}苦{くる}しそうだ。",
+     "meaning_ko": "그는 빚투성이라 매일 힘들어 보인다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "走{はし}ったので、顔{かお}も背中{せなか}も汗{あせ}だらけだ。",
+     "meaning_ko": "달렸더니 얼굴도 등도 땀투성이다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "海{うみ}で遊{あそ}んだ後{あと}、靴{くつ}の中{なか}まで砂{すな}だらけだった。",
+     "meaning_ko": "바다에서 논 뒤 신발 속까지 모래투성이였다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "部屋{へや}がごみだらけなので、今日{きょう}は掃除{そうじ}をするしかない。",
+     "meaning_ko": "방이 쓰레기투성이라 오늘은 청소할 수밖에 없다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "傷{きず}だらけの机{つくえ}を、新{あたら}しいものに替{か}えることにした。",
+     "meaning_ko": "흠집투성이인 책상을 새것으로 바꾸기로 했다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "彼{かれ}の作文{さくぶん}は間違{まちが}いだらけだったが、気持{きも}ちはよく伝{つた}わった。",
+     "meaning_ko": "그의 작문은 틀린 곳투성이였지만 마음은 잘 전해졌다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "借金{しゃっきん}だらけになる前{まえ}に、お金{かね}の使{つか}い方{かた}を考{かんが}えるべきだ。",
+     "meaning_ko": "빚투성이가 되기 전에 돈 쓰는 법을 생각해야 한다.",
+     "explanation_ko": ""
+    }
+   ],
+   "exercises": [
+    {
+     "type": "single_choice",
+     "prompt_ko": "「子{こ}どもの服{ふく}が泥{どろ}（　）になった。」 ( )에 알맞은 것은?",
+     "options": [
+      "だらけ",
+      "っぱなし",
+      "がち",
+      "かけ"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "‘진흙투성이’는 泥だらけ 입니다.",
+     "id": "JP-N3-66-Q1"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "〜だらけ 의 쓰임으로 알맞은 것은?",
+     "options": [
+      "좋지 않은 것이 온통 가득한 상태를 말한다",
+      "좋은 것이 조금 있음을 말한다",
+      "시간의 순서를 말한다",
+      "상대에게 충고한다"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "〜だらけ 는 달갑지 않은 것이 곳곳에 가득한 모습을 나타냅니다.",
+     "id": "JP-N3-66-Q2"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "〜だらけ 를 쓰기에 가장 어색한 문장은?",
+     "options": [
+      "庭{にわ}が花{はな}だらけだ",
+      "部屋{へや}がごみだらけだ",
+      "顔{かお}が汗{あせ}だらけだ",
+      "机{つくえ}が傷{きず}だらけだ"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "花 는 좋은 것이라 보통 〜だらけ 와 함께 쓰지 않습니다. 나머지는 모두 달갑지 않은 것이 가득한 상태입니다.",
+     "id": "JP-N3-66-Q3"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「借金{しゃっきん}」의 뜻은?",
+     "options": [
+      "빚",
+      "저금",
+      "월급",
+      "세금"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "借金 → しゃっきん, ‘빚’입니다.",
+     "id": "JP-N3-66-Q4"
+    },
+    {
+     "type": "typing",
+     "prompt_ko": "「傷{きず}」를 로마자로 입력하세요.",
+     "answer_text": "kizu",
+     "accepted_answers": [
+      "kizu"
+     ],
+     "explanation_ko": "傷 → きず(kizu), ‘상처, 흠집’입니다.",
+     "id": "JP-N3-66-Q5"
+    },
+    {
+     "type": "typing",
+     "prompt_ko": "「借金{しゃっきん}」을 로마자로 입력하세요.",
+     "answer_text": "shakkin",
+     "accepted_answers": [
+      "shakkin",
+      "syakkin"
+     ],
+     "explanation_ko": "借金 → しゃっきん(shakkin), ‘빚’입니다.",
+     "id": "JP-N3-66-Q6"
+    }
+   ],
+   "review_offsets_days": [
+    1,
+    3,
+    7,
+    14,
+    30
+   ],
+   "source_refs": [
+    "JLPT_LEVELS",
+    "TADOKU"
+   ],
+   "content_status": "draft",
+   "schema_validation": "passed",
+   "editor_note_ko": "AI 초안: 자동 형식 검사만 통과, 언어 교육자 검수 전. 단계 구분은 사이트 자체 기준이며 JLPT 공식 목록이 아님."
   }
  ]
 }

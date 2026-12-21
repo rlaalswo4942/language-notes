@@ -14315,6 +14315,227 @@
    "content_status": "draft",
    "schema_validation": "passed",
    "editor_note_ko": "AI 초안: 자동 형식 검사만 통과, 언어 교육자 검수 전. 단계 구분은 사이트 자체 기준이며 JLPT 공식 목록이 아님."
+  },
+  {
+   "id": "JP-N4-66",
+   "day_index": 66,
+   "week_index": 10,
+   "level": "N4",
+   "unit_id": "N4-W10",
+   "lesson_type": "new",
+   "title_ko": "〜ために: ~하기 위해 (목적)",
+   "objective_ko": "동사 辞書形 + ために, 명사 + の ために 로 ‘~하기 위해, ~을 위해’라고 목적을 말한다.",
+   "estimated_minutes": 15,
+   "prerequisite_lesson_ids": [
+    "JP-N4-65"
+   ],
+   "explanation_ko": "ために 는 ‘~하기 위해(서)’라는 목적을 나타냅니다. 동사에는 辞書形 을 붙입니다: 日本{にほん}に 留学{りゅうがく}する ために、貯金{ちょきん}します。 (일본에 유학하기 위해 저금해요.) 명사에는 の 를 붙여 ‘~을 위해’가 됩니다: 家族{かぞく}の ために、働{はたら}きます。 (가족을 위해 일해요.) 앞 문장은 목적, 뒤 문장은 그 목적을 위해 하는 행동이며, 앞뒤 동작은 같은 사람이 의지를 가지고 하는 일입니다. 앞의 동사는 ます形 이나 た形 이 아니라 辞書形 입니다.",
+   "usage_notes": [
+    "동사 辞書形 + ために: ~하기 위해",
+    "명사 + の ために: ~을 위해",
+    "앞뒤 동작은 같은 사람이 하는 일",
+    "뒤에는 목적을 이루려는 행동이 온다"
+   ],
+   "common_mistakes": [
+    "家族{かぞく}ために(X) → 家族{かぞく}の ために(O) — 명사 뒤에는 の",
+    "留学{りゅうがく}します ために(X) → 留学{りゅうがく}する ために(O) — ます形 에는 붙이지 않는다",
+    "医者{いしゃ}に なる ために 는 ‘의사가 되기 위해’ — 이미 된 뒤의 이야기가 아니다"
+   ],
+   "new_items": [
+    {
+     "kind": "word",
+     "text": "将来{しょうらい}",
+     "reading_kana": "しょうらい",
+     "reading_romanized": "shourai",
+     "meaning_ko": "장래, 미래",
+     "part_of_speech": "명사",
+     "id": "w-JP-N4-66-01"
+    },
+    {
+     "kind": "word",
+     "text": "貯{た}める",
+     "reading_kana": "ためる",
+     "reading_romanized": "tameru",
+     "meaning_ko": "모으다, 저축하다",
+     "part_of_speech": "동사",
+     "id": "w-JP-N4-66-02"
+    },
+    {
+     "kind": "word",
+     "text": "通{かよ}う",
+     "reading_kana": "かよう",
+     "reading_romanized": "kayou",
+     "meaning_ko": "다니다",
+     "part_of_speech": "동사",
+     "id": "w-JP-N4-66-03"
+    },
+    {
+     "kind": "word",
+     "text": "医者{いしゃ}",
+     "reading_kana": "いしゃ",
+     "reading_romanized": "isha",
+     "meaning_ko": "의사",
+     "part_of_speech": "명사",
+     "id": "w-JP-N4-66-04"
+    },
+    {
+     "kind": "word",
+     "text": "研究{けんきゅう}",
+     "reading_kana": "けんきゅう",
+     "reading_romanized": "kenkyuu",
+     "meaning_ko": "연구",
+     "part_of_speech": "명사",
+     "id": "w-JP-N4-66-05"
+    },
+    {
+     "kind": "word",
+     "text": "家族{かぞく}",
+     "reading_kana": "かぞく",
+     "reading_romanized": "kazoku",
+     "meaning_ko": "가족",
+     "part_of_speech": "명사",
+     "id": "w-JP-N4-66-06"
+    }
+   ],
+   "examples": [
+    {
+     "japanese": "将来{しょうらい}、医者{いしゃ}に なる ために、毎日{まいにち} 勉強{べんきょう}します。",
+     "meaning_ko": "장래에 의사가 되기 위해 매일 공부해요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "日本{にほん}に 留学{りゅうがく}する ために、お金{かね}を 貯{た}めて います。",
+     "meaning_ko": "일본에 유학하기 위해 돈을 모으고 있어요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "家族{かぞく}の ために、料理{りょうり}を 作{つく}ります。",
+     "meaning_ko": "가족을 위해 요리를 만들어요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "健康{けんこう}の ために、毎朝{まいあさ} 歩{ある}きます。",
+     "meaning_ko": "건강을 위해 매일 아침 걸어요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "試験{しけん}に 合格{ごうかく}する ために、図書館{としょかん}に 通{かよ}って います。",
+     "meaning_ko": "시험에 합격하기 위해 도서관에 다니고 있어요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "研究{けんきゅう}の ために、大学{だいがく}へ 行{い}きます。",
+     "meaning_ko": "연구를 위해 대학에 가요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "旅行{りょこう}に 行{い}く ために、アルバイトを して います。",
+     "meaning_ko": "여행을 가기 위해 아르바이트를 하고 있어요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "友{とも}だちの ために、プレゼントを 買{か}いました。",
+     "meaning_ko": "친구를 위해 선물을 샀어요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "朝{あさ}、早{はや}く 起{お}きる ために、早{はや}く 寝{ね}ます。",
+     "meaning_ko": "아침에 일찍 일어나기 위해 일찍 자요.",
+     "explanation_ko": ""
+    }
+   ],
+   "exercises": [
+    {
+     "type": "single_choice",
+     "prompt_ko": "「日本{にほん}に 留学{りゅうがく}（　）ために、貯金{ちょきん}します。」 ( )에 알맞은 것은?",
+     "options": [
+      "する",
+      "します",
+      "して",
+      "しよう"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "ために 앞의 동사는 辞書形 입니다. 留学する ために 로 ‘유학하기 위해’.",
+     "id": "JP-N4-66-Q1"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「家族{かぞく}（　）ために、働{はたら}きます。」 ( )에 알맞은 것은?",
+     "options": [
+      "の",
+      "な",
+      "だ",
+      "を"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "명사 + の ために 로 ‘~을 위해’를 말합니다.",
+     "id": "JP-N4-66-Q2"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「将来{しょうらい}、医者{いしゃ}に なる ために、勉強{べんきょう}します」의 뜻으로 알맞은 것은?",
+     "options": [
+      "장래에 의사가 되기 위해 공부해요",
+      "장래에 의사가 되고 나서 공부해요",
+      "장래에 의사여서 공부해요",
+      "장래에 의사를 만나기 위해 공부해요"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "なる ために 는 ‘되기 위해’ 라는 목적입니다.",
+     "id": "JP-N4-66-Q3"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「貯{た}める」의 뜻은?",
+     "options": [
+      "모으다, 저축하다",
+      "다니다",
+      "연구하다",
+      "잊다"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "貯める 는 돈 등을 ‘모으다, 저축하다’입니다.",
+     "id": "JP-N4-66-Q4"
+    },
+    {
+     "type": "typing",
+     "prompt_ko": "「将来{しょうらい}」를 로마자로 입력하세요.",
+     "answer_text": "shourai",
+     "accepted_answers": [
+      "shourai",
+      "syourai",
+      "shorai",
+      "syorai"
+     ],
+     "explanation_ko": "将来 → しょうらい(shourai), ‘장래, 미래’입니다.",
+     "id": "JP-N4-66-Q5"
+    },
+    {
+     "type": "typing",
+     "prompt_ko": "「医者{いしゃ}」를 로마자로 입력하세요.",
+     "answer_text": "isha",
+     "accepted_answers": [
+      "isha",
+      "isya"
+     ],
+     "explanation_ko": "医者 → いしゃ(isha), ‘의사’입니다.",
+     "id": "JP-N4-66-Q6"
+    }
+   ],
+   "review_offsets_days": [
+    1,
+    3,
+    7,
+    14,
+    30
+   ],
+   "source_refs": [
+    "JF_IRODORI",
+    "JLPT_LEVELS"
+   ],
+   "content_status": "draft",
+   "schema_validation": "passed",
+   "editor_note_ko": "AI 초안: 자동 형식 검사만 통과, 언어 교육자 검수 전. 단계 구분은 사이트 자체 기준이며 JLPT 공식 목록이 아님."
   }
  ]
 }

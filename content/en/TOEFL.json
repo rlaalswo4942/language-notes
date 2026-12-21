@@ -11534,6 +11534,204 @@
     "version": 1,
     "last_revised": "2026-12-21"
    }
+  },
+  {
+   "id": "TOEFL-060",
+   "level": "TOEFL",
+   "track": "toefl",
+   "day": 60,
+   "title_ko": "TOEFL 2026 Listen and Repeat 3: 조건·순서·목록이 들어 있는 문장을 덩어리로 기억해 따라 말하기",
+   "objective_ko": "unless, before, after, and 로 이어지는 조건·순서·목록 문장을 의미 덩어리로 끊어 기억하고 그대로 따라 말한다.",
+   "reference_sources": [
+    {
+     "url": "https://www.ets.org/content/ets-org/language-master/ko/home/toefl/test-takers/ibt/about/content.html",
+     "publisher": "ETS",
+     "supports": "2026 형식 유형명",
+     "checked_at": "2026-12-22"
+    }
+   ],
+   "grammar": {
+    "explanation_ko": "TOEFL iBT 2026 Speaking의 Listen and Repeat 세 번째 연습입니다(비공식 자체 연습이며 점수를 예측하지 않습니다). 이 사이트에는 음원이 없으므로 문장을 눈으로 읽고 소리 내어 따라 말합니다. ① 조건 문장은 조건 덩어리와 결과 덩어리로 끊습니다: You may enter the laboratory / only after you put on safety goggles. ② 순서를 나타내는 before / after / then 은 앞뒤 사건의 순서를 바꾸지 않고 그대로 말합니다. ③ 목록(A, B, and C)은 항목 수와 순서를 기억하고, 마지막 항목 앞의 and 를 빠뜨리지 않습니다: bring a pen, a notebook, and your student card. ④ unless 는 '~하지 않는 한'이라는 뜻으로, Unless you register by Friday, ... 는 금요일까지 등록하지 않으면 ...이라는 뜻입니다. ⑤ 말하다가 한 단어를 놓쳐도 멈추지 말고 끝까지 이어 말합니다. 공식 문항 수와 시간은 ETS 안내를 확인하세요.",
+    "common_mistake_ko": "before 와 after 를 바꿔 말해 순서가 뒤집힌다 → 들은 순서 그대로 / 목록에서 항목 하나를 빠뜨린다 → 항목 수를 먼저 세어 두기 / unless 를 if 로 바꿔 말해 뜻이 반대가 된다 → 연결어를 그대로"
+   },
+   "vocabulary": [
+    {
+     "word": "laboratory",
+     "part_of_speech": "명사",
+     "meaning_ko": "실험실",
+     "example_en": "The laboratory opens at eight in the morning.",
+     "example_ko": "실험실은 아침 8시에 열어요."
+    },
+    {
+     "word": "goggles",
+     "part_of_speech": "명사",
+     "meaning_ko": "보호 안경",
+     "example_en": "You must wear goggles during the experiment.",
+     "example_ko": "실험하는 동안에는 보호 안경을 써야 해요."
+    },
+    {
+     "word": "rehearsal",
+     "part_of_speech": "명사",
+     "meaning_ko": "리허설, 예행연습",
+     "example_en": "The rehearsal for the school play starts at four.",
+     "example_ko": "학교 연극 리허설은 4시에 시작해요."
+    },
+    {
+     "word": "enrollment",
+     "part_of_speech": "명사",
+     "meaning_ko": "등록, 수강 신청",
+     "example_en": "Enrollment for spring classes begins next week.",
+     "example_ko": "봄 학기 수업 등록은 다음 주에 시작해요."
+    },
+    {
+     "word": "scholarship",
+     "part_of_speech": "명사",
+     "meaning_ko": "장학금",
+     "example_en": "She applied for a scholarship before the deadline.",
+     "example_ko": "그녀는 마감 전에 장학금을 신청했어요."
+    },
+    {
+     "word": "unless",
+     "part_of_speech": "접속사",
+     "meaning_ko": "~하지 않는 한",
+     "example_en": "You cannot enter unless you have a student card.",
+     "example_ko": "학생증이 없으면 들어갈 수 없어요."
+    }
+   ],
+   "examples": [
+    {
+     "en": "You may enter the laboratory only after you put on safety goggles.",
+     "ko": "보호 안경을 쓴 뒤에만 실험실에 들어갈 수 있어요."
+    },
+    {
+     "en": "Please bring a pen, a notebook, and your student card to the first class.",
+     "ko": "첫 수업에 펜, 공책, 학생증을 가져오세요."
+    },
+    {
+     "en": "Unless you register by Friday, you will lose your place in the course.",
+     "ko": "금요일까지 등록하지 않으면 수업 자리를 잃게 돼요."
+    },
+    {
+     "en": "The rehearsal will begin at four, and the play will start at seven.",
+     "ko": "리허설은 4시에 시작하고, 연극은 7시에 시작해요."
+    },
+    {
+     "en": "Enrollment for spring classes closes on the twentieth of January.",
+     "ko": "봄 학기 수업 등록은 1월 20일에 마감돼요."
+    },
+    {
+     "en": "Students must return the key to the front desk before they leave the building.",
+     "ko": "학생들은 건물을 나가기 전에 열쇠를 안내 데스크에 돌려줘야 해요."
+    },
+    {
+     "en": "The scholarship office is on the second floor, next to the bookstore.",
+     "ko": "장학금 사무실은 2층 서점 옆에 있어요."
+    },
+    {
+     "en": "After the lecture, students can ask questions in the hallway.",
+     "ko": "강의가 끝난 뒤 학생들은 복도에서 질문할 수 있어요."
+    },
+    {
+     "en": "The library will stay open until eleven, but the computer room will close at ten.",
+     "ko": "도서관은 11시까지 열지만 컴퓨터실은 10시에 닫아요."
+    }
+   ],
+   "questions": [
+    {
+     "type": "single_choice",
+     "stem": "You hear: \"You may enter the laboratory only after you put on safety goggles.\" Which repetition is best?",
+     "choices": [
+      "You may enter the laboratory only after you put on safety goggles.",
+      "You may enter the laboratory only before you put on safety goggles.",
+      "You may enter the laboratory only after you put safety goggles.",
+      "You may enter the classroom only after you put on safety goggles."
+     ],
+     "answer_index": 0,
+     "explanation_ko": "순서어 after 와 단어를 그대로 말한 첫 번째가 가장 좋습니다. before 로 바꾸면 순서가 뒤집히고, put on 을 빠뜨리거나 laboratory 를 classroom 으로 바꾸면 내용이 달라집니다.",
+     "error_tag": "repeat-exact",
+     "id": "TOEFL-060-Q1"
+    },
+    {
+     "type": "single_choice",
+     "stem": "\"Please bring a pen, a notebook, and your student card to the first class.\" 문장에서 가져와야 할 물건은 모두 몇 가지인가요?",
+     "choices": [
+      "두 가지",
+      "세 가지",
+      "네 가지",
+      "다섯 가지"
+     ],
+     "answer_index": 1,
+     "explanation_ko": "a pen, a notebook, and your student card 로 세 가지입니다. 목록은 항목 수와 마지막 and 를 기억해 두면 따라 말하기 쉽습니다.",
+     "error_tag": "repeat-list",
+     "id": "TOEFL-060-Q2"
+    },
+    {
+     "type": "single_choice",
+     "stem": "\"Unless you register by Friday, you will lose your place in the course.\" 와 가장 가까운 뜻은?",
+     "choices": [
+      "금요일까지 등록하면 자리를 잃는다",
+      "금요일까지 등록하지 않으면 자리를 잃는다",
+      "금요일 이후에 등록해야 자리를 얻는다",
+      "금요일에는 수업이 없다"
+     ],
+     "answer_index": 1,
+     "explanation_ko": "Unless ~ 는 '~하지 않는 한'이므로 금요일까지 등록하지 않으면 자리를 잃는다는 뜻입니다.",
+     "error_tag": "repeat-unless",
+     "id": "TOEFL-060-Q3"
+    },
+    {
+     "type": "single_choice",
+     "stem": "\"Students must return the key to the front desk before they leave the building.\" 문장을 의미 덩어리로 가장 잘 끊은 것은?",
+     "choices": [
+      "Students must / return the key / to the front desk / before they leave the building",
+      "Students / must return / the / key to the front / desk before they leave the / building",
+      "Students must return the / key to the front desk before / they leave the building",
+      "Students must return the key to / the front desk before they / leave the building"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "주어와 조동사 / 동사와 목적어 / 장소 / 시간 조건처럼 의미가 이어지는 덩어리로 끊은 첫 번째가 기억하기 쉽습니다.",
+     "error_tag": "repeat-chunk",
+     "id": "TOEFL-060-Q4"
+    },
+    {
+     "type": "typing",
+     "stem": "다음 문장을 눈으로 읽고 가린 뒤 그대로 써 보세요: After the lecture, students can ask questions in the hallway.",
+     "answer_text": "After the lecture, students can ask questions in the hallway",
+     "accepted_answers": [
+      "After the lecture, students can ask questions in the hallway",
+      "after the lecture, students can ask questions in the hallway",
+      "After the lecture students can ask questions in the hallway"
+     ],
+     "explanation_ko": "들은 문장을 그대로 기억해 낸 것입니다. 끝의 마침표와 대소문자는 무시됩니다.",
+     "error_tag": "repeat-exact",
+     "id": "TOEFL-060-Q5"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 알맞은 한 단어를 쓰세요: ___ you register by Friday, you will lose your place in the course. ('~하지 않는 한', u로 시작)",
+     "answer_text": "Unless",
+     "accepted_answers": [
+      "unless",
+      "Unless"
+     ],
+     "explanation_ko": "학습한 문장 그대로 Unless you register by Friday, you will lose your place in the course. 입니다.",
+     "error_tag": "repeat-unless",
+     "id": "TOEFL-060-Q6"
+    }
+   ],
+   "output_task": {
+    "prompt_ko": "Listen and Repeat 연습으로 아래 문장을 소리 내어 세 번 따라 말한 뒤, 덩어리를 / 로 나누어 써 보세요: The library will stay open until eleven, but the computer room will close at ten.",
+    "example_answer_en": "The library will stay open / until eleven, / but the computer room / will close at ten.",
+    "note_ko": "예시 정답만 가능한 것은 아닙니다. 비공식 자체 연습이며 ETS 문항이 아닙니다."
+   },
+   "publish_date": "2026-12-22",
+   "estimated_minutes": 15,
+   "content_kind": "original_practice",
+   "review_status": "draft",
+   "revision": {
+    "version": 1,
+    "last_revised": "2026-12-22"
+   }
   }
  ]
 }

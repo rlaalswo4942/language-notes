@@ -12825,6 +12825,205 @@
     "version": 1,
     "last_revised": "2026-12-21"
    }
+  },
+  {
+   "id": "A2-066",
+   "level": "A2",
+   "track": "general",
+   "day": 66,
+   "title_ko": "also / too / as well / either: ‘~도’라고 덧붙여 말하기",
+   "objective_ko": "긍정문에서는 also · too · as well 로, 부정문에서는 either 로 ‘~도’라는 뜻을 덧붙여 말한다.",
+   "reference_sources": [
+    {
+     "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2",
+     "publisher": "British Council",
+     "supports": "문법 학습 주제",
+     "checked_at": "2026-12-22"
+    }
+   ],
+   "grammar": {
+    "explanation_ko": "‘~도, 또한’을 말하는 방법은 문장의 자리와 긍정·부정에 따라 달라집니다. ① 긍정문: also 는 보통 일반동사 앞, be동사·조동사 뒤에 둡니다 — I also like tea. / She is also a singer. / I have also visited Busan. too 와 as well 은 문장 끝에 둡니다 — I like coffee too. / I like coffee as well. ② 부정문: too, also, as well 대신 문장 끝에 either 를 씁니다 — I don't like fish. I don't like meat either. ③ 앞에서 배운 ‘너무 ~한’ too (too big, too much)와 철자는 같지만 뜻이 다릅니다. 문장 끝의 too 는 ‘~도’입니다.",
+    "common_mistake_ko": "I don't like coffee too.(X) → I don't like coffee either.(O) / I like also tea.(X) → I also like tea.(O) / She also is a teacher.(X: 어색함) → She is also a teacher.(O) / I'm hungry either.(X: 긍정문) → I'm hungry too.(O)"
+   },
+   "vocabulary": [
+    {
+     "word": "also",
+     "part_of_speech": "부사",
+     "meaning_ko": "또한, ~도",
+     "example_en": "She is a doctor, and she is also a singer.",
+     "example_ko": "그녀는 의사이고, 가수이기도 해요."
+    },
+    {
+     "word": "too",
+     "part_of_speech": "부사",
+     "meaning_ko": "~도 (문장 끝)",
+     "example_en": "I like tea. I like coffee too.",
+     "example_ko": "저는 차를 좋아해요. 커피도 좋아해요."
+    },
+    {
+     "word": "as well",
+     "part_of_speech": "부사구",
+     "meaning_ko": "~도 (문장 끝)",
+     "example_en": "Can I have a dessert as well?",
+     "example_ko": "후식도 먹어도 될까요?"
+    },
+    {
+     "word": "either",
+     "part_of_speech": "부사",
+     "meaning_ko": "~도 (부정문 끝)",
+     "example_en": "I don't like fish. I don't like meat either.",
+     "example_ko": "저는 생선을 좋아하지 않아요. 고기도 좋아하지 않아요."
+    },
+    {
+     "word": "dessert",
+     "part_of_speech": "명사",
+     "meaning_ko": "후식, 디저트",
+     "example_en": "We had a cake for dessert.",
+     "example_ko": "우리는 후식으로 케이크를 먹었어요."
+    },
+    {
+     "word": "guitar",
+     "part_of_speech": "명사",
+     "meaning_ko": "기타",
+     "example_en": "My brother plays the guitar.",
+     "example_ko": "제 남동생은 기타를 쳐요."
+    }
+   ],
+   "examples": [
+    {
+     "en": "I like tea. I like coffee too.",
+     "ko": "저는 차를 좋아해요. 커피도 좋아해요."
+    },
+    {
+     "en": "She is a doctor. She is also a singer.",
+     "ko": "그녀는 의사예요. 가수이기도 해요."
+    },
+    {
+     "en": "He plays football, and he plays tennis as well.",
+     "ko": "그는 축구를 하고, 테니스도 해요."
+    },
+    {
+     "en": "I don't like fish. I don't like meat either.",
+     "ko": "저는 생선을 좋아하지 않아요. 고기도 좋아하지 않아요."
+    },
+    {
+     "en": "We also have a small garden.",
+     "ko": "우리는 작은 정원도 있어요."
+    },
+    {
+     "en": "Can I have a dessert as well?",
+     "ko": "후식도 먹어도 될까요?"
+    },
+    {
+     "en": "My brother plays the guitar. I play it too.",
+     "ko": "제 남동생은 기타를 쳐요. 저도 쳐요."
+    },
+    {
+     "en": "A: I can't swim. B: I can't swim either.",
+     "ko": "A: 저는 수영을 못해요. B: 저도 못해요."
+    },
+    {
+     "en": "She has also finished her homework.",
+     "ko": "그녀는 숙제도 끝냈어요."
+    },
+    {
+     "en": "They didn't come to the party, and they didn't call either.",
+     "ko": "그들은 파티에 오지 않았고, 전화도 하지 않았어요."
+    }
+   ],
+   "questions": [
+    {
+     "type": "single_choice",
+     "stem": "I like pizza. I like pasta ___.",
+     "choices": [
+      "too",
+      "either",
+      "ever",
+      "enough"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "긍정문에서 문장 끝에 ‘~도’를 말할 때는 too 입니다.",
+     "error_tag": "too-end",
+     "id": "A2-066-Q1"
+    },
+    {
+     "type": "single_choice",
+     "stem": "I don't like cold weather. I don't like hot weather ___.",
+     "choices": [
+      "either",
+      "too",
+      "also",
+      "and"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "부정문 끝에서 ‘~도’는 either 입니다.",
+     "error_tag": "either-neg",
+     "id": "A2-066-Q2"
+    },
+    {
+     "type": "single_choice",
+     "stem": "I ___ speak Spanish. (저는 스페인어도 해요)",
+     "choices": [
+      "also",
+      "too",
+      "either",
+      "as well"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "동사 앞에 두는 말은 also 입니다. too, as well 은 문장 끝에 오고, either 는 부정문에 씁니다.",
+     "error_tag": "also-position",
+     "id": "A2-066-Q3"
+    },
+    {
+     "type": "single_choice",
+     "stem": "다음 중 틀린 문장은?",
+     "choices": [
+      "I'm tired too.",
+      "I like dogs as well.",
+      "I don't like snakes too.",
+      "She is also kind."
+     ],
+     "answer_index": 2,
+     "explanation_ko": "부정문이므로 too 대신 either 를 써서 I don't like snakes either. 가 되어야 합니다.",
+     "error_tag": "neg-too",
+     "id": "A2-066-Q4"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 알맞은 한 단어를 쓰세요: I can't drive. My sister can't drive ___. (~도)",
+     "answer_text": "either",
+     "accepted_answers": [
+      "either"
+     ],
+     "explanation_ko": "부정문 끝에서 ‘~도’는 either 입니다.",
+     "error_tag": "either-neg",
+     "id": "A2-066-Q5"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 알맞은 한 단어를 쓰세요: He is a teacher. He is ___ a good cook. (또한)",
+     "answer_text": "also",
+     "accepted_answers": [
+      "also"
+     ],
+     "explanation_ko": "be동사 뒤에 ‘또한’을 넣을 때는 also 입니다: He is also a good cook.",
+     "error_tag": "also-position",
+     "id": "A2-066-Q6"
+    }
+   ],
+   "output_task": {
+    "prompt_ko": "also, too, either 중 두 가지 이상을 써서 내가 좋아하는 것과 좋아하지 않는 것을 영어 두세 문장으로 써 보세요.",
+    "example_answer_en": "I like tea. I like coffee too. I don't like milk, and I don't like juice either.",
+    "note_ko": "예시 정답만 가능한 것은 아닙니다."
+   },
+   "publish_date": "2026-12-22",
+   "estimated_minutes": 15,
+   "content_kind": "original_practice",
+   "review_status": "draft",
+   "revision": {
+    "version": 1,
+    "last_revised": "2026-12-22"
+   }
   }
  ]
 }
