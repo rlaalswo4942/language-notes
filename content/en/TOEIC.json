@@ -11741,6 +11741,211 @@
     "version": 1,
     "last_revised": "2026-12-22"
    }
+  },
+  {
+   "id": "TOEIC-061",
+   "level": "TOEIC",
+   "track": "toeic",
+   "day": 61,
+   "title_ko": "TOEIC Part 7: 제품 보증서에서 보증 기간·제외 조건·신청 방법 찾기",
+   "objective_ko": "제품 보증서를 읽고 보증 기간, 보증이 되는 경우와 되지 않는 경우, 신청에 필요한 것을 질문에 맞게 찾는다.",
+   "reference_sources": [
+    {
+     "url": "https://www.ets.org/toeic/about/listening-reading.html",
+     "publisher": "ETS",
+     "supports": "공식 시험 형식",
+     "checked_at": "2026-12-23"
+    }
+   ],
+   "grammar": {
+    "explanation_ko": "TOEIC L&R Part 7(공식 형식명)에는 이메일·공지 외에 보증서나 이용 약관 같은 안내문도 나올 수 있습니다(비공식 자체 연습이며 ETS 문항이 아닙니다). 보증서는 ① 무엇을(제품) ② 얼마 동안(기간, from the date of purchase 처럼 시작 시점 포함) ③ 어떤 경우에 보증하는가(because of a manufacturing defect) ④ 보증하지 않는 경우(Not covered) ⑤ 신청 방법과 필요한 서류(receipt) 순서로 읽습니다. 질문이 ‘무엇이 보증되는가’인지 ‘무엇이 제외되는가’인지 먼저 확인하고 해당 문단으로 갑니다. 일반 조건(24 months)과 일부 부품의 예외 조건(6 months only)을 섞어 읽지 않도록 주의하세요. 점수 예측과는 무관합니다.",
+    "common_mistake_ko": "전체 보증 기간(24개월)과 소모품 부품의 보증 기간(6개월)을 혼동하는 실수 / 사용 중 파손(dropping, misuse)과 제조상 결함(manufacturing defect)을 같은 것으로 읽는 실수 / 신청에 필요한 서류(receipt)와 수리 소요 기간(10 business days)을 혼동하는 실수"
+   },
+   "vocabulary": [
+    {
+     "word": "warranty",
+     "part_of_speech": "명사",
+     "meaning_ko": "품질 보증(서)",
+     "example_en": "The printer comes with a two-year warranty.",
+     "example_ko": "그 프린터에는 2년 품질 보증이 딸려 있다."
+    },
+    {
+     "word": "defect",
+     "part_of_speech": "명사",
+     "meaning_ko": "결함",
+     "example_en": "The product was returned because of a defect.",
+     "example_ko": "그 제품은 결함 때문에 반품되었다."
+    },
+    {
+     "word": "replace",
+     "part_of_speech": "동사",
+     "meaning_ko": "교체하다",
+     "example_en": "We will replace the damaged item free of charge.",
+     "example_ko": "손상된 물품은 무료로 교체해 드립니다."
+    },
+    {
+     "word": "misuse",
+     "part_of_speech": "명사",
+     "meaning_ko": "오용, 잘못된 사용",
+     "example_en": "Damage caused by misuse is not covered.",
+     "example_ko": "잘못된 사용으로 생긴 손상은 보증되지 않는다."
+    },
+    {
+     "word": "claim",
+     "part_of_speech": "명사",
+     "meaning_ko": "(보증·보험의) 청구, 신청",
+     "example_en": "You can make a claim online.",
+     "example_ko": "온라인으로 보증 신청을 할 수 있다."
+    },
+    {
+     "word": "commercial",
+     "part_of_speech": "형용사",
+     "meaning_ko": "상업용의",
+     "example_en": "This model is not designed for commercial use.",
+     "example_ko": "이 모델은 상업용으로 설계되지 않았다."
+    }
+   ],
+   "examples": [
+    {
+     "en": "The warranty covers the product for 24 months.",
+     "ko": "보증은 24개월 동안 제품을 보장한다."
+    },
+    {
+     "en": "We will repair or replace the item free of charge.",
+     "ko": "저희는 물품을 무료로 수리하거나 교체해 드립니다."
+    },
+    {
+     "en": "The warranty starts from the date of purchase.",
+     "ko": "보증은 구매일부터 시작된다."
+    },
+    {
+     "en": "Damage caused by misuse is not covered.",
+     "ko": "잘못된 사용으로 생긴 손상은 보증되지 않는다."
+    },
+    {
+     "en": "Products used for commercial purposes are not covered.",
+     "ko": "상업용으로 쓴 제품은 보증되지 않는다."
+    },
+    {
+     "en": "Please keep your receipt as proof of purchase.",
+     "ko": "구매 증빙으로 영수증을 보관하세요."
+    },
+    {
+     "en": "To make a claim, contact Customer Support.",
+     "ko": "보증 신청을 하려면 고객 지원 센터에 연락하세요."
+    },
+    {
+     "en": "Repairs usually take ten business days.",
+     "ko": "수리는 보통 영업일 기준 10일이 걸린다."
+    },
+    {
+     "en": "Some parts are covered for a shorter period.",
+     "ko": "일부 부품은 더 짧은 기간 동안만 보증된다."
+    },
+    {
+     "en": "A manufacturing defect is a problem that exists when the product is made.",
+     "ko": "제조상 결함은 제품이 만들어질 때부터 있는 문제이다."
+    }
+   ],
+   "questions": [
+    {
+     "type": "single_choice",
+     "stem": "Norvik Home Appliances — Limited Warranty\n\nProduct: BlendMaster 300 blender\n\nThis warranty covers the BlendMaster 300 for 24 months from the date of purchase. During this period, Norvik will repair or replace the product free of charge if it fails because of a manufacturing defect.\n\nNot covered: damage caused by dropping or misuse; products used for commercial purposes. Blades and seals wear out with use and are covered for 6 months only.\n\nTo make a claim, contact Norvik Customer Support and have your receipt ready. Products sent without a receipt cannot be accepted. Repairs usually take 10 business days.\n\nWhat is the purpose of this document?",
+     "choices": [
+      "To explain the conditions of a product warranty",
+      "To announce a new blender model",
+      "To advertise a discount on blenders",
+      "To request payment for a repair"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "보증 기간, 보증 범위, 제외 조건, 신청 방법을 설명하는 보증서입니다.",
+     "error_tag": "purpose-warranty",
+     "id": "TOEIC-061-Q1"
+    },
+    {
+     "type": "single_choice",
+     "stem": "Norvik Home Appliances — Limited Warranty\n\nProduct: BlendMaster 300 blender\n\nThis warranty covers the BlendMaster 300 for 24 months from the date of purchase. During this period, Norvik will repair or replace the product free of charge if it fails because of a manufacturing defect.\n\nNot covered: damage caused by dropping or misuse; products used for commercial purposes. Blades and seals wear out with use and are covered for 6 months only.\n\nTo make a claim, contact Norvik Customer Support and have your receipt ready. Products sent without a receipt cannot be accepted. Repairs usually take 10 business days.\n\nWhat does the warranty cover?",
+     "choices": [
+      "Failures caused by a manufacturing defect",
+      "Damage caused by dropping the blender",
+      "Use in a restaurant or café",
+      "Lost receipts"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "because of a manufacturing defect 일 때 무료로 수리·교체한다고 했습니다. 나머지는 제외 조건이거나 언급이 없습니다.",
+     "error_tag": "detail-covered",
+     "id": "TOEIC-061-Q2"
+    },
+    {
+     "type": "single_choice",
+     "stem": "Norvik Home Appliances — Limited Warranty\n\nProduct: BlendMaster 300 blender\n\nThis warranty covers the BlendMaster 300 for 24 months from the date of purchase. During this period, Norvik will repair or replace the product free of charge if it fails because of a manufacturing defect.\n\nNot covered: damage caused by dropping or misuse; products used for commercial purposes. Blades and seals wear out with use and are covered for 6 months only.\n\nTo make a claim, contact Norvik Customer Support and have your receipt ready. Products sent without a receipt cannot be accepted. Repairs usually take 10 business days.\n\nIn which situation would Norvik most likely repair the blender free of charge?",
+     "choices": [
+      "The motor stops working after 10 months because of a manufacturing defect.",
+      "The jug breaks after the customer drops it.",
+      "A café uses the blender every day for customers.",
+      "The customer has no receipt."
+     ],
+     "answer_index": 0,
+     "explanation_ko": "24개월 안에 제조상 결함으로 고장 난 경우에 해당합니다. 떨어뜨림, 상업용 사용은 제외되고 영수증이 없으면 접수되지 않습니다.",
+     "error_tag": "inference-situation",
+     "id": "TOEIC-061-Q3"
+    },
+    {
+     "type": "single_choice",
+     "stem": "Norvik Home Appliances — Limited Warranty\n\nProduct: BlendMaster 300 blender\n\nThis warranty covers the BlendMaster 300 for 24 months from the date of purchase. During this period, Norvik will repair or replace the product free of charge if it fails because of a manufacturing defect.\n\nNot covered: damage caused by dropping or misuse; products used for commercial purposes. Blades and seals wear out with use and are covered for 6 months only.\n\nTo make a claim, contact Norvik Customer Support and have your receipt ready. Products sent without a receipt cannot be accepted. Repairs usually take 10 business days.\n\nWhat must a customer have when making a claim?",
+     "choices": [
+      "The receipt",
+      "A repair estimate",
+      "The original box",
+      "A letter from a shop"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "have your receipt ready, Products sent without a receipt cannot be accepted 에서 확인할 수 있습니다.",
+     "error_tag": "detail-receipt",
+     "id": "TOEIC-061-Q4"
+    },
+    {
+     "type": "typing",
+     "stem": "Norvik Home Appliances — Limited Warranty\n\nProduct: BlendMaster 300 blender\n\nThis warranty covers the BlendMaster 300 for 24 months from the date of purchase. During this period, Norvik will repair or replace the product free of charge if it fails because of a manufacturing defect.\n\nNot covered: damage caused by dropping or misuse; products used for commercial purposes. Blades and seals wear out with use and are covered for 6 months only.\n\nTo make a claim, contact Norvik Customer Support and have your receipt ready. Products sent without a receipt cannot be accepted. Repairs usually take 10 business days.\n\n빈칸에 숫자를 쓰세요: The standard warranty lasts ___ months from the date of purchase.",
+     "answer_text": "24",
+     "accepted_answers": [
+      "24",
+      "24 months",
+      "twenty-four",
+      "twenty four"
+     ],
+     "explanation_ko": "This warranty covers the BlendMaster 300 for 24 months 에서 확인할 수 있습니다.",
+     "error_tag": "detail-period",
+     "id": "TOEIC-061-Q5"
+    },
+    {
+     "type": "typing",
+     "stem": "Norvik Home Appliances — Limited Warranty\n\nProduct: BlendMaster 300 blender\n\nThis warranty covers the BlendMaster 300 for 24 months from the date of purchase. During this period, Norvik will repair or replace the product free of charge if it fails because of a manufacturing defect.\n\nNot covered: damage caused by dropping or misuse; products used for commercial purposes. Blades and seals wear out with use and are covered for 6 months only.\n\nTo make a claim, contact Norvik Customer Support and have your receipt ready. Products sent without a receipt cannot be accepted. Repairs usually take 10 business days.\n\n빈칸에 숫자를 쓰세요: Blades and seals are covered for only ___ months.",
+     "answer_text": "6",
+     "accepted_answers": [
+      "6",
+      "six",
+      "6 months",
+      "six months"
+     ],
+     "explanation_ko": "Blades and seals ... are covered for 6 months only 입니다.",
+     "error_tag": "detail-parts",
+     "id": "TOEIC-061-Q6"
+    }
+   ],
+   "output_task": {
+    "prompt_ko": "최근에 산 물건의 품질 보증이 있다고 생각하고, 보증 기간과 영수증에 관해 영어 두 문장으로 써 보세요.",
+    "example_answer_en": "My new laptop has a two-year warranty. I keep the receipt in a drawer.",
+    "note_ko": "예시 정답만 가능한 것은 아닙니다."
+   },
+   "publish_date": "2026-12-23",
+   "estimated_minutes": 15,
+   "content_kind": "original_practice",
+   "review_status": "draft",
+   "revision": {
+    "version": 1,
+    "last_revised": "2026-12-23"
+   }
   }
  ]
 }

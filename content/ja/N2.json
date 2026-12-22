@@ -14485,6 +14485,223 @@
    "content_status": "draft",
    "schema_validation": "passed",
    "editor_note_ko": "AI 초안: 자동 형식 검사만 통과, 언어 교육자 검수 전. 단계 구분은 사이트 자체 기준이며 JLPT 공식 목록이 아님."
+  },
+  {
+   "id": "JP-N2-67",
+   "day_index": 67,
+   "week_index": 10,
+   "level": "N2",
+   "unit_id": "N2-W10",
+   "lesson_type": "new",
+   "title_ko": "〜ながらも: ~이면서도, ~이지만 (역접)",
+   "objective_ko": "い형용사・動詞ます形・名詞 + ながら(も) 로 예상과 다른 결과를 이어 말하고, 동시 동작의 〜ながら 와 구별한다.",
+   "estimated_minutes": 15,
+   "prerequisite_lesson_ids": [
+    "JP-N2-66"
+   ],
+   "explanation_ko": "〜ながらも 는 ‘~이면서도, ~이지만’이라는 역접의 표현입니다. 앞에서 말한 조건에서 보통 예상되는 것과 다른 내용이 뒤에 이어집니다. ① い형용사 + ながらも: 狭{せま}いながらも、居心地{いごこち}がいい。 (좁지만 아늑하다.) ② 動詞 ます形 + ながらも: 知{し}りながらも、報告{ほうこく}しなかった。 (알면서도 보고하지 않았다.) ③ 名詞 + ながら: 子{こ}どもながら、しっかりした意見{いけん}を述{の}べた。 (아이이면서도 야무진 의견을 말했다.) ④ 残念{ざんねん}ながら 는 ‘유감스럽지만’이라는 굳은 표현입니다. 〜ながら 만 써도 같은 뜻이지만 も 를 붙이면 역접의 느낌이 더 또렷합니다. 입문에서 배운 ‘~하면서’(동시 동작)의 〜ながら 와는 뜻이 다르고, 앞뒤 주어는 보통 같습니다.",
+   "usage_notes": [
+    "い형용사 辞書形・動詞 ます形・名詞 + ながら(も): ~이면서도",
+    "뒤에는 앞에서 예상되는 것과 다른 내용이 온다",
+    "残念ながら: 유감스럽지만 (굳은 표현)",
+    "동시 동작의 〜ながら 와는 다른 용법"
+   ],
+   "common_mistakes": [
+    "音楽{おんがく}を聞{き}きながらも、勉強{べんきょう}する(X) — 동시 동작이면 〜ながら 만 쓴다",
+    "雨{あめ}が降{ふ}りながらも、傘{かさ}をさした(X) — 예상과 다른 결과가 아니면 역접이 어색하다",
+    "狭{せま}いだながらも(X) → 狭{せま}いながらも(O) — い형용사는 그대로 붙인다"
+   ],
+   "new_items": [
+    {
+     "kind": "word",
+     "text": "狭{せま}い",
+     "reading_kana": "せまい",
+     "reading_romanized": "semai",
+     "meaning_ko": "좁다",
+     "part_of_speech": "い형용사",
+     "id": "w-JP-N2-67-01"
+    },
+    {
+     "kind": "word",
+     "text": "我{わ}が家{や}",
+     "reading_kana": "わがや",
+     "reading_romanized": "wagaya",
+     "meaning_ko": "우리 집",
+     "part_of_speech": "명사",
+     "id": "w-JP-N2-67-02"
+    },
+    {
+     "kind": "word",
+     "text": "不便{ふべん}",
+     "reading_kana": "ふべん",
+     "reading_romanized": "fuben",
+     "meaning_ko": "불편",
+     "part_of_speech": "な형용사",
+     "id": "w-JP-N2-67-03"
+    },
+    {
+     "kind": "word",
+     "text": "努力{どりょく}",
+     "reading_kana": "どりょく",
+     "reading_romanized": "doryoku",
+     "meaning_ko": "노력",
+     "part_of_speech": "명사・する동사",
+     "id": "w-JP-N2-67-04"
+    },
+    {
+     "kind": "word",
+     "text": "述{の}べる",
+     "reading_kana": "のべる",
+     "reading_romanized": "noberu",
+     "meaning_ko": "말하다, 진술하다",
+     "part_of_speech": "동사",
+     "id": "w-JP-N2-67-05"
+    },
+    {
+     "kind": "word",
+     "text": "居心地{いごこち}",
+     "reading_kana": "いごこち",
+     "reading_romanized": "igokochi",
+     "meaning_ko": "(머무는) 느낌, 아늑함",
+     "part_of_speech": "명사",
+     "id": "w-JP-N2-67-06"
+    }
+   ],
+   "examples": [
+    {
+     "japanese": "この部屋{へや}は狭{せま}いながらも、居心地{いごこち}がいい。",
+     "meaning_ko": "이 방은 좁지만 아늑하다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "彼{かれ}は子{こ}どもながら、しっかりした意見{いけん}を述{の}べた。",
+     "meaning_ko": "그는 아이이면서도 야무진 의견을 말했다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "彼女{かのじょ}はミスがあることを知{し}りながらも、報告{ほうこく}しなかった。",
+     "meaning_ko": "그녀는 실수가 있음을 알면서도 보고하지 않았다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "この町{まち}は不便{ふべん}ながらも、静{しず}かで住{す}みやすい。",
+     "meaning_ko": "이 동네는 불편하지만 조용하고 살기 좋다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "彼{かれ}は努力{どりょく}しながらも、なかなか結果{けっか}が出{で}なかった。",
+     "meaning_ko": "그는 노력했지만 좀처럼 결과가 나오지 않았다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "残念{ざんねん}ながら、今回{こんかい}は参加{さんか}できません。",
+     "meaning_ko": "유감스럽지만 이번에는 참가할 수 없습니다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "彼女{かのじょ}は忙{いそが}しいながらも、毎日{まいにち}日記{にっき}を書{か}いている。",
+     "meaning_ko": "그녀는 바쁘면서도 매일 일기를 쓰고 있다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "小{ちい}さいながらも、このカフェは多{おお}くの客{きゃく}に愛{あい}されている。",
+     "meaning_ko": "작지만 이 카페는 많은 손님에게 사랑받고 있다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "狭{せま}いながらも楽{たの}しい我{わ}が家{や}だ。",
+     "meaning_ko": "좁지만 즐거운 우리 집이다.",
+     "explanation_ko": ""
+    }
+   ],
+   "exercises": [
+    {
+     "type": "single_choice",
+     "prompt_ko": "「この部屋{へや}は狭{せま}（　）、住{す}みやすい。」 ‘좁지만’이라는 뜻이 되도록 ( )에 알맞은 것은?",
+     "options": [
+      "いながらも",
+      "くながらも",
+      "だながらも",
+      "のながらも"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "い형용사 狭い 는 辞書形 그대로 ながらも 를 붙여 狭いながらも 가 됩니다.",
+     "id": "JP-N2-67-Q1"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「子{こ}どもながら、しっかりした意見{いけん}を述{の}べた」의 뜻으로 알맞은 것은?",
+     "options": [
+      "아이이면서도 야무진 의견을 말했다.",
+      "아이와 함께 의견을 말했다.",
+      "아이이기 때문에 의견을 말하지 못했다.",
+      "아이의 의견을 들으며 말했다."
+     ],
+     "answer_index": 0,
+     "explanation_ko": "名詞 + ながら 는 ‘~이면서도’라는 역접입니다.",
+     "id": "JP-N2-67-Q2"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "〜ながらも 가 알맞게 쓰인 문장은?",
+     "options": [
+      "小{ちい}さいながらも、よく売{う}れている店{みせ}だ。",
+      "音楽{おんがく}を聞{き}きながらも、勉強{べんきょう}した。",
+      "雨{あめ}が降{ふ}りながらも、傘{かさ}をさした。",
+      "疲{つか}れていながらも、すぐ寝{ね}た。"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "‘작지만 잘 팔린다’는 예상과 다른 결과여서 역접이 자연스럽습니다. 2번은 동시 동작, 3번과 4번은 예상 그대로의 결과라 역접이 어색합니다.",
+     "id": "JP-N2-67-Q3"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「残念{ざんねん}ながら」의 뜻으로 알맞은 것은?",
+     "options": [
+      "유감스럽지만",
+      "다행히도",
+      "물론",
+      "갑자기"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "残念ながら 는 ‘유감스럽지만’이라는 굳은 표현입니다.",
+     "id": "JP-N2-67-Q4"
+    },
+    {
+     "type": "typing",
+     "prompt_ko": "「狭{せま}い」를 로마자로 입력하세요.",
+     "answer_text": "semai",
+     "accepted_answers": [
+      "semai"
+     ],
+     "explanation_ko": "狭い → せまい(semai), ‘좁다’입니다.",
+     "id": "JP-N2-67-Q5"
+    },
+    {
+     "type": "typing",
+     "prompt_ko": "「努力{どりょく}」를 로마자로 입력하세요.",
+     "answer_text": "doryoku",
+     "accepted_answers": [
+      "doryoku"
+     ],
+     "explanation_ko": "努力 → どりょく(doryoku), ‘노력’입니다.",
+     "id": "JP-N2-67-Q6"
+    }
+   ],
+   "review_offsets_days": [
+    1,
+    3,
+    7,
+    14,
+    30
+   ],
+   "source_refs": [
+    "JLPT_LEVELS",
+    "TADOKU"
+   ],
+   "content_status": "draft",
+   "schema_validation": "passed",
+   "editor_note_ko": "AI 초안: 자동 형식 검사만 통과, 언어 교육자 검수 전. 단계 구분은 사이트 자체 기준이며 JLPT 공식 목록이 아님."
   }
  ]
 }

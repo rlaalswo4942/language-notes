@@ -14758,6 +14758,231 @@
    "content_status": "draft",
    "schema_validation": "passed",
    "editor_note_ko": "AI 초안: 자동 형식 검사만 통과, 언어 교육자 검수 전. 단계 구분은 사이트 자체 기준이며 JLPT 공식 목록이 아님."
+  },
+  {
+   "id": "JP-N5-68",
+   "day_index": 68,
+   "week_index": 10,
+   "level": "N5",
+   "unit_id": "N5-W10",
+   "lesson_type": "new",
+   "title_ko": "〜に あげます・もらいます: 물건을 주고받는 말하기",
+   "objective_ko": "あげます 와 もらいます 로 누가 누구에게 무엇을 주었는지, 누구에게서 무엇을 받았는지를 구별해 말한다.",
+   "estimated_minutes": 15,
+   "prerequisite_lesson_ids": [
+    "JP-N5-67"
+   ],
+   "explanation_ko": "물건을 ‘주다’는 あげます, ‘받다’는 もらいます 입니다. 둘 다 받는 상대를 に, 물건을 を 로 나타냅니다. ① あげます: 주는 사람이 주어 — 私{わたし}は 友達{ともだち}に 花{はな}を あげます。 (저는 친구에게 꽃을 줘요.) ② もらいます: 받는 사람이 주어 — 私{わたし}は 友達{ともだち}に 花{はな}を もらいます。 (저는 친구에게 꽃을 받아요.) もらいます 에서는 줄 사람을 に 대신 から 로 말해도 됩니다: 友達{ともだち}から 花{はな}を もらいます。 ③ 같은 일을 어느 쪽에서 보느냐의 차이입니다. 田中{たなか}さんが 山田{やまだ}さんに 花{はな}を あげた 일은 山田さんの 입장에서는 山田さんは 田中さんに(から) 花を もらいました 가 됩니다. ④ 과거는 あげました・もらいました, 묻는 말은 だれに あげますか・だれに もらいましたか 입니다. 남이 나에게 주는 경우에는 다른 동사를 쓰며, 그것은 나중에 배웁니다.",
+   "usage_notes": [
+    "주는 사람이 주어: 〜は 〜に ＿を あげます",
+    "받는 사람이 주어: 〜は 〜に(から) ＿を もらいます",
+    "받는 상대는 に, 물건은 を",
+    "もらいます 는 줄 사람에 から 도 쓸 수 있다"
+   ],
+   "common_mistakes": [
+    "友達{ともだち}に 花{はな}を もらいます 를 ‘친구에게 꽃을 준다’로 읽는다(X) → もらいます 는 ‘받는다’",
+    "私{わたし}は 友達{ともだち}を 花{はな}に あげます(X) → 友達に 花を あげます(O) — 사람은 に, 물건은 を",
+    "あげます 와 もらいます 의 주어를 헷갈린다 → 주는 쪽이 주어면 あげます, 받는 쪽이 주어면 もらいます"
+   ],
+   "new_items": [
+    {
+     "kind": "word",
+     "text": "あげます",
+     "reading_kana": "あげます",
+     "reading_romanized": "agemasu",
+     "meaning_ko": "주다",
+     "part_of_speech": "동사",
+     "id": "w-JP-N5-68-01"
+    },
+    {
+     "kind": "word",
+     "text": "もらいます",
+     "reading_kana": "もらいます",
+     "reading_romanized": "moraimasu",
+     "meaning_ko": "받다",
+     "part_of_speech": "동사",
+     "id": "w-JP-N5-68-02"
+    },
+    {
+     "kind": "word",
+     "text": "プレゼント",
+     "reading_kana": "ぷれぜんと",
+     "reading_romanized": "purezento",
+     "meaning_ko": "선물",
+     "part_of_speech": "명사",
+     "id": "w-JP-N5-68-03"
+    },
+    {
+     "kind": "word",
+     "text": "誕生日{たんじょうび}",
+     "reading_kana": "たんじょうび",
+     "reading_romanized": "tanjoubi",
+     "meaning_ko": "생일",
+     "part_of_speech": "명사",
+     "id": "w-JP-N5-68-04"
+    },
+    {
+     "kind": "word",
+     "text": "花{はな}",
+     "reading_kana": "はな",
+     "reading_romanized": "hana",
+     "meaning_ko": "꽃",
+     "part_of_speech": "명사",
+     "id": "w-JP-N5-68-05"
+    },
+    {
+     "kind": "word",
+     "text": "手紙{てがみ}",
+     "reading_kana": "てがみ",
+     "reading_romanized": "tegami",
+     "meaning_ko": "편지",
+     "part_of_speech": "명사",
+     "id": "w-JP-N5-68-06"
+    }
+   ],
+   "examples": [
+    {
+     "japanese": "私{わたし}は 友達{ともだち}に 花{はな}を あげます。",
+     "meaning_ko": "저는 친구에게 꽃을 줘요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "私{わたし}は 友達{ともだち}に 花{はな}を もらいます。",
+     "meaning_ko": "저는 친구에게 꽃을 받아요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "田中{たなか}さんは 山田{やまだ}さんに 本{ほん}を あげました。",
+     "meaning_ko": "다나카 씨는 야마다 씨에게 책을 줬어요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "誕生日{たんじょうび}に 友達{ともだち}から プレゼントを もらいました。",
+     "meaning_ko": "생일에 친구에게서 선물을 받았어요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "私{わたし}は 先生{せんせい}に 日本{にほん}の お菓子{かし}を あげました。",
+     "meaning_ko": "저는 선생님께 일본 과자를 드렸어요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "妹{いもうと}は 母{はは}から 新{あたら}しい かばんを もらいました。",
+     "meaning_ko": "여동생은 어머니에게서 새 가방을 받았어요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "だれに プレゼントを あげますか。",
+     "meaning_ko": "누구에게 선물을 줘요?",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "だれに 花{はな}を もらいましたか。",
+     "meaning_ko": "누구에게 꽃을 받았어요?",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "父{ちち}の 誕生日{たんじょうび}に、ネクタイを あげます。",
+     "meaning_ko": "아버지 생신에 넥타이를 드려요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "私{わたし}は 友達{ともだち}から 手紙{てがみ}を もらいました。",
+     "meaning_ko": "저는 친구에게서 편지를 받았어요.",
+     "explanation_ko": ""
+    }
+   ],
+   "exercises": [
+    {
+     "type": "single_choice",
+     "prompt_ko": "「私{わたし}は 友達{ともだち}（　）花{はな}を あげます。」 ‘친구에게’라는 뜻이 되도록 ( )에 알맞은 것은?",
+     "options": [
+      "に",
+      "を",
+      "で",
+      "が"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "주는 상대는 に 로 나타냅니다: 友達に あげます.",
+     "id": "JP-N5-68-Q1"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「プレゼントを もらいました」의 뜻으로 알맞은 것은?",
+     "options": [
+      "선물을 받았어요.",
+      "선물을 줬어요.",
+      "선물을 샀어요.",
+      "선물을 보냈어요."
+     ],
+     "answer_index": 0,
+     "explanation_ko": "もらいます 는 ‘받다’이므로 もらいました 는 ‘받았어요’입니다.",
+     "id": "JP-N5-68-Q2"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "‘친구에게서 책을 받았다’를 바르게 말한 것은?",
+     "options": [
+      "友達{ともだち}から 本{ほん}を もらいました。",
+      "友達{ともだち}に 本{ほん}を あげました。",
+      "友達{ともだち}から 本{ほん}を あげました。",
+      "友達{ともだち}を 本{ほん}に もらいました。"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "받는 쪽이 주어일 때는 もらいます 이고, 줄 사람은 から 로 말할 수 있습니다. 2번은 ‘줬다’, 3번은 から 와 あげます 가 맞지 않고, 4번은 조사가 틀렸습니다.",
+     "id": "JP-N5-68-Q3"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「田中{たなか}さんは 山田{やまだ}さんに 花{はな}を あげました」 꽃을 받은 사람은 누구인가요?",
+     "options": [
+      "山田{やまだ}さん",
+      "田中{たなか}さん",
+      "私{わたし}",
+      "花{はな}"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "あげます 는 주는 사람이 주어이고, に 앞의 사람이 받는 사람입니다. 田中さんが 山田さんに 줬으므로 받은 사람은 山田さんです.",
+     "id": "JP-N5-68-Q4"
+    },
+    {
+     "type": "typing",
+     "prompt_ko": "「あげます」를 로마자로 입력하세요.",
+     "answer_text": "agemasu",
+     "accepted_answers": [
+      "agemasu"
+     ],
+     "explanation_ko": "あげます → agemasu, ‘주다’입니다.",
+     "id": "JP-N5-68-Q5"
+    },
+    {
+     "type": "typing",
+     "prompt_ko": "「誕生日{たんじょうび}」를 로마자로 입력하세요.",
+     "answer_text": "tanjoubi",
+     "accepted_answers": [
+      "tanjoubi",
+      "tanjobi",
+      "tanzyoubi",
+      "tanzyobi"
+     ],
+     "explanation_ko": "誕生日 → たんじょうび(tanjoubi), ‘생일’입니다.",
+     "id": "JP-N5-68-Q6"
+    }
+   ],
+   "review_offsets_days": [
+    1,
+    3,
+    7,
+    14,
+    30
+   ],
+   "source_refs": [
+    "JF_IRODORI",
+    "JLPT_LEVELS"
+   ],
+   "content_status": "draft",
+   "schema_validation": "passed",
+   "editor_note_ko": "AI 초안: 자동 형식 검사만 통과, 언어 교육자 검수 전. 단계 구분은 사이트 자체 기준이며 JLPT 공식 목록이 아님."
   }
  ]
 }

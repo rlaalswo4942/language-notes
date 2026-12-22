@@ -11839,6 +11839,205 @@
     "version": 1,
     "last_revised": "2026-12-22"
    }
+  },
+  {
+   "id": "B1-062",
+   "level": "B1",
+   "track": "general",
+   "day": 62,
+   "title_ko": "분리 가능한 구동사: turn it down / put off the meeting / look after her",
+   "objective_ko": "목적어가 명사일 때와 대명사일 때 구동사의 어순이 어떻게 달라지는지 구별해 말한다.",
+   "reference_sources": [
+    {
+     "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2",
+     "publisher": "British Council",
+     "supports": "문법 학습 주제",
+     "checked_at": "2026-12-23"
+    }
+   ],
+   "grammar": {
+    "explanation_ko": "구동사(동사 + 부사 小辞)에는 목적어를 동사와 小辞 사이에 넣을 수 있는 ‘분리 가능’ 구동사가 있습니다. ① 목적어가 명사: 두 어순이 모두 가능 — fill in the form / fill the form in. ② 목적어가 대명사(it, them, her 등): 반드시 사이에 둠 — fill it in (O) / fill in it (X). ③ 목적어가 아주 길면 보통 小辞 뒤에 둡니다: hand in all the reports from last week. ④ 모든 구동사가 분리되는 것은 아닙니다. look after(돌보다), run into(우연히 만나다)처럼 분리되지 않는 구동사는 대명사도 뒤에 둡니다: look after her (O) / look her after (X). ⑤ 이번에 익힐 분리 가능 구동사: turn down(거절하다), put off(미루다), fill in(작성하다), figure out(알아내다), call off(취소하다), hand in(제출하다). 새 구동사는 사전에서 분리 가능한지 함께 확인하세요.",
+    "common_mistake_ko": "turn down it(X) → turn it down(O) / put off it(X) → put it off(O) / look her after(X) → look after her(O: 분리되지 않는 구동사) / I figured out it.(X) → I figured it out.(O)"
+   },
+   "vocabulary": [
+    {
+     "word": "turn down",
+     "part_of_speech": "구동사",
+     "meaning_ko": "거절하다",
+     "example_en": "She turned down the job offer.",
+     "example_ko": "그녀는 그 일자리 제안을 거절했어요."
+    },
+    {
+     "word": "put off",
+     "part_of_speech": "구동사",
+     "meaning_ko": "미루다",
+     "example_en": "We had to put off the meeting.",
+     "example_ko": "우리는 회의를 미뤄야 했어요."
+    },
+    {
+     "word": "fill in",
+     "part_of_speech": "구동사",
+     "meaning_ko": "(서식을) 작성하다",
+     "example_en": "Please fill in this form.",
+     "example_ko": "이 서식을 작성해 주세요."
+    },
+    {
+     "word": "figure out",
+     "part_of_speech": "구동사",
+     "meaning_ko": "알아내다, 이해하다",
+     "example_en": "I can't figure out the answer.",
+     "example_ko": "저는 답을 알아내지 못하겠어요."
+    },
+    {
+     "word": "call off",
+     "part_of_speech": "구동사",
+     "meaning_ko": "취소하다",
+     "example_en": "They called off the match because of the rain.",
+     "example_ko": "비 때문에 그들은 경기를 취소했어요."
+    },
+    {
+     "word": "hand in",
+     "part_of_speech": "구동사",
+     "meaning_ko": "제출하다",
+     "example_en": "Students must hand in their essays by Friday.",
+     "example_ko": "학생들은 금요일까지 에세이를 제출해야 해요."
+    }
+   ],
+   "examples": [
+    {
+     "en": "She turned down the offer.",
+     "ko": "그녀는 그 제안을 거절했어요."
+    },
+    {
+     "en": "She turned it down.",
+     "ko": "그녀는 그것을 거절했어요."
+    },
+    {
+     "en": "We put off the meeting until next week.",
+     "ko": "우리는 회의를 다음 주로 미뤘어요."
+    },
+    {
+     "en": "We put it off until next week.",
+     "ko": "우리는 그것을 다음 주로 미뤘어요."
+    },
+    {
+     "en": "Please fill in the form and send it back.",
+     "ko": "서식을 작성해서 돌려보내 주세요."
+    },
+    {
+     "en": "It's a hard puzzle, but I'll figure it out.",
+     "ko": "어려운 퍼즐이지만 제가 풀어 낼게요."
+    },
+    {
+     "en": "They called off the trip because of the storm.",
+     "ko": "폭풍 때문에 그들은 여행을 취소했어요."
+    },
+    {
+     "en": "Did you hand in your report? — Yes, I handed it in this morning.",
+     "ko": "보고서 냈어요? — 네, 오늘 아침에 냈어요."
+    },
+    {
+     "en": "I'll look after your cat while you're away.",
+     "ko": "당신이 없는 동안 제가 고양이를 돌볼게요."
+    },
+    {
+     "en": "I ran into an old friend at the station.",
+     "ko": "저는 역에서 옛 친구를 우연히 만났어요."
+    }
+   ],
+   "questions": [
+    {
+     "type": "single_choice",
+     "stem": "A: Did you fill in the form? B: Yes, I ___ this morning.",
+     "choices": [
+      "filled it in",
+      "filled in it",
+      "it filled in",
+      "filled in"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "목적어가 대명사 it 이면 동사와 小辞 사이에 둡니다: filled it in.",
+     "error_tag": "pronoun-between",
+     "id": "B1-062-Q1"
+    },
+    {
+     "type": "single_choice",
+     "stem": "올바른 문장은 무엇인가요?",
+     "choices": [
+      "We had to call off the match.",
+      "We had to call off it.",
+      "We had to off call the match.",
+      "We had to call the off match."
+     ],
+     "answer_index": 0,
+     "explanation_ko": "명사 목적어는 call off the match 또는 call the match off 모두 가능하지만, 보기에서는 첫 번째만 올바른 어순입니다.",
+     "error_tag": "noun-object",
+     "id": "B1-062-Q2"
+    },
+    {
+     "type": "single_choice",
+     "stem": "빈칸에 알맞은 말을 고르세요: I'll ___ her while you are out.",
+     "choices": [
+      "look after",
+      "look her after",
+      "after look",
+      "look to after"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "look after 는 분리되지 않는 구동사입니다. I'll look after her 처럼 대명사도 뒤에 둡니다.",
+     "error_tag": "inseparable",
+     "id": "B1-062-Q3"
+    },
+    {
+     "type": "single_choice",
+     "stem": "‘We put off the meeting.’ 의 뜻으로 알맞은 것은 무엇인가요?",
+     "choices": [
+      "우리는 회의를 미뤘다.",
+      "우리는 회의를 앞당겼다.",
+      "우리는 회의에 참석했다.",
+      "우리는 회의를 시작했다."
+     ],
+     "answer_index": 0,
+     "explanation_ko": "put off 는 ‘미루다’입니다.",
+     "error_tag": "put-off-meaning",
+     "id": "B1-062-Q4"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 알맞은 한 단어를 쓰세요: I can't solve this puzzle. I can't figure it ___.",
+     "answer_text": "out",
+     "accepted_answers": [
+      "out"
+     ],
+     "explanation_ko": "figure out 은 분리 가능한 구동사이므로 figure it out 입니다.",
+     "error_tag": "figure-it-out",
+     "id": "B1-062-Q5"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 알맞은 한 단어를 쓰세요: The report is due today. Please hand it ___.",
+     "answer_text": "in",
+     "accepted_answers": [
+      "in"
+     ],
+     "explanation_ko": "hand in 은 분리 가능하므로 대명사 it 을 사이에 두어 hand it in 이 됩니다.",
+     "error_tag": "hand-it-in",
+     "id": "B1-062-Q6"
+    }
+   ],
+   "output_task": {
+    "prompt_ko": "최근에 미룬 일이나 거절한 제안을 put off 또는 turn down 으로 영어 두 문장으로 써 보세요. 두 번째 문장에서는 it 을 쓰세요.",
+    "example_answer_en": "I put off my dentist appointment. I'll do it next week.",
+    "note_ko": "예시 정답만 가능한 것은 아닙니다."
+   },
+   "publish_date": "2026-12-23",
+   "estimated_minutes": 15,
+   "content_kind": "original_practice",
+   "review_status": "draft",
+   "revision": {
+    "version": 1,
+    "last_revised": "2026-12-23"
+   }
   }
  ]
 }

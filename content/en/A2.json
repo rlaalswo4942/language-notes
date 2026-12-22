@@ -13024,6 +13024,205 @@
     "version": 1,
     "last_revised": "2026-12-22"
    }
+  },
+  {
+   "id": "A2-067",
+   "level": "A2",
+   "track": "general",
+   "day": 67,
+   "title_ko": "과거진행형: was / were + -ing 로 그때 하고 있던 일 말하기",
+   "objective_ko": "과거의 어느 때 진행 중이던 동작을 was / were + -ing 로 말하고, 그 사이에 일어난 짧은 사건을 단순과거로 덧붙인다.",
+   "reference_sources": [
+    {
+     "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2",
+     "publisher": "British Council",
+     "supports": "문법 학습 주제",
+     "checked_at": "2026-12-23"
+    }
+   ],
+   "grammar": {
+    "explanation_ko": "과거진행형은 ‘과거의 그때 한창 하고 있던 일’을 말할 때 씁니다. ① 형태: was / were + 동사-ing — I was cooking. / They were playing. (I, he, she, it → was / you, we, they → were) ② 부정: wasn't / weren't + -ing — I wasn't listening. ③ 의문: Was / Were + 주어 + -ing? — Were you sleeping? ④ 시각과 함께: At nine last night, I was watching TV. (아홉 시에 하고 있던 중) ⑤ 진행 중인 동작에 짧은 사건이 끼어들 때: 긴 동작은 과거진행형, 짧은 사건은 단순과거 — I was taking a shower when the phone rang. 같은 때 두 동작이 이어지면 while 뒤에 진행형을 씁니다: While I was cooking, he was reading. ⑥ ‘끝난 일’이 아니라 ‘진행 중이던 모습’을 그리는 것이 핵심입니다.",
+    "common_mistake_ko": "I was go to school.(X) → I was going to school.(O: was 뒤에는 -ing) / They was playing.(X) → They were playing.(O: 복수는 were) / Did you studying?(X) → Were you studying?(O) / The phone was ringing when I took a shower.(뜻이 반대로 됨) → I was taking a shower when the phone rang.(샤워 중에 전화가 울림)"
+   },
+   "vocabulary": [
+    {
+     "word": "ring",
+     "part_of_speech": "동사",
+     "meaning_ko": "(전화·벨이) 울리다",
+     "example_en": "The phone rang at midnight.",
+     "example_ko": "전화가 자정에 울렸어요."
+    },
+    {
+     "word": "knock",
+     "part_of_speech": "동사",
+     "meaning_ko": "(문을) 두드리다",
+     "example_en": "Someone knocked at the door.",
+     "example_ko": "누군가 문을 두드렸어요."
+    },
+    {
+     "word": "shower",
+     "part_of_speech": "명사",
+     "meaning_ko": "샤워",
+     "example_en": "I was in the shower when you called.",
+     "example_ko": "당신이 전화했을 때 저는 샤워 중이었어요."
+    },
+    {
+     "word": "laugh",
+     "part_of_speech": "동사",
+     "meaning_ko": "웃다",
+     "example_en": "The children were laughing loudly.",
+     "example_ko": "아이들이 큰 소리로 웃고 있었어요."
+    },
+    {
+     "word": "traffic",
+     "part_of_speech": "명사",
+     "meaning_ko": "교통량, 차들",
+     "example_en": "The traffic was moving slowly.",
+     "example_ko": "차들이 천천히 움직이고 있었어요."
+    },
+    {
+     "word": "midnight",
+     "part_of_speech": "명사",
+     "meaning_ko": "자정",
+     "example_en": "We were still talking at midnight.",
+     "example_ko": "우리는 자정에도 여전히 이야기하고 있었어요."
+    }
+   ],
+   "examples": [
+    {
+     "en": "I was cooking dinner at six o'clock.",
+     "ko": "저는 6시에 저녁을 만들고 있었어요."
+    },
+    {
+     "en": "They were playing football in the park.",
+     "ko": "그들은 공원에서 축구를 하고 있었어요."
+    },
+    {
+     "en": "She wasn't listening to the teacher.",
+     "ko": "그녀는 선생님 말씀을 듣고 있지 않았어요."
+    },
+    {
+     "en": "Were you sleeping at ten last night?",
+     "ko": "어젯밤 열 시에 자고 있었어요?"
+    },
+    {
+     "en": "I was taking a shower when the phone rang.",
+     "ko": "샤워를 하고 있을 때 전화가 울렸어요."
+    },
+    {
+     "en": "While we were having lunch, it started to rain.",
+     "ko": "점심을 먹고 있는 동안 비가 오기 시작했어요."
+    },
+    {
+     "en": "The children were laughing when the teacher came in.",
+     "ko": "선생님이 들어왔을 때 아이들은 웃고 있었어요."
+    },
+    {
+     "en": "What were you doing at midnight?",
+     "ko": "자정에 뭘 하고 있었어요?"
+    },
+    {
+     "en": "The traffic was moving slowly, so we were late.",
+     "ko": "차들이 천천히 움직여서 우리는 늦었어요."
+    },
+    {
+     "en": "Someone knocked at the door while I was reading.",
+     "ko": "내가 책을 읽고 있을 때 누군가 문을 두드렸어요."
+    }
+   ],
+   "questions": [
+    {
+     "type": "single_choice",
+     "stem": "빈칸에 알맞은 말을 고르세요: They ___ dinner at seven o'clock last night. (그 시각에 먹고 있던 중이었다)",
+     "choices": [
+      "were eating",
+      "was eating",
+      "are eating",
+      "ate"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "그 시각에 하고 있던 중이었다는 과거진행형이고, 주어 They 는 복수이므로 were eating 입니다.",
+     "error_tag": "past-prog-form",
+     "id": "A2-067-Q1"
+    },
+    {
+     "type": "single_choice",
+     "stem": "빈칸에 알맞은 말을 고르세요: She ___ when I opened the door. (자고 있던 중이었다)",
+     "choices": [
+      "was sleeping",
+      "were sleeping",
+      "slept",
+      "is sleeping"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "문을 연 순간 한창 자고 있던 중이므로 was sleeping 입니다. 주어 She 는 단수라 was 를 씁니다.",
+     "error_tag": "past-prog-when",
+     "id": "A2-067-Q2"
+    },
+    {
+     "type": "single_choice",
+     "stem": "빈칸에 알맞은 말을 고르세요: I ___ listening, so I missed the question.",
+     "choices": [
+      "wasn't",
+      "weren't",
+      "didn't",
+      "don't"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "과거진행형의 부정은 wasn't / weren't + -ing 입니다. 주어 I 는 wasn't 를 씁니다. didn't 뒤에는 동사원형이 옵니다.",
+     "error_tag": "past-prog-neg",
+     "id": "A2-067-Q3"
+    },
+    {
+     "type": "single_choice",
+     "stem": "빈칸에 알맞은 말을 고르세요: ___ you studying at ten last night?",
+     "choices": [
+      "Were",
+      "Was",
+      "Did",
+      "Do"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "과거진행형 의문문은 Were / Was + 주어 + -ing 입니다. you 에는 Were 를 씁니다.",
+     "error_tag": "past-prog-question",
+     "id": "A2-067-Q4"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 알맞은 한 단어를 쓰세요: We were ___ when the teacher came in. (laugh)",
+     "answer_text": "laughing",
+     "accepted_answers": [
+      "laughing"
+     ],
+     "explanation_ko": "were 뒤에는 동사의 -ing 형이 옵니다: laugh → laughing.",
+     "error_tag": "ing-form",
+     "id": "A2-067-Q5"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 알맞은 한 단어를 쓰세요: The phone ___ while we were having lunch. (ring 의 과거형)",
+     "answer_text": "rang",
+     "accepted_answers": [
+      "rang"
+     ],
+     "explanation_ko": "짧게 끼어든 사건은 단순과거로 씁니다. ring 의 과거형은 rang 입니다.",
+     "error_tag": "simple-past-interrupt",
+     "id": "A2-067-Q6"
+    }
+   ],
+   "output_task": {
+    "prompt_ko": "어젯밤 아홉 시에 하고 있던 일을 was / were + -ing 로 영어 한두 문장으로 써 보세요.",
+    "example_answer_en": "At nine last night, I was watching a movie. My brother was studying.",
+    "note_ko": "예시 정답만 가능한 것은 아닙니다."
+   },
+   "publish_date": "2026-12-23",
+   "estimated_minutes": 15,
+   "content_kind": "original_practice",
+   "review_status": "draft",
+   "revision": {
+    "version": 1,
+    "last_revised": "2026-12-23"
+   }
   }
  ]
 }

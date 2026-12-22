@@ -11732,6 +11732,205 @@
     "version": 1,
     "last_revised": "2026-12-22"
    }
+  },
+  {
+   "id": "TOEFL-061",
+   "level": "TOEFL",
+   "track": "toefl",
+   "day": 61,
+   "title_ko": "TOEFL 2026 Listen to an Academic Talk 5: 주제 전환·핵심 표시·대조 표현으로 강의 흐름 따라가기",
+   "objective_ko": "Now, let's turn to / The key point is / By contrast / In other words 같은 표현으로 강의의 전환·요점·대조·재진술을 알아보고 세부 정보를 찾는다.",
+   "reference_sources": [
+    {
+     "url": "https://www.ets.org/content/ets-org/language-master/ko/home/toefl/test-takers/ibt/about/content.html",
+     "publisher": "ETS",
+     "supports": "2026 형식 유형명",
+     "checked_at": "2026-12-23"
+    }
+   ],
+   "grammar": {
+    "explanation_ko": "2026-01-21 이후 TOEFL iBT Listening에는 Listen to an Academic Talk 유형이 안내되어 있습니다(공식 안내 유형명). 이 사이트는 소리가 없으므로 짧은 강의를 글로 읽는 비공식 자체 연습이며 점수를 예측하지 않습니다. 이번에는 강의 흐름을 알려 주는 표현을 익힙니다. ① Now, let's turn to ...: 새 부분으로 넘어간다는 신호입니다. 앞부분은 배경, 뒷부분이 핵심인 경우가 많습니다. ② The key point is ...: 바로 뒤가 강조하는 요점입니다. ③ By contrast / On the other hand: 앞과 반대되는 내용이 이어집니다. ④ In other words: 앞 내용을 쉬운 말로 다시 말합니다. ⑤ 화자가 왜 그 말을 했는지 묻는 문제는 앞뒤 문장에서 그 말의 역할(전환·요점·대조·재진술)을 찾아 풉니다. ⑥ 마지막의 과제 안내(Please bring ...)는 강의 내용이 아닙니다.",
+    "common_mistake_ko": "과제 안내를 강의의 주제로 고른다 → 주제는 강의 앞부분과 요점 표현에서 찾기 / by contrast 뒤의 반대 내용을 앞과 같은 내용으로 읽는다 / in other words 를 새 정보로 오해한다 → 앞 내용의 재진술"
+   },
+   "vocabulary": [
+    {
+     "word": "layer",
+     "part_of_speech": "명사",
+     "meaning_ko": "층",
+     "example_en": "Each layer of wood forms a ring.",
+     "example_ko": "나무의 각 층이 하나의 나이테를 이뤄요."
+    },
+    {
+     "word": "bark",
+     "part_of_speech": "명사",
+     "meaning_ko": "나무껍질",
+     "example_en": "The bark protects the tree.",
+     "example_ko": "나무껍질은 나무를 보호해요."
+    },
+    {
+     "word": "trunk",
+     "part_of_speech": "명사",
+     "meaning_ko": "(나무의) 줄기, 몸통",
+     "example_en": "The trunk was cut in half.",
+     "example_ko": "그 줄기는 반으로 잘렸어요."
+    },
+    {
+     "word": "narrow",
+     "part_of_speech": "형용사",
+     "meaning_ko": "좁은",
+     "example_en": "The ring is narrow in dry years.",
+     "example_ko": "건조한 해에는 나이테가 좁아요."
+    },
+    {
+     "word": "width",
+     "part_of_speech": "명사",
+     "meaning_ko": "너비, 폭",
+     "example_en": "The width of each ring is different.",
+     "example_ko": "나이테마다 폭이 달라요."
+    },
+    {
+     "word": "climate",
+     "part_of_speech": "명사",
+     "meaning_ko": "기후",
+     "example_en": "Scientists study the climate of the past.",
+     "example_ko": "과학자들은 과거의 기후를 연구해요."
+    }
+   ],
+   "examples": [
+    {
+     "en": "Every year, a tree adds a new layer of wood under its bark.",
+     "ko": "나무는 해마다 껍질 아래에 새 나무층을 더해요."
+    },
+    {
+     "en": "Each layer forms a ring.",
+     "ko": "각 층이 하나의 나이테를 이뤄요."
+    },
+    {
+     "en": "By counting the rings, we can find out how old a tree is.",
+     "ko": "나이테를 세면 나무가 몇 살인지 알 수 있어요."
+    },
+    {
+     "en": "Now, let's turn to the more interesting part.",
+     "ko": "이제 더 흥미로운 부분으로 넘어가 봅시다."
+    },
+    {
+     "en": "The key point is that the rings are not all the same width.",
+     "ko": "핵심은 나이테의 폭이 모두 같지는 않다는 점이에요."
+    },
+    {
+     "en": "In a warm, wet year, a tree makes a wide ring.",
+     "ko": "따뜻하고 비가 많은 해에는 나무가 넓은 나이테를 만들어요."
+    },
+    {
+     "en": "By contrast, in a dry year, it makes a narrow ring.",
+     "ko": "반면 건조한 해에는 좁은 나이테를 만들어요."
+    },
+    {
+     "en": "In other words, the rings are like a diary of past weather.",
+     "ko": "다시 말해 나이테는 과거 날씨의 일기 같아요."
+    },
+    {
+     "en": "Scientists can learn about the climate of the past from old wood.",
+     "ko": "과학자들은 오래된 목재에서 과거의 기후를 알 수 있어요."
+    },
+    {
+     "en": "Please bring a short report to our next meeting.",
+     "ko": "다음 모임에 짧은 보고서를 가져오세요."
+    }
+   ],
+   "questions": [
+    {
+     "type": "single_choice",
+     "stem": "강의(글로 읽는 연습): Professor: 'Today we will look at tree rings. Every year, a tree in a place with seasons adds a new layer of wood under its bark. Each layer forms a ring. So, by counting the rings in a cut trunk, we can find out how old the tree is. Now, let's turn to the more interesting part. The key point is that rings are not all the same width. In a warm, wet year, a tree grows a lot and makes a wide ring. By contrast, in a dry or very cold year, it grows less and makes a narrow ring. In other words, the rings are like a diary of past weather. Scientists who study tree rings can use old wood from buildings to learn about the weather hundreds of years ago. Please bring a short report on this topic to our next meeting.' — 이 강의의 주제는 무엇인가요?",
+     "choices": [
+      "How tree rings show a tree's age and past weather",
+      "How to build a house from old wood",
+      "Why trees lose their leaves in autumn",
+      "How to plant a tree in a dry place"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "나이테를 세면 나이를 알 수 있고, 폭으로 과거 날씨를 알 수 있다는 것이 전체 내용입니다.",
+     "error_tag": "lecture-topic",
+     "id": "TOEFL-061-Q1"
+    },
+    {
+     "type": "single_choice",
+     "stem": "강의(글로 읽는 연습): Professor: 'Today we will look at tree rings. Every year, a tree in a place with seasons adds a new layer of wood under its bark. Each layer forms a ring. So, by counting the rings in a cut trunk, we can find out how old the tree is. Now, let's turn to the more interesting part. The key point is that rings are not all the same width. In a warm, wet year, a tree grows a lot and makes a wide ring. By contrast, in a dry or very cold year, it grows less and makes a narrow ring. In other words, the rings are like a diary of past weather. Scientists who study tree rings can use old wood from buildings to learn about the weather hundreds of years ago. Please bring a short report on this topic to our next meeting.' — 교수가 ‘the rings are like a diary of past weather’ 라고 말한 뜻은?",
+     "choices": [
+      "나이테의 폭이 해마다 날씨가 어땠는지 기록해 준다.",
+      "나무가 껍질에 글을 쓴다.",
+      "나이테는 일기장에서만 볼 수 있다.",
+      "모든 나이테의 폭이 똑같다."
+     ],
+     "answer_index": 0,
+     "explanation_ko": "In other words 로 앞 내용을 다시 설명한 것입니다. 나이테 폭의 차이가 그해 날씨를 보여 준다는 뜻입니다.",
+     "error_tag": "lecture-restatement",
+     "id": "TOEFL-061-Q2"
+    },
+    {
+     "type": "single_choice",
+     "stem": "강의(글로 읽는 연습): Professor: 'Today we will look at tree rings. Every year, a tree in a place with seasons adds a new layer of wood under its bark. Each layer forms a ring. So, by counting the rings in a cut trunk, we can find out how old the tree is. Now, let's turn to the more interesting part. The key point is that rings are not all the same width. In a warm, wet year, a tree grows a lot and makes a wide ring. By contrast, in a dry or very cold year, it grows less and makes a narrow ring. In other words, the rings are like a diary of past weather. Scientists who study tree rings can use old wood from buildings to learn about the weather hundreds of years ago. Please bring a short report on this topic to our next meeting.' — 교수에 따르면 좁은 나이테는 어떤 해에 생기나요?",
+     "choices": [
+      "건조하거나 아주 추운 해",
+      "따뜻하고 비가 많은 해",
+      "나무를 베어 낸 해",
+      "건물을 지은 해"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "By contrast, in a dry or very cold year, it grows less and makes a narrow ring 에서 확인할 수 있습니다.",
+     "error_tag": "lecture-detail",
+     "id": "TOEFL-061-Q3"
+    },
+    {
+     "type": "single_choice",
+     "stem": "강의(글로 읽는 연습): Professor: 'Today we will look at tree rings. Every year, a tree in a place with seasons adds a new layer of wood under its bark. Each layer forms a ring. So, by counting the rings in a cut trunk, we can find out how old the tree is. Now, let's turn to the more interesting part. The key point is that rings are not all the same width. In a warm, wet year, a tree grows a lot and makes a wide ring. By contrast, in a dry or very cold year, it grows less and makes a narrow ring. In other words, the rings are like a diary of past weather. Scientists who study tree rings can use old wood from buildings to learn about the weather hundreds of years ago. Please bring a short report on this topic to our next meeting.' — 교수가 ‘Now, let's turn to the more interesting part.’ 라고 말한 이유는?",
+     "choices": [
+      "나이를 세는 이야기에서 나이테 폭이 보여 주는 정보로 넘어가려고",
+      "수업을 끝내려고",
+      "과제를 내 주려고",
+      "앞에서 한 실수를 고치려고"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "let's turn to 는 새 부분으로 넘어가는 신호입니다. 이어서 폭의 차이와 날씨의 관계를 설명합니다.",
+     "error_tag": "lecture-function",
+     "id": "TOEFL-061-Q4"
+    },
+    {
+     "type": "typing",
+     "stem": "강의(글로 읽는 연습): Professor: 'Today we will look at tree rings. Every year, a tree in a place with seasons adds a new layer of wood under its bark. Each layer forms a ring. So, by counting the rings in a cut trunk, we can find out how old the tree is. Now, let's turn to the more interesting part. The key point is that rings are not all the same width. In a warm, wet year, a tree grows a lot and makes a wide ring. By contrast, in a dry or very cold year, it grows less and makes a narrow ring. In other words, the rings are like a diary of past weather. Scientists who study tree rings can use old wood from buildings to learn about the weather hundreds of years ago. Please bring a short report on this topic to our next meeting.' — 빈칸에 알맞은 한 단어를 쓰세요(지문 속 단어): In a warm, wet year, a tree makes a ___ ring. (넓은)",
+     "answer_text": "wide",
+     "accepted_answers": [
+      "wide"
+     ],
+     "explanation_ko": "makes a wide ring 에서 확인할 수 있습니다.",
+     "error_tag": "lecture-detail",
+     "id": "TOEFL-061-Q5"
+    },
+    {
+     "type": "typing",
+     "stem": "강의(글로 읽는 연습): Professor: 'Today we will look at tree rings. Every year, a tree in a place with seasons adds a new layer of wood under its bark. Each layer forms a ring. So, by counting the rings in a cut trunk, we can find out how old the tree is. Now, let's turn to the more interesting part. The key point is that rings are not all the same width. In a warm, wet year, a tree grows a lot and makes a wide ring. By contrast, in a dry or very cold year, it grows less and makes a narrow ring. In other words, the rings are like a diary of past weather. Scientists who study tree rings can use old wood from buildings to learn about the weather hundreds of years ago. Please bring a short report on this topic to our next meeting.' — 빈칸에 알맞은 한 단어를 쓰세요(지문 속 단어): Scientists can use old wood from ___ to learn about the weather. (건물, 복수형)",
+     "answer_text": "buildings",
+     "accepted_answers": [
+      "buildings"
+     ],
+     "explanation_ko": "old wood from buildings 에서 확인할 수 있습니다.",
+     "error_tag": "lecture-detail",
+     "id": "TOEFL-061-Q6"
+    }
+   ],
+   "output_task": {
+    "prompt_ko": "By contrast 를 써서, 두 가지 사물이나 장소의 차이를 영어 두 문장으로 써 보세요.",
+    "example_answer_en": "Summer in my city is hot and wet. By contrast, winter is dry and cold.",
+    "note_ko": "예시 정답만 가능한 것은 아닙니다."
+   },
+   "publish_date": "2026-12-23",
+   "estimated_minutes": 15,
+   "content_kind": "original_practice",
+   "review_status": "draft",
+   "revision": {
+    "version": 1,
+    "last_revised": "2026-12-23"
+   }
   }
  ]
 }

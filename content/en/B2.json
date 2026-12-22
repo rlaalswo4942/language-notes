@@ -12992,6 +12992,205 @@
     "version": 1,
     "last_revised": "2026-12-22"
    }
+  },
+  {
+   "id": "B2-067",
+   "level": "B2",
+   "track": "general",
+   "day": 67,
+   "title_ko": "강조의 do / does / did: I do like it / She did call / Do be careful",
+   "objective_ko": "긍정문에서 do / does / did + 동사원형으로 ‘정말·분명히’를 뜻하거나 상대의 의심에 반박하는 말을 만든다.",
+   "reference_sources": [
+    {
+     "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2",
+     "publisher": "British Council",
+     "supports": "문법 학습 주제",
+     "checked_at": "2026-12-23"
+    }
+   ],
+   "grammar": {
+    "explanation_ko": "평소에는 필요 없는 do / does / did 를 긍정문에 넣어 뜻을 강조할 수 있습니다. ① 형태: do / does / did + 동사원형 — I do like this song. / She does know the answer. / They did warn us. 말할 때는 do 를 강하게 읽습니다. ② 시제는 do 쪽에 나타납니다: 현재 do / does, 과거 did. 3인칭 단수 -s 와 과거형 -ed 는 do 가 가져가므로 뒤 동사는 원형입니다. ③ 쓰임: 상대의 의심이나 착오에 반박할 때(You didn't reply. — I did reply!), 대조할 때(He doesn't say much, but he does listen.), 진심을 더할 때(I do appreciate your help). ④ 명령문에서는 Do be careful. / Do sit down. 처럼 정중하거나 간곡한 권유가 됩니다. ⑤ be동사와 조동사에는 do 를 붙이지 않고 그 단어를 강하게 읽습니다: I am ready. / He can swim. ⑥ 부정문·의문문에는 이 용법이 없습니다.",
+    "common_mistake_ko": "She does knows the answer.(X) → She does know the answer.(O) / I did went there.(X) → I did go there.(O) / I do am ready.(X) → I am ready.(O: be동사는 강하게만 읽음) / 평범한 사실에도 매번 do 를 쓰는 습관 → 대조·반박·진심을 더할 때만 사용"
+   },
+   "vocabulary": [
+    {
+     "word": "reassure",
+     "part_of_speech": "동사",
+     "meaning_ko": "안심시키다",
+     "example_en": "The doctor tried to reassure the patient.",
+     "example_ko": "의사는 환자를 안심시키려고 했다."
+    },
+    {
+     "word": "genuinely",
+     "part_of_speech": "부사",
+     "meaning_ko": "진심으로, 정말로",
+     "example_en": "She was genuinely grateful for the help.",
+     "example_ko": "그녀는 도움에 진심으로 고마워했다."
+    },
+    {
+     "word": "admittedly",
+     "part_of_speech": "부사",
+     "meaning_ko": "인정하건대",
+     "example_en": "Admittedly, the plan is risky.",
+     "example_ko": "인정하건대, 그 계획은 위험하다."
+    },
+    {
+     "word": "assumption",
+     "part_of_speech": "명사",
+     "meaning_ko": "가정, 추정",
+     "example_en": "That is a reasonable assumption.",
+     "example_ko": "그것은 합리적인 가정이다."
+    },
+    {
+     "word": "persuade",
+     "part_of_speech": "동사",
+     "meaning_ko": "설득하다",
+     "example_en": "We persuaded him to join us.",
+     "example_ko": "우리는 그가 함께하도록 설득했다."
+    },
+    {
+     "word": "skeptical",
+     "part_of_speech": "형용사",
+     "meaning_ko": "회의적인",
+     "example_en": "I was skeptical about the claim at first.",
+     "example_ko": "나는 처음에 그 주장에 회의적이었다."
+    }
+   ],
+   "examples": [
+    {
+     "en": "I do appreciate your help, even if it doesn't look like it.",
+     "ko": "그렇게 보이지 않을 수도 있지만, 저는 당신의 도움에 정말 고마워하고 있어요."
+    },
+    {
+     "en": "She does know the answer; she just doesn't want to say.",
+     "ko": "그녀는 답을 분명히 알고 있다. 단지 말하고 싶지 않을 뿐이다."
+    },
+    {
+     "en": "You said you hadn't received it, but I did send the file on Monday.",
+     "ko": "못 받았다고 했지만, 저는 월요일에 파일을 분명히 보냈어요."
+    },
+    {
+     "en": "Admittedly, the plan is risky, but it does have a chance of working.",
+     "ko": "인정하건대 그 계획은 위험하지만, 성공할 가능성이 분명히 있다."
+    },
+    {
+     "en": "I was skeptical at first, but the course does make a difference.",
+     "ko": "처음에는 회의적이었지만, 그 과정은 정말 효과가 있다."
+    },
+    {
+     "en": "Do be careful on the stairs; they are very slippery.",
+     "ko": "계단에서 정말 조심하세요. 아주 미끄러워요."
+    },
+    {
+     "en": "He doesn't talk much, but he does listen.",
+     "ko": "그는 말이 많지 않지만, 듣기는 분명히 잘 듣는다."
+    },
+    {
+     "en": "We did try to reassure her, yet she remained anxious.",
+     "ko": "우리는 그녀를 안심시키려고 분명히 애썼지만, 그녀는 계속 불안해했다."
+    },
+    {
+     "en": "They did warn us that the road might be closed.",
+     "ko": "그들은 도로가 막힐 수 있다고 분명히 우리에게 경고했다."
+    },
+    {
+     "en": "I really do think we can persuade him.",
+     "ko": "나는 우리가 그를 설득할 수 있다고 정말로 생각한다."
+    }
+   ],
+   "questions": [
+    {
+     "type": "single_choice",
+     "stem": "'You didn't reply to my message.' 'I ___ reply — I sent it on Tuesday.'",
+     "choices": [
+      "did",
+      "do",
+      "does",
+      "had"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "과거의 일에 대한 반박이므로 did + 동사원형 (I did reply)입니다.",
+     "error_tag": "emphatic-did",
+     "id": "B2-067-Q1"
+    },
+    {
+     "type": "single_choice",
+     "stem": "My brother never says much, but he ___ know a lot about history.",
+     "choices": [
+      "does",
+      "do",
+      "did",
+      "is"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "현재의 일이고 주어가 3인칭 단수이므로 does + 동사원형 (does know)입니다.",
+     "error_tag": "emphatic-does",
+     "id": "B2-067-Q2"
+    },
+    {
+     "type": "single_choice",
+     "stem": "올바른 문장은 무엇인가요?",
+     "choices": [
+      "She does know the answer.",
+      "She does knows the answer.",
+      "She do know the answer.",
+      "She does known the answer."
+     ],
+     "answer_index": 0,
+     "explanation_ko": "does 가 3인칭 단수 -s 를 가져가므로 뒤 동사는 원형 know 입니다.",
+     "error_tag": "emphatic-form",
+     "id": "B2-067-Q3"
+    },
+    {
+     "type": "single_choice",
+     "stem": "강조의 do 에 대한 설명으로 알맞은 것은 무엇인가요?",
+     "choices": [
+      "긍정문에서 do / does / did + 동사원형으로 ‘정말·분명히’의 뜻을 더한다.",
+      "do / does / did 뒤에는 반드시 과거형 동사를 쓴다.",
+      "부정문을 만들 때에만 쓴다.",
+      "be동사 앞에 do 를 붙여 강조한다."
+     ],
+     "answer_index": 0,
+     "explanation_ko": "강조의 do 는 긍정문에서 뒤에 동사원형을 둡니다. be동사에는 붙이지 않습니다.",
+     "error_tag": "emphatic-rule",
+     "id": "B2-067-Q4"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 알맞은 한 단어를 쓰세요: He did ___ me the key, honestly! (give — 강조의 did 뒤 동사원형)",
+     "answer_text": "give",
+     "accepted_answers": [
+      "give"
+     ],
+     "explanation_ko": "did 뒤에는 동사원형 give 가 옵니다.",
+     "error_tag": "did-base-form",
+     "id": "B2-067-Q5"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 알맞은 한 단어를 쓰세요: Our manager ___ care about the team, although she rarely says so. (강조의 do, 3인칭 단수 현재)",
+     "answer_text": "does",
+     "accepted_answers": [
+      "does"
+     ],
+     "explanation_ko": "주어가 3인칭 단수이고 현재이므로 does 입니다.",
+     "error_tag": "does-fill",
+     "id": "B2-067-Q6"
+    }
+   ],
+   "output_task": {
+    "prompt_ko": "누군가 오해하고 있는 상황을 상상하고, 강조의 do / does / did 를 한 번 써서 영어 두 문장으로 반박하는 말을 써 보세요.",
+    "example_answer_en": "You think I forgot your birthday, but I did buy you a gift. It is just not wrapped yet.",
+    "note_ko": "예시 정답만 가능한 것은 아닙니다."
+   },
+   "publish_date": "2026-12-23",
+   "estimated_minutes": 15,
+   "content_kind": "original_practice",
+   "review_status": "draft",
+   "revision": {
+    "version": 1,
+    "last_revised": "2026-12-23"
+   }
   }
  ]
 }

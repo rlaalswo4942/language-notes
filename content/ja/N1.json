@@ -14434,6 +14434,225 @@
    "content_status": "draft",
    "schema_validation": "passed",
    "editor_note_ko": "AI 초안: 자동 형식 검사만 통과, 언어 교육자 검수 전. 단계 구분은 사이트 자체 기준이며 JLPT 공식 목록이 아님."
+  },
+  {
+   "id": "JP-N1-67",
+   "day_index": 67,
+   "week_index": 10,
+   "level": "N1",
+   "unit_id": "N1-W10",
+   "lesson_type": "new",
+   "title_ko": "〜たるもの: ~라는 사람이라면 (신분·입장에 어울리는 마땅한 태도)",
+   "objective_ko": "신분·직책·입장을 나타내는 名詞 + たるもの 로 ‘그런 입장에 있는 사람은 마땅히 ~해야 한다’는 주장을 말한다.",
+   "estimated_minutes": 15,
+   "prerequisite_lesson_ids": [
+    "JP-N1-66"
+   ],
+   "explanation_ko": "名詞 + たるもの(は・が) 는 ‘~라는 신분·입장에 있는 사람이라면’이라는 뜻으로, 그 입장에 어울리는 마땅한 태도나 행동을 주장하는 글말투 표현입니다. たる 는 だ 의 옛 형태이며 者{もの} 라고 쓰기도 합니다. 앞에는 教師{きょうし}・親{おや}・政治家{せいじか}・社会人{しゃかいじん}처럼 신분, 직책, 입장을 나타내는 명사가 오고, 뒤에는 〜べきだ・〜なければならない・〜ものだ・〜ことが求{もと}められる 처럼 당위·기대를 나타내는 말이 옵니다: 教師{きょうし}たるもの、生徒{せいと}の模範{もはん}となるべきだ。 (교사라면 학생의 모범이 되어야 한다.) 사실을 서술하거나 개인의 감상을 말하는 문장에는 쓰지 않습니다.",
+   "usage_notes": [
+    "신분·직책·입장 名詞 + たるもの: ~라는 사람이라면",
+    "뒤에는 べきだ・なければならない・ものだ 같은 당위·기대 표현",
+    "글말투로, 일상 회화에서는 잘 쓰지 않는다",
+    "사실 서술·개인 감상에는 쓰지 않는다"
+   ],
+   "common_mistakes": [
+    "昨日{きのう}、教師{きょうし}たるものが風邪{かぜ}をひいた(X) — 사실을 서술하는 문장에는 쓰지 않는다",
+    "この机{つくえ}たるもの、とても重{おも}い(X) — 신분·입장을 나타내지 않는 사물에는 붙이지 않는다",
+    "政治家{せいじか}たるもの、お酒{さけ}が好{す}きだ(X) — 뒤에는 개인의 취향이 아니라 마땅한 태도가 온다"
+   ],
+   "new_items": [
+    {
+     "kind": "word",
+     "text": "自覚{じかく}",
+     "reading_kana": "じかく",
+     "reading_romanized": "jikaku",
+     "meaning_ko": "자각",
+     "part_of_speech": "명사・する동사",
+     "id": "w-JP-N1-67-01"
+    },
+    {
+     "kind": "word",
+     "text": "品位{ひんい}",
+     "reading_kana": "ひんい",
+     "reading_romanized": "hini",
+     "meaning_ko": "품위",
+     "part_of_speech": "명사",
+     "id": "w-JP-N1-67-02"
+    },
+    {
+     "kind": "word",
+     "text": "模範{もはん}",
+     "reading_kana": "もはん",
+     "reading_romanized": "mohan",
+     "meaning_ko": "모범, 본보기",
+     "part_of_speech": "명사",
+     "id": "w-JP-N1-67-03"
+    },
+    {
+     "kind": "word",
+     "text": "振{ふ}る舞{ま}い",
+     "reading_kana": "ふるまい",
+     "reading_romanized": "furumai",
+     "meaning_ko": "행동, 처신",
+     "part_of_speech": "명사",
+     "id": "w-JP-N1-67-04"
+    },
+    {
+     "kind": "word",
+     "text": "政治家{せいじか}",
+     "reading_kana": "せいじか",
+     "reading_romanized": "seijika",
+     "meaning_ko": "정치가",
+     "part_of_speech": "명사",
+     "id": "w-JP-N1-67-05"
+    },
+    {
+     "kind": "word",
+     "text": "誠実{せいじつ}",
+     "reading_kana": "せいじつ",
+     "reading_romanized": "seijitsu",
+     "meaning_ko": "성실",
+     "part_of_speech": "명사・な형용사",
+     "id": "w-JP-N1-67-06"
+    }
+   ],
+   "examples": [
+    {
+     "japanese": "教師{きょうし}たるもの、生徒{せいと}の模範{もはん}となる振{ふ}る舞{ま}いをすべきだ。",
+     "meaning_ko": "교사라면 학생의 모범이 되는 행동을 해야 한다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "政治家{せいじか}たる者{もの}、国民{こくみん}に対{たい}して誠実{せいじつ}でなければならない。",
+     "meaning_ko": "정치가라면 국민에게 성실해야 한다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "親{おや}たるもの、子{こ}どもの安全{あんぜん}を第一{だいいち}に考{かんが}えるべきだ。",
+     "meaning_ko": "부모라면 아이의 안전을 최우선으로 생각해야 한다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "社会人{しゃかいじん}たるもの、約束{やくそく}の時間{じかん}を守{まも}るのが当然{とうぜん}だ。",
+     "meaning_ko": "사회인이라면 약속 시간을 지키는 것이 당연하다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "医者{いしゃ}たるもの、患者{かんじゃ}の話{はなし}を最後{さいご}まで聞{き}くものだ。",
+     "meaning_ko": "의사라면 환자의 이야기를 끝까지 듣는 법이다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "リーダーたるもの、チームの責任{せきにん}を自覚{じかく}していなければならない。",
+     "meaning_ko": "리더라면 팀의 책임을 자각하고 있어야 한다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "公務員{こうむいん}たる者{もの}は、品位{ひんい}を保{たも}つことが求{もと}められる。",
+     "meaning_ko": "공무원이라면 품위를 지키는 것이 요구된다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "学生{がくせい}たるもの、授業{じゅぎょう}に遅刻{ちこく}しないよう努{つと}めるべきだ。",
+     "meaning_ko": "학생이라면 수업에 지각하지 않도록 노력해야 한다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "大人{おとな}たるもの、感情{かんじょう}に流{なが}されず冷静{れいせい}に判断{はんだん}すべきだ。",
+     "meaning_ko": "어른이라면 감정에 휩쓸리지 않고 냉정하게 판단해야 한다.",
+     "explanation_ko": ""
+    }
+   ],
+   "exercises": [
+    {
+     "type": "single_choice",
+     "prompt_ko": "「教師{きょうし}（　）、生徒{せいと}の模範{もはん}となるべきだ。」 ( )에 알맞은 것은?",
+     "options": [
+      "たるもの",
+      "ならではの",
+      "をよそに",
+      "ともなく"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "‘교사라면’처럼 신분에 어울리는 태도를 말할 때는 〜たるもの 입니다. 뒤의 べきだ 와도 호응합니다.",
+     "id": "JP-N1-67-Q1"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「親{おや}たるもの、子{こ}どもの安全{あんぜん}を第一{だいいち}に考{かんが}えるべきだ」의 뜻으로 알맞은 것은?",
+     "options": [
+      "부모라면 아이의 안전을 최우선으로 생각해야 한다.",
+      "부모는 아이의 안전을 생각하지 않았다.",
+      "부모가 아니어도 아이의 안전을 생각한다.",
+      "부모는 아이의 안전을 생각해도 되고 안 해도 된다."
+     ],
+     "answer_index": 0,
+     "explanation_ko": "〜たるもの 는 그 입장에 있는 사람이 마땅히 해야 할 일을 말합니다.",
+     "id": "JP-N1-67-Q2"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "〜たるもの 가 알맞게 쓰인 문장은?",
+     "options": [
+      "政治家{せいじか}たるもの、国民{こくみん}に誠実{せいじつ}であるべきだ。",
+      "昨日{きのう}、教師{きょうし}たるものが風邪{かぜ}をひいた。",
+      "田中{たなか}さんたるもの、私{わたし}の友{とも}だちだ。",
+      "この机{つくえ}たるもの、とても重{おも}い。"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "신분·입장을 나타내는 명사 뒤에 당위의 표현이 이어지는 것이 알맞습니다. 나머지는 사실 서술이거나 신분을 나타내지 않는 말에 붙었습니다.",
+     "id": "JP-N1-67-Q3"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「模範{もはん}」의 뜻으로 알맞은 것은?",
+     "options": [
+      "모범, 본보기",
+      "모방",
+      "범위",
+      "모험"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "模範 는 본받을 만한 본보기를 말합니다.",
+     "id": "JP-N1-67-Q4"
+    },
+    {
+     "type": "typing",
+     "prompt_ko": "「自覚{じかく}」를 로마자로 입력하세요.",
+     "answer_text": "jikaku",
+     "accepted_answers": [
+      "jikaku",
+      "zikaku"
+     ],
+     "explanation_ko": "自覚 → じかく(jikaku), ‘자각’입니다.",
+     "id": "JP-N1-67-Q5"
+    },
+    {
+     "type": "typing",
+     "prompt_ko": "「誠実{せいじつ}」를 로마자로 입력하세요.",
+     "answer_text": "seijitsu",
+     "accepted_answers": [
+      "seijitsu",
+      "seizitsu"
+     ],
+     "explanation_ko": "誠実 → せいじつ(seijitsu), ‘성실’입니다.",
+     "id": "JP-N1-67-Q6"
+    }
+   ],
+   "review_offsets_days": [
+    1,
+    3,
+    7,
+    14,
+    30
+   ],
+   "source_refs": [
+    "JLPT_LEVELS",
+    "JLPT_FORMAT"
+   ],
+   "content_status": "draft",
+   "schema_validation": "passed",
+   "editor_note_ko": "AI 초안: 자동 형식 검사만 통과, 언어 교육자 검수 전. 단계 구분은 사이트 자체 기준이며 JLPT 공식 목록이 아님."
   }
  ]
 }

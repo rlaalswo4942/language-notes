@@ -14538,6 +14538,224 @@
    "content_status": "draft",
    "schema_validation": "passed",
    "editor_note_ko": "AI 초안: 자동 형식 검사만 통과, 언어 교육자 검수 전. 단계 구분은 사이트 자체 기준이며 JLPT 공식 목록이 아님."
+  },
+  {
+   "id": "JP-N3-67",
+   "day_index": 67,
+   "week_index": 10,
+   "level": "N3",
+   "unit_id": "N3-W10",
+   "lesson_type": "new",
+   "title_ko": "〜といえば: ~라고 하면 (연상·화제 꺼내기)",
+   "objective_ko": "名詞 + といえば 로 어떤 말에서 떠오르는 것을 말하거나, 그 말에서 이어지는 화제를 꺼낸다.",
+   "estimated_minutes": 15,
+   "prerequisite_lesson_ids": [
+    "JP-N3-66"
+   ],
+   "explanation_ko": "〜といえば 는 어떤 말을 화제로 삼아 ‘~라고 하면’이라고 받으면서, 그 말에서 떠오르는 것이나 관련된 이야기를 이어 말하는 표현입니다. 명사에 붙는 것이 기본입니다. ① 연상: 夏{なつ}といえば、花火{はなび}だ。 (여름이라고 하면 불꽃놀이다.) 京都{きょうと}といえば、お寺{てら}や紅葉{もみじ}が有名{ゆうめい}だ。 ② 화제 이어 가기: 旅行{りょこう}といえば、去年{きょねん}の沖縄旅行{おきなわりょこう}はとても楽{たの}しかった。 (여행이라고 하면, 작년 오키나와 여행은 아주 즐거웠다.) 상대의 말에서 생각난 이야기를 꺼낼 때도 씁니다. ③ 앞에는 반드시 단어나 말이 와서 ‘그 말을 들으니 생각난다’는 흐름이 되어야 하고, 단순한 사실 설명에는 어색합니다. ④ 회화에서는 〜というと, 〜といったら 비슷한 표현도 있지만 이번에는 といえば 에 집중합니다.",
+   "usage_notes": [
+    "名詞 + といえば: ~라고 하면 (떠오르는 것·관련 화제)",
+    "뒤에는 연상되는 것이나 이어지는 이야기가 온다",
+    "상대의 말에서 생각난 화제를 꺼낼 때도 쓴다",
+    "단순한 설명·정의에는 어색하다"
+   ],
+   "common_mistakes": [
+    "夏{なつ}といえば、暑{あつ}いです(△) → 夏{なつ}といえば、花火{はなび}です(O) — 연상되는 구체적인 것을 말한다",
+    "雨{あめ}といえば、傘{かさ}を持{も}って出{で}かけた(X) — ‘비 때문에’라는 이유가 아니다",
+    "仮定の 〜ば 와 혼동해 ‘~하면’으로만 읽는다 → といえば 는 화제를 받는 표현"
+   ],
+   "new_items": [
+    {
+     "kind": "word",
+     "text": "連想{れんそう}",
+     "reading_kana": "れんそう",
+     "reading_romanized": "rensou",
+     "meaning_ko": "연상",
+     "part_of_speech": "명사・する동사",
+     "id": "w-JP-N3-67-01"
+    },
+    {
+     "kind": "word",
+     "text": "花火{はなび}",
+     "reading_kana": "はなび",
+     "reading_romanized": "hanabi",
+     "meaning_ko": "불꽃놀이",
+     "part_of_speech": "명사",
+     "id": "w-JP-N3-67-02"
+    },
+    {
+     "kind": "word",
+     "text": "話題{わだい}",
+     "reading_kana": "わだい",
+     "reading_romanized": "wadai",
+     "meaning_ko": "화제",
+     "part_of_speech": "명사",
+     "id": "w-JP-N3-67-03"
+    },
+    {
+     "kind": "word",
+     "text": "名物{めいぶつ}",
+     "reading_kana": "めいぶつ",
+     "reading_romanized": "meibutsu",
+     "meaning_ko": "명물, 그 지역의 대표 음식·물건",
+     "part_of_speech": "명사",
+     "id": "w-JP-N3-67-04"
+    },
+    {
+     "kind": "word",
+     "text": "紅葉{もみじ}",
+     "reading_kana": "もみじ",
+     "reading_romanized": "momiji",
+     "meaning_ko": "단풍",
+     "part_of_speech": "명사",
+     "id": "w-JP-N3-67-05"
+    },
+    {
+     "kind": "word",
+     "text": "思{おも}い出{で}",
+     "reading_kana": "おもいで",
+     "reading_romanized": "omoide",
+     "meaning_ko": "추억",
+     "part_of_speech": "명사",
+     "id": "w-JP-N3-67-06"
+    }
+   ],
+   "examples": [
+    {
+     "japanese": "夏{なつ}といえば、花火{はなび}を思{おも}い浮{う}かべる人{ひと}が多{おお}い。",
+     "meaning_ko": "여름이라고 하면 불꽃놀이를 떠올리는 사람이 많다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "京都{きょうと}といえば、お寺{てら}や紅葉{もみじ}が有名{ゆうめい}だ。",
+     "meaning_ko": "교토라고 하면 절과 단풍이 유명하다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "秋{あき}といえば、紅葉{もみじ}の季節{きせつ}だ。",
+     "meaning_ko": "가을이라고 하면 단풍의 계절이다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "北海道{ほっかいどう}といえば、雪{ゆき}まつりが有名{ゆうめい}だ。",
+     "meaning_ko": "홋카이도라고 하면 눈 축제가 유명하다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "旅行{りょこう}といえば、去年{きょねん}の沖縄{おきなわ}旅行{りょこう}はとても楽{たの}しかった。",
+     "meaning_ko": "여행이라고 하면 작년 오키나와 여행은 아주 즐거웠다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "A「今度{こんど}の日曜日{にちようび}、映画{えいが}を見{み}に行{い}かない？」B「映画{えいが}といえば、最近{さいきん}おもしろい作品{さくひん}が公開{こうかい}されたらしいよ。」",
+     "meaning_ko": "A 「이번 일요일에 영화 보러 가지 않을래?」 B 「영화라고 하면 최근 재미있는 작품이 개봉됐대.」",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "山田{やまだ}さんといえば、来月{らいげつ}結婚{けっこん}するそうですよ。",
+     "meaning_ko": "야마다 씨라고 하면 다음 달에 결혼한대요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "日本{にほん}の食{た}べ物{もの}といえば、寿司{すし}と天{てん}ぷらが思{おも}い浮{う}かぶ。",
+     "meaning_ko": "일본 음식이라고 하면 초밥과 튀김이 떠오른다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "子{こ}どもの頃{ころ}の思{おも}い出{で}といえば、祖母{そぼ}の家{いえ}で食{た}べたスイカだ。",
+     "meaning_ko": "어릴 적 추억이라고 하면 할머니 댁에서 먹은 수박이다.",
+     "explanation_ko": ""
+    }
+   ],
+   "exercises": [
+    {
+     "type": "single_choice",
+     "prompt_ko": "「夏（　）、花火{はなび}を思{おも}い浮{う}かべる。」 ( )에 알맞은 것은?",
+     "options": [
+      "といえば",
+      "とすれば",
+      "というのは",
+      "としても"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "‘여름이라고 하면 (떠오르는 것은)’은 夏といえば 입니다.",
+     "id": "JP-N3-67-Q1"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「京都{きょうと}といえば、お寺{てら}が有名{ゆうめい}だ」의 뜻으로 알맞은 것은?",
+     "options": [
+      "교토라고 하면 절이 유명하다.",
+      "교토에 가려면 절에 가야 한다.",
+      "교토에는 절이 없다.",
+      "교토에 절을 새로 지었다."
+     ],
+     "answer_index": 0,
+     "explanation_ko": "といえば 는 어떤 말에서 떠오르는 것을 말합니다.",
+     "id": "JP-N3-67-Q2"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "〜といえば 가 알맞게 쓰인 문장은?",
+     "options": [
+      "旅行{りょこう}といえば、去年{きょねん}の沖縄{おきなわ}旅行{りょこう}は楽{たの}しかった。",
+      "雨{あめ}といえば、傘{かさ}を持{も}って出{で}かけた。",
+      "友{とも}だちといえば、昨日{きのう}は寒{さむ}かった。",
+      "駅{えき}といえば、私{わたし}は走{はし}った。"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "앞의 말에서 연상되는 이야기가 이어져야 합니다. 나머지는 앞뒤 연결이 없거나 이유를 말하는 문장이 되어 어색합니다.",
+     "id": "JP-N3-67-Q3"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「名物{めいぶつ}」의 뜻으로 알맞은 것은?",
+     "options": [
+      "그 지역의 대표적인 음식이나 물건",
+      "오래된 건물",
+      "새로 생긴 가게",
+      "유명한 사람"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "名物 는 그 지역을 대표하는 음식이나 물건을 말합니다.",
+     "id": "JP-N3-67-Q4"
+    },
+    {
+     "type": "typing",
+     "prompt_ko": "「連想{れんそう}」를 로마자로 입력하세요.",
+     "answer_text": "rensou",
+     "accepted_answers": [
+      "rensou",
+      "renso"
+     ],
+     "explanation_ko": "連想 → れんそう(rensou), ‘연상’입니다.",
+     "id": "JP-N3-67-Q5"
+    },
+    {
+     "type": "typing",
+     "prompt_ko": "「花火{はなび}」를 로마자로 입력하세요.",
+     "answer_text": "hanabi",
+     "accepted_answers": [
+      "hanabi"
+     ],
+     "explanation_ko": "花火 → はなび(hanabi), ‘불꽃놀이’입니다.",
+     "id": "JP-N3-67-Q6"
+    }
+   ],
+   "review_offsets_days": [
+    1,
+    3,
+    7,
+    14,
+    30
+   ],
+   "source_refs": [
+    "JLPT_LEVELS",
+    "TADOKU"
+   ],
+   "content_status": "draft",
+   "schema_validation": "passed",
+   "editor_note_ko": "AI 초안: 자동 형식 검사만 통과, 언어 교육자 검수 전. 단계 구분은 사이트 자체 기준이며 JLPT 공식 목록이 아님."
   }
  ]
 }
