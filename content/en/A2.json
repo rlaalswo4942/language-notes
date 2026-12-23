@@ -13223,6 +13223,205 @@
     "version": 1,
     "last_revised": "2026-12-23"
    }
+  },
+  {
+   "id": "A2-068",
+   "level": "A2",
+   "track": "general",
+   "day": 68,
+   "title_ko": "say / tell / speak / talk: 비슷한 ‘말하다’ 구별하기",
+   "objective_ko": "say, tell, speak, talk 의 쓰임을 구별해서 알맞은 동사를 고른다.",
+   "reference_sources": [
+    {
+     "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2",
+     "publisher": "British Council",
+     "supports": "문법 학습 주제",
+     "checked_at": "2026-12-24"
+    }
+   ],
+   "grammar": {
+    "explanation_ko": "한국어로는 모두 ‘말하다’이지만 영어에서는 뒤에 오는 말이 다릅니다. ① say + 말한 내용: She said hello. / He said that he was tired. 듣는 사람을 쓸 때는 say to + 사람: She said hello to the teacher. ② tell + 사람 + 내용: Tell me the truth. / He told us a story. tell 은 사람이 바로 뒤에 옵니다. tell a joke(농담하다), tell the truth(사실대로 말하다)처럼 짝으로도 씁니다. ③ speak: 언어를 할 줄 안다 — She speaks Spanish. / 전화에서 ‘~와 통화하다’ — Can I speak to Ms. Park? ④ talk: 서로 이야기를 나누다 — talk to / talk with + 사람, talk about + 주제: We talked about the news. ⑤ 전하는 말: He said that he was busy. = He told me that he was busy.",
+    "common_mistake_ko": "He said me the truth.(X) → He told me the truth.(O) / He told that he was late.(X: 듣는 사람이 빠짐) → He said that he was late. / He told me that he was late.(O) / We talked the problem.(X) → We talked about the problem.(O) / She tells Korean.(X) → She speaks Korean.(O)"
+   },
+   "vocabulary": [
+    {
+     "word": "joke",
+     "part_of_speech": "명사",
+     "meaning_ko": "농담",
+     "example_en": "He told a joke, and everyone laughed.",
+     "example_ko": "그가 농담을 하자 모두 웃었어요."
+    },
+    {
+     "word": "truth",
+     "part_of_speech": "명사",
+     "meaning_ko": "사실, 진실",
+     "example_en": "Please tell me the truth.",
+     "example_ko": "제게 사실대로 말해 주세요."
+    },
+    {
+     "word": "story",
+     "part_of_speech": "명사",
+     "meaning_ko": "이야기",
+     "example_en": "My grandfather tells us funny stories.",
+     "example_ko": "할아버지는 우리에게 재미있는 이야기를 들려주세요."
+    },
+    {
+     "word": "news",
+     "part_of_speech": "명사",
+     "meaning_ko": "소식, 뉴스",
+     "example_en": "We talked about the news for an hour.",
+     "example_ko": "우리는 한 시간 동안 그 소식에 대해 이야기했어요."
+    },
+    {
+     "word": "topic",
+     "part_of_speech": "명사",
+     "meaning_ko": "주제",
+     "example_en": "What is the topic of today's lesson?",
+     "example_ko": "오늘 수업의 주제가 뭐예요?"
+    },
+    {
+     "word": "sentence",
+     "part_of_speech": "명사",
+     "meaning_ko": "문장",
+     "example_en": "Please say the sentence again.",
+     "example_ko": "그 문장을 다시 말해 주세요."
+    }
+   ],
+   "examples": [
+    {
+     "en": "She said hello to the teacher.",
+     "ko": "그녀는 선생님께 인사했어요."
+    },
+    {
+     "en": "He said that he was tired.",
+     "ko": "그는 피곤하다고 말했어요."
+    },
+    {
+     "en": "Please tell me the truth.",
+     "ko": "제게 사실대로 말해 주세요."
+    },
+    {
+     "en": "My grandfather tells us funny stories.",
+     "ko": "할아버지는 우리에게 재미있는 이야기를 들려주세요."
+    },
+    {
+     "en": "Do you speak Spanish?",
+     "ko": "스페인어를 할 줄 아세요?"
+    },
+    {
+     "en": "Can I speak to Ms. Park, please?",
+     "ko": "박 선생님과 통화할 수 있을까요?"
+    },
+    {
+     "en": "We talked about the news for an hour.",
+     "ko": "우리는 한 시간 동안 그 소식에 대해 이야기했어요."
+    },
+    {
+     "en": "I often talk with my neighbor after dinner.",
+     "ko": "저는 저녁 식사 후에 이웃과 자주 이야기해요."
+    },
+    {
+     "en": "He told a joke, and everyone laughed.",
+     "ko": "그가 농담을 하자 모두 웃었어요."
+    },
+    {
+     "en": "She told me that she was busy.",
+     "ko": "그녀는 바쁘다고 제게 말했어요."
+    }
+   ],
+   "questions": [
+    {
+     "type": "single_choice",
+     "stem": "빈칸에 알맞은 말을 고르세요: He ___ me a funny joke yesterday.",
+     "choices": [
+      "told",
+      "said",
+      "spoke",
+      "talked"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "tell + 사람 + 내용 입니다: told me a joke. say 와 speak 와 talk 는 바로 뒤에 사람이 오는 형태로 쓰지 않습니다.",
+     "error_tag": "tell-person",
+     "id": "A2-068-Q1"
+    },
+    {
+     "type": "single_choice",
+     "stem": "빈칸에 알맞은 말을 고르세요: She ___ Japanese and English.",
+     "choices": [
+      "speaks",
+      "says",
+      "tells",
+      "talks"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "언어를 할 줄 안다고 할 때는 speak 를 씁니다.",
+     "error_tag": "speak-language",
+     "id": "A2-068-Q2"
+    },
+    {
+     "type": "single_choice",
+     "stem": "올바른 문장은 무엇인가요?",
+     "choices": [
+      "We talked about the trip.",
+      "We talked the trip.",
+      "We told about the trip.",
+      "We said about the trip."
+     ],
+     "answer_index": 0,
+     "explanation_ko": "주제에 대해 이야기할 때는 talk about 입니다.",
+     "error_tag": "talk-about",
+     "id": "A2-068-Q3"
+    },
+    {
+     "type": "single_choice",
+     "stem": "빈칸에 알맞은 말을 고르세요: He ___ that he was late.",
+     "choices": [
+      "said",
+      "told",
+      "spoke",
+      "talked"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "듣는 사람 없이 내용을 바로 전할 때는 said that 입니다. told 는 told me that 처럼 사람이 필요합니다.",
+     "error_tag": "say-that",
+     "id": "A2-068-Q4"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 알맞은 한 단어를 쓰세요 (t로 시작): Please ___ me the truth. (말해 주다)",
+     "answer_text": "tell",
+     "accepted_answers": [
+      "tell"
+     ],
+     "explanation_ko": "tell + 사람 + 내용: tell me the truth.",
+     "error_tag": "tell-truth",
+     "id": "A2-068-Q5"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 알맞은 한 단어를 과거형으로 쓰세요 (t로 시작): We ___ about music for an hour. (이야기했다)",
+     "answer_text": "talked",
+     "accepted_answers": [
+      "talked"
+     ],
+     "explanation_ko": "주제에 대해 이야기를 나눈 것이므로 talk 의 과거형 talked 입니다.",
+     "error_tag": "talk-past",
+     "id": "A2-068-Q6"
+    }
+   ],
+   "output_task": {
+    "prompt_ko": "say, tell, speak, talk 중 두 개를 골라 각각 한 문장씩 영어로 써 보세요.",
+    "example_answer_en": "I speak Korean and English. My friend told me a funny story.",
+    "note_ko": "예시 정답만 가능한 것은 아닙니다."
+   },
+   "publish_date": "2026-12-24",
+   "estimated_minutes": 15,
+   "content_kind": "original_practice",
+   "review_status": "draft",
+   "revision": {
+    "version": 1,
+    "last_revised": "2026-12-24"
+   }
   }
  ]
 }

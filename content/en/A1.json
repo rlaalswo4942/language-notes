@@ -13459,6 +13459,205 @@
     "version": 1,
     "last_revised": "2026-12-23"
    }
+  },
+  {
+   "id": "A1-069",
+   "level": "A1",
+   "track": "foundation",
+   "day": 69,
+   "title_ko": "give / send / show + 사람 + 사물: 누구에게 무엇을 주는지 말하기",
+   "objective_ko": "give, send, show 뒤에 ‘받는 사람’과 ‘주는 것’을 이어 써서 누구에게 무엇을 주는지 말한다.",
+   "reference_sources": [
+    {
+     "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2",
+     "publisher": "British Council",
+     "supports": "문법 학습 주제",
+     "checked_at": "2026-12-24"
+    }
+   ],
+   "grammar": {
+    "explanation_ko": "give(주다), send(보내다), show(보여 주다)는 ‘누구에게’와 ‘무엇을’을 함께 말할 때가 많습니다. ① 동사 + 사람 + 사물: I gave her a book. (나는 그녀에게 책을 줬어요.) / Please send me an email. ② 동사 + 사물 + to + 사람: I gave a book to her. / He sent a postcard to his grandmother. 두 형태는 뜻이 같습니다. ③ 사물이 it / them 처럼 대명사이면 to 를 쓰는 형태가 자연스럽습니다: I gave it to him. ④ 사람 자리에는 me / you / him / her / us / them 같은 목적격 대명사를 씁니다. ⑤ 사람을 먼저 쓸 때는 to 를 붙이지 않습니다: give her a book (O).",
+    "common_mistake_ko": "I gave to her a book.(X) → I gave her a book. 또는 I gave a book to her.(O) / She sent a postcard me.(X: 사람이 먼저 오거나 to 가 필요) → She sent me a postcard. / I gave she a present.(X: 목적격) → I gave her a present. / He showed me to the map.(X) → He showed me the map.(O)"
+   },
+   "vocabulary": [
+    {
+     "word": "give",
+     "part_of_speech": "동사",
+     "meaning_ko": "주다",
+     "example_en": "Please give me a glass of water.",
+     "example_ko": "물 한 잔 주세요."
+    },
+    {
+     "word": "send",
+     "part_of_speech": "동사",
+     "meaning_ko": "보내다",
+     "example_en": "I send my parents a message every day.",
+     "example_ko": "저는 매일 부모님께 메시지를 보내요."
+    },
+    {
+     "word": "postcard",
+     "part_of_speech": "명사",
+     "meaning_ko": "엽서",
+     "example_en": "She sent me a postcard from Jeju.",
+     "example_ko": "그녀는 제주에서 저에게 엽서를 보냈어요."
+    },
+    {
+     "word": "letter",
+     "part_of_speech": "명사",
+     "meaning_ko": "편지",
+     "example_en": "He wrote a long letter to his friend.",
+     "example_ko": "그는 친구에게 긴 편지를 썼어요."
+    },
+    {
+     "word": "photo",
+     "part_of_speech": "명사",
+     "meaning_ko": "사진",
+     "example_en": "I took this photo at the lake.",
+     "example_ko": "저는 이 사진을 호수에서 찍었어요."
+    },
+    {
+     "word": "present",
+     "part_of_speech": "명사",
+     "meaning_ko": "선물",
+     "example_en": "This is a present for you.",
+     "example_ko": "이것은 당신을 위한 선물이에요."
+    }
+   ],
+   "examples": [
+    {
+     "en": "I gave my sister a book.",
+     "ko": "저는 여동생에게 책을 줬어요."
+    },
+    {
+     "en": "She gives her dog some water every morning.",
+     "ko": "그녀는 매일 아침 강아지에게 물을 줘요."
+    },
+    {
+     "en": "Please send me an email.",
+     "ko": "제게 이메일을 보내 주세요."
+    },
+    {
+     "en": "He sent a postcard to his grandmother.",
+     "ko": "그는 할머니께 엽서를 보냈어요."
+    },
+    {
+     "en": "Can you show me the map?",
+     "ko": "지도를 보여 주실 수 있나요?"
+    },
+    {
+     "en": "I gave it to him yesterday.",
+     "ko": "저는 어제 그것을 그에게 줬어요."
+    },
+    {
+     "en": "They show us the photos.",
+     "ko": "그들은 우리에게 사진들을 보여 줘요."
+    },
+    {
+     "en": "My teacher gave us homework.",
+     "ko": "선생님이 우리에게 숙제를 내 주셨어요."
+    },
+    {
+     "en": "Send the letter to Mr. Kim.",
+     "ko": "그 편지를 김 선생님께 보내 주세요."
+    },
+    {
+     "en": "Don't give him the key.",
+     "ko": "그에게 열쇠를 주지 마세요."
+    }
+   ],
+   "questions": [
+    {
+     "type": "single_choice",
+     "stem": "빈칸에 알맞은 말을 고르세요: I gave ___ a present. (그녀에게)",
+     "choices": [
+      "her",
+      "she",
+      "hers",
+      "to she"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "사람 자리에는 목적격 her 를 씁니다. she 는 주격, hers 는 ‘그녀의 것’, to she 는 틀린 형태입니다.",
+     "error_tag": "object-pronoun",
+     "id": "A1-069-Q1"
+    },
+    {
+     "type": "single_choice",
+     "stem": "올바른 문장은 무엇인가요?",
+     "choices": [
+      "She sent me a postcard.",
+      "She sent a me postcard.",
+      "She sent me to a postcard.",
+      "She sent a postcard me."
+     ],
+     "answer_index": 0,
+     "explanation_ko": "send + 사람 + 사물 순서입니다: sent me a postcard. 나머지는 어순이 틀리거나 뜻이 달라집니다.",
+     "error_tag": "word-order",
+     "id": "A1-069-Q2"
+    },
+    {
+     "type": "single_choice",
+     "stem": "빈칸에 알맞은 말을 고르세요: I gave the book ___ my brother.",
+     "choices": [
+      "to",
+      "at",
+      "in",
+      "of"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "사물을 먼저 쓰면 받는 사람 앞에 to 를 씁니다: gave the book to my brother.",
+     "error_tag": "give-to",
+     "id": "A1-069-Q3"
+    },
+    {
+     "type": "single_choice",
+     "stem": "‘My teacher gave us homework.’ 의 뜻은 무엇인가요?",
+     "choices": [
+      "선생님이 우리에게 숙제를 내 주셨어요.",
+      "우리가 선생님께 숙제를 냈어요.",
+      "선생님이 우리 숙제를 가져가셨어요.",
+      "우리는 선생님께 선물을 드렸어요."
+     ],
+     "answer_index": 0,
+     "explanation_ko": "gave + us + homework 는 ‘우리에게 숙제를 주었다’, 즉 숙제를 내 주셨다는 뜻입니다.",
+     "error_tag": "give-meaning",
+     "id": "A1-069-Q4"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 알맞은 한 단어를 쓰세요: Please send ___ an email. (저에게)",
+     "answer_text": "me",
+     "accepted_answers": [
+      "me"
+     ],
+     "explanation_ko": "‘저에게’는 목적격 me 입니다: send me an email.",
+     "error_tag": "object-me",
+     "id": "A1-069-Q5"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 알맞은 한 단어를 쓰세요: He showed the photos ___ us. (우리에게)",
+     "answer_text": "to",
+     "accepted_answers": [
+      "to"
+     ],
+     "explanation_ko": "사물(the photos)을 먼저 쓰면 받는 사람 앞에 to 를 씁니다.",
+     "error_tag": "show-to",
+     "id": "A1-069-Q6"
+    }
+   ],
+   "output_task": {
+    "prompt_ko": "친구나 가족에게 준 것이나 보낸 것을 give 또는 send 를 써서 한 문장으로 써 보세요.",
+    "example_answer_en": "I gave my friend a book.",
+    "note_ko": "예시 정답만 가능한 것은 아닙니다."
+   },
+   "publish_date": "2026-12-24",
+   "estimated_minutes": 15,
+   "content_kind": "original_practice",
+   "review_status": "draft",
+   "revision": {
+    "version": 1,
+    "last_revised": "2026-12-24"
+   }
   }
  ]
 }

@@ -11931,6 +11931,201 @@
     "version": 1,
     "last_revised": "2026-12-23"
    }
+  },
+  {
+   "id": "TOEFL-062",
+   "level": "TOEFL",
+   "track": "toefl",
+   "day": 62,
+   "title_ko": "TOEFL 2026 Listen and Choose a Response 5: 불만 제기·허락 요청·도움 제안에 알맞은 응답 고르기",
+   "objective_ko": "불만을 말하는 사람, 허락을 구하는 사람, 도움을 제안하는 사람, 선택을 망설이는 사람에게 가장 자연스럽게 이어지는 응답을 고른다.",
+   "reference_sources": [
+    {
+     "url": "https://www.ets.org/content/ets-org/language-master/ko/home/toefl/test-takers/ibt/about/content.html",
+     "publisher": "ETS",
+     "supports": "2026 형식 유형명",
+     "checked_at": "2026-12-24"
+    }
+   ],
+   "grammar": {
+    "explanation_ko": "Listen and Choose a Response는 2026-01-21 이후 TOEFL iBT Listening에 포함된 유형명입니다(비공식 자체 연습이며 점수를 예측하지 않습니다). 들은 말에 가장 자연스럽게 이어지는 응답을 고릅니다. ① 불만·문제 제기(The printer is out of paper again.): I'll let ... know. / I'm sorry about that. 처럼 조치를 약속하거나 공감하는 응답이 알맞습니다. ② 허락 요청(Is it okay if I ...?): Sure, just ... 처럼 허락과 조건을 말합니다. ③ 도움 제안(Do you need a hand?): Thanks, that would be great. / No, I can manage, thanks. 로 받아들이거나 사양합니다. ④ 망설임(I can't decide whether ...): 판단 기준을 알려 주는 조언이 이어집니다. 풀이는 말한 사람의 의도(불만·부탁·제안·고민)를 먼저 파악하고, 질문과 단어만 겹치는 보기를 지우는 순서입니다. 이 연습은 글로 제시하지만 실제 시험에서는 음성으로 듣습니다.",
+    "common_mistake_ko": "질문과 같은 단어만 들어 있는 보기를 고르는 실수 / Is it okay if I borrow your notes?에 Yes, I borrowed a pen.(X, 허락 요청에 대한 답이 아님) / 도움 제안에 사물의 재료를 설명하는 응답(X) / I'll let the librarian to know(X) → I'll let the librarian know (let + 목적어 + 동사원형)"
+   },
+   "vocabulary": [
+    {
+     "word": "complaint",
+     "part_of_speech": "명사",
+     "meaning_ko": "불만, 항의",
+     "example_en": "I'd like to make a complaint about the noise.",
+     "example_ko": "소음에 대해 항의하고 싶어요."
+    },
+    {
+     "word": "permission",
+     "part_of_speech": "명사",
+     "meaning_ko": "허락",
+     "example_en": "You need permission to use this room.",
+     "example_ko": "이 방을 쓰려면 허락이 필요해요."
+    },
+    {
+     "word": "borrow",
+     "part_of_speech": "동사",
+     "meaning_ko": "빌리다",
+     "example_en": "Can I borrow your pen for a minute?",
+     "example_ko": "펜 좀 잠깐 빌려도 될까요?"
+    },
+    {
+     "word": "offer",
+     "part_of_speech": "동사",
+     "meaning_ko": "제안하다, 해 주겠다고 하다",
+     "example_en": "He offered to carry my bag.",
+     "example_ko": "그가 내 가방을 들어 주겠다고 했어요."
+    },
+    {
+     "word": "undecided",
+     "part_of_speech": "형용사",
+     "meaning_ko": "결정하지 못한",
+     "example_en": "I'm still undecided about my major.",
+     "example_ko": "저는 아직 전공을 정하지 못했어요."
+    },
+    {
+     "word": "suit",
+     "part_of_speech": "동사",
+     "meaning_ko": "(~에게) 맞다, 어울리다",
+     "example_en": "The afternoon section might suit you better.",
+     "example_ko": "오후 반이 너에게 더 잘 맞을 수도 있어."
+    }
+   ],
+   "examples": [
+    {
+     "en": "A: The printer in the library is out of paper again. B: I'll let the librarian know right away.",
+     "ko": "A: 도서관 프린터에 또 종이가 떨어졌어요. B: 제가 바로 사서에게 알릴게요."
+    },
+    {
+     "en": "A: Is it okay if I borrow your notes for the weekend? B: Sure, just give them back on Monday.",
+     "ko": "A: 주말 동안 필기를 빌려도 될까요? B: 그럼요, 월요일에만 돌려주세요."
+    },
+    {
+     "en": "A: Do you need a hand carrying those boxes? B: Thanks, that would be great.",
+     "ko": "A: 그 상자들 나르는 거 도와 드릴까요? B: 고마워요, 그러면 좋겠어요."
+    },
+    {
+     "en": "A: I can't decide whether to take the morning or the afternoon section. B: If you work in the afternoon, the morning section might suit you better.",
+     "ko": "A: 오전 반을 들을지 오후 반을 들을지 못 정하겠어요. B: 오후에 일한다면 오전 반이 더 맞을 수도 있어요."
+    },
+    {
+     "en": "A: Do you need a hand with the bags? B: No, I can manage, thanks.",
+     "ko": "A: 가방 드는 거 도와 드릴까요? B: 아니에요, 혼자 할 수 있어요. 고마워요."
+    },
+    {
+     "en": "A: The heating in my room isn't working. B: I'm sorry about that. I'll send someone to check it today.",
+     "ko": "A: 제 방 난방이 안 돼요. B: 불편을 드려 죄송해요. 오늘 확인할 사람을 보낼게요."
+    },
+    {
+     "en": "A: Would it be all right if I left early today? B: Of course, as long as you finish the report.",
+     "ko": "A: 오늘 일찍 가도 괜찮을까요? B: 물론이죠, 보고서만 끝내면요."
+    },
+    {
+     "en": "A: Can I use this seat? B: Go ahead. Nobody is sitting there.",
+     "ko": "A: 이 자리 써도 될까요? B: 그러세요. 앉은 사람 없어요."
+    },
+    {
+     "en": "A: I'm undecided about which elective to choose. B: Maybe look at the schedules first and see which fits.",
+     "ko": "A: 어떤 선택 과목을 고를지 정하지 못했어요. B: 먼저 시간표를 보고 어느 쪽이 맞는지 확인해 보세요."
+    }
+   ],
+   "questions": [
+    {
+     "type": "single_choice",
+     "stem": "The printer in the library is out of paper again.",
+     "choices": [
+      "I'll let the librarian know right away.",
+      "I printed my essay yesterday.",
+      "Yes, the library is open until nine.",
+      "I prefer reading paper books."
+     ],
+     "answer_index": 0,
+     "explanation_ko": "불만·문제 제기에는 조치를 약속하는 응답이 자연스럽습니다.",
+     "error_tag": "response-complaint",
+     "id": "TOEFL-062-Q1"
+    },
+    {
+     "type": "single_choice",
+     "stem": "Is it okay if I borrow your notes for the weekend?",
+     "choices": [
+      "Sure, just give them back on Monday.",
+      "Yes, I borrowed a pen yesterday.",
+      "The weekend starts on Saturday.",
+      "I took notes in the morning."
+     ],
+     "answer_index": 0,
+     "explanation_ko": "허락 요청에는 허락과 조건(월요일에 돌려주기)을 말하는 응답이 알맞습니다.",
+     "error_tag": "response-permission",
+     "id": "TOEFL-062-Q2"
+    },
+    {
+     "type": "single_choice",
+     "stem": "Do you need a hand carrying those boxes?",
+     "choices": [
+      "Thanks, that would be great.",
+      "They are made of cardboard.",
+      "I carried them yesterday.",
+      "The boxes are in the hallway."
+     ],
+     "answer_index": 0,
+     "explanation_ko": "도움 제안은 고맙다고 받아들이거나 사양하는 말로 답합니다. 나머지는 상자에 대한 설명일 뿐 제안에 대한 응답이 아닙니다.",
+     "error_tag": "response-offer",
+     "id": "TOEFL-062-Q3"
+    },
+    {
+     "type": "single_choice",
+     "stem": "I can't decide whether to take the morning or the afternoon section of the class.",
+     "choices": [
+      "If you work in the afternoon, the morning section might suit you better.",
+      "Yes, I took the class last year.",
+      "The sections are printed on page twelve.",
+      "I decided yesterday afternoon."
+     ],
+     "answer_index": 0,
+     "explanation_ko": "망설이는 사람에게는 판단 기준을 알려 주는 조언이 자연스럽습니다.",
+     "error_tag": "response-undecided",
+     "id": "TOEFL-062-Q4"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 알맞은 한 단어를 쓰세요: The printer is out of paper again. — I'll ___ the librarian know right away.",
+     "answer_text": "let",
+     "accepted_answers": [
+      "let"
+     ],
+     "explanation_ko": "let + 목적어 + 동사원형 (let the librarian know)으로 ‘알려 주다’입니다.",
+     "error_tag": "response-typing-let",
+     "id": "TOEFL-062-Q5"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 알맞은 한 단어를 쓰세요: Is it okay if I borrow your notes? — Sure, just give them ___ on Monday.",
+     "answer_text": "back",
+     "accepted_answers": [
+      "back"
+     ],
+     "explanation_ko": "give ... back 은 ‘돌려주다’입니다.",
+     "error_tag": "response-typing-back",
+     "id": "TOEFL-062-Q6"
+    }
+   ],
+   "output_task": {
+    "prompt_ko": "친구가 \"Is it okay if I borrow your umbrella?\" 라고 물었을 때, 허락하고 조건을 붙이는 응답을 한두 문장으로 써 보세요.",
+    "example_answer_en": "Sure, go ahead. Just bring it back tomorrow, because I'll need it on Friday.",
+    "note_ko": "예시 정답만 가능한 것은 아닙니다."
+   },
+   "publish_date": "2026-12-24",
+   "estimated_minutes": 15,
+   "content_kind": "original_practice",
+   "review_status": "draft",
+   "revision": {
+    "version": 1,
+    "last_revised": "2026-12-24"
+   }
   }
  ]
 }

@@ -14983,6 +14983,233 @@
    "content_status": "draft",
    "schema_validation": "passed",
    "editor_note_ko": "AI 초안: 자동 형식 검사만 통과, 언어 교육자 검수 전. 단계 구분은 사이트 자체 기준이며 JLPT 공식 목록이 아님."
+  },
+  {
+   "id": "JP-N5-69",
+   "day_index": 69,
+   "week_index": 10,
+   "level": "N5",
+   "unit_id": "N5-W10",
+   "lesson_type": "practice",
+   "title_ko": "적용: 친구 생일 파티에 다녀온 날 이야기 읽기",
+   "objective_ko": "10주차에 배운 문형(〜ても いいです・〜ては いけません・〜ながら・〜くて/〜で・〜てから・〜に あげます/もらいます)이 들어 있는 짧은 이야기를 읽고 내용을 확인한다.",
+   "estimated_minutes": 15,
+   "prerequisite_lesson_ids": [
+    "JP-N5-68"
+   ],
+   "explanation_ko": "이번 주에 배운 문형을 친구 생일 파티에 다녀온 하루 이야기로 복습합니다. 〜ても いいです 는 허락(写真{しゃしん}を 撮{と}っても いいですか)을, 〜ては いけません 은 금지(部屋{へや}の 中{なか}で 運動{うんどう}しては いけません)를 말합니다. 〜ながら 는 두 동작을 동시에(地図{ちず}を 見{み}ながら 歩{ある}きました), 〜てから 는 ‘~한 뒤에’(手{て}を 洗{あら}ってから 食{た}べました)를 나타냅니다. い형용사는 〜くて(広{ひろ}くて)、な형용사는 〜で(にぎやかで)로 이어 말하고, あげます 는 주는 쪽, もらいます 는 받는 쪽이 주어입니다.",
+   "usage_notes": [
+    "〜ても いいです: 허락 / 〜ては いけません: 금지",
+    "〜ながら: 동시에 두 동작 (ます형 어간 + ながら)",
+    "〜てから: ~한 뒤에",
+    "い형용사 〜くて・な형용사 〜で: 형용사 잇기",
+    "あげます: 주다 / もらいます: 받다 (받는 사람·주는 사람은 に)"
+   ],
+   "common_mistakes": [
+    "写真{しゃしん}を 撮{と}っては いいですか(X) → 撮{と}っても いいですか(O) — 허락을 구할 때는 〜ても",
+    "広{ひろ}いで にぎやかでした(X) → 広{ひろ}くて にぎやかでした(O) — い형용사는 い를 く로 바꿔 て",
+    "友達{ともだち}に 絵{え}を もらいました 를 ‘친구에게 그림을 줬다’로 읽는다(X) → もらいます 는 ‘받다’"
+   ],
+   "new_items": [
+    {
+     "kind": "word",
+     "text": "絵{え}",
+     "reading_kana": "え",
+     "reading_romanized": "e",
+     "meaning_ko": "그림",
+     "part_of_speech": "명사",
+     "id": "w-JP-N5-69-01"
+    },
+    {
+     "kind": "word",
+     "text": "地図{ちず}",
+     "reading_kana": "ちず",
+     "reading_romanized": "chizu",
+     "meaning_ko": "지도",
+     "part_of_speech": "명사",
+     "id": "w-JP-N5-69-02"
+    },
+    {
+     "kind": "word",
+     "text": "運動{うんどう}",
+     "reading_kana": "うんどう",
+     "reading_romanized": "undou",
+     "meaning_ko": "운동",
+     "part_of_speech": "명사・する동사",
+     "id": "w-JP-N5-69-03"
+    },
+    {
+     "kind": "word",
+     "text": "暗{くら}い",
+     "reading_kana": "くらい",
+     "reading_romanized": "kurai",
+     "meaning_ko": "어둡다",
+     "part_of_speech": "い형용사",
+     "id": "w-JP-N5-69-04"
+    },
+    {
+     "kind": "word",
+     "text": "にぎやか",
+     "reading_kana": "にぎやか",
+     "reading_romanized": "nigiyaka",
+     "meaning_ko": "북적거림, 활기참",
+     "part_of_speech": "な형용사",
+     "id": "w-JP-N5-69-05"
+    },
+    {
+     "kind": "word",
+     "text": "笑{わら}います",
+     "reading_kana": "わらいます",
+     "reading_romanized": "waraimasu",
+     "meaning_ko": "웃다",
+     "part_of_speech": "동사",
+     "id": "w-JP-N5-69-06"
+    }
+   ],
+   "examples": [
+    {
+     "japanese": "昨日{きのう}は 友達{ともだち}の 誕生日{たんじょうび}でした。",
+     "meaning_ko": "어제는 친구의 생일이었어요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "私{わたし}は 友達{ともだち}に 絵{え}を あげました。",
+     "meaning_ko": "저는 친구에게 그림을 줬어요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "地図{ちず}を 見{み}ながら、駅{えき}から 友達{ともだち}の 家{いえ}まで 歩{ある}きました。",
+     "meaning_ko": "지도를 보면서 역에서 친구 집까지 걸었어요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "友達{ともだち}の 家{いえ}は 広{ひろ}くて、にぎやかでした。",
+     "meaning_ko": "친구 집은 넓고 북적북적했어요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "手{て}を 洗{あら}ってから、ケーキを 食{た}べました。",
+     "meaning_ko": "손을 씻은 뒤에 케이크를 먹었어요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "音楽{おんがく}を 聞{き}きながら、友達{ともだち}と 笑{わら}いました。",
+     "meaning_ko": "음악을 들으면서 친구와 웃었어요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "「写真{しゃしん}を 撮{と}っても いいですか。」「はい、いいですよ。」",
+     "meaning_ko": "“사진을 찍어도 돼요?” “네, 괜찮아요.”",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "部屋{へや}の 中{なか}で 運動{うんどう}しては いけません。",
+     "meaning_ko": "방 안에서 운동하면 안 돼요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "友達{ともだち}から 写真{しゃしん}を もらいました。",
+     "meaning_ko": "친구에게서 사진을 받았어요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "夜{よる}は 暗{くら}いですから、早{はや}く 帰{かえ}りました。",
+     "meaning_ko": "밤은 어두우니까 일찍 돌아갔어요.",
+     "explanation_ko": ""
+    }
+   ],
+   "exercises": [
+    {
+     "type": "single_choice",
+     "prompt_ko": "「地図{ちず}を 見{み}（　）、歩{ある}きました。」 (보면서) ( )에 알맞은 것은?",
+     "options": [
+      "ながら",
+      "てから",
+      "ても",
+      "ては"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "두 동작을 동시에 할 때는 〜ながら 입니다: 見ながら 歩きました(보면서 걸었어요).",
+     "id": "JP-N5-69-Q1"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「手{て}を 洗{あら}って（　）、ケーキを 食{た}べました。」 (씻은 뒤에) ( )에 알맞은 것은?",
+     "options": [
+      "から",
+      "ながら",
+      "ても",
+      "ては"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "‘~한 뒤에’는 〜てから 입니다: 洗ってから 食べました.",
+     "id": "JP-N5-69-Q2"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「部屋{へや}の 中{なか}で 運動{うんどう}しては いけません」의 뜻으로 알맞은 것은?",
+     "options": [
+      "방 안에서 운동하면 안 돼요.",
+      "방 안에서 운동해도 돼요.",
+      "방 안에서 운동하고 싶어요.",
+      "방 안에서 운동했어요."
+     ],
+     "answer_index": 0,
+     "explanation_ko": "〜ては いけません 은 금지입니다. 허락은 〜ても いいです 입니다.",
+     "id": "JP-N5-69-Q3"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「私{わたし}は 友達{ともだち}に 絵{え}を あげました」 그림을 받은 사람은 누구인가요?",
+     "options": [
+      "友達{ともだち}",
+      "私{わたし}",
+      "先生{せんせい}",
+      "絵{え}"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "あげます 는 주는 사람이 주어이고, に 앞의 사람이 받는 사람입니다. 私が 友達に 줬으므로 받은 사람은 友達입니다.",
+     "id": "JP-N5-69-Q4"
+    },
+    {
+     "type": "typing",
+     "prompt_ko": "「地図{ちず}」를 로마자로 입력하세요.",
+     "answer_text": "chizu",
+     "accepted_answers": [
+      "chizu",
+      "tizu"
+     ],
+     "explanation_ko": "地図 → ちず(chizu), ‘지도’입니다.",
+     "id": "JP-N5-69-Q5"
+    },
+    {
+     "type": "typing",
+     "prompt_ko": "「運動{うんどう}」을 로마자로 입력하세요.",
+     "answer_text": "undou",
+     "accepted_answers": [
+      "undou",
+      "undo",
+      "unndou",
+      "unndo"
+     ],
+     "explanation_ko": "運動 → うんどう(undou), ‘운동’입니다.",
+     "id": "JP-N5-69-Q6"
+    }
+   ],
+   "review_offsets_days": [
+    1,
+    3,
+    7,
+    14,
+    30
+   ],
+   "source_refs": [
+    "JF_IRODORI",
+    "JLPT_LEVELS"
+   ],
+   "content_status": "draft",
+   "schema_validation": "passed",
+   "editor_note_ko": "AI 초안: 자동 형식 검사만 통과, 언어 교육자 검수 전. 단계 구분은 사이트 자체 기준이며 JLPT 공식 목록이 아님."
   }
  ]
 }

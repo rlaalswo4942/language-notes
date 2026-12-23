@@ -11946,6 +11946,206 @@
     "version": 1,
     "last_revised": "2026-12-23"
    }
+  },
+  {
+   "id": "TOEIC-062",
+   "level": "TOEIC",
+   "track": "toeic",
+   "day": 62,
+   "title_ko": "TOEIC Part 7: 문장 삽입 위치 찾기(In which of the positions marked [1], [2], [3], [4] ...)",
+   "objective_ko": "지문 속 [1]~[4] 표시 중 주어진 문장이 들어갈 위치를 대명사·연결어·앞뒤 내용의 흐름으로 찾고, 같은 지문의 목적·세부 정보 문제도 푼다.",
+   "reference_sources": [
+    {
+     "url": "https://www.ets.org/toeic/about/listening-reading.html",
+     "publisher": "ETS",
+     "supports": "공식 시험 형식",
+     "checked_at": "2026-12-24"
+    }
+   ],
+   "grammar": {
+    "explanation_ko": "TOEIC L&R Part 7(공식 형식명)에는 지문의 [1]~[4] 표시 중 주어진 문장이 가장 알맞게 들어갈 위치를 묻는 문제 유형이 있습니다(이 사이트의 지문은 새로 쓴 비공식 자체 연습이며 ETS 문항이 아닙니다). 풀이 순서는 ① 주어진 문장에서 단서를 찾습니다: 대명사(it, this, that, those), 정관사가 붙은 명사(the visitor lot), 연결어(However, For example, As a result). ② 그 단서가 가리키는 대상이 지문 어디에 먼저 나오는지 찾습니다. 지시 대상은 보통 앞 문장에 있습니다. ③ 연결어가 앞 문장과 논리적으로 이어지는지(반대·예·결과) 확인합니다. ④ 후보 위치에 넣어 읽고, 앞뒤 문장의 주제가 끊기지 않는지 확인합니다. 위치를 정한 뒤에는 나머지 문제도 같은 지문에서 날짜·장소·연락처 같은 세부 정보를 찾아 답합니다. 점수 예측과는 무관합니다.",
+    "common_mistake_ko": "단서(대명사·연결어)를 보지 않고 내용이 비슷한 위치만 고르는 실수 / However 가 앞 문장과 반대되는 내용을 이끄는지 확인하지 않는 실수 / the visitor lot 처럼 정관사가 붙은 명사가 지문에 처음 나오기 전의 위치를 고르는 실수 / 휴업 기간(March 10~14)과 다시 여는 날(March 17)을 혼동하는 실수"
+   },
+   "vocabulary": [
+    {
+     "word": "repave",
+     "part_of_speech": "동사",
+     "meaning_ko": "(도로·주차장을) 다시 포장하다",
+     "example_en": "The city will repave Main Street this summer.",
+     "example_ko": "시는 올여름에 메인가를 다시 포장할 것이다."
+    },
+    {
+     "word": "closure",
+     "part_of_speech": "명사",
+     "meaning_ko": "폐쇄, 휴업",
+     "example_en": "The closure of the lot begins on Monday.",
+     "example_ko": "주차장 폐쇄는 월요일에 시작된다."
+    },
+    {
+     "word": "vehicle",
+     "part_of_speech": "명사",
+     "meaning_ko": "차량",
+     "example_en": "No vehicles may enter the area during construction.",
+     "example_ko": "공사 중에는 어떤 차량도 이 구역에 들어갈 수 없습니다."
+    },
+    {
+     "word": "carpool",
+     "part_of_speech": "동사",
+     "meaning_ko": "승용차를 함께 타고 다니다",
+     "example_en": "Several employees carpool to save on fuel.",
+     "example_ko": "몇몇 직원은 연료비를 아끼려고 차를 함께 타고 다닌다."
+    },
+    {
+     "word": "extension",
+     "part_of_speech": "명사",
+     "meaning_ko": "(전화) 내선 번호",
+     "example_en": "Please call me at extension 204.",
+     "example_ko": "내선 204번으로 전화해 주세요."
+    },
+    {
+     "word": "reopen",
+     "part_of_speech": "동사",
+     "meaning_ko": "다시 문을 열다",
+     "example_en": "The cafeteria will reopen on Monday morning.",
+     "example_ko": "구내식당은 월요일 아침에 다시 문을 연다."
+    }
+   ],
+   "examples": [
+    {
+     "en": "The east parking lot will be repaved from March 10 to March 14.",
+     "ko": "동쪽 주차장은 3월 10일부터 3월 14일까지 재포장됩니다."
+    },
+    {
+     "en": "During this time, the lot will be closed to all vehicles.",
+     "ko": "이 기간에는 주차장에 모든 차량이 들어갈 수 없습니다."
+    },
+    {
+     "en": "Employees may use the visitor lot behind Building C.",
+     "ko": "직원들은 C동 뒤편의 방문객 주차장을 이용하셔도 됩니다."
+    },
+    {
+     "en": "Work is expected to finish on schedule.",
+     "ko": "공사는 일정대로 끝날 것으로 예상됩니다."
+    },
+    {
+     "en": "The lot will reopen on Monday, March 17.",
+     "ko": "주차장은 3월 17일 월요일에 다시 열립니다."
+    },
+    {
+     "en": "If you have questions, contact Dana Whitfield at extension 204.",
+     "ko": "질문이 있으시면 내선 204번으로 데이나 휘트필드에게 연락하세요."
+    },
+    {
+     "en": "However, the lobby will remain open during the work.",
+     "ko": "하지만 공사 중에도 로비는 계속 열려 있습니다."
+    },
+    {
+     "en": "Please carpool if you can, since parking will be limited.",
+     "ko": "주차가 제한되니 가능하면 차를 함께 타고 오세요."
+    },
+    {
+     "en": "For example, you may park on the street near the entrance.",
+     "ko": "예를 들어 입구 근처 도로에 주차하실 수 있습니다."
+    },
+    {
+     "en": "This notice applies to all employees who drive to work.",
+     "ko": "이 공지는 차로 출근하는 모든 직원에게 해당됩니다."
+    }
+   ],
+   "questions": [
+    {
+     "type": "single_choice",
+     "stem": "MEMO\n\nTo: All Employees\nFrom: Dana Whitfield, Facilities Manager\nDate: March 3\nSubject: East Parking Lot Closure\n\nThe east parking lot will be repaved from March 10 to March 14. During this time, the lot will be closed to all vehicles. Employees who normally park there may use the visitor lot behind Building C. Work is expected to finish on schedule, and the lot will reopen on Monday, March 17. If you have questions, contact Dana Whitfield at extension 204.\n\nWhat is the purpose of the memo?",
+     "choices": [
+      "To inform employees that a parking lot will be closed for repaving",
+      "To announce that a new visitor lot has opened",
+      "To ask employees to pay for parking",
+      "To invite employees to a carpool meeting"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "동쪽 주차장의 재포장 기간과 폐쇄, 대체 주차 방법을 알리는 공지입니다.",
+     "error_tag": "purpose-memo",
+     "id": "TOEIC-062-Q1"
+    },
+    {
+     "type": "single_choice",
+     "stem": "MEMO\n\nTo: All Employees\nFrom: Dana Whitfield, Facilities Manager\nDate: March 3\nSubject: East Parking Lot Closure\n\nThe east parking lot will be repaved from March 10 to March 14. During this time, the lot will be closed to all vehicles. Employees who normally park there may use the visitor lot behind Building C. Work is expected to finish on schedule, and the lot will reopen on Monday, March 17. If you have questions, contact Dana Whitfield at extension 204.\n\nWhen will the east parking lot reopen?",
+     "choices": [
+      "On Monday, March 17",
+      "On Friday, March 14",
+      "On Monday, March 10",
+      "On Monday, March 3"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "the lot will reopen on Monday, March 17 에서 확인할 수 있습니다. 3월 14일은 공사가 끝나는 날짜이고 3월 3일은 공지 날짜입니다.",
+     "error_tag": "detail-reopen",
+     "id": "TOEIC-062-Q2"
+    },
+    {
+     "type": "single_choice",
+     "stem": "MEMO\n\nTo: All Employees\nFrom: Dana Whitfield, Facilities Manager\nDate: March 3\nSubject: East Parking Lot Closure\n\nThe east parking lot will be repaved from March 10 to March 14. During this time, the lot will be closed to all vehicles. Employees who normally park there may use the visitor lot behind Building C. Work is expected to finish on schedule, and the lot will reopen on Monday, March 17. If you have questions, contact Dana Whitfield at extension 204.\n\nWhere may employees park during the repaving?",
+     "choices": [
+      "In the visitor lot behind Building C",
+      "On the roof of Building C",
+      "In the east lot after 5 P.M.",
+      "Nowhere on the company property"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "Employees ... may use the visitor lot behind Building C 에서 확인할 수 있습니다. 공사 기간에는 동쪽 주차장이 모든 차량에 닫힙니다.",
+     "error_tag": "detail-where",
+     "id": "TOEIC-062-Q3"
+    },
+    {
+     "type": "single_choice",
+     "stem": "MEMO\n\nTo: All Employees\nFrom: Dana Whitfield, Facilities Manager\nDate: March 3\nSubject: East Parking Lot Closure\n\nThe east parking lot will be repaved from March 10 to March 14. [1] During this time, the lot will be closed to all vehicles. [2] Employees who normally park there may use the visitor lot behind Building C. [3] Work is expected to finish on schedule, and the lot will reopen on Monday, March 17. [4] If you have questions, contact Dana Whitfield at extension 204.\n\nIn which of the positions marked [1], [2], [3], and [4] does the following sentence best belong?\n\n\"However, the visitor lot has only 40 spaces, so please carpool if you can.\"",
+     "choices": [
+      "[1]",
+      "[2]",
+      "[3]",
+      "[4]"
+     ],
+     "answer_index": 2,
+     "explanation_ko": "the visitor lot 은 세 번째 문장에서 처음 나오므로 그 뒤인 [3]에 들어가야 합니다. However 는 ‘방문객 주차장을 써도 된다’는 말과 대비되고 ‘so please carpool’ 은 공사 기간의 조언입니다. [4]는 재개장 이야기 뒤라 맞지 않고, [1]·[2]는 방문객 주차장이 아직 나오지 않았습니다.",
+     "error_tag": "insertion-position",
+     "id": "TOEIC-062-Q4"
+    },
+    {
+     "type": "typing",
+     "stem": "MEMO\n\nTo: All Employees\nFrom: Dana Whitfield, Facilities Manager\nDate: March 3\nSubject: East Parking Lot Closure\n\nThe east parking lot will be repaved from March 10 to March 14. During this time, the lot will be closed to all vehicles. Employees who normally park there may use the visitor lot behind Building C. Work is expected to finish on schedule, and the lot will reopen on Monday, March 17. If you have questions, contact Dana Whitfield at extension 204.\n\nWho wrote the memo? Write the first and last name.",
+     "answer_text": "Dana Whitfield",
+     "accepted_answers": [
+      "Dana Whitfield",
+      "dana whitfield"
+     ],
+     "explanation_ko": "From: Dana Whitfield, Facilities Manager 에서 확인할 수 있습니다.",
+     "error_tag": "detail-writer",
+     "id": "TOEIC-062-Q5"
+    },
+    {
+     "type": "typing",
+     "stem": "MEMO\n\nTo: All Employees\nFrom: Dana Whitfield, Facilities Manager\nDate: March 3\nSubject: East Parking Lot Closure\n\nThe east parking lot will be repaved from March 10 to March 14. During this time, the lot will be closed to all vehicles. Employees who normally park there may use the visitor lot behind Building C. Work is expected to finish on schedule, and the lot will reopen on Monday, March 17. If you have questions, contact Dana Whitfield at extension 204.\n\nWhich extension number should employees call with questions? Write the number only.",
+     "answer_text": "204",
+     "accepted_answers": [
+      "204"
+     ],
+     "explanation_ko": "If you have questions, contact Dana Whitfield at extension 204. 에서 확인할 수 있습니다.",
+     "error_tag": "detail-extension",
+     "id": "TOEIC-062-Q6"
+    }
+   ],
+   "output_task": {
+    "prompt_ko": "주차장이나 엘리베이터가 며칠간 이용 불가가 된다는 사내 공지를, 기간과 대체 방법을 넣어 영어 두세 문장으로 써 보세요.",
+    "example_answer_en": "The main elevator will be closed from May 5 to May 7 for repairs. Please use the stairs or the service elevator near the cafeteria.",
+    "note_ko": "예시 정답만 가능한 것은 아닙니다."
+   },
+   "publish_date": "2026-12-24",
+   "estimated_minutes": 15,
+   "content_kind": "original_practice",
+   "review_status": "draft",
+   "revision": {
+    "version": 1,
+    "last_revised": "2026-12-24"
+   }
   }
  ]
 }

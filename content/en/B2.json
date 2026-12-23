@@ -13191,6 +13191,205 @@
     "version": 1,
     "last_revised": "2026-12-23"
    }
+  },
+  {
+   "id": "B2-068",
+   "level": "B2",
+   "track": "general",
+   "day": 68,
+   "title_ko": "get 수동태: get + 과거분사로 일어난 일·뜻밖의 일 말하기",
+   "objective_ko": "be + 과거분사 대신 get + 과거분사로 일상 대화에서 변화·사건을 말하고, get 수동태가 어울리는 경우와 그렇지 않은 경우를 구별한다.",
+   "reference_sources": [
+    {
+     "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2",
+     "publisher": "British Council",
+     "supports": "문법 학습 주제",
+     "checked_at": "2026-12-24"
+    }
+   ],
+   "grammar": {
+    "explanation_ko": "get 수동태는 get + 과거분사 입니다. ① 형태: The meeting got postponed. / Two workers got hurt. get 은 일반동사처럼 시제와 부정·의문을 만듭니다: She didn't get chosen. / Did he get invited? ② 의미: be + 과거분사가 ‘상태’를 나타내는 데 비해 get + 과거분사는 ‘그렇게 되는 변화·사건’에 초점을 둡니다: The door was locked.(문이 잠겨 있었다) / The door got locked.(문이 잠겼다). ③ 쓰임: 주로 일상 대화나 비격식 글에서 쓰며, 뜻밖의 일이나 달갑지 않은 일(got stolen, got stranded, got fired)에 자주 쓰입니다. 좋은 일에도 쓸 수 있습니다(got promoted, got selected). ④ 행위자(by ...)는 보통 밝히지 않습니다. 행위자가 중요하면 be + 과거분사를 쓰는 편이 자연스럽습니다. ⑤ get dressed, get married, get lost 처럼 굳어진 표현도 많습니다. ⑥ ‘have / get + 목적어 + 과거분사’(사역, 10일차)와는 다릅니다: She got her car repaired.(남에게 고치게 했다) / Her car got damaged.(차가 손상됐다).",
+    "common_mistake_ko": "I got invite to the party.(X) → I got invited to the party.(O) / She didn't got hired.(X) → She didn't get hired.(O) / The cup got broke.(X) → The cup got broken.(O) / Did he got fired?(X) → Did he get fired?(O) / 격식 있는 보고서에서 모든 수동태를 get 으로 쓰는 습관 → 격식 글에서는 be + 과거분사"
+   },
+   "vocabulary": [
+    {
+     "word": "stranded",
+     "part_of_speech": "형용사",
+     "meaning_ko": "오도 가도 못하는",
+     "example_en": "We got stranded at the airport when the flights were cancelled.",
+     "example_ko": "항공편이 취소되어 우리는 공항에 발이 묶였다."
+    },
+    {
+     "word": "lay off",
+     "part_of_speech": "구동사",
+     "meaning_ko": "해고하다(정리해고)",
+     "example_en": "Forty workers got laid off when the factory closed.",
+     "example_ko": "공장이 문을 닫으면서 40명의 직원이 정리해고되었다."
+    },
+    {
+     "word": "overcharge",
+     "part_of_speech": "동사",
+     "meaning_ko": "바가지를 씌우다, 요금을 더 받다",
+     "example_en": "Tourists often get overcharged near the station.",
+     "example_ko": "관광객들은 역 근처에서 바가지를 쓰는 일이 잦다."
+    },
+    {
+     "word": "evict",
+     "part_of_speech": "동사",
+     "meaning_ko": "(세입자를) 쫓아내다",
+     "example_en": "The family got evicted after they stopped paying rent.",
+     "example_ko": "그 가족은 월세를 내지 않게 된 뒤 쫓겨났다."
+    },
+    {
+     "word": "tangled",
+     "part_of_speech": "형용사",
+     "meaning_ko": "(줄·실 등이) 엉킨",
+     "example_en": "My headphone cables always get tangled in my bag.",
+     "example_ko": "내 이어폰 줄은 가방 안에서 늘 엉킨다."
+    },
+    {
+     "word": "reimburse",
+     "part_of_speech": "동사",
+     "meaning_ko": "(비용을) 환급해 주다",
+     "example_en": "You will get reimbursed within two weeks.",
+     "example_ko": "2주 안에 비용을 환급받으실 겁니다."
+    }
+   ],
+   "examples": [
+    {
+     "en": "She got promoted after only two years at the company.",
+     "ko": "그녀는 입사 2년 만에 승진했다."
+    },
+    {
+     "en": "We got caught in a traffic jam on the way to the airport.",
+     "ko": "우리는 공항에 가는 길에 교통 체증에 갇혔다."
+    },
+    {
+     "en": "My phone got stolen while I was travelling.",
+     "ko": "여행하는 동안 내 휴대폰을 도난당했다."
+    },
+    {
+     "en": "Several workers got hurt when the scaffolding collapsed.",
+     "ko": "비계가 무너졌을 때 작업자 몇 명이 다쳤다."
+    },
+    {
+     "en": "They got married in a small ceremony last spring.",
+     "ko": "그들은 지난봄에 작은 예식을 올리고 결혼했다."
+    },
+    {
+     "en": "The meeting got postponed because the manager was ill.",
+     "ko": "관리자가 아파서 회의가 연기되었다."
+    },
+    {
+     "en": "Don't leave the bike unlocked; it could get damaged.",
+     "ko": "자전거를 잠그지 않은 채 두지 마. 손상될 수도 있어."
+    },
+    {
+     "en": "I didn't get invited to the party, which hurt a little.",
+     "ko": "나는 파티에 초대받지 못했고, 그게 조금 서운했다."
+    },
+    {
+     "en": "How did the window get broken?",
+     "ko": "창문이 어쩌다 깨졌어요?"
+    },
+    {
+     "en": "Get dressed quickly, or we'll be late.",
+     "ko": "빨리 옷 입어, 안 그러면 늦을 거야."
+    }
+   ],
+   "questions": [
+    {
+     "type": "single_choice",
+     "stem": "Ben was late for work because his car ___ in the snow.",
+     "choices": [
+      "got stuck",
+      "got stick",
+      "stuck got",
+      "was got stuck"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "‘눈 속에 갇히게 됐다’는 사건이므로 get + 과거분사 (got stuck)입니다. 나머지는 형태가 맞지 않습니다.",
+     "error_tag": "get-passive-form",
+     "id": "B2-068-Q1"
+    },
+    {
+     "type": "single_choice",
+     "stem": "Did Mina ___ invited to the wedding?",
+     "choices": [
+      "get",
+      "got",
+      "getting",
+      "gets"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "의문문에서 did 뒤에는 동사원형이므로 Did Mina get invited ~? 입니다.",
+     "error_tag": "get-passive-question",
+     "id": "B2-068-Q2"
+    },
+    {
+     "type": "single_choice",
+     "stem": "올바른 문장은 무엇인가요?",
+     "choices": [
+      "She didn't get chosen for the team.",
+      "She didn't got chosen for the team.",
+      "She doesn't get choose for the team.",
+      "She didn't get choosing for the team."
+     ],
+     "answer_index": 0,
+     "explanation_ko": "부정문은 didn't + get + 과거분사 (chosen)입니다. didn't 뒤에는 원형 get 을 쓰고, 뒤에는 과거분사가 옵니다.",
+     "error_tag": "get-passive-negative",
+     "id": "B2-068-Q3"
+    },
+    {
+     "type": "single_choice",
+     "stem": "get + 과거분사 수동에 대한 설명으로 알맞은 것은 무엇인가요?",
+     "choices": [
+      "주로 일상 대화에서 일어난 변화나 사건, 특히 뜻밖의 일을 말할 때 쓴다.",
+      "행위자를 by 로 꼭 밝혀야 한다.",
+      "상태를 나타내는 문장에 쓰는 것이 가장 자연스럽다.",
+      "격식 있는 논문에서 be + 과거분사보다 더 흔하다."
+     ],
+     "answer_index": 0,
+     "explanation_ko": "get 수동태는 변화·사건에 초점을 두는 비격식 표현입니다. 행위자는 보통 밝히지 않고, 격식 글에서는 be + 과거분사가 더 흔합니다.",
+     "error_tag": "get-passive-rule",
+     "id": "B2-068-Q4"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 알맞은 한 단어를 쓰세요: My laptop ___ damaged when I dropped my bag. (get의 과거형)",
+     "answer_text": "got",
+     "accepted_answers": [
+      "got"
+     ],
+     "explanation_ko": "과거의 사건이므로 get 의 과거형 got 을 써서 got damaged 가 됩니다.",
+     "error_tag": "get-past-fill",
+     "id": "B2-068-Q5"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 알맞은 한 단어를 쓰세요: If you get ___ in the old town, just call me. (lose의 과거분사)",
+     "answer_text": "lost",
+     "accepted_answers": [
+      "lost"
+     ],
+     "explanation_ko": "get lost 는 ‘길을 잃다’입니다. lose 의 과거분사는 lost 입니다.",
+     "error_tag": "get-lost-fill",
+     "id": "B2-068-Q6"
+    }
+   ],
+   "output_task": {
+    "prompt_ko": "최근에 뜻밖에 일어난 일을 떠올리고, get + 과거분사를 두 번 써서 영어 두 문장으로 써 보세요.",
+    "example_answer_en": "Last month I got locked out of my apartment. I got soaked while I waited for my roommate in the rain.",
+    "note_ko": "예시 정답만 가능한 것은 아닙니다."
+   },
+   "publish_date": "2026-12-24",
+   "estimated_minutes": 15,
+   "content_kind": "original_practice",
+   "review_status": "draft",
+   "revision": {
+    "version": 1,
+    "last_revised": "2026-12-24"
+   }
   }
  ]
 }

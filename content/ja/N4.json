@@ -14760,6 +14760,234 @@
    "content_status": "draft",
    "schema_validation": "passed",
    "editor_note_ko": "AI 초안: 자동 형식 검사만 통과, 언어 교육자 검수 전. 단계 구분은 사이트 자체 기준이며 JLPT 공식 목록이 아님."
+  },
+  {
+   "id": "JP-N4-68",
+   "day_index": 68,
+   "week_index": 10,
+   "level": "N4",
+   "unit_id": "N4-W10",
+   "lesson_type": "new",
+   "title_ko": "〜そうです: ~라고 해요 (들은 내용 전하기)",
+   "objective_ko": "보통형 + そうです 로 뉴스·신문·남의 이야기에서 들은 정보를 전달하고, 보고 느낀 대로 말하는 〜そうです(양태)와 구별한다.",
+   "estimated_minutes": 15,
+   "prerequisite_lesson_ids": [
+    "JP-N4-67"
+   ],
+   "explanation_ko": "〜そうです 는 뉴스나 남에게서 들은 정보를 ‘~라고 해요’ 하고 전할 때 씁니다. 앞에는 보통형(辞書形・た形・ない形 등)이 옵니다: 明日{あした}は 雨{あめ}が 降{ふ}る そうです。 (내일은 비가 내린다고 해요.) い형용사는 そのまま(難{むずか}しい そうです・難{むずか}しかった そうです), な형용사와 명사는 だ 를 붙입니다: 有名{ゆうめい}だ そうです。 출처는 〜に よると(天気予報{てんきよほう}に よると)、〜の 話{はなし}では 로 먼저 말하는 경우가 많습니다. 앞에서 배운 양태의 〜そうです 는 보고 느낀 인상을 말하며 동사는 ます形 어간에 붙습니다: 雨{あめ}が 降{ふ}り そうです。 (비가 올 것 같아요.) 같은 そうです 라도 앞 형태와 뜻이 다르니 주의하세요.",
+   "usage_notes": [
+    "들은 말: 보통형 + そうです (降る そうです・降った そうです)",
+    "な형용사·명사: 有名だ そうです (だ 를 붙인다)",
+    "〜に よると・〜の 話では 와 함께 쓴다",
+    "양태 〜そうです(降り そうです)는 직접 보고 느낀 것 — 들은 정보와 구별"
+   ],
+   "common_mistakes": [
+    "雨{あめ}が 降{ふ}ります そうです(X) → 降{ふ}る そうです(O) — 들은 말은 보통형(辞書形)에 붙인다",
+    "有名{ゆうめい}な そうです(X) → 有名{ゆうめい}だ そうです(O) — な형용사는 だ",
+    "難{むずか}しいかった そうです(X) → 難{むずか}しかった そうです(O) — い형용사의 과거는 かった"
+   ],
+   "new_items": [
+    {
+     "kind": "word",
+     "text": "新聞{しんぶん}",
+     "reading_kana": "しんぶん",
+     "reading_romanized": "shinbun",
+     "meaning_ko": "신문",
+     "part_of_speech": "명사",
+     "id": "w-JP-N4-68-01"
+    },
+    {
+     "kind": "word",
+     "text": "ニュース",
+     "reading_kana": "ニュース",
+     "reading_romanized": "nyuusu",
+     "meaning_ko": "뉴스",
+     "part_of_speech": "명사",
+     "id": "w-JP-N4-68-02"
+    },
+    {
+     "kind": "word",
+     "text": "事故{じこ}",
+     "reading_kana": "じこ",
+     "reading_romanized": "jiko",
+     "meaning_ko": "사고",
+     "part_of_speech": "명사",
+     "id": "w-JP-N4-68-03"
+    },
+    {
+     "kind": "word",
+     "text": "噂{うわさ}",
+     "reading_kana": "うわさ",
+     "reading_romanized": "uwasa",
+     "meaning_ko": "소문",
+     "part_of_speech": "명사",
+     "id": "w-JP-N4-68-04"
+    },
+    {
+     "kind": "word",
+     "text": "中止{ちゅうし}",
+     "reading_kana": "ちゅうし",
+     "reading_romanized": "chuushi",
+     "meaning_ko": "중지, 취소",
+     "part_of_speech": "명사・する동사",
+     "id": "w-JP-N4-68-05"
+    },
+    {
+     "kind": "word",
+     "text": "地震{じしん}",
+     "reading_kana": "じしん",
+     "reading_romanized": "jishin",
+     "meaning_ko": "지진",
+     "part_of_speech": "명사",
+     "id": "w-JP-N4-68-06"
+    }
+   ],
+   "examples": [
+    {
+     "japanese": "天気予報{てんきよほう}に よると、明日{あした}は 雨{あめ}が 降{ふ}る そうです。",
+     "meaning_ko": "일기예보에 따르면 내일은 비가 내린대요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "ニュースに よると、駅{えき}の 近{ちか}くで 事故{じこ}が あった そうです。",
+     "meaning_ko": "뉴스에 따르면 역 근처에서 사고가 있었대요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "新聞{しんぶん}に よると、来月{らいげつ}、新{あたら}しい 空港{くうこう}が できる そうです。",
+     "meaning_ko": "신문에 따르면 다음 달에 새 공항이 생긴대요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "友達{ともだち}の 話{はなし}では、あの 温泉{おんせん}は 有名{ゆうめい}だ そうです。",
+     "meaning_ko": "친구 이야기로는 그 온천은 유명하대요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "田中{たなか}さんは 来年{らいねん}、結婚{けっこん}する そうです。",
+     "meaning_ko": "다나카 씨는 내년에 결혼한대요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "昨日{きのう}の 試験{しけん}は 難{むずか}しかった そうです。",
+     "meaning_ko": "어제 시험은 어려웠대요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "試合{しあい}は 雨{あめ}で 中止{ちゅうし}に なった そうです。",
+     "meaning_ko": "경기는 비 때문에 취소됐대요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "昨日{きのう}、大{おお}きい 地震{じしん}が あった そうです。",
+     "meaning_ko": "어제 큰 지진이 있었대요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "山田{やまだ}さんが 会社{かいしゃ}を 辞{や}める という 噂{うわさ}が あります。",
+     "meaning_ko": "야마다 씨가 회사를 그만둔다는 소문이 있어요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "空{そら}が 暗{くら}いので、雨{あめ}が 降{ふ}り そうです。",
+     "meaning_ko": "하늘이 어두워서 비가 올 것 같아요.",
+     "explanation_ko": ""
+    }
+   ],
+   "exercises": [
+    {
+     "type": "single_choice",
+     "prompt_ko": "「天気予報{てんきよほう}に よると、明日{あした}は 雨{あめ}が（　）そうです。」 (내린다고 해요) ( )에 알맞은 것은?",
+     "options": [
+      "降{ふ}る",
+      "降{ふ}ります",
+      "降{ふ}って",
+      "降{ふ}ろう"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "들은 정보를 전할 때는 보통형 + そうです 입니다: 降る そうです. ます形(降ります)에는 붙이지 않습니다.",
+     "id": "JP-N4-68-Q1"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "‘어제 시험은 어려웠다고 해요’를 바르게 말한 것은?",
+     "options": [
+      "昨日{きのう}の 試験{しけん}は 難{むずか}しかった そうです。",
+      "昨日{きのう}の 試験{しけん}は 難{むずか}しいかった そうです。",
+      "昨日{きのう}の 試験{しけん}は 難{むずか}しかったです そうです。",
+      "昨日{きのう}の 試験{しけん}は 難{むずか}しく そうです。"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "い형용사의 과거 보통형은 難しかった 이며, 그대로 そうです 를 붙입니다. 難しいかった 는 틀린 형태이고, ですます 형태에는 붙이지 않습니다.",
+     "id": "JP-N4-68-Q2"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "‘그 온천은 유명하다고 해요’를 바르게 말한 것은?",
+     "options": [
+      "あの 温泉{おんせん}は 有名{ゆうめい}だ そうです。",
+      "あの 温泉{おんせん}は 有名{ゆうめい}な そうです。",
+      "あの 温泉{おんせん}は 有名{ゆうめい}です そうです。",
+      "あの 温泉{おんせん}は 有名{ゆうめい}い そうです。"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "な형용사에 들은 말의 そうです 를 붙일 때는 だ 를 넣습니다: 有名だ そうです.",
+     "id": "JP-N4-68-Q3"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「空{そら}が 暗{くら}いので、雨{あめ}が 降{ふ}り そうです」의 뜻으로 알맞은 것은?",
+     "options": [
+      "하늘을 보고 비가 올 것 같다고 말하고 있다.",
+      "비가 온다는 정보를 전해 들어 말하고 있다.",
+      "비가 이미 내렸다고 말하고 있다.",
+      "비가 오면 좋겠다고 말하고 있다."
+     ],
+     "answer_index": 0,
+     "explanation_ko": "ます形 어간(降り) + そうです 는 보고 느낀 인상을 말하는 양태입니다. 들은 정보라면 降る そうです 가 됩니다.",
+     "id": "JP-N4-68-Q4"
+    },
+    {
+     "type": "typing",
+     "prompt_ko": "「事故{じこ}」를 로마자로 입력하세요.",
+     "answer_text": "jiko",
+     "accepted_answers": [
+      "jiko",
+      "ziko"
+     ],
+     "explanation_ko": "事故 → じこ(jiko), ‘사고’입니다.",
+     "id": "JP-N4-68-Q5"
+    },
+    {
+     "type": "typing",
+     "prompt_ko": "「中止{ちゅうし}」를 로마자로 입력하세요.",
+     "answer_text": "chuushi",
+     "accepted_answers": [
+      "chuushi",
+      "chuusi",
+      "chushi",
+      "tyuushi",
+      "tyuusi",
+      "tyushi"
+     ],
+     "explanation_ko": "中止 → ちゅうし(chuushi), ‘중지, 취소’입니다.",
+     "id": "JP-N4-68-Q6"
+    }
+   ],
+   "review_offsets_days": [
+    1,
+    3,
+    7,
+    14,
+    30
+   ],
+   "source_refs": [
+    "JF_IRODORI",
+    "JLPT_LEVELS"
+   ],
+   "content_status": "draft",
+   "schema_validation": "passed",
+   "editor_note_ko": "AI 초안: 자동 형식 검사만 통과, 언어 교육자 검수 전. 단계 구분은 사이트 자체 기준이며 JLPT 공식 목록이 아님."
   }
  ]
 }
