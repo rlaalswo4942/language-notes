@@ -13422,6 +13422,205 @@
     "version": 1,
     "last_revised": "2026-12-24"
    }
+  },
+  {
+   "id": "A2-069",
+   "level": "A2",
+   "track": "general",
+   "day": 69,
+   "title_ko": "전치사로 끝나는 의문문: What are you looking at? / Who are you waiting for?",
+   "objective_ko": "의문사로 시작하는 질문에서 전치사를 문장 끝에 붙여 what / who 로 대상을 묻는다.",
+   "reference_sources": [
+    {
+     "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2",
+     "publisher": "British Council",
+     "supports": "문법 학습 주제",
+     "checked_at": "2026-12-25"
+    }
+   ],
+   "grammar": {
+    "explanation_ko": "‘무엇을 보고 있어요?’, ‘누구를 기다려요?’처럼 대상을 물을 때, 동사와 짝을 이루는 전치사(look at, wait for, listen to ...)는 질문에서도 빠지지 않고 문장 끝에 남습니다. ① 순서: 의문사(What / Who) + be·do·조동사 + 주어 + 동사 + 전치사 — What are you looking at? / Who are you waiting for? ② 전치사가 붙는 동사는 짝으로 외웁니다 — look at(~을 보다), wait for(~을 기다리다), listen to(~을 듣다), think about(~에 대해 생각하다), ask for(~을 요청하다), pay for(~의 값을 내다). ③ 사람과 함께한 일은 with 를 끝에 둡니다 — Who did you go with? ④ 목적이나 쓰임: What is this button for? (이 버튼은 무엇에 쓰는 거예요?) ⑤ 출신: Where are you from? ⑥ 대답할 때는 전치사 뒤에 대상을 넣어 말합니다 — I'm looking at the picture. / I'm waiting for my brother. 말할 때는 이 형태가 가장 자연스럽습니다.",
+    "common_mistake_ko": "What are you looking?(X: at 빠짐) → What are you looking at?(O) / Who are you waiting?(X) → Who are you waiting for?(O) / What you are thinking about?(X: 어순) → What are you thinking about?(O) / What are you listening?(X) → What are you listening to?(O) / Where are you come from?(X) → Where are you from?(O)"
+   },
+   "vocabulary": [
+    {
+     "word": "look at",
+     "part_of_speech": "동사구",
+     "meaning_ko": "~을 보다",
+     "example_en": "She is looking at the map.",
+     "example_ko": "그녀는 지도를 보고 있어요."
+    },
+    {
+     "word": "wait for",
+     "part_of_speech": "동사구",
+     "meaning_ko": "~을 기다리다",
+     "example_en": "We are waiting for the bus.",
+     "example_ko": "우리는 버스를 기다리고 있어요."
+    },
+    {
+     "word": "listen to",
+     "part_of_speech": "동사구",
+     "meaning_ko": "~을 듣다",
+     "example_en": "He likes listening to music.",
+     "example_ko": "그는 음악 듣는 것을 좋아해요."
+    },
+    {
+     "word": "think about",
+     "part_of_speech": "동사구",
+     "meaning_ko": "~에 대해 생각하다",
+     "example_en": "I often think about my trip.",
+     "example_ko": "저는 제 여행에 대해 자주 생각해요."
+    },
+    {
+     "word": "ask for",
+     "part_of_speech": "동사구",
+     "meaning_ko": "~을 요청하다, 달라고 하다",
+     "example_en": "She asked for a glass of water.",
+     "example_ko": "그녀는 물 한 잔을 달라고 했어요."
+    },
+    {
+     "word": "pay for",
+     "part_of_speech": "동사구",
+     "meaning_ko": "~의 값을 내다",
+     "example_en": "I paid for the tickets.",
+     "example_ko": "제가 표값을 냈어요."
+    }
+   ],
+   "examples": [
+    {
+     "en": "What are you looking at?",
+     "ko": "무엇을 보고 있어요?"
+    },
+    {
+     "en": "Who are you waiting for?",
+     "ko": "누구를 기다리고 있어요?"
+    },
+    {
+     "en": "Who did you go to the cinema with?",
+     "ko": "누구와 영화관에 갔어요?"
+    },
+    {
+     "en": "What are you thinking about?",
+     "ko": "무슨 생각을 하고 있어요?"
+    },
+    {
+     "en": "Who is she talking to?",
+     "ko": "그녀는 누구와 이야기하고 있어요?"
+    },
+    {
+     "en": "What are you listening to?",
+     "ko": "무엇을 듣고 있어요?"
+    },
+    {
+     "en": "What did he ask for?",
+     "ko": "그는 무엇을 달라고 했어요?"
+    },
+    {
+     "en": "Who did you buy the gift for?",
+     "ko": "누구에게 줄 선물을 샀어요?"
+    },
+    {
+     "en": "Where is your friend from?",
+     "ko": "친구는 어디 출신이에요?"
+    },
+    {
+     "en": "What is this button for?",
+     "ko": "이 버튼은 무엇에 쓰는 거예요?"
+    }
+   ],
+   "questions": [
+    {
+     "type": "single_choice",
+     "stem": "빈칸에 알맞은 말을 고르세요: ___ are you waiting for? (누구를 기다리고 있어요?)",
+     "choices": [
+      "Who",
+      "Where",
+      "When",
+      "How"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "사람을 묻는 의문사는 Who 입니다. wait for 의 for 는 문장 끝에 남습니다.",
+     "error_tag": "who-prep",
+     "id": "A2-069-Q1"
+    },
+    {
+     "type": "single_choice",
+     "stem": "올바른 문장은 무엇인가요?",
+     "choices": [
+      "What are you looking at?",
+      "What are you looking?",
+      "What you are looking at?",
+      "What do you looking at?"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "look at 의 at 은 질문 끝에 남고, 의문사 뒤에는 are you 의 순서가 옵니다. 나머지는 at 이 빠졌거나 어순·형태가 틀렸습니다.",
+     "error_tag": "stranded-prep",
+     "id": "A2-069-Q2"
+    },
+    {
+     "type": "single_choice",
+     "stem": "빈칸에 알맞은 말을 고르세요: Who did you go to the party ___? (누구와 함께 갔어요?)",
+     "choices": [
+      "with",
+      "for",
+      "at",
+      "in"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "함께한 사람을 묻는 질문은 with 를 문장 끝에 둡니다: Who did you go with?",
+     "error_tag": "with-end",
+     "id": "A2-069-Q3"
+    },
+    {
+     "type": "single_choice",
+     "stem": "다음 중 틀린 문장은?",
+     "choices": [
+      "Who is she talking to?",
+      "What is this button for?",
+      "Where are you from?",
+      "What are you listening?"
+     ],
+     "answer_index": 3,
+     "explanation_ko": "listen 은 listen to 로 짝을 이루므로 What are you listening to? 가 되어야 합니다.",
+     "error_tag": "missing-prep",
+     "id": "A2-069-Q4"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 알맞은 한 단어를 쓰세요: What are you thinking ___? (무슨 생각을 하고 있어요?)",
+     "answer_text": "about",
+     "accepted_answers": [
+      "about"
+     ],
+     "explanation_ko": "think 와 짝을 이루는 전치사는 about 입니다: What are you thinking about?",
+     "error_tag": "think-about",
+     "id": "A2-069-Q5"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 알맞은 한 단어를 쓰세요: Who did you buy this gift ___? (누구에게 줄 선물을 샀어요?)",
+     "answer_text": "for",
+     "accepted_answers": [
+      "for"
+     ],
+     "explanation_ko": "‘~을 위해’ 라는 뜻의 for 가 문장 끝에 옵니다: Who did you buy this gift for?",
+     "error_tag": "for-end",
+     "id": "A2-069-Q6"
+    }
+   ],
+   "output_task": {
+    "prompt_ko": "친구에게 하고 싶은 질문을 What 또는 Who 로 시작하고 문장 끝에 전치사가 오는 영어 문장 두세 개로 써 보세요.",
+    "example_answer_en": "What are you looking at? Who are you waiting for? What are you thinking about?",
+    "note_ko": "예시 정답만 가능한 것은 아닙니다."
+   },
+   "publish_date": "2026-12-25",
+   "estimated_minutes": 15,
+   "content_kind": "original_practice",
+   "review_status": "draft",
+   "revision": {
+    "version": 1,
+    "last_revised": "2026-12-25"
+   }
   }
  ]
 }

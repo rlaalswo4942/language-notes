@@ -14973,6 +14973,229 @@
    "content_status": "draft",
    "schema_validation": "passed",
    "editor_note_ko": "AI 초안: 자동 형식 검사만 통과, 언어 교육자 검수 전. 단계 구분은 사이트 자체 기준이며 JLPT 공식 목록이 아님."
+  },
+  {
+   "id": "JP-N3-69",
+   "day_index": 69,
+   "week_index": 10,
+   "level": "N3",
+   "unit_id": "N3-W10",
+   "lesson_type": "practice",
+   "title_ko": "적용: 지각한 아침 이야기 읽기",
+   "objective_ko": "10주차에 배운 문형(〜ものだから・〜ふりをする・〜だらけ・〜といえば・〜っぽい)이 들어 있는 짧은 이야기를 읽고 뜻을 확인한다.",
+   "estimated_minutes": 15,
+   "prerequisite_lesson_ids": [
+    "JP-N3-68"
+   ],
+   "explanation_ko": "〜ものだから(〜もので) 는 사정을 설명하며 이유를 말할 때, 〜ふりをする 는 ‘~인 척하다’, 〜だらけ 는 명사에 붙어 ‘온통 ~투성이’, 〜といえば 는 ‘~라고 하면’ 하고 연상되는 것을 꺼낼 때, 〜っぽい 는 ‘~같은 느낌이 강하다·~하기 쉽다’를 나타냅니다. 지각한 아침 이야기에서 다섯 문형을 한 번에 복습합니다.",
+   "usage_notes": [
+    "보통형 + ものだから・もので: 사정을 설명하는 이유(뒤에는 보통 결과·사과가 온다).",
+    "V 보통형 / 명사 + の + ふりをする: ~인 척하다.",
+    "명사 + だらけ: 온통 ~투성이(주로 좋지 않은 것에 쓴다).",
+    "명사 + といえば: ~라고 하면 / 명사·V ます형 어간 + っぽい: ~같은 느낌이 강하다, ~하기 쉽다."
+   ],
+   "common_mistakes": [
+    "寝坊{ねぼう}したものだから、〜してください(X) — ものだから 뒤에는 의지·명령이 아니라 결과나 사과가 온다",
+    "泥{どろ}っぽいだらけ(X) → 泥{どろ}だらけ(O) — だらけ 는 명사에 바로 붙는다",
+    "忘{わす}れるっぽい(X) → 忘{わす}れっぽい(O) — っぽい 는 ます형 어간에 붙는다"
+   ],
+   "new_items": [
+    {
+     "kind": "word",
+     "text": "事情{じじょう}",
+     "reading_kana": "じじょう",
+     "reading_romanized": "jijou",
+     "meaning_ko": "사정",
+     "part_of_speech": "명사",
+     "id": "w-JP-N3-69-01"
+    },
+    {
+     "kind": "word",
+     "text": "気{き}づく",
+     "reading_kana": "きづく",
+     "reading_romanized": "kizuku",
+     "meaning_ko": "알아차리다",
+     "part_of_speech": "동사",
+     "id": "w-JP-N3-69-02"
+    },
+    {
+     "kind": "word",
+     "text": "仮病{けびょう}",
+     "reading_kana": "けびょう",
+     "reading_romanized": "kebyou",
+     "meaning_ko": "꾀병",
+     "part_of_speech": "명사",
+     "id": "w-JP-N3-69-03"
+    },
+    {
+     "kind": "word",
+     "text": "泥{どろ}",
+     "reading_kana": "どろ",
+     "reading_romanized": "doro",
+     "meaning_ko": "진흙",
+     "part_of_speech": "명사",
+     "id": "w-JP-N3-69-04"
+    },
+    {
+     "kind": "word",
+     "text": "花火{はなび}",
+     "reading_kana": "はなび",
+     "reading_romanized": "hanabi",
+     "meaning_ko": "불꽃놀이, 불꽃",
+     "part_of_speech": "명사",
+     "id": "w-JP-N3-69-05"
+    },
+    {
+     "kind": "word",
+     "text": "忘{わす}れっぽい",
+     "reading_kana": "わすれっぽい",
+     "reading_romanized": "wasureppoi",
+     "meaning_ko": "잘 잊어버리다",
+     "part_of_speech": "い형용사",
+     "id": "w-JP-N3-69-06"
+    }
+   ],
+   "examples": [
+    {
+     "japanese": "日曜日{にちようび}の朝{あさ}、寝坊{ねぼう}したものだから、朝{あさ}ごはんも食{た}べないで家{いえ}を出{で}た。",
+     "meaning_ko": "일요일 아침, 늦잠을 잤기 때문에 아침밥도 먹지 않고 집을 나섰다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "道{みち}が混{こ}んでいたもので、約束{やくそく}の時間{じかん}に遅{おく}れてしまいました。",
+     "meaning_ko": "길이 막혀서 약속 시간에 늦어 버렸습니다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "友達{ともだち}は私{わたし}に気{き}づいたのに、気{き}づかないふりをして行{い}ってしまった。",
+     "meaning_ko": "친구는 나를 알아챘으면서 모르는 척하고 가 버렸다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "弟{おとうと}は宿題{しゅくだい}をしたくなくて、寝{ね}ているふりをしていた。",
+     "meaning_ko": "동생은 숙제를 하기 싫어서 자는 척을 하고 있었다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "雨{あめ}の中{なか}でサッカーをしたので、靴{くつ}も服{ふく}も泥{どろ}だらけになった。",
+     "meaning_ko": "빗속에서 축구를 해서 신발도 옷도 진흙투성이가 되었다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "夏{なつ}といえば、やっぱり花火{はなび}大会{たいかい}ですね。",
+     "meaning_ko": "여름이라고 하면 역시 불꽃놀이 대회지요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "私{わたし}は忘{わす}れっぽいので、約束{やくそく}は手帳{てちょう}に書{か}いておく。",
+     "meaning_ko": "나는 잘 잊어버려서 약속은 수첩에 적어 둔다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "彼{かれ}は大人{おとな}なのに、子{こ}どもっぽいところがある。",
+     "meaning_ko": "그는 어른인데도 어린애 같은 면이 있다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "事情{じじょう}を聞{き}いたら、遅刻{ちこく}したのも仕方{しかた}がないと思{おも}った。",
+     "meaning_ko": "사정을 들으니 지각한 것도 어쩔 수 없다고 생각했다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "仮病{けびょう}を使{つか}って学校{がっこう}を休{やす}むのは、よくないことだ。",
+     "meaning_ko": "꾀병을 부려 학교를 쉬는 것은 좋지 않은 일이다.",
+     "explanation_ko": ""
+    }
+   ],
+   "exercises": [
+    {
+     "type": "single_choice",
+     "prompt_ko": "「電車{でんしゃ}が止{と}まった（　）、遅刻{ちこく}してしまいました。」 ( )에 알맞은 것은?",
+     "options": [
+      "もので",
+      "ふりで",
+      "だらけで",
+      "っぽくて"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "사정을 설명하며 이유를 말하는 표현이므로 〜もので(〜ものだから) 입니다. 나머지는 止まった 뒤에 이어질 수 없습니다.",
+     "id": "JP-N3-69-Q1"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「本当{ほんとう}は知{し}っているのに、知{し}らない（　）をした。」 ( )에 알맞은 것은?",
+     "options": [
+      "ふり",
+      "だらけ",
+      "っぽい",
+      "もの"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "알면서 모르는 척한다는 뜻이므로 知らないふりをした 입니다.",
+     "id": "JP-N3-69-Q2"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「雨{あめ}の中{なか}を走{はし}ったので、服{ふく}が泥{どろ}（　）になった。」 ( )에 알맞은 것은?",
+     "options": [
+      "だらけ",
+      "っぽく",
+      "のふり",
+      "といえば"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "‘온통 진흙투성이’는 명사 泥 에 だらけ 를 붙인 泥だらけ 입니다.",
+     "id": "JP-N3-69-Q3"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「秋{あき}（　）、紅葉{もみじ}ですね。」 ( )에 알맞은 것은?",
+     "options": [
+      "といえば",
+      "だらけ",
+      "のふりをして",
+      "ものだから"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "‘가을이라고 하면 단풍이지요’처럼 연상되는 것을 꺼내므로 〜といえば 입니다.",
+     "id": "JP-N3-69-Q4"
+    },
+    {
+     "type": "typing",
+     "prompt_ko": "「仮病{けびょう}」의 읽기를 로마자로 입력하세요.",
+     "answer_text": "kebyou",
+     "accepted_answers": [
+      "kebyou",
+      "kebyo"
+     ],
+     "explanation_ko": "仮病 는 けびょう(kebyou), ‘꾀병’입니다.",
+     "id": "JP-N3-69-Q5"
+    },
+    {
+     "type": "typing",
+     "prompt_ko": "「忘{わす}れっぽい」를 로마자로 입력하세요.",
+     "answer_text": "wasureppoi",
+     "accepted_answers": [
+      "wasureppoi"
+     ],
+     "explanation_ko": "忘れっぽい → わすれっぽい(wasureppoi), ‘잘 잊어버린다’입니다.",
+     "id": "JP-N3-69-Q6"
+    }
+   ],
+   "review_offsets_days": [
+    1,
+    3,
+    7,
+    14,
+    30
+   ],
+   "source_refs": [
+    "JLPT_LEVELS",
+    "TADOKU"
+   ],
+   "content_status": "draft",
+   "schema_validation": "passed",
+   "editor_note_ko": "AI 초안: 자동 형식 검사만 통과, 언어 교육자 검수 전. 단계 구분은 사이트 자체 기준이며 JLPT 공식 목록이 아님."
   }
  ]
 }

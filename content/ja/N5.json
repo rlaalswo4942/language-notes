@@ -15210,6 +15210,240 @@
    "content_status": "draft",
    "schema_validation": "passed",
    "editor_note_ko": "AI 초안: 자동 형식 검사만 통과, 언어 교육자 검수 전. 단계 구분은 사이트 자체 기준이며 JLPT 공식 목록이 아님."
+  },
+  {
+   "id": "JP-N5-70",
+   "day_index": 70,
+   "week_index": 10,
+   "level": "N5",
+   "unit_id": "N5-W10",
+   "lesson_type": "checkpoint",
+   "title_ko": "10주 점검: 여름 축제 이야기",
+   "objective_ko": "N5 열째 주 문형(〜ても いいです・〜ては いけません・〜ながら・〜くて/〜で・〜てから・〜に あげます/もらいます)을 축제 이야기 속에서 종합 점검한다.",
+   "estimated_minutes": 15,
+   "prerequisite_lesson_ids": [
+    "JP-N5-69"
+   ],
+   "explanation_ko": "10주 차에 배운 〜ても いいです(허락)・〜ては いけません(금지)・〜ながら(동시 동작)・い형용사 〜くて/な형용사 〜で(형용사 잇기)・〜てから(~한 뒤에)・あげます/もらいます(주고받기)를 축제 이야기에서 한 번에 점검합니다. 〜ながら 는 ます형 어간에 붙여 ‘~하면서’(飲{の}みながら), 〜てから 는 て형에 붙여 ‘~한 뒤에’(踊{おど}ってから)를 뜻합니다. 형용사는 い형용사가 い를 く로 바꿔 〜くて(大{おお}きくて), な형용사가 〜で(にぎやかで)로 이어집니다. あげます 는 주는 사람이, もらいます 는 받는 사람이 주어이며, 상대는 に 로 나타냅니다.",
+   "usage_notes": [
+    "〜ても いいです: 허락 / 〜ては いけません: 금지",
+    "〜ながら: ~하면서 (ます형 어간 + ながら)",
+    "〜てから: ~한 뒤에 (て형 + から)",
+    "い형용사 〜くて・な형용사 〜で: ~하고",
+    "あげます: 주다 / もらいます: 받다 (상대는 に)"
+   ],
+   "common_mistakes": [
+    "飲{の}んで ながら(X) → 飲{の}みながら(O) — ながら 는 ます형 어간에 붙인다",
+    "大{おお}きいで、きれいでした(X) → 大{おお}きくて、きれいでした(O) — い형용사는 い를 く로 바꿔 て",
+    "友達{ともだち}に 写真{しゃしん}を もらいました 를 ‘친구에게 사진을 줬다’로 읽는다(X) → もらいます 는 ‘받다’"
+   ],
+   "new_items": [
+    {
+     "kind": "word",
+     "text": "祭{まつ}り",
+     "reading_kana": "まつり",
+     "reading_romanized": "matsuri",
+     "meaning_ko": "축제",
+     "part_of_speech": "명사",
+     "id": "w-JP-N5-70-01"
+    },
+    {
+     "kind": "word",
+     "text": "花火{はなび}",
+     "reading_kana": "はなび",
+     "reading_romanized": "hanabi",
+     "meaning_ko": "불꽃놀이",
+     "part_of_speech": "명사",
+     "id": "w-JP-N5-70-02"
+    },
+    {
+     "kind": "word",
+     "text": "浴衣{ゆかた}",
+     "reading_kana": "ゆかた",
+     "reading_romanized": "yukata",
+     "meaning_ko": "유카타(여름에 입는 가벼운 전통 옷)",
+     "part_of_speech": "명사",
+     "id": "w-JP-N5-70-03"
+    },
+    {
+     "kind": "word",
+     "text": "踊{おど}ります",
+     "reading_kana": "おどります",
+     "reading_romanized": "odorimasu",
+     "meaning_ko": "춤추다",
+     "part_of_speech": "동사",
+     "id": "w-JP-N5-70-04"
+    },
+    {
+     "kind": "word",
+     "text": "うれしい",
+     "reading_kana": "うれしい",
+     "reading_romanized": "ureshii",
+     "meaning_ko": "기쁘다",
+     "part_of_speech": "い형용사",
+     "id": "w-JP-N5-70-05"
+    },
+    {
+     "kind": "word",
+     "text": "ジュース",
+     "reading_kana": "ジュース",
+     "reading_romanized": "juusu",
+     "meaning_ko": "주스",
+     "part_of_speech": "명사",
+     "id": "w-JP-N5-70-06"
+    }
+   ],
+   "examples": [
+    {
+     "japanese": "土曜日{どようび}の 夕方{ゆうがた}、友達{ともだち}と 公園{こうえん}の 祭{まつ}りへ 行{い}きました。",
+     "meaning_ko": "토요일 저녁, 친구와 공원 축제에 갔어요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "祭{まつ}りは にぎやかで、人{ひと}が たくさん いました。",
+     "meaning_ko": "축제는 북적거리고 사람이 많이 있었어요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "友達{ともだち}は 浴衣{ゆかた}を 着{き}て いました。",
+     "meaning_ko": "친구는 유카타를 입고 있었어요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "私{わたし}は 友達{ともだち}に ジュースを あげました。",
+     "meaning_ko": "저는 친구에게 주스를 줬어요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "友達{ともだち}に 花火{はなび}の 写真{しゃしん}を もらいました。",
+     "meaning_ko": "친구에게 불꽃놀이 사진을 받았어요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "ジュースを 飲{の}みながら、花火{はなび}を 見{み}ました。",
+     "meaning_ko": "주스를 마시면서 불꽃놀이를 봤어요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "音楽{おんがく}を 聞{き}きながら、友達{ともだち}が 踊{おど}りました。",
+     "meaning_ko": "음악을 들으면서 친구가 춤을 췄어요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "少{すこ}し 踊{おど}ってから、ジュースを 飲{の}みました。",
+     "meaning_ko": "조금 춤춘 뒤에 주스를 마셨어요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "「ここで 花火{はなび}を 見{み}ても いいですか。」「はい、いいですよ。」",
+     "meaning_ko": "“여기서 불꽃놀이를 봐도 돼요?” “네, 괜찮아요.”",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "公園{こうえん}の 池{いけ}の 中{なか}に 入{はい}っては いけません。",
+     "meaning_ko": "공원 연못 안에 들어가면 안 돼요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "花火{はなび}は 大{おお}きくて、きれいでした。",
+     "meaning_ko": "불꽃놀이는 크고 예뻤어요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "祭{まつ}りは 楽{たの}しくて、うれしかったです。",
+     "meaning_ko": "축제는 즐겁고 기뻤어요.",
+     "explanation_ko": ""
+    }
+   ],
+   "exercises": [
+    {
+     "type": "single_choice",
+     "prompt_ko": "「ジュースを 飲{の}み（　）、花火{はなび}を 見{み}ました。」 (마시면서) ( )에 알맞은 것은?",
+     "options": [
+      "ながら",
+      "てから",
+      "ても",
+      "ては"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "‘~하면서’는 ます형 어간 + ながら 입니다: 飲みながら 見ました(마시면서 봤어요).",
+     "id": "JP-N5-70-Q1"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「池{いけ}の 中{なか}に 入{はい}っては いけません」의 뜻으로 알맞은 것은?",
+     "options": [
+      "연못 안에 들어가면 안 돼요.",
+      "연못 안에 들어가도 돼요.",
+      "연못 안에 들어가고 싶어요.",
+      "연못 안에 들어갔어요."
+     ],
+     "answer_index": 0,
+     "explanation_ko": "〜ては いけません 은 금지입니다. 허락은 〜ても いいです 입니다.",
+     "id": "JP-N5-70-Q2"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「花火{はなび}は 大{おお}き（　）、きれいでした。」 (크고 예뻤어요) ( )에 알맞은 것은?",
+     "options": [
+      "くて",
+      "で",
+      "いで",
+      "に"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "い형용사 大きい 는 い를 く로 바꿔 〜くて 로 잇습니다. 〜で 는 な형용사(きれいで・にぎやかで)에 씁니다.",
+     "id": "JP-N5-70-Q3"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「私{わたし}は 友達{ともだち}に 写真{しゃしん}を もらいました」 사진을 준 사람은 누구인가요?",
+     "options": [
+      "友達{ともだち}",
+      "私{わたし}",
+      "先生{せんせい}",
+      "写真{しゃしん}"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "もらいます 는 받는 사람이 주어입니다. 私가 友達에게 받았으므로 준 사람은 友達입니다.",
+     "id": "JP-N5-70-Q4"
+    },
+    {
+     "type": "typing",
+     "prompt_ko": "「花火{はなび}」를 로마자로 입력하세요.",
+     "answer_text": "hanabi",
+     "accepted_answers": [
+      "hanabi"
+     ],
+     "explanation_ko": "花火 → はなび(hanabi), ‘불꽃놀이’입니다.",
+     "id": "JP-N5-70-Q5"
+    },
+    {
+     "type": "typing",
+     "prompt_ko": "「祭{まつ}り」를 로마자로 입력하세요.",
+     "answer_text": "matsuri",
+     "accepted_answers": [
+      "matsuri",
+      "maturi"
+     ],
+     "explanation_ko": "祭り → まつり(matsuri), ‘축제’입니다.",
+     "id": "JP-N5-70-Q6"
+    }
+   ],
+   "review_offsets_days": [
+    1,
+    3,
+    7,
+    14,
+    30
+   ],
+   "source_refs": [
+    "JF_IRODORI",
+    "JLPT_LEVELS"
+   ],
+   "content_status": "draft",
+   "schema_validation": "passed",
+   "editor_note_ko": "AI 초안: 자동 형식 검사만 통과, 언어 교육자 검수 전. 단계 구분은 사이트 자체 기준이며 JLPT 공식 목록이 아님."
   }
  ]
 }

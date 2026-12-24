@@ -12146,6 +12146,205 @@
     "version": 1,
     "last_revised": "2026-12-24"
    }
+  },
+  {
+   "id": "TOEIC-063",
+   "level": "TOEIC",
+   "track": "toeic",
+   "day": 63,
+   "title_ko": "9주 복습: TOEIC Part 5 명사절 접속사·시간 전치사·제안 동사 뒤 that절·so ... that + Part 7 보증서·문장 삽입",
+   "objective_ko": "TOEIC 57~62일차(명사절 접속사, 시간 전치사, 제안·요구 동사 뒤 that절, 결과·정도 표현, 제품 보증서, 문장 삽입 위치)를 섞어 다시 확인한다.",
+   "reference_sources": [
+    {
+     "url": "https://www.ets.org/toeic/about/listening-reading.html",
+     "publisher": "ETS",
+     "supports": "공식 시험 형식",
+     "checked_at": "2026-12-25"
+    }
+   ],
+   "grammar": {
+    "explanation_ko": "이번 주에 배운 여섯 가지를 복습합니다(자체 제작 연습이며 ETS 공식 문항이 아닙니다). ① 명사절 접속사: whether 는 '~인지 아닌지', that 은 사실을 이끄는 절, what 은 '~하는 것'이며 what 뒤에는 주어나 목적어가 빠진 절이 옵니다(TOEIC-057). ② 시간 전치사: within 은 '~ 안에'(기한 안), during 은 특정 기간·행사 동안, throughout 은 '내내', for 는 기간의 길이 앞에 씁니다(TOEIC-058). ③ recommend / suggest / require / insist 뒤 that절에서는 동사원형을 씁니다(TOEIC-059). ④ so + 형용사/부사 + that, such + (a/an) + 명사 + that, too ... to, enough to 를 구별합니다(TOEIC-060). ⑤ 보증서는 보증 기간 → 제외 조건(misuse 등) → 신청 방법 순서로 읽습니다(TOEIC-061). ⑥ 문장 삽입은 주어진 문장의 대명사·연결어가 가리키는 대상이 먼저 나오는 위치 바로 뒤를 고릅니다(TOEIC-062). 점수 예측과는 무관합니다.",
+    "common_mistake_ko": "We don't know that the event will be held indoors or outdoors.(X) → whether(O) / Please reply during three days.(X) → within three days(O) / The manager insists that he attends.(X) → that he attend(O) / The room is such crowded that ...(X) → so crowded that ...(O) / 대명사 This 가 가리키는 대상이 나오기 전의 위치를 고르는 실수"
+   },
+   "vocabulary": [
+    {
+     "word": "determine",
+     "part_of_speech": "동사",
+     "meaning_ko": "알아내다, 결정하다",
+     "example_en": "We need to determine the cause of the delay.",
+     "example_ko": "우리는 지연의 원인을 알아내야 해요."
+    },
+    {
+     "word": "mandatory",
+     "part_of_speech": "형용사",
+     "meaning_ko": "의무적인",
+     "example_en": "Attendance at the safety session is mandatory.",
+     "example_ko": "안전 교육 참석은 의무예요."
+    },
+    {
+     "word": "sufficient",
+     "part_of_speech": "형용사",
+     "meaning_ko": "충분한",
+     "example_en": "The room has sufficient space for forty people.",
+     "example_ko": "그 방에는 마흔 명이 쓸 만큼 공간이 충분해요."
+    },
+    {
+     "word": "warranty",
+     "part_of_speech": "명사",
+     "meaning_ko": "품질 보증(서)",
+     "example_en": "The warranty covers repairs for one year.",
+     "example_ko": "보증은 1년간 수리를 보장해요."
+    },
+    {
+     "word": "defect",
+     "part_of_speech": "명사",
+     "meaning_ko": "결함",
+     "example_en": "The buyer found a defect in the screen.",
+     "example_ko": "구매자는 화면에서 결함을 발견했어요."
+    },
+    {
+     "word": "closure",
+     "part_of_speech": "명사",
+     "meaning_ko": "폐쇄, 휴업",
+     "example_en": "The closure of the road lasts two days.",
+     "example_ko": "도로 폐쇄는 이틀간 이어져요."
+    }
+   ],
+   "examples": [
+    {
+     "en": "We have not determined whether the meeting will be held in May or June.",
+     "ko": "회의를 5월에 열지 6월에 열지 아직 정하지 못했어요."
+    },
+    {
+     "en": "The report shows that sales rose by ten percent.",
+     "ko": "보고서는 매출이 10퍼센트 올랐음을 보여 줘요."
+    },
+    {
+     "en": "What the customer wants is a full refund.",
+     "ko": "고객이 원하는 것은 전액 환불이에요."
+    },
+    {
+     "en": "Please return the form within five business days.",
+     "ko": "영업일 5일 안에 서식을 돌려보내 주세요."
+    },
+    {
+     "en": "The shop stayed busy throughout the holiday season.",
+     "ko": "그 가게는 연휴 기간 내내 바빴어요."
+    },
+    {
+     "en": "The committee insists that the report be submitted by Friday.",
+     "ko": "위원회는 보고서가 금요일까지 제출되어야 한다고 주장해요."
+    },
+    {
+     "en": "Attendance at the safety session is mandatory.",
+     "ko": "안전 교육 참석은 의무예요."
+    },
+    {
+     "en": "The hall was so crowded that we could not find seats.",
+     "ko": "홀이 너무 붐벼서 우리는 자리를 찾을 수 없었어요."
+    },
+    {
+     "en": "The warranty covers defects for 12 months, but damage caused by misuse is not covered.",
+     "ko": "보증은 12개월간 결함을 보장하지만, 잘못 사용해서 생긴 손상은 보장하지 않아요."
+    },
+    {
+     "en": "The closure of the east lot ended on schedule.",
+     "ko": "동쪽 주차장 폐쇄는 일정대로 끝났어요."
+    }
+   ],
+   "questions": [
+    {
+     "type": "single_choice",
+     "stem": "The committee has not decided ___ the new policy will begin in May or in June.",
+     "choices": [
+      "whether",
+      "that",
+      "what",
+      "although"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "'5월인지 6월인지'라는 선택을 나타내므로 명사절 접속사 whether 입니다. that 은 or 와 함께 쓰지 않고, what 뒤에는 불완전한 절이 와야 합니다.",
+     "error_tag": "noun-clause-whether",
+     "id": "TOEIC-063-Q1"
+    },
+    {
+     "type": "single_choice",
+     "stem": "Please return the signed form ___ five business days.",
+     "choices": [
+      "within",
+      "during",
+      "throughout",
+      "while"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "'5영업일 안에'라는 기한은 within 입니다. during 과 throughout 은 기간의 길이가 아니라 특정 기간·행사 앞에 쓰고, while 은 절을 이끕니다.",
+     "error_tag": "time-preposition-within",
+     "id": "TOEIC-063-Q2"
+    },
+    {
+     "type": "single_choice",
+     "stem": "The new printer is ___ fast that it finished the whole report in two minutes.",
+     "choices": [
+      "so",
+      "such",
+      "too",
+      "enough"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "'너무 ~해서 ...하다'는 so + 형용사 + that 입니다. such 는 뒤에 (a/an) + 명사가 와야 하고, too 와 enough 는 that절과 쓰지 않습니다.",
+     "error_tag": "so-that",
+     "id": "TOEIC-063-Q3"
+    },
+    {
+     "type": "single_choice",
+     "stem": "NOTICE: Product Warranty\n\nThis product is covered against defects for 12 months from the date of purchase. [1] Damage caused by misuse is not covered. [2] To make a claim, bring your receipt to any store. [3] A replacement will be sent within ten business days. [4]\n\nIn which of the positions marked [1], [2], [3], and [4] does the following sentence best belong?\n\n\"This includes dropping the device or using the wrong charger.\"",
+     "choices": [
+      "[1]",
+      "[2]",
+      "[3]",
+      "[4]"
+     ],
+     "answer_index": 1,
+     "explanation_ko": "This 가 가리키는 misuse 는 두 번째 문장에서 처음 나오므로 그 바로 뒤인 [2]가 알맞습니다. [1]은 misuse 가 나오기 전이고, [3]과 [4]는 신청 방법 이야기라 흐름이 끊깁니다.",
+     "error_tag": "insertion-position",
+     "id": "TOEIC-063-Q4"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 알맞은 한 단어를 쓰세요: The committee insists that the report ___ submitted by Friday.",
+     "answer_text": "be",
+     "accepted_answers": [
+      "be"
+     ],
+     "explanation_ko": "insist 뒤 that절에서는 주어와 시제에 관계없이 동사원형을 씁니다. 수동태이므로 be submitted 입니다.",
+     "error_tag": "subjunctive-typing",
+     "id": "TOEIC-063-Q5"
+    },
+    {
+     "type": "typing",
+     "stem": "NOTICE: Product Warranty\n\nThis product is covered against defects for 12 months from the date of purchase. Damage caused by misuse is not covered. To make a claim, bring your receipt to any store. A replacement will be sent within ten business days.\n\nHow many months does the warranty last? Write the number only.",
+     "answer_text": "12",
+     "accepted_answers": [
+      "12"
+     ],
+     "explanation_ko": "covered against defects for 12 months 에서 확인할 수 있습니다. ten business days 는 교체품이 발송되는 기간입니다.",
+     "error_tag": "detail-warranty-period",
+     "id": "TOEIC-063-Q6"
+    }
+   ],
+   "output_task": {
+    "prompt_ko": "whether 또는 within 을 사용해 사무실 안내문에 어울리는 영어 문장 하나를 써 보세요.",
+    "example_answer_en": "Please let us know whether you can attend the training by Friday.",
+    "note_ko": "예시 정답만 가능한 것은 아닙니다."
+   },
+   "publish_date": "2026-12-25",
+   "estimated_minutes": 15,
+   "content_kind": "original_practice",
+   "review_status": "draft",
+   "revision": {
+    "version": 1,
+    "last_revised": "2026-12-25"
+   }
   }
  ]
 }

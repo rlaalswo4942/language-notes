@@ -13390,6 +13390,205 @@
     "version": 1,
     "last_revised": "2026-12-24"
    }
+  },
+  {
+   "id": "B2-069",
+   "level": "B2",
+   "track": "general",
+   "day": 69,
+   "title_ko": "조건 접속사 unless / as long as / provided that / on condition that: 조건의 범위 정하기",
+   "objective_ko": "unless 로 ‘~하지 않는 한’, as long as / provided that / on condition that 으로 ‘~하기만 하면’을 말하고, 조건절에 현재시제를 쓰는 규칙을 익힌다.",
+   "reference_sources": [
+    {
+     "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2",
+     "publisher": "British Council",
+     "supports": "문법 학습 주제",
+     "checked_at": "2026-12-25"
+    }
+   ],
+   "grammar": {
+    "explanation_ko": "if 말고도 조건의 범위를 정하는 접속사가 있습니다. ① unless = ‘if ... not’ 에 가까운 ‘~하지 않는 한, ~가 아니라면’: Unless you hurry, you'll miss the train.(= If you don't hurry, ...) 뒤에는 이미 부정의 뜻이 있으므로 not 을 또 쓰지 않습니다. ② as long as / so long as = ‘~하기만 하면, ~라는 조건이라면’: You can stay as long as you keep quiet. ③ provided (that) / providing (that) 도 같은 뜻이지만 as long as 보다 격식적이고 규칙·계약 문장에서 자주 나옵니다: The deposit is refundable provided that you cancel in time. ④ on condition that 은 가장 격식적인 표현으로 ‘~라는 조건으로’를 뜻합니다: You may use the photos on condition that you credit the photographer. ⑤ 시제: 이 접속사들이 이끄는 절은 미래의 일이어도 will 을 쓰지 않고 현재시제를 씁니다: Unless it rains, we'll go. / as long as you pay. ⑥ 의미 구별: unless 는 ‘예외가 되는 유일한 경우’를 말하고, as long as 는 ‘허락·약속이 성립하는 필수 조건’을 말합니다. 그래서 일어나면 곤란한 일은 unless 와, 허락의 조건은 as long as 와 짝이 되는 일이 많습니다.",
+    "common_mistake_ko": "Unless you don't hurry, you'll be late.(X) → Unless you hurry, you'll be late.(O) / You can go as long as you will finish your work.(X) → as long as you finish your work(O) / Unless you will pay, ...(X) → Unless you pay, ...(O) / 허락의 조건인데 unless 를 쓰는 실수: You can stay unless you keep quiet.(X) → as long as you keep quiet(O)"
+   },
+   "vocabulary": [
+    {
+     "word": "refundable",
+     "part_of_speech": "형용사",
+     "meaning_ko": "환불 가능한",
+     "example_en": "The deposit is refundable if you cancel a week before.",
+     "example_ko": "일주일 전에 취소하면 보증금은 환불받을 수 있다."
+    },
+    {
+     "word": "consent",
+     "part_of_speech": "명사",
+     "meaning_ko": "동의, 허락",
+     "example_en": "You need your parents' written consent to join the trip.",
+     "example_ko": "여행에 참가하려면 부모님의 서면 동의가 필요하다."
+    },
+    {
+     "word": "membership",
+     "part_of_speech": "명사",
+     "meaning_ko": "회원 자격",
+     "example_en": "Your membership will expire at the end of the month.",
+     "example_ko": "당신의 회원 자격은 이달 말에 만료됩니다."
+    },
+    {
+     "word": "withdraw",
+     "part_of_speech": "동사",
+     "meaning_ko": "철회하다, 인출하다",
+     "example_en": "She decided to withdraw her application.",
+     "example_ko": "그녀는 지원서를 철회하기로 결정했다."
+    },
+    {
+     "word": "cancellation",
+     "part_of_speech": "명사",
+     "meaning_ko": "취소",
+     "example_en": "Cancellation is free until the day before arrival.",
+     "example_ko": "취소는 도착 전날까지 무료이다."
+    },
+    {
+     "word": "restriction",
+     "part_of_speech": "명사",
+     "meaning_ko": "제한",
+     "example_en": "There is no age restriction for this course.",
+     "example_ko": "이 강좌에는 나이 제한이 없다."
+    }
+   ],
+   "examples": [
+    {
+     "en": "You can borrow my car as long as you bring it back before noon.",
+     "ko": "정오 전에 돌려주기만 하면 내 차를 빌려 가도 돼."
+    },
+    {
+     "en": "Unless we leave now, we'll miss the last train.",
+     "ko": "지금 출발하지 않으면 우리는 막차를 놓칠 거야."
+    },
+    {
+     "en": "The deposit is refundable provided that you cancel at least a week before.",
+     "ko": "적어도 일주일 전에 취소하기만 하면 보증금은 환불됩니다."
+    },
+    {
+     "en": "You may use these photos on condition that you credit the photographer.",
+     "ko": "사진작가의 이름을 밝힌다는 조건으로 이 사진들을 써도 됩니다."
+    },
+    {
+     "en": "Unless it rains, the outdoor concert will go ahead as planned.",
+     "ko": "비가 오지 않는 한 야외 콘서트는 계획대로 진행됩니다."
+    },
+    {
+     "en": "Providing you have a valid membership card, you can enter for free.",
+     "ko": "유효한 회원증이 있기만 하면 무료로 입장할 수 있습니다."
+    },
+    {
+     "en": "I won't sign the contract unless I get everything in writing.",
+     "ko": "모든 것을 서면으로 받지 않는 한 나는 계약서에 서명하지 않겠다."
+    },
+    {
+     "en": "As long as you keep your receipt, you can return the item within a month.",
+     "ko": "영수증을 보관하기만 하면 한 달 안에 물건을 반품할 수 있습니다."
+    },
+    {
+     "en": "The hotel will keep your booking unless you tell them otherwise.",
+     "ko": "당신이 달리 알리지 않는 한 호텔은 예약을 그대로 유지할 것입니다."
+    },
+    {
+     "en": "Unless I'm mistaken, the shop closes at six on Sundays.",
+     "ko": "내가 잘못 알고 있는 게 아니라면, 그 가게는 일요일에 6시에 문을 닫아."
+    }
+   ],
+   "questions": [
+    {
+     "type": "single_choice",
+     "stem": "___ you pay the fee by Friday, your membership will be cancelled.",
+     "choices": [
+      "Unless",
+      "As long as",
+      "Provided that",
+      "So long as"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "‘금요일까지 내지 않으면 취소된다’는 뜻이므로 ‘~하지 않는 한’의 Unless 입니다. 나머지는 ‘~하기만 하면’이라 문장의 뜻이 맞지 않습니다.",
+     "error_tag": "unless-meaning",
+     "id": "B2-069-Q1"
+    },
+    {
+     "type": "single_choice",
+     "stem": "You can stay in my flat ___ you keep it clean.",
+     "choices": [
+      "as long as",
+      "unless",
+      "although",
+      "whereas"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "집을 깨끗하게 쓰는 것이 머물 수 있는 조건이므로 as long as 입니다. unless 를 쓰면 ‘깨끗하게 쓰지 않는 한 머물 수 있다’가 되어 뜻이 어긋납니다.",
+     "error_tag": "as-long-as-condition",
+     "id": "B2-069-Q2"
+    },
+    {
+     "type": "single_choice",
+     "stem": "올바른 문장은 무엇인가요?",
+     "choices": [
+      "Unless you hurry, you will miss the bus.",
+      "Unless you don't hurry, you will miss the bus.",
+      "Unless you will hurry, you will miss the bus.",
+      "Unless you hurried, you will miss the bus."
+     ],
+     "answer_index": 0,
+     "explanation_ko": "unless 에는 이미 부정의 뜻이 있어 not 을 또 쓰지 않으며, 미래의 일이어도 현재시제를 씁니다.",
+     "error_tag": "unless-form",
+     "id": "B2-069-Q3"
+    },
+    {
+     "type": "single_choice",
+     "stem": "조건 접속사에 대한 설명으로 알맞은 것은 무엇인가요?",
+     "choices": [
+      "as long as 나 provided that 이 이끄는 절은 미래의 일이어도 보통 현재시제를 쓴다.",
+      "unless 는 항상 not 과 함께 써야 한다.",
+      "on condition that 은 일상 대화에서 as long as 보다 훨씬 흔하다.",
+      "provided that 은 ‘~ 때문에’라는 이유를 나타낸다."
+     ],
+     "answer_index": 0,
+     "explanation_ko": "조건절에는 will 을 쓰지 않고 현재시제를 씁니다. unless 는 not 과 함께 쓰지 않으며, on condition that 은 격식적이고, provided that 은 이유가 아니라 조건입니다.",
+     "error_tag": "condition-tense-rule",
+     "id": "B2-069-Q4"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 알맞은 한 단어를 쓰세요: I won't go to the party ___ you come with me. (‘~하지 않는 한’)",
+     "answer_text": "unless",
+     "accepted_answers": [
+      "unless"
+     ],
+     "explanation_ko": "‘네가 함께 가지 않는 한 파티에 가지 않겠다’이므로 unless 입니다.",
+     "error_tag": "unless-fill",
+     "id": "B2-069-Q5"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 알맞은 한 단어를 쓰세요: You can use my laptop as ___ as you don't delete anything. (‘~하기만 하면’)",
+     "answer_text": "long",
+     "accepted_answers": [
+      "long"
+     ],
+     "explanation_ko": "as long as 는 ‘~하기만 하면’이라는 조건을 나타냅니다.",
+     "error_tag": "as-long-as-fill",
+     "id": "B2-069-Q6"
+    }
+   ],
+   "output_task": {
+    "prompt_ko": "친구에게 물건이나 방을 빌려주며 as long as 로 조건을 하나, unless 로 조건을 하나 붙여 영어 두 문장으로 써 보세요.",
+    "example_answer_en": "You can borrow my bike as long as you return it by Sunday. I won't lend it again unless you pay for any damage.",
+    "note_ko": "예시 정답만 가능한 것은 아닙니다."
+   },
+   "publish_date": "2026-12-25",
+   "estimated_minutes": 15,
+   "content_kind": "original_practice",
+   "review_status": "draft",
+   "revision": {
+    "version": 1,
+    "last_revised": "2026-12-25"
+   }
   }
  ]
 }

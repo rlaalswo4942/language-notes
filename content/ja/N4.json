@@ -14988,6 +14988,235 @@
    "content_status": "draft",
    "schema_validation": "passed",
    "editor_note_ko": "AI 초안: 자동 형식 검사만 통과, 언어 교육자 검수 전. 단계 구분은 사이트 자체 기준이며 JLPT 공식 목록이 아님."
+  },
+  {
+   "id": "JP-N4-69",
+   "day_index": 69,
+   "week_index": 10,
+   "level": "N4",
+   "unit_id": "N4-W10",
+   "lesson_type": "practice",
+   "title_ko": "적용: 자전거로 출퇴근하는 야마다 씨 이야기 읽기",
+   "objective_ko": "10주차에 배운 문형(命令形・禁止形・〜とき・〜ために・〜ことが あります・〜そうです 전문)이 들어 있는 자전거 출퇴근 이야기를 읽고 내용을 확인한다.",
+   "estimated_minutes": 15,
+   "prerequisite_lesson_ids": [
+    "JP-N4-68"
+   ],
+   "explanation_ko": "이번 주에 배운 命令形・禁止形(止まれ・走るな), 〜とき(~할 때, 辞書形은 하기 전·た形은 한 뒤), 〜ために(목적), 〜ことが あります(가끔 ~할 때가 있다), 〜そうです(들은 내용 전하기)를 자전거로 출퇴근하는 야마다 씨 이야기에서 복습합니다. 〜とき 앞에는 な형용사는 な, 명사는 の 가 옵니다(暇な とき・子どもの とき). 〜ために 앞에는 동사 辞書形 또는 명사 + の 가 옵니다. 〜そうです 는 보통형에 붙고, 보고 느낀 대로 말하는 〜そうです(양태)와 구별합니다.",
+   "usage_notes": [
+    "명령형은 강하게 시키는 말(止まれ), 금지형은 辞書形 + な(走るな).",
+    "〜とき: 辞書形 とき(하기 전·하는 때) / た形 とき(한 뒤).",
+    "〜ために: 동사 辞書形 / 명사 + の + ために.",
+    "辞書形・ない形 + ことが あります: 가끔 ~할 때가 있다.",
+    "보통형 + そうです: 들은 정보 전하기(~라고 해요)."
+   ],
+   "common_mistakes": [
+    "暇{ひま}の とき(X) → 暇{ひま}な とき(O) — な형용사는 な",
+    "健康{けんこう}ために(X) → 健康{けんこう}の ために(O) — 명사 + の",
+    "明日{あした}は 雨{あめ}が 降{ふ}りますそうです(X) → 降{ふ}る そうです(O) — 보통형에 붙음"
+   ],
+   "new_items": [
+    {
+     "kind": "word",
+     "text": "信号{しんごう}",
+     "reading_kana": "しんごう",
+     "reading_romanized": "shingou",
+     "meaning_ko": "신호(등)",
+     "part_of_speech": "명사",
+     "id": "w-JP-N4-69-01"
+    },
+    {
+     "kind": "word",
+     "text": "道路{どうろ}",
+     "reading_kana": "どうろ",
+     "reading_romanized": "douro",
+     "meaning_ko": "도로",
+     "part_of_speech": "명사",
+     "id": "w-JP-N4-69-02"
+    },
+    {
+     "kind": "word",
+     "text": "渡{わた}る",
+     "reading_kana": "わたる",
+     "reading_romanized": "wataru",
+     "meaning_ko": "건너다",
+     "part_of_speech": "동사",
+     "id": "w-JP-N4-69-03"
+    },
+    {
+     "kind": "word",
+     "text": "交差点{こうさてん}",
+     "reading_kana": "こうさてん",
+     "reading_romanized": "kousaten",
+     "meaning_ko": "교차로",
+     "part_of_speech": "명사",
+     "id": "w-JP-N4-69-04"
+    },
+    {
+     "kind": "word",
+     "text": "ヘルメット",
+     "reading_kana": "ヘルメット",
+     "reading_romanized": "herumetto",
+     "meaning_ko": "헬멧",
+     "part_of_speech": "명사",
+     "id": "w-JP-N4-69-05"
+    },
+    {
+     "kind": "word",
+     "text": "通勤{つうきん}",
+     "reading_kana": "つうきん",
+     "reading_romanized": "tsuukin",
+     "meaning_ko": "출퇴근",
+     "part_of_speech": "명사",
+     "id": "w-JP-N4-69-06"
+    }
+   ],
+   "examples": [
+    {
+     "japanese": "山田{やまだ}さんは 健康{けんこう}の ために、自転車{じてんしゃ}で 通勤{つうきん}して います。",
+     "meaning_ko": "야마다 씨는 건강을 위해 자전거로 출퇴근하고 있어요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "家{いえ}を 出{で}る とき、ヘルメットを かぶります。",
+     "meaning_ko": "집을 나설 때 헬멧을 써요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "交差点{こうさてん}で 信号{しんごう}が 赤{あか}い とき、止{と}まります。",
+     "meaning_ko": "교차로에서 신호가 빨간 때는 멈춰요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "信号{しんごう}が 青{あお}に なった とき、道路{どうろ}を 渡{わた}ります。",
+     "meaning_ko": "신호가 파랗게 되었을 때 도로를 건너요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "道路{どうろ}に 「止{と}まれ」と 書{か}いて あります。",
+     "meaning_ko": "도로에 ‘멈춰(정지)’라고 쓰여 있어요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "山田{やまだ}さんは 子{こ}どもに 「道路{どうろ}で 走{はし}るな」と 言{い}いました。",
+     "meaning_ko": "야마다 씨는 아이에게 ‘도로에서 뛰지 마’라고 말했어요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "雨{あめ}の 日{ひ}は、バスで 通勤{つうきん}する ことが あります。",
+     "meaning_ko": "비 오는 날에는 버스로 출근할 때가 있어요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "安全{あんぜん}の ために、夜{よる}は 自転車{じてんしゃ}に 乗{の}らない ことが あります。",
+     "meaning_ko": "안전을 위해 밤에는 자전거를 타지 않을 때가 있어요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "友達{ともだち}の 話{はなし}では、あの 交差点{こうさてん}は 事故{じこ}が 多{おお}い そうです。",
+     "meaning_ko": "친구 이야기로는 그 교차로는 사고가 많대요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "山田{やまだ}さんは よく 「ルールを 守{まも}れ」と 言{い}います。",
+     "meaning_ko": "야마다 씨는 자주 ‘규칙을 지켜’라고 말해요.",
+     "explanation_ko": ""
+    }
+   ],
+   "exercises": [
+    {
+     "type": "single_choice",
+     "prompt_ko": "「道路{どうろ}で（　）！」 (도로에서 뛰지 마라) ( )에 알맞은 말은?",
+     "options": [
+      "走{はし}るな",
+      "走{はし}れ",
+      "走{はし}ります",
+      "走{はし}った"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "금지형은 辞書形 + な 입니다. 走る → 走るな(뛰지 마). 走れ 는 ‘뛰어’라는 명령형입니다.",
+     "id": "JP-N4-69-Q1"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「暇{ひま}（　）とき、散歩{さんぽ}を します。」 (한가할 때) ( )에 알맞은 말은?",
+     "options": [
+      "な",
+      "の",
+      "だ",
+      "に"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "な형용사 + な + とき 입니다. 暇な とき(한가할 때).",
+     "id": "JP-N4-69-Q2"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「健康{けんこう}（　）ために、毎朝{まいあさ} 歩{ある}きます。」 (건강을 위해) ( )에 알맞은 말은?",
+     "options": [
+      "の",
+      "な",
+      "を",
+      "に"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "명사 + の + ために 로 ‘~을 위해’라고 말합니다. 健康の ために.",
+     "id": "JP-N4-69-Q3"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「雨{あめ}の 日{ひ}は、バスで 通勤{つうきん}する（　）。」 (가끔 ~할 때가 있어요) ( )에 알맞은 말은?",
+     "options": [
+      "ことが あります",
+      "ところです",
+      "はずです",
+      "ばかりです"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "辞書形 + ことが あります 는 가끔 일어나는 일을 나타냅니다.",
+     "id": "JP-N4-69-Q4"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「天気予報{てんきよほう}に よると、明日{あした}は 雨{あめ}が 降{ふ}る（　）。」 (비가 온다고 해요, 들은 내용) ( )에 알맞은 말은?",
+     "options": [
+      "そうです",
+      "ところです",
+      "ばかりです",
+      "ながら"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "보통형 + そうです 는 들은 정보를 ‘~라고 해요’ 하고 전합니다. 〜に よると 와 자주 함께 씁니다.",
+     "id": "JP-N4-69-Q5"
+    },
+    {
+     "type": "typing",
+     "prompt_ko": "「信号{しんごう}」를 로마자로 입력하세요.",
+     "answer_text": "shingou",
+     "accepted_answers": [
+      "shingou",
+      "singou",
+      "shingo",
+      "singo"
+     ],
+     "explanation_ko": "信号 → しんごう(shingou), ‘신호(등)’입니다.",
+     "id": "JP-N4-69-Q6"
+    }
+   ],
+   "review_offsets_days": [
+    1,
+    3,
+    7,
+    14,
+    30
+   ],
+   "source_refs": [
+    "JF_IRODORI",
+    "JLPT_LEVELS"
+   ],
+   "content_status": "draft",
+   "schema_validation": "passed",
+   "editor_note_ko": "AI 초안: 자동 형식 검사만 통과, 언어 교육자 검수 전. 단계 구분은 사이트 자체 기준이며 JLPT 공식 목록이 아님."
   }
  ]
 }

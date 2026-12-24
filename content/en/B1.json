@@ -12213,6 +12213,205 @@
     "version": 1,
     "last_revised": "2026-12-24"
    }
+  },
+  {
+   "id": "B1-064",
+   "level": "B1",
+   "track": "general",
+   "day": 64,
+   "title_ko": "The + 비교급, the + 비교급: ~할수록 더 ~하다",
+   "objective_ko": "‘The more you practice, the better you speak.’ 처럼 한쪽이 변하면 다른 쪽도 함께 변하는 관계를 말한다.",
+   "reference_sources": [
+    {
+     "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2",
+     "publisher": "British Council",
+     "supports": "문법 학습 주제",
+     "checked_at": "2026-12-25"
+    }
+   ],
+   "grammar": {
+    "explanation_ko": "‘~할수록 더 ~하다’는 The + 비교급 ..., the + 비교급 ... 형태로 말합니다. ① 형태: 앞 절과 뒤 절 모두 the 로 시작하고 그 뒤에 비교급이 옵니다 — The more you practice, the better you speak. ② 비교급 자리에는 형용사·부사의 비교급(better, earlier, spicier, more crowded)이나 the more / the less + 명사가 올 수 있습니다: The harder he works, the more money he earns. ③ 앞 절은 미래의 일이라도 현재시제로 씁니다: The earlier we leave, the less traffic we meet. ④ 짧게 줄여 말하기도 합니다: The sooner, the better. (빠를수록 좋다) ⑤ 비교급 + and + 비교급은 ‘점점 더 ~해진다’는 뜻으로 변화가 계속될 때 씁니다: It's getting colder and colder. / My English is getting better and better. 긴 형용사는 more and more crowded 처럼 씁니다.",
+    "common_mistake_ko": "More you practice, better you speak.(X) → The more you practice, the better you speak.(O) / The more you practice, you speak better.(X) → 뒤 절에도 the + 비교급을 씁니다. / The most you practice, the best you speak.(X) → 최상급이 아니라 비교급을 씁니다: The more ..., the better ... / It's getting more cold.(X) → colder and colder(O)"
+   },
+   "vocabulary": [
+    {
+     "word": "improve",
+     "part_of_speech": "동사",
+     "meaning_ko": "나아지다, 향상시키다",
+     "example_en": "My English is improving every month.",
+     "example_ko": "제 영어는 매달 나아지고 있어요."
+    },
+    {
+     "word": "effort",
+     "part_of_speech": "명사",
+     "meaning_ko": "노력",
+     "example_en": "Good results need a lot of effort.",
+     "example_ko": "좋은 결과에는 많은 노력이 필요해요."
+    },
+    {
+     "word": "patient",
+     "part_of_speech": "형용사",
+     "meaning_ko": "인내심 있는",
+     "example_en": "Be patient with young children.",
+     "example_ko": "어린아이들에게는 인내심을 가지세요."
+    },
+    {
+     "word": "confident",
+     "part_of_speech": "형용사",
+     "meaning_ko": "자신감 있는",
+     "example_en": "I feel more confident now.",
+     "example_ko": "저는 이제 더 자신감이 생겨요."
+    },
+    {
+     "word": "crowded",
+     "part_of_speech": "형용사",
+     "meaning_ko": "붐비는",
+     "example_en": "The train is crowded in the morning.",
+     "example_ko": "아침에는 기차가 붐벼요."
+    },
+    {
+     "word": "spicy",
+     "part_of_speech": "형용사",
+     "meaning_ko": "매운",
+     "example_en": "This soup is too spicy for me.",
+     "example_ko": "이 수프는 저에게 너무 매워요."
+    }
+   ],
+   "examples": [
+    {
+     "en": "The more you practice, the better you speak.",
+     "ko": "연습할수록 더 잘 말하게 돼요."
+    },
+    {
+     "en": "The earlier we leave, the less traffic we meet.",
+     "ko": "일찍 출발할수록 교통 체증을 덜 만나요."
+    },
+    {
+     "en": "The harder he works, the more money he earns.",
+     "ko": "그는 열심히 일할수록 돈을 더 벌어요."
+    },
+    {
+     "en": "The spicier the soup is, the more water I drink.",
+     "ko": "수프가 매울수록 저는 물을 더 많이 마셔요."
+    },
+    {
+     "en": "The older I get, the more patient I become.",
+     "ko": "나이가 들수록 저는 더 인내심이 생겨요."
+    },
+    {
+     "en": "The more effort you make, the more confident you feel.",
+     "ko": "노력을 많이 할수록 더 자신감이 생겨요."
+    },
+    {
+     "en": "The more crowded the bus is, the more tired I feel.",
+     "ko": "버스가 붐빌수록 저는 더 피곤해요."
+    },
+    {
+     "en": "How about Friday? — The sooner, the better.",
+     "ko": "금요일 어때요? — 빠를수록 좋아요."
+    },
+    {
+     "en": "It's getting colder and colder.",
+     "ko": "날씨가 점점 더 추워지고 있어요."
+    },
+    {
+     "en": "My English is getting better and better.",
+     "ko": "제 영어는 점점 더 좋아지고 있어요."
+    }
+   ],
+   "questions": [
+    {
+     "type": "single_choice",
+     "stem": "___ you practice, the better you speak.",
+     "choices": [
+      "The more",
+      "More",
+      "The most",
+      "The much"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "앞 절은 The + 비교급 으로 시작합니다. practice 는 동사이므로 The more 가 알맞습니다. the 가 없는 More 나 최상급 The most 는 쓰지 않습니다.",
+     "error_tag": "the-more",
+     "id": "B1-064-Q1"
+    },
+    {
+     "type": "single_choice",
+     "stem": "The ___ we leave, the less traffic we meet.",
+     "choices": [
+      "earlier",
+      "earliest",
+      "early",
+      "more early"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "The 뒤에는 비교급이 옵니다. early 의 비교급은 earlier 입니다. more early 는 쓰지 않습니다.",
+     "error_tag": "comparative-form",
+     "id": "B1-064-Q2"
+    },
+    {
+     "type": "single_choice",
+     "stem": "올바른 문장은 무엇인가요?",
+     "choices": [
+      "The harder he works, the more money he earns.",
+      "The harder he works, more money he earns.",
+      "Harder he works, the more money he earns.",
+      "The hardest he works, the most money he earns."
+     ],
+     "answer_index": 0,
+     "explanation_ko": "뒤 절에도 the + 비교급(the more money)이 필요하고, 앞 절도 The harder 로 시작해야 하며, 최상급은 쓰지 않습니다.",
+     "error_tag": "both-the",
+     "id": "B1-064-Q3"
+    },
+    {
+     "type": "single_choice",
+     "stem": "‘The older I get, the more patient I become.’ 의 뜻으로 알맞은 것은 무엇인가요?",
+     "choices": [
+      "나이가 들수록 나는 더 인내심이 생긴다.",
+      "나이가 들수록 나는 인내심이 점점 줄어든다.",
+      "나는 인내심이 있어서 나이가 든다.",
+      "나이는 내 인내심과 아무 상관이 없다."
+     ],
+     "answer_index": 0,
+     "explanation_ko": "The + 비교급, the + 비교급 은 한쪽이 변하면 다른 쪽도 함께 변한다는 뜻입니다. older 와 more patient 가 함께 늘어납니다.",
+     "error_tag": "meaning",
+     "id": "B1-064-Q4"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 알맞은 한 단어를 쓰세요: The harder you study, the ___ your grades are. (good 의 비교급)",
+     "answer_text": "better",
+     "accepted_answers": [
+      "better"
+     ],
+     "explanation_ko": "good 의 비교급은 better 입니다: The harder you study, the better your grades are.",
+     "error_tag": "better",
+     "id": "B1-064-Q5"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 알맞은 한 단어를 쓰세요: It's getting colder and ___. (점점 더 추워진다)",
+     "answer_text": "colder",
+     "accepted_answers": [
+      "colder"
+     ],
+     "explanation_ko": "‘점점 더 ~해진다’는 비교급 and 비교급 이므로 colder and colder 입니다.",
+     "error_tag": "and-comparative",
+     "id": "B1-064-Q6"
+    }
+   ],
+   "output_task": {
+    "prompt_ko": "나의 습관이나 경험을 The more ..., the ... 형태로 한 문장 써 보세요. 그리고 It's getting ... and ... 로 요즘 변하고 있는 것 한 문장을 써 보세요.",
+    "example_answer_en": "The more I walk, the better I sleep. It's getting darker and darker in the evening.",
+    "note_ko": "예시 정답만 가능한 것은 아닙니다."
+   },
+   "publish_date": "2026-12-25",
+   "estimated_minutes": 15,
+   "content_kind": "original_practice",
+   "review_status": "draft",
+   "revision": {
+    "version": 1,
+    "last_revised": "2026-12-25"
+   }
   }
  ]
 }
