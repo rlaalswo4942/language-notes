@@ -15196,6 +15196,234 @@
    "content_status": "draft",
    "schema_validation": "passed",
    "editor_note_ko": "AI 초안: 자동 형식 검사만 통과, 언어 교육자 검수 전. 단계 구분은 사이트 자체 기준이며 JLPT 공식 목록이 아님."
+  },
+  {
+   "id": "JP-N3-70",
+   "day_index": 70,
+   "week_index": 10,
+   "level": "N3",
+   "unit_id": "N3-W10",
+   "lesson_type": "checkpoint",
+   "title_ko": "10주 점검: 대청소를 하는 일요일 이야기",
+   "objective_ko": "N3 열째 주 문형(〜ものだから・〜ふりをする・〜だらけ・〜といえば・〜っぽい)을 대청소 이야기 속에서 종합 점검한다.",
+   "estimated_minutes": 15,
+   "prerequisite_lesson_ids": [
+    "JP-N3-69"
+   ],
+   "explanation_ko": "10주 차에 배운 〜ものだから(사정을 설명하는 이유), 〜ふりをする(~인 척하다), 〜だらけ(~투성이), 〜といえば(~라고 하면 떠오르는 화제), 〜っぽい(~같은 느낌이 강하다)를 대청소 이야기에서 한 번에 점검합니다. 바빠서 청소를 못 한 사정은 忙{いそが}しかったものだから, 사실과 다른 모습은 元気{げんき}なふりをする, 온통 가득한 상태는 ほこりだらけ, 화제를 이어 가는 말은 掃除{そうじ}といえば, 그런 느낌이 강함은 黄色{きいろ}っぽい 처럼 씁니다. ふり 앞에는 보통형(명사는 の, な형용사는 な)이 오고, だらけ 와 っぽい 는 명사 등에 바로 붙습니다.",
+   "usage_notes": [
+    "〜ものだから: 보통형 + ものだから(명사·な형용사는 な/だった) — 변명이나 사정 설명, 문장 끝은 결과.",
+    "〜ふりをする: 보통형 + ふりをする (실제와 다르게 ~인 척).",
+    "〜だらけ: 명사 + だらけ (좋지 않은 것이 온통 가득).",
+    "〜といえば: 화제를 꺼내 떠오르는 일을 말한다. 〜っぽい: 명사·동사 ます형 어간 + っぽい."
+   ],
+   "common_mistakes": [
+    "きれいだふりをした(X) → きれいなふりをした(O) — な형용사는 な",
+    "ほこりだらけ(먼지가 온통 가득)와 ほこりっぽい(먼지가 많은 느낌)는 뜻이 다르다 — 눈에 띄게 가득하면 だらけ",
+    "忙{いそが}しかったものだから、手伝{てつだ}ってください(X) — ものだから 뒤에는 의지·명령이 아니라 결과를 말한다"
+   ],
+   "new_items": [
+    {
+     "kind": "word",
+     "text": "ほこり",
+     "reading_kana": "ほこり",
+     "reading_romanized": "hokori",
+     "meaning_ko": "먼지",
+     "part_of_speech": "명사",
+     "id": "w-JP-N3-70-01"
+    },
+    {
+     "kind": "word",
+     "text": "大掃除{おおそうじ}",
+     "reading_kana": "おおそうじ",
+     "reading_romanized": "oosouji",
+     "meaning_ko": "대청소",
+     "part_of_speech": "명사・する동사",
+     "id": "w-JP-N3-70-02"
+    },
+    {
+     "kind": "word",
+     "text": "引{ひ}き出{だ}し",
+     "reading_kana": "ひきだし",
+     "reading_romanized": "hikidashi",
+     "meaning_ko": "서랍",
+     "part_of_speech": "명사",
+     "id": "w-JP-N3-70-03"
+    },
+    {
+     "kind": "word",
+     "text": "片付{かたづ}ける",
+     "reading_kana": "かたづける",
+     "reading_romanized": "katazukeru",
+     "meaning_ko": "정리하다, 치우다",
+     "part_of_speech": "동사",
+     "id": "w-JP-N3-70-04"
+    },
+    {
+     "kind": "word",
+     "text": "雑誌{ざっし}",
+     "reading_kana": "ざっし",
+     "reading_romanized": "zasshi",
+     "meaning_ko": "잡지",
+     "part_of_speech": "명사",
+     "id": "w-JP-N3-70-05"
+    },
+    {
+     "kind": "word",
+     "text": "床{ゆか}",
+     "reading_kana": "ゆか",
+     "reading_romanized": "yuka",
+     "meaning_ko": "바닥",
+     "part_of_speech": "명사",
+     "id": "w-JP-N3-70-06"
+    }
+   ],
+   "examples": [
+    {
+     "japanese": "部屋{へや}が ほこりだらけに なっていたので、日曜日{にちようび}に 大掃除{おおそうじ}を することにした。",
+     "meaning_ko": "방이 먼지투성이가 되어 있어서 일요일에 대청소를 하기로 했다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "仕事{しごと}が 忙{いそが}しかったものだから、二{ふた}か月{げつ}も 掃除{そうじ}を しなかった。",
+     "meaning_ko": "일이 바빴던 터라 두 달이나 청소를 하지 않았다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "電話{でんわ}で 母{はは}に 様子{ようす}を 聞{き}かれたとき、元気{げんき}なふりをした。",
+     "meaning_ko": "전화로 어머니가 안부를 물으셨을 때 잘 지내는 척했다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "引{ひ}き出{だ}しを 開{あ}けると、古{ふる}い レシートだらけだった。",
+     "meaning_ko": "서랍을 열자 오래된 영수증투성이였다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "掃除{そうじ}といえば、子{こ}どもの ころ 家族{かぞく}で 窓{まど}を ふいたことを 思{おも}い出{だ}す。",
+     "meaning_ko": "청소라고 하면 어릴 때 가족과 함께 창문을 닦았던 일이 생각난다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "古{ふる}い 雑誌{ざっし}は 色{いろ}が 黄色{きいろ}っぽく なっていた。",
+     "meaning_ko": "오래된 잡지는 색이 누르스름해져 있었다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "友達{ともだち}は 疲{つか}れているのに、元気{げんき}なふりをして 手伝{てつだ}ってくれた。",
+     "meaning_ko": "친구는 피곤한데도 기운 있는 척하며 도와주었다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "床{ゆか}に 置{お}いてあった 荷物{にもつ}を 片付{かたづ}けると、やっと 部屋{へや}が きれいに なった。",
+     "meaning_ko": "바닥에 놓여 있던 짐을 치우자 겨우 방이 깨끗해졌다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "疲{つか}れたものだから、掃除{そうじ}の あと すぐ 眠{ねむ}ってしまった。",
+     "meaning_ko": "피곤했던 터라 청소를 마치고 바로 잠들어 버렸다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "子{こ}どもっぽい 趣味{しゅみ}だと 言{い}われても、私{わたし}は 気{き}に しない。",
+     "meaning_ko": "유치한 취미라는 말을 들어도 나는 신경 쓰지 않는다.",
+     "explanation_ko": ""
+    }
+   ],
+   "exercises": [
+    {
+     "type": "single_choice",
+     "prompt_ko": "「忙{いそが}しかった（　）、返事{へんじ}が 遅{おく}れて しまいました。」 (바빴던 탓에) ( )에 알맞은 것은?",
+     "options": [
+      "ものだから",
+      "だらけ",
+      "っぽく",
+      "といえば"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "사정을 설명하며 이유를 말할 때는 보통형 + ものだから 입니다. 뒤에는 返事が 遅れた 같은 결과가 옵니다.",
+     "id": "JP-N3-70-Q1"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「彼{かれ}は 何{なに}も 知{し}らない（　）を して 笑{わら}っていた。」 (모르는 척) ( )에 알맞은 것은?",
+     "options": [
+      "ふり",
+      "ため",
+      "ところ",
+      "わけ"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "‘~인 척하다’는 보통형 + ふりを する 입니다. 知らない ふりを して(모르는 척하며).",
+     "id": "JP-N3-70-Q2"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「机{つくえ}の 上{うえ}が 本{ほん}（　）で、勉強{べんきょう}できない。」 (책투성이라서) ( )에 알맞은 것은?",
+     "options": [
+      "だらけ",
+      "っぽい",
+      "ふり",
+      "といえば"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "좋지 않은 것이 온통 가득할 때는 명사 + だらけ 입니다. 本だらけ(책투성이).",
+     "id": "JP-N3-70-Q3"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「日本{にほん}の 夏{なつ}（　）、花火{はなび}大会{たいかい}ですね。」 (여름이라고 하면) ( )에 알맞은 것은?",
+     "options": [
+      "といえば",
+      "だらけ",
+      "ものだから",
+      "っぽく"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "화제를 꺼내 떠오르는 것을 말할 때는 〜といえば 입니다. 夏といえば(여름이라고 하면).",
+     "id": "JP-N3-70-Q4"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「彼{かれ}は 三十歳{さんじゅっさい}なのに、考{かんが}え方{かた}が 子{こ}ども（　）。」 (아이 같다) ( )에 알맞은 것은?",
+     "options": [
+      "っぽい",
+      "だらけ",
+      "ふり",
+      "といえば"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "그런 느낌이 강할 때는 명사 + っぽい 입니다. 子どもっぽい(어린애 같다).",
+     "id": "JP-N3-70-Q5"
+    },
+    {
+     "type": "typing",
+     "prompt_ko": "「大掃除{おおそうじ}」를 로마자로 입력하세요.",
+     "answer_text": "oosouji",
+     "accepted_answers": [
+      "oosouji",
+      "osouji",
+      "oosoji",
+      "osoji"
+     ],
+     "explanation_ko": "大掃除 → おおそうじ(oosouji), ‘대청소’입니다.",
+     "id": "JP-N3-70-Q6"
+    }
+   ],
+   "review_offsets_days": [
+    1,
+    3,
+    7,
+    14,
+    30
+   ],
+   "source_refs": [
+    "JLPT_LEVELS",
+    "TADOKU"
+   ],
+   "content_status": "draft",
+   "schema_validation": "passed",
+   "editor_note_ko": "AI 초안: 자동 형식 검사만 통과, 언어 교육자 검수 전. 단계 구분은 사이트 자체 기준이며 JLPT 공식 목록이 아님."
   }
  ]
 }

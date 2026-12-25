@@ -15444,6 +15444,231 @@
    "content_status": "draft",
    "schema_validation": "passed",
    "editor_note_ko": "AI 초안: 자동 형식 검사만 통과, 언어 교육자 검수 전. 단계 구분은 사이트 자체 기준이며 JLPT 공식 목록이 아님."
+  },
+  {
+   "id": "JP-N5-71",
+   "day_index": 71,
+   "week_index": 11,
+   "level": "N5",
+   "unit_id": "N5-W11",
+   "lesson_type": "new",
+   "title_ko": "〜に かします・かります: 물건을 빌려주고 빌리기",
+   "objective_ko": "貸{か}します 와 借{か}ります 로 누가 누구에게 무엇을 빌려주었는지, 누구에게서 무엇을 빌렸는지를 구별해 말한다.",
+   "estimated_minutes": 15,
+   "prerequisite_lesson_ids": [
+    "JP-N5-70"
+   ],
+   "explanation_ko": "물건을 ‘빌려주다’는 貸{か}します, ‘빌리다’는 借{か}ります 입니다. 글자와 소리가 비슷하니 주어를 보고 구별하세요. ① 貸{か}します: 빌려주는 사람이 주어 — 私{わたし}は 友達{ともだち}に カメラを 貸{か}します。 (저는 친구에게 카메라를 빌려줘요.) ② 借{か}ります: 빌리는 사람이 주어 — 私{わたし}は 友達{ともだち}に カメラを 借{か}ります。 (저는 친구에게 카메라를 빌려요.) 빌려주는 사람은 に 로 나타내고, 借{か}ります 는 から 로 말해도 됩니다. ③ 부탁할 때는 て형을 씁니다: ペンを 貸{か}して ください。 (펜을 빌려주세요.) / この 雑誌{ざっし}を 借{か}りても いいですか。 (이 잡지를 빌려도 돼요?) ④ 빌린 것을 ‘돌려주다’는 返{かえ}します 입니다. ⑤ 과거는 貸{か}しました・借{か}りました, 부정은 貸{か}しません・借{か}りません 입니다. 도서관처럼 장소에서 빌릴 때는 図書館{としょかん}で 本{ほん}を 借{か}ります 라고 합니다.",
+   "usage_notes": [
+    "빌려주는 사람이 주어: 〜は 〜に ＿を 貸{か}します",
+    "빌리는 사람이 주어: 〜は 〜に(から) ＿を 借{か}ります",
+    "부탁: 貸{か}して ください・借{か}りても いいですか",
+    "빌린 것을 돌려줄 때는 返{かえ}します"
+   ],
+   "common_mistakes": [
+    "貸{か}します 와 借{か}ります 를 바꿔 쓴다 → 빌려주면 貸す, 빌리면 借りる",
+    "友達{ともだち}を カメラに 貸{か}します(X) → 友達に 傘を 貸します(O) — 사람은 に, 물건은 を",
+    "借{か}しました(X) → 貸{か}しました(O) / 貸{か}りました(X) → 借{か}りました(O) — 한자가 다르다"
+   ],
+   "new_items": [
+    {
+     "kind": "word",
+     "text": "貸{か}します",
+     "reading_kana": "かします",
+     "reading_romanized": "kashimasu",
+     "meaning_ko": "빌려주다",
+     "part_of_speech": "동사",
+     "id": "w-JP-N5-71-01"
+    },
+    {
+     "kind": "word",
+     "text": "借{か}ります",
+     "reading_kana": "かります",
+     "reading_romanized": "karimasu",
+     "meaning_ko": "빌리다",
+     "part_of_speech": "동사",
+     "id": "w-JP-N5-71-02"
+    },
+    {
+     "kind": "word",
+     "text": "返{かえ}します",
+     "reading_kana": "かえします",
+     "reading_romanized": "kaeshimasu",
+     "meaning_ko": "돌려주다",
+     "part_of_speech": "동사",
+     "id": "w-JP-N5-71-03"
+    },
+    {
+     "kind": "word",
+     "text": "雑誌{ざっし}",
+     "reading_kana": "ざっし",
+     "reading_romanized": "zasshi",
+     "meaning_ko": "잡지",
+     "part_of_speech": "명사",
+     "id": "w-JP-N5-71-04"
+    },
+    {
+     "kind": "word",
+     "text": "カメラ",
+     "reading_kana": "かめら",
+     "reading_romanized": "kamera",
+     "meaning_ko": "카메라",
+     "part_of_speech": "명사",
+     "id": "w-JP-N5-71-05"
+    },
+    {
+     "kind": "word",
+     "text": "消{け}しゴム",
+     "reading_kana": "けしゴム",
+     "reading_romanized": "keshigomu",
+     "meaning_ko": "지우개",
+     "part_of_speech": "명사",
+     "id": "w-JP-N5-71-06"
+    }
+   ],
+   "examples": [
+    {
+     "japanese": "私{わたし}は 友達{ともだち}に カメラを 貸{か}します。",
+     "meaning_ko": "저는 친구에게 카메라를 빌려줘요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "私{わたし}は 友達{ともだち}に カメラを 借{か}ります。",
+     "meaning_ko": "저는 친구에게 카메라를 빌려요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "田中{たなか}さんに 雑誌{ざっし}を 借{か}りました。",
+     "meaning_ko": "다나카 씨에게 잡지를 빌렸어요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "先生{せんせい}は 学生{がくせい}に 本{ほん}を 貸{か}しました。",
+     "meaning_ko": "선생님은 학생에게 책을 빌려줬어요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "すみません、ペンを 貸{か}して ください。",
+     "meaning_ko": "실례합니다, 펜을 빌려주세요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "この 雑誌{ざっし}を 借{か}りても いいですか。",
+     "meaning_ko": "이 잡지를 빌려도 돼요?",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "図書館{としょかん}で 本{ほん}を 借{か}ります。",
+     "meaning_ko": "도서관에서 책을 빌려요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "本{ほん}を 借{か}りました。明日{あした} 返{かえ}します。",
+     "meaning_ko": "책을 빌렸어요. 내일 돌려줄게요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "友達{ともだち}は 私{わたし}に お金{かね}を 貸{か}しませんでした。",
+     "meaning_ko": "친구는 저에게 돈을 빌려주지 않았어요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "だれに 消{け}しゴムを 借{か}りましたか。",
+     "meaning_ko": "누구에게 지우개를 빌렸어요?",
+     "explanation_ko": ""
+    }
+   ],
+   "exercises": [
+    {
+     "type": "single_choice",
+     "prompt_ko": "「私{わたし}は 友達{ともだち}に カメラを（　）。」 (친구에게 카메라를 빌려줘요) ( )에 알맞은 것은?",
+     "options": [
+      "貸{か}します",
+      "借{か}ります",
+      "買{か}います",
+      "書{か}きます"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "내가 빌려주는 쪽이므로 貸{か}します 입니다. 借{か}ります 는 ‘빌리다’입니다.",
+     "id": "JP-N5-71-Q1"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「図書館{としょかん}で 本{ほん}を（　）。」 (제가 책을 빌려요) ( )에 알맞은 것은?",
+     "options": [
+      "借{か}ります",
+      "貸{か}します",
+      "買{か}います",
+      "書{か}きます"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "내가 빌리는 쪽이므로 借{か}ります 입니다.",
+     "id": "JP-N5-71-Q2"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「ペンを 貸{か}して ください」의 뜻으로 알맞은 것은?",
+     "options": [
+      "펜을 빌려주세요.",
+      "펜을 빌리고 싶어요.",
+      "펜을 사 주세요.",
+      "펜을 돌려주세요."
+     ],
+     "answer_index": 0,
+     "explanation_ko": "貸{か}します 의 て형 + ください 는 ‘빌려주세요’입니다.",
+     "id": "JP-N5-71-Q3"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「この 雑誌{ざっし}を（　）も いいですか。」 (이 잡지를 빌려도 돼요?) ( )에 알맞은 것은?",
+     "options": [
+      "借{か}りて",
+      "貸{か}して",
+      "借{か}りる",
+      "借{か}ります"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "〜ても いいですか 앞에는 て형이 옵니다. 빌린다는 뜻이므로 借{か}りて 입니다.",
+     "id": "JP-N5-71-Q4"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "‘친구에게서 책을 빌렸어요’를 바르게 말한 것은?",
+     "options": [
+      "友達{ともだち}に 本{ほん}を 借{か}りました。",
+      "友達{ともだち}に 本{ほん}を 貸{か}しました。",
+      "友達{ともだち}に 本{ほん}を 買{か}いました。",
+      "友達{ともだち}に 本{ほん}を 返{かえ}しました。"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "빌린 쪽이 주어이므로 借{か}りました 입니다. 貸{か}しました 는 빌려줬다, 返{かえ}しました 는 돌려줬다는 뜻입니다.",
+     "id": "JP-N5-71-Q5"
+    },
+    {
+     "type": "typing",
+     "prompt_ko": "「借{か}ります」를 로마자로 입력하세요.",
+     "answer_text": "karimasu",
+     "accepted_answers": [
+      "karimasu"
+     ],
+     "explanation_ko": "借ります → かります(karimasu), ‘빌리다’입니다.",
+     "id": "JP-N5-71-Q6"
+    }
+   ],
+   "review_offsets_days": [
+    1,
+    3,
+    7,
+    14,
+    30
+   ],
+   "source_refs": [
+    "JF_IRODORI",
+    "JLPT_LEVELS"
+   ],
+   "content_status": "draft",
+   "schema_validation": "passed",
+   "editor_note_ko": "AI 초안: 자동 형식 검사만 통과, 언어 교육자 검수 전. 단계 구분은 사이트 자체 기준이며 JLPT 공식 목록이 아님."
   }
  ]
 }

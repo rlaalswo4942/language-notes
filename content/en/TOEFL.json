@@ -12325,6 +12325,197 @@
     "version": 1,
     "last_revised": "2026-12-25"
    }
+  },
+  {
+   "id": "TOEFL-064",
+   "level": "TOEFL",
+   "track": "toefl",
+   "day": 64,
+   "title_ko": "TOEFL 2026 Listen to a Conversation 5: 학생과 교수의 상담에서 두 가지 선택지와 결정 찾기",
+   "objective_ko": "두 선택지가 소개되는 상담 대화에서 무엇을 제안했고 학생이 무엇을 고르는지, 거절 표현이 무슨 뜻인지 찾는다.",
+   "reference_sources": [
+    {
+     "url": "https://www.ets.org/content/ets-org/language-master/ko/home/toefl/test-takers/ibt/about/content.html",
+     "publisher": "ETS",
+     "supports": "2026 형식 유형명",
+     "checked_at": "2026-12-26"
+    }
+   ],
+   "grammar": {
+    "explanation_ko": "2026-01-21 이후 TOEFL iBT 에는 Listen to a Conversation 유형이 있습니다. 이 연습은 음원 없이 글로 읽는 비공식 자체 연습이며 점수를 예측하지 않습니다. 선택지가 나오는 상담 대화는 이렇게 읽습니다. ① 선택지 소개 신호: One option is ... The other is ... / You can either ... or ... ② 이유 신호: because, so, since 뒤에 그 선택지를 고르거나 거절하는 이유가 나옵니다. ③ 거절 신호: That won't work for me. / I'm afraid I can't. 는 그 방법이 내 사정에 맞지 않는다는 뜻입니다. ④ 결정 신호: I think I'll go with ... / Let's do that, then. / I'd rather ... 처럼 마지막에 나오는 말이 결정입니다. 대화에서 먼저 나온 선택지가 곧 결정은 아닙니다. 마지막에 학생이 한 말을 확인하세요.",
+    "common_mistake_ko": "처음 소개된 선택지를 곧바로 학생의 결정으로 고른다 → 끝까지 듣고 I'll go with ... 같은 결정 신호를 찾습니다. / That won't work for me 를 ‘그것은 일하지 않는다’로 직역한다 → 내 사정에 맞지 않는다는 거절입니다. / 교수가 제안한 것과 학생이 고른 것을 섞는다 → 누가 말했는지 구별합니다. / 거절한 선택지를 정답으로 고른다 → 이유를 말하며 거절한 쪽은 고르지 않은 것입니다."
+   },
+   "vocabulary": [
+    {
+     "word": "option",
+     "part_of_speech": "명사",
+     "meaning_ko": "선택지, 선택",
+     "example_en": "One option is to meet on Friday.",
+     "example_ko": "한 가지 선택지는 금요일에 만나는 거예요."
+    },
+    {
+     "word": "extend",
+     "part_of_speech": "동사",
+     "meaning_ko": "연장하다",
+     "example_en": "Could you extend the deadline by two days?",
+     "example_ko": "마감을 이틀 연장해 주실 수 있나요?"
+    },
+    {
+     "word": "draft",
+     "part_of_speech": "명사",
+     "meaning_ko": "초안",
+     "example_en": "I'll send you a draft tomorrow.",
+     "example_ko": "내일 초안을 보내 드릴게요."
+    },
+    {
+     "word": "outline",
+     "part_of_speech": "명사",
+     "meaning_ko": "개요",
+     "example_en": "Please submit an outline first.",
+     "example_ko": "먼저 개요를 제출해 주세요."
+    },
+    {
+     "word": "prefer",
+     "part_of_speech": "동사",
+     "meaning_ko": "더 좋아하다",
+     "example_en": "I prefer the morning session.",
+     "example_ko": "저는 오전 시간이 더 좋아요."
+    },
+    {
+     "word": "appointment",
+     "part_of_speech": "명사",
+     "meaning_ko": "(만날) 약속, 예약",
+     "example_en": "I have an appointment with my advisor.",
+     "example_ko": "저는 지도교수님과 약속이 있어요."
+    }
+   ],
+   "examples": [
+    {
+     "en": "One option is to submit a draft on Friday. The other is to wait until next week.",
+     "ko": "한 가지 선택지는 금요일에 초안을 내는 거예요. 다른 하나는 다음 주까지 기다리는 거예요."
+    },
+    {
+     "en": "You can either present next Monday or turn in a written report on Friday.",
+     "ko": "다음 주 월요일에 발표하거나 금요일에 보고서를 낼 수 있어요."
+    },
+    {
+     "en": "I think I'll go with the first option.",
+     "ko": "저는 첫 번째 선택지로 하려고 해요."
+    },
+    {
+     "en": "That won't work for me because I have a lab on Thursday.",
+     "ko": "그건 저에게 맞지 않아요. 목요일에 실험 수업이 있거든요."
+    },
+    {
+     "en": "Could you extend the deadline by two days?",
+     "ko": "마감을 이틀 연장해 주실 수 있나요?"
+    },
+    {
+     "en": "I'd rather meet in the morning than in the afternoon.",
+     "ko": "저는 오후보다 오전에 만나는 게 더 좋아요."
+    },
+    {
+     "en": "Let's do that, then. I'll send you an outline tomorrow.",
+     "ko": "그럼 그렇게 해요. 내일 개요를 보내 드릴게요."
+    },
+    {
+     "en": "Why don't you bring a draft to my office hours?",
+     "ko": "제 면담 시간에 초안을 가져와 보는 게 어때요?"
+    }
+   ],
+   "questions": [
+    {
+     "type": "single_choice",
+     "stem": "대화(글로 읽는 연습): Professor: 'You can either present next Monday or turn in a written report on Friday.' Student: 'Hmm. I'm still collecting data, so Friday is better. I'll write the report.' 학생이 선택한 것은?",
+     "choices": [
+      "금요일에 보고서를 제출한다",
+      "다음 주 월요일에 발표한다",
+      "자료 수집을 그만둔다",
+      "교수 연구실을 방문한다"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "학생은 자료를 아직 모으는 중이라 금요일이 낫다고 하며 I'll write the report 라고 결정합니다. 월요일 발표는 교수가 소개한 다른 선택지입니다.",
+     "error_tag": "conversation-decision",
+     "id": "TOEFL-064-Q1"
+    },
+    {
+     "type": "single_choice",
+     "stem": "대화: Student: 'Could I get two more days?' Professor: 'I can't change the deadline, but I can let you submit the outline first.' 교수가 제안한 것은?",
+     "choices": [
+      "개요를 먼저 제출하게 해 준다",
+      "마감을 이틀 연장해 준다",
+      "과제를 면제해 준다",
+      "다른 수업으로 옮기게 해 준다"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "교수는 마감을 바꿀 수 없다고 말하고, 대신 개요를 먼저 내게 해 주겠다고 제안합니다. 이틀 연장은 학생의 요청이며 받아들여지지 않았습니다.",
+     "error_tag": "conversation-offer",
+     "id": "TOEFL-064-Q2"
+    },
+    {
+     "type": "single_choice",
+     "stem": "대화: Student: 'Should I go to the lab on Wednesday or Thursday?' Advisor: 'Wednesday is crowded, so Thursday is quieter.' Student: 'Then I'll go on Thursday.' 학생이 실험실에 가기로 한 요일은?",
+     "choices": [
+      "목요일",
+      "수요일",
+      "금요일",
+      "토요일"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "조언자는 수요일이 붐비고 목요일이 더 조용하다고 말하고, 학생은 Then I'll go on Thursday 라고 결정합니다.",
+     "error_tag": "conversation-choice",
+     "id": "TOEFL-064-Q3"
+    },
+    {
+     "type": "single_choice",
+     "stem": "'That won't work for me.' 의 뜻으로 가장 알맞은 것은?",
+     "choices": [
+      "그 제안은 내 사정에 맞지 않는다",
+      "그 제안이 매우 마음에 든다",
+      "나는 지금 일하러 가야 한다",
+      "그 말을 다시 설명해 달라"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "won't work for me 는 제안이 내 일정이나 사정에 맞지 않는다는 완곡한 거절입니다. 나머지는 이 표현의 뜻이 아닙니다.",
+     "error_tag": "conversation-refusal",
+     "id": "TOEFL-064-Q4"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 알맞은 한 단어를 쓰세요: I think I'll go ___ the second option. (두 번째 선택지로 하겠다)",
+     "answer_text": "with",
+     "accepted_answers": [
+      "with"
+     ],
+     "explanation_ko": "‘~으로 정하다’는 go with ~ 입니다. 결정 신호로 자주 나옵니다.",
+     "error_tag": "go-with",
+     "id": "TOEFL-064-Q5"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 알맞은 한 단어를 쓰세요 (e 로 시작, ‘연장하다’): Could you ___ the deadline by two days?",
+     "answer_text": "extend",
+     "accepted_answers": [
+      "extend"
+     ],
+     "explanation_ko": "마감을 늘려 달라고 할 때는 extend the deadline 이라고 합니다.",
+     "error_tag": "extend",
+     "id": "TOEFL-064-Q6"
+    }
+   ],
+   "output_task": {
+    "prompt_ko": "교수님이나 선생님께 두 가지 선택지 중 하나를 고르겠다고 말하는 문장을 두 개 써 보세요.",
+    "example_answer_en": "I think I'll go with the first option. I'd rather submit the draft on Friday.",
+    "note_ko": "예시 정답만 가능한 것은 아닙니다."
+   },
+   "publish_date": "2026-12-26",
+   "estimated_minutes": 15,
+   "content_kind": "original_practice",
+   "review_status": "draft",
+   "revision": {
+    "version": 1,
+    "last_revised": "2026-12-26"
+   }
   }
  ]
 }

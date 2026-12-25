@@ -13589,6 +13589,205 @@
     "version": 1,
     "last_revised": "2026-12-25"
    }
+  },
+  {
+   "id": "B2-070",
+   "level": "B2",
+   "track": "general",
+   "day": 70,
+   "title_ko": "10주 복습: So/Such 도치·Not until 도치·과거완료 진행형·강조의 do·get 수동태·unless/as long as",
+   "objective_ko": "B2 열째 주에 배운 여섯 가지(B2-064~069)를 섞어서 문제에 적용한다.",
+   "reference_sources": [
+    {
+     "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2",
+     "publisher": "British Council",
+     "supports": "문법 학습 주제",
+     "checked_at": "2026-12-26"
+    }
+   ],
+   "grammar": {
+    "explanation_ko": "이번 주에 배운 것을 한 번에 복습합니다. ① So + 형용사 / Such + be 를 앞에 두면 주어와 동사가 뒤집힙니다: So difficult was the exam that many students failed. / Such was the noise that nobody could sleep.(B2-064) ② 부정어구를 문장 앞에 두면 조동사 + 주어 순서가 됩니다: Not until I got home did I realize ... / Under no circumstances should you ...(B2-065) ③ had been + -ing 는 과거 어느 시점까지 이어진 동작을 말합니다: By the time she arrived, I had been waiting for an hour.(B2-066) ④ 강조의 do / does / did 뒤에는 동사원형이 옵니다: I do like it. / She did call.(B2-067) ⑤ get + 과거분사는 일어난 일·뜻밖의 일을 말합니다: He got promoted. / The vase got broken.(B2-068) ⑥ unless 는 if ... not, as long as / provided that 은 ‘~하는 한’, on condition that 은 ‘~라는 조건으로’입니다(B2-069).",
+    "common_mistake_ko": "So difficult the exam was that ...(X) → So difficult was the exam that ... / Not until I got home I realized ...(X) → Not until I got home did I realize ... / She did called me.(X) → She did call me. / He got promote last year.(X) → He got promoted last year. / I'll go unless it doesn't rain.(X) → I'll go unless it rains."
+   },
+   "vocabulary": [
+    {
+     "word": "circumstance",
+     "part_of_speech": "명사",
+     "meaning_ko": "상황, 사정",
+     "example_en": "Under no circumstances should you share your password.",
+     "example_ko": "어떤 경우에도 비밀번호를 공유해서는 안 돼요."
+    },
+    {
+     "word": "condition",
+     "part_of_speech": "명사",
+     "meaning_ko": "조건, 상태",
+     "example_en": "She accepted the job on condition that she could work from home.",
+     "example_ko": "그녀는 재택근무를 할 수 있다는 조건으로 그 일을 받아들였어요."
+    },
+    {
+     "word": "promote",
+     "part_of_speech": "동사",
+     "meaning_ko": "승진시키다, 홍보하다",
+     "example_en": "He was promoted to manager last year.",
+     "example_ko": "그는 작년에 매니저로 승진했어요."
+    },
+    {
+     "word": "emphasize",
+     "part_of_speech": "동사",
+     "meaning_ko": "강조하다",
+     "example_en": "The speaker emphasized the importance of sleep.",
+     "example_ko": "연설자는 수면의 중요성을 강조했어요."
+    },
+    {
+     "word": "unexpected",
+     "part_of_speech": "형용사",
+     "meaning_ko": "예상 밖의, 뜻밖의",
+     "example_en": "An unexpected visitor arrived at noon.",
+     "example_ko": "뜻밖의 손님이 정오에 도착했어요."
+    },
+    {
+     "word": "realize",
+     "part_of_speech": "동사",
+     "meaning_ko": "깨닫다",
+     "example_en": "I didn't realize how late it was.",
+     "example_ko": "저는 시간이 그렇게 늦은 줄 몰랐어요."
+    }
+   ],
+   "examples": [
+    {
+     "en": "So difficult was the exam that many students left early.",
+     "ko": "시험이 너무 어려워서 많은 학생이 일찍 나갔어요."
+    },
+    {
+     "en": "Such was the noise that nobody could sleep.",
+     "ko": "소음이 너무 심해서 아무도 잠을 잘 수 없었어요."
+    },
+    {
+     "en": "Not until I got home did I realize I had lost my keys.",
+     "ko": "집에 도착하고 나서야 열쇠를 잃어버린 것을 깨달았어요."
+    },
+    {
+     "en": "Under no circumstances should you open this door.",
+     "ko": "어떤 경우에도 이 문을 열어서는 안 돼요."
+    },
+    {
+     "en": "By the time the bus came, we had been waiting for forty minutes.",
+     "ko": "버스가 왔을 때 우리는 40분째 기다리고 있었어요."
+    },
+    {
+     "en": "Her eyes were red because she had been crying.",
+     "ko": "그녀는 계속 울고 있었기 때문에 눈이 빨갰어요."
+    },
+    {
+     "en": "I do like your new haircut, honestly.",
+     "ko": "새 머리 모양이 정말 마음에 들어요, 진심으로요."
+    },
+    {
+     "en": "He did call me, but I was in a meeting.",
+     "ko": "그는 정말 전화를 했지만 저는 회의 중이었어요."
+    },
+    {
+     "en": "My cousin got promoted after only one year.",
+     "ko": "제 사촌은 1년 만에 승진했어요."
+    },
+    {
+     "en": "You can borrow my car provided that you drive carefully.",
+     "ko": "조심해서 운전하는 한 제 차를 빌려도 돼요."
+    }
+   ],
+   "questions": [
+    {
+     "type": "single_choice",
+     "stem": "빈칸에 알맞은 말을 고르세요: ___ was the noise that nobody could sleep.",
+     "choices": [
+      "Such",
+      "So",
+      "Very",
+      "Too"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "명사(the noise)가 이어지는 도치는 Such + be + 주어 형태입니다: Such was the noise that ... So 뒤에는 형용사나 부사가 옵니다.",
+     "error_tag": "such-inversion",
+     "id": "B2-070-Q1"
+    },
+    {
+     "type": "single_choice",
+     "stem": "빈칸에 알맞은 말을 고르세요: Not until the lights went out ___ how serious the storm was.",
+     "choices": [
+      "did he realize",
+      "he realized",
+      "he did realize",
+      "realized he"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "Not until 절 뒤의 주절은 조동사 + 주어 + 동사원형으로 도치됩니다: did he realize.",
+     "error_tag": "not-until",
+     "id": "B2-070-Q2"
+    },
+    {
+     "type": "single_choice",
+     "stem": "빈칸에 알맞은 말을 고르세요: We were tired because, by the time the bus came, we ___ in the rain for forty minutes.",
+     "choices": [
+      "had been waiting",
+      "have been waiting",
+      "are waiting",
+      "will be waiting"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "과거의 한 시점(버스가 온 때)까지 이어진 동작은 과거완료 진행형 had been waiting 입니다.",
+     "error_tag": "past-perfect-continuous",
+     "id": "B2-070-Q3"
+    },
+    {
+     "type": "single_choice",
+     "stem": "‘나는 그 영화가 정말 좋았다’를 강조하는 문장으로 알맞은 것은?",
+     "choices": [
+      "I did like the film.",
+      "I did liked the film.",
+      "I do liked the film.",
+      "I done like the film."
+     ],
+     "answer_index": 0,
+     "explanation_ko": "강조의 did 뒤에는 동사원형이 옵니다: did like. did liked 처럼 과거형을 겹쳐 쓰지 않습니다.",
+     "error_tag": "emphatic-did",
+     "id": "B2-070-Q4"
+    },
+    {
+     "type": "typing",
+     "stem": "get 을 사용해 빈칸에 알맞은 한 단어(과거형)를 쓰세요: The vase ___ broken during the party. (뜻밖에 깨졌다)",
+     "answer_text": "got",
+     "accepted_answers": [
+      "got"
+     ],
+     "explanation_ko": "get 수동태의 과거형은 got + 과거분사입니다: The vase got broken.",
+     "error_tag": "get-passive",
+     "id": "B2-070-Q5"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 알맞은 한 단어를 쓰세요: I'll lend you my car as ___ as you drive carefully. (~하는 한)",
+     "answer_text": "long",
+     "accepted_answers": [
+      "long"
+     ],
+     "explanation_ko": "as long as 는 ‘~하는 한’이라는 조건을 나타냅니다.",
+     "error_tag": "as-long-as",
+     "id": "B2-070-Q6"
+    }
+   ],
+   "output_task": {
+    "prompt_ko": "이번 주에 배운 표현 중 두 가지를 골라, Not until 이나 as long as 가 들어간 문장을 두 개 써 보세요.",
+    "example_answer_en": "Not until I moved abroad did I understand my parents. I will help you as long as you ask politely.",
+    "note_ko": "예시 정답만 가능한 것은 아닙니다."
+   },
+   "publish_date": "2026-12-26",
+   "estimated_minutes": 15,
+   "content_kind": "original_practice",
+   "review_status": "draft",
+   "revision": {
+    "version": 1,
+    "last_revised": "2026-12-26"
+   }
   }
  ]
 }

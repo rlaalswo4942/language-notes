@@ -12412,6 +12412,202 @@
     "version": 1,
     "last_revised": "2026-12-25"
    }
+  },
+  {
+   "id": "B1-065",
+   "level": "B1",
+   "track": "general",
+   "day": 65,
+   "title_ko": "must / mustn't / don't have to / needn't: 의무·금지·불필요 구별하기",
+   "objective_ko": "해야 한다, 해서는 안 된다, 할 필요가 없다를 구별해 규칙과 안내를 말한다.",
+   "reference_sources": [
+    {
+     "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2",
+     "publisher": "British Council",
+     "supports": "문법 학습 주제",
+     "checked_at": "2026-12-26"
+    }
+   ],
+   "grammar": {
+    "explanation_ko": "세 가지 뜻을 구별해야 합니다. ① must / have to: 해야 한다(의무). You must wear a seat belt. / I have to get up early. ② mustn't: 해서는 안 된다(금지). You mustn't use your phone during the exam. ③ don't have to / needn't: 할 필요가 없다(불필요, 해도 되고 안 해도 된다). You don't have to pay. It's free. = You needn't pay. don't have to 는 일반 동사처럼 don't / doesn't 를 쓰고 뒤에 동사원형이 오며, needn't 는 조동사라 s 를 붙이지 않고 바로 동사원형이 옵니다. ④ 과거에 필요 없었다는 말은 didn't have to 입니다: We didn't have to wear uniforms. mustn't 에는 과거형이 없습니다. ⑤ 의무를 묻는 질문은 Do I have to ...? 입니다. 영어에서 mustn't 와 don't have to 는 뜻이 전혀 다릅니다.",
+    "common_mistake_ko": "You don't must come early.(X) → You don't have to come early. / You mustn't pay. It's free.(X) → You don't have to pay. (금지가 아니라 불필요) / He doesn't has to go.(X) → He doesn't have to go. / She needn't to wait.(X) → She needn't wait. / Must I to wear a uniform?(X) → Do I have to wear a uniform?"
+   },
+   "vocabulary": [
+    {
+     "word": "compulsory",
+     "part_of_speech": "형용사",
+     "meaning_ko": "의무적인, 필수의",
+     "example_en": "Wearing a helmet is compulsory here.",
+     "example_ko": "여기서는 헬멧 착용이 의무예요."
+    },
+    {
+     "word": "forbidden",
+     "part_of_speech": "형용사",
+     "meaning_ko": "금지된",
+     "example_en": "Smoking is forbidden in this building.",
+     "example_ko": "이 건물에서는 흡연이 금지되어 있어요."
+    },
+    {
+     "word": "necessary",
+     "part_of_speech": "형용사",
+     "meaning_ko": "필요한",
+     "example_en": "It isn't necessary to book a table.",
+     "example_ko": "자리를 예약할 필요는 없어요."
+    },
+    {
+     "word": "fee",
+     "part_of_speech": "명사",
+     "meaning_ko": "요금, 수수료",
+     "example_en": "There is no fee for children.",
+     "example_ko": "어린이는 요금이 없어요."
+    },
+    {
+     "word": "uniform",
+     "part_of_speech": "명사",
+     "meaning_ko": "제복, 교복",
+     "example_en": "Students wear a uniform at that school.",
+     "example_ko": "그 학교 학생들은 교복을 입어요."
+    },
+    {
+     "word": "seat belt",
+     "part_of_speech": "명사",
+     "meaning_ko": "안전벨트",
+     "example_en": "You must fasten your seat belt.",
+     "example_ko": "안전벨트를 매야 해요."
+    }
+   ],
+   "examples": [
+    {
+     "en": "You must wear a seat belt in the car.",
+     "ko": "차 안에서는 안전벨트를 매야 해요."
+    },
+    {
+     "en": "You mustn't use your phone during the exam.",
+     "ko": "시험 중에는 휴대폰을 사용해서는 안 돼요."
+    },
+    {
+     "en": "You don't have to pay. The museum is free today.",
+     "ko": "돈을 낼 필요가 없어요. 박물관은 오늘 무료예요."
+    },
+    {
+     "en": "You needn't bring your own towel.",
+     "ko": "수건을 직접 가져올 필요는 없어요."
+    },
+    {
+     "en": "We didn't have to wear uniforms at my old school.",
+     "ko": "저희 예전 학교에서는 교복을 입을 필요가 없었어요."
+    },
+    {
+     "en": "Do I have to show my ID at the door?",
+     "ko": "입구에서 신분증을 보여 줘야 하나요?"
+    },
+    {
+     "en": "Children under five don't have to pay a fee.",
+     "ko": "다섯 살 미만 어린이는 요금을 낼 필요가 없어요."
+    },
+    {
+     "en": "Parking here is forbidden, so you mustn't leave your car.",
+     "ko": "여기 주차는 금지라서 차를 두면 안 돼요."
+    },
+    {
+     "en": "Helmets are compulsory, but gloves aren't necessary.",
+     "ko": "헬멧은 의무이지만 장갑은 필요하지 않아요."
+    }
+   ],
+   "questions": [
+    {
+     "type": "single_choice",
+     "stem": "빈칸에 알맞은 말을 고르세요: You ___ park here. It's forbidden.",
+     "choices": [
+      "mustn't",
+      "don't have to",
+      "needn't",
+      "may"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "금지된 일에는 mustn't 를 씁니다. don't have to 와 needn't 는 ‘필요 없다’는 뜻이라 알맞지 않습니다.",
+     "error_tag": "mustnt",
+     "id": "B1-065-Q1"
+    },
+    {
+     "type": "single_choice",
+     "stem": "빈칸에 알맞은 말을 고르세요: Entry is free, so you ___ buy a ticket.",
+     "choices": [
+      "don't have to",
+      "mustn't",
+      "must",
+      "have to"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "무료라서 표를 살 필요가 없습니다: don't have to. mustn't 는 ‘사면 안 된다’는 금지입니다.",
+     "error_tag": "dont-have-to",
+     "id": "B1-065-Q2"
+    },
+    {
+     "type": "single_choice",
+     "stem": "빈칸에 알맞은 말을 고르세요: Yesterday was a holiday, so we ___ go to school.",
+     "choices": [
+      "didn't have to",
+      "mustn't",
+      "don't have to",
+      "needn't"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "과거에 필요가 없었다는 말은 didn't have to 입니다. don't have to 와 needn't 는 현재의 말이고, mustn't 에는 과거형이 없습니다.",
+     "error_tag": "didnt-have-to",
+     "id": "B1-065-Q3"
+    },
+    {
+     "type": "single_choice",
+     "stem": "‘여권을 반드시 보여 줘야 한다’를 뜻하는 문장은?",
+     "choices": [
+      "You must show your passport.",
+      "You don't have to show your passport.",
+      "You mustn't show your passport.",
+      "You needn't show your passport."
+     ],
+     "answer_index": 0,
+     "explanation_ko": "의무는 must 입니다. don't have to 와 needn't 는 필요 없다, mustn't 는 보여 주면 안 된다는 뜻입니다.",
+     "error_tag": "must-duty",
+     "id": "B1-065-Q4"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 알맞은 한 단어를 쓰세요: Do I have ___ wear a uniform?",
+     "answer_text": "to",
+     "accepted_answers": [
+      "to"
+     ],
+     "explanation_ko": "have to 는 to 와 함께 씁니다: Do I have to wear ...?",
+     "error_tag": "have-to",
+     "id": "B1-065-Q5"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 알맞은 한 단어를 쓰세요: Don't worry. You ___ have to pay now. (지금 낼 필요 없어요)",
+     "answer_text": "don't",
+     "accepted_answers": [
+      "don't",
+      "do not"
+     ],
+     "explanation_ko": "필요 없다는 뜻은 don't have to 입니다. must 를 쓰면 의무가 되어 뜻이 달라집니다.",
+     "error_tag": "dont-have-to",
+     "id": "B1-065-Q6"
+    }
+   ],
+   "output_task": {
+    "prompt_ko": "우리 학교나 직장의 규칙 한 가지와, 하지 않아도 되는 일 한 가지를 must / mustn't / don't have to 로 써 보세요.",
+    "example_answer_en": "We must arrive before nine. We don't have to wear a uniform.",
+    "note_ko": "예시 정답만 가능한 것은 아닙니다."
+   },
+   "publish_date": "2026-12-26",
+   "estimated_minutes": 15,
+   "content_kind": "original_practice",
+   "review_status": "draft",
+   "revision": {
+    "version": 1,
+    "last_revised": "2026-12-26"
+   }
   }
  ]
 }
