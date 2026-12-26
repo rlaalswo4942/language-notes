@@ -14056,6 +14056,201 @@
     "version": 1,
     "last_revised": "2026-12-26"
    }
+  },
+  {
+   "id": "A1-072",
+   "level": "A1",
+   "track": "foundation",
+   "day": 72,
+   "title_ko": "수업·대화 속 표현: Can you repeat that? / I don't understand / What does ... mean?",
+   "objective_ko": "잘 알아듣지 못했을 때 다시 말해 달라고 하고, 뜻과 영어 표현을 묻는 기본 문장을 말한다.",
+   "reference_sources": [
+    {
+     "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2",
+     "publisher": "British Council",
+     "supports": "문법 학습 주제",
+     "checked_at": "2026-12-27"
+    }
+   ],
+   "grammar": {
+    "explanation_ko": "영어로 대화하다가 이해하지 못했을 때 쓰는 기본 표현입니다. ① 못 들었거나 이해하지 못했을 때: Sorry? / Pardon? / I don't understand. (이해하지 못했어요.) ② 다시 말해 달라고 할 때: Can you repeat that, please? / Can you say that again? Can you 뒤에는 동사원형을 씁니다. ③ 천천히 말해 달라고 할 때: Can you speak more slowly, please? ④ 단어의 뜻을 물을 때: What does \"ago\" mean? 대답은 It means \"~ 전에\". does 뒤에는 동사원형 mean 을 쓰고, 대답에서는 주어가 It 이므로 means 가 됩니다. ⑤ 영어로 어떻게 말하는지 물을 때: How do you say \"엽서\" in English? 대답은 You say \"postcard\". ⑥ 모르는 단어가 있을 때: I don't know this word.",
+    "common_mistake_ko": "Can you repeating that?(X) → Can you repeat that? / What does \"ago\" means?(X) → What does \"ago\" mean? (does 뒤에는 동사원형) / I not understand.(X) → I don't understand. / How you say \"엽서\" in English?(X) → How do you say \"엽서\" in English? (의문문에는 do 가 필요)"
+   },
+   "vocabulary": [
+    {
+     "word": "repeat",
+     "part_of_speech": "동사",
+     "meaning_ko": "반복하다, 다시 말하다",
+     "example_en": "Can you repeat the question, please?",
+     "example_ko": "그 질문을 다시 말해 주시겠어요?"
+    },
+    {
+     "word": "understand",
+     "part_of_speech": "동사",
+     "meaning_ko": "이해하다",
+     "example_en": "I understand the first sentence.",
+     "example_ko": "저는 첫 번째 문장은 이해해요."
+    },
+    {
+     "word": "mean",
+     "part_of_speech": "동사",
+     "meaning_ko": "뜻하다, 의미하다",
+     "example_en": "What does this word mean?",
+     "example_ko": "이 단어는 무슨 뜻이에요?"
+    },
+    {
+     "word": "again",
+     "part_of_speech": "부사",
+     "meaning_ko": "다시, 한 번 더",
+     "example_en": "Please read it again.",
+     "example_ko": "그것을 다시 읽어 주세요."
+    },
+    {
+     "word": "word",
+     "part_of_speech": "명사",
+     "meaning_ko": "단어",
+     "example_en": "I don't know this word.",
+     "example_ko": "저는 이 단어를 몰라요."
+    },
+    {
+     "word": "sentence",
+     "part_of_speech": "명사",
+     "meaning_ko": "문장",
+     "example_en": "Please write a short sentence.",
+     "example_ko": "짧은 문장을 하나 써 주세요."
+    }
+   ],
+   "examples": [
+    {
+     "en": "Sorry, I don't understand.",
+     "ko": "죄송해요, 이해하지 못했어요."
+    },
+    {
+     "en": "Can you repeat that, please?",
+     "ko": "다시 말해 주실 수 있나요?"
+    },
+    {
+     "en": "Can you say that again?",
+     "ko": "한 번 더 말해 주실 수 있나요?"
+    },
+    {
+     "en": "Can you speak more slowly, please?",
+     "ko": "좀 더 천천히 말해 주실 수 있나요?"
+    },
+    {
+     "en": "What does \"ago\" mean? — It means \"~ 전에\".",
+     "ko": "\"ago\" 는 무슨 뜻이에요? — \"~ 전에\" 라는 뜻이에요."
+    },
+    {
+     "en": "How do you say \"엽서\" in English? — You say \"postcard\".",
+     "ko": "\"엽서\" 는 영어로 어떻게 말해요? — \"postcard\" 라고 말해요."
+    },
+    {
+     "en": "I don't know this word. What does it mean?",
+     "ko": "저는 이 단어를 몰라요. 무슨 뜻이에요?"
+    },
+    {
+     "en": "Do you understand the sentence? — Yes, I do.",
+     "ko": "그 문장을 이해해요? — 네, 이해해요."
+    },
+    {
+     "en": "I didn't hear you. Can you say it again?",
+     "ko": "못 들었어요. 다시 말해 주실 수 있나요?"
+    }
+   ],
+   "questions": [
+    {
+     "type": "single_choice",
+     "stem": "상대가 한 말을 다시 해 달라고 부탁하는 올바른 문장을 고르세요.",
+     "choices": [
+      "Can you repeat that, please?",
+      "Can you repeating that, please?",
+      "Do you repeat that, please?",
+      "You can repeat that, please?"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "Can you 뒤에는 동사원형을 씁니다: Can you repeat that, please? repeating 은 형태가 틀리고, 나머지는 부탁하는 문장이 되지 않거나 어색합니다.",
+     "error_tag": "can-you-repeat",
+     "id": "A1-072-Q1"
+    },
+    {
+     "type": "single_choice",
+     "stem": "빈칸에 알맞은 말을 고르세요: What does \"ago\" ___?",
+     "choices": [
+      "mean",
+      "means",
+      "meaning",
+      "to mean"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "의문문에서 does 뒤에는 동사원형을 씁니다: What does \"ago\" mean? means 는 -s 가 중복되어 틀립니다.",
+     "error_tag": "does-mean",
+     "id": "A1-072-Q2"
+    },
+    {
+     "type": "single_choice",
+     "stem": "‘엽서’를 영어로 어떻게 말하는지 묻는 올바른 문장은 무엇인가요?",
+     "choices": [
+      "How do you say \"엽서\" in English?",
+      "How you say \"엽서\" in English?",
+      "How does you say \"엽서\" in English?",
+      "How do you say \"엽서\" in Korean?"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "영어로 어떻게 말하는지는 How do you say ... in English? 로 묻습니다. do 가 빠지거나 does 를 쓰면 틀리고, in Korean 은 뜻이 달라집니다.",
+     "error_tag": "how-do-you-say",
+     "id": "A1-072-Q3"
+    },
+    {
+     "type": "single_choice",
+     "stem": "‘Sorry, can you speak more slowly?’ 의 뜻은 무엇인가요?",
+     "choices": [
+      "죄송하지만 좀 더 천천히 말해 주실 수 있나요?",
+      "죄송하지만 좀 더 크게 말해 주실 수 있나요?",
+      "죄송하지만 좀 더 짧게 말해 주실 수 있나요?",
+      "죄송하지만 이 문장을 써 주실 수 있나요?"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "slowly 는 ‘천천히’이고 more slowly 는 ‘좀 더 천천히’입니다. 크게·짧게·쓰기와는 관계가 없습니다.",
+     "error_tag": "slowly-meaning",
+     "id": "A1-072-Q4"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 알맞은 한 단어를 쓰세요: Sorry, I don't ___ this word. (이해하다)",
+     "answer_text": "understand",
+     "accepted_answers": [
+      "understand"
+     ],
+     "explanation_ko": "‘이해하다’는 understand 입니다. don't 뒤에는 동사원형을 씁니다: I don't understand.",
+     "error_tag": "understand",
+     "id": "A1-072-Q5"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 알맞은 한 단어를 쓰세요: Can you say that ___, please? (다시, 한 번 더)",
+     "answer_text": "again",
+     "accepted_answers": [
+      "again"
+     ],
+     "explanation_ko": "‘다시, 한 번 더’는 again 입니다: Can you say that again, please?",
+     "error_tag": "again",
+     "id": "A1-072-Q6"
+    }
+   ],
+   "output_task": {
+    "prompt_ko": "영어로 대화하다가 이해하지 못했을 때 쓸 수 있는 문장을 두 개 써 보세요.",
+    "example_answer_en": "Sorry, I don't understand. Can you speak more slowly, please?",
+    "note_ko": "예시 정답만 가능한 것은 아닙니다."
+   },
+   "publish_date": "2026-12-27",
+   "estimated_minutes": 15,
+   "content_kind": "original_practice",
+   "review_status": "draft",
+   "revision": {
+    "version": 1,
+    "last_revised": "2026-12-27"
+   }
   }
  ]
 }

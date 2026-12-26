@@ -12537,6 +12537,201 @@
     "version": 1,
     "last_revised": "2026-12-26"
    }
+  },
+  {
+   "id": "TOEIC-065",
+   "level": "TOEIC",
+   "track": "toeic",
+   "day": 65,
+   "title_ko": "TOEIC Part 5: 목적 표현 in order to / so as to / so that / for + -ing",
+   "objective_ko": "목적을 나타내는 표현 뒤에 오는 형태(동사원형, 주어+동사, -ing)를 보고 알맞은 표현을 고른다.",
+   "reference_sources": [
+    {
+     "url": "https://www.ets.org/toeic/about/listening-reading.html",
+     "publisher": "ETS",
+     "supports": "공식 시험 형식",
+     "checked_at": "2026-12-27"
+    }
+   ],
+   "grammar": {
+    "explanation_ko": "Part 5 에는 '~하기 위해서'를 나타내는 표현의 형태를 묻는 문제가 나옵니다(자체 제작 연습이며 실제 시험 문항이 아닙니다). 빈칸 뒤에 무엇이 오는지가 단서입니다. ① in order to / so as to + 동사원형: We hired two assistants in order to finish the project on time. ② so that / in order that + 주어 + 동사(보통 can, will, could 와 함께): Please keep your receipt so that we can process your refund. ③ for + 명사 또는 -ing: 도구·장소·제도의 쓰임을 말할 때 씁니다 — This tool is used for inspecting the machines. ④ 부정은 in order not to / so as not to + 동사원형 — He left early so as not to miss the train. 풀이 순서: ① 빈칸 뒤가 동사원형인지, 주어+동사인지, -ing 인지 확인 ② 형태에 맞는 표현 선택 ③ 해석이 '~하기 위해'로 자연스러운지 확인합니다.",
+    "common_mistake_ko": "in order to 뒤에 -ing 를 쓴다(X) → in order to + 동사원형. / so that 뒤에 동사원형만 쓴다(X) → so that 뒤에는 주어가 필요합니다(so that we can ...). / for 뒤에 동사원형을 쓴다(X) → for + 명사/-ing. / 부정을 so as to not 이나 so as not 으로 쓰는 실수 → so as not to."
+   },
+   "vocabulary": [
+    {
+     "word": "streamline",
+     "part_of_speech": "동사",
+     "meaning_ko": "간소화하다, 효율화하다",
+     "example_en": "We want to streamline the approval process.",
+     "example_ko": "우리는 승인 절차를 간소화하고 싶어요."
+    },
+    {
+     "word": "enhance",
+     "part_of_speech": "동사",
+     "meaning_ko": "높이다, 향상하다",
+     "example_en": "The new lights enhance the look of the lobby.",
+     "example_ko": "새 조명은 로비의 모습을 더 돋보이게 해요."
+    },
+    {
+     "word": "comply",
+     "part_of_speech": "동사",
+     "meaning_ko": "따르다, 준수하다",
+     "example_en": "All staff must comply with the safety rules.",
+     "example_ko": "모든 직원은 안전 규칙을 따라야 해요."
+    },
+    {
+     "word": "inspect",
+     "part_of_speech": "동사",
+     "meaning_ko": "점검하다, 검사하다",
+     "example_en": "Technicians inspect the machines every month.",
+     "example_ko": "기술자들은 매달 기계를 점검해요."
+    },
+    {
+     "word": "efficiency",
+     "part_of_speech": "명사",
+     "meaning_ko": "효율(성)",
+     "example_en": "The new system improved the efficiency of our work.",
+     "example_ko": "새 시스템은 우리 업무의 효율을 높였어요."
+    },
+    {
+     "word": "upgrade",
+     "part_of_speech": "동사",
+     "meaning_ko": "업그레이드하다, 개선하다",
+     "example_en": "The company will upgrade its computers next week.",
+     "example_ko": "회사는 다음 주에 컴퓨터를 업그레이드할 거예요."
+    }
+   ],
+   "examples": [
+    {
+     "en": "We hired two assistants in order to finish the project on time.",
+     "ko": "우리는 프로젝트를 제때 끝내려고 보조 직원 두 명을 채용했어요."
+    },
+    {
+     "en": "She arrived early so as to set up the room before the meeting.",
+     "ko": "그녀는 회의 전에 방을 준비하려고 일찍 도착했어요."
+    },
+    {
+     "en": "The company upgraded its system so that employees can work faster.",
+     "ko": "회사는 직원들이 더 빨리 일할 수 있도록 시스템을 업그레이드했어요."
+    },
+    {
+     "en": "This tool is used for inspecting the machines.",
+     "ko": "이 도구는 기계를 점검하는 데 쓰여요."
+    },
+    {
+     "en": "The manager revised the schedule to streamline the process.",
+     "ko": "매니저는 절차를 간소화하려고 일정을 수정했어요."
+    },
+    {
+     "en": "Please keep your receipt so that we can process your refund.",
+     "ko": "환불을 처리할 수 있도록 영수증을 보관해 주세요."
+    },
+    {
+     "en": "We are training the staff to enhance customer service.",
+     "ko": "우리는 고객 서비스를 향상하려고 직원을 교육하고 있어요."
+    },
+    {
+     "en": "He left early so as not to miss the last train.",
+     "ko": "그는 마지막 기차를 놓치지 않으려고 일찍 떠났어요."
+    },
+    {
+     "en": "The inspectors visited the plant to make sure it complies with safety rules.",
+     "ko": "점검관들은 공장이 안전 규칙을 따르는지 확인하려고 방문했어요."
+    }
+   ],
+   "questions": [
+    {
+     "type": "single_choice",
+     "stem": "The firm hired two more assistants ___ finish the report on time.",
+     "choices": [
+      "in order to",
+      "in order that",
+      "so that",
+      "for"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "빈칸 뒤에 동사원형 finish 가 오므로 in order to 입니다. in order that 과 so that 뒤에는 주어+동사가 와야 하고, for 뒤에는 동사원형을 쓰지 않습니다.",
+     "error_tag": "purpose-in-order-to",
+     "id": "TOEIC-065-Q1"
+    },
+    {
+     "type": "single_choice",
+     "stem": "Please keep your receipt ___ we can process your refund quickly.",
+     "choices": [
+      "so that",
+      "in order to",
+      "so as to",
+      "for"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "빈칸 뒤에 주어 + 동사(we can process)가 이어지므로 so that 입니다. in order to 와 so as to 뒤에는 동사원형이 오고, for 뒤에는 명사나 -ing 가 옵니다.",
+     "error_tag": "purpose-so-that",
+     "id": "TOEIC-065-Q2"
+    },
+    {
+     "type": "single_choice",
+     "stem": "This software is used ___ tracking monthly expenses.",
+     "choices": [
+      "for",
+      "so that",
+      "in order that",
+      "in order to"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "뒤에 -ing(tracking)가 오므로 for 입니다. so that 과 in order that 은 절을 이끌고, in order to 뒤에는 동사원형이 옵니다.",
+     "error_tag": "purpose-for-ing",
+     "id": "TOEIC-065-Q3"
+    },
+    {
+     "type": "single_choice",
+     "stem": "Mr. Kim left the office early ___ miss the last train.",
+     "choices": [
+      "so as not to",
+      "so that not to",
+      "for not to",
+      "in order that not"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "'놓치지 않으려고'는 so as not to + 동사원형입니다. 나머지 보기는 영어에서 쓰지 않는 형태입니다.",
+     "error_tag": "purpose-negative",
+     "id": "TOEIC-065-Q4"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 알맞은 한 단어를 쓰세요: He left early so ___ not to miss the train.",
+     "answer_text": "as",
+     "accepted_answers": [
+      "as"
+     ],
+     "explanation_ko": "'~하지 않으려고'는 so as not to + 동사원형이므로 빈칸에는 as 가 들어갑니다.",
+     "error_tag": "purpose-negative-typing",
+     "id": "TOEIC-065-Q5"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 알맞은 한 단어를 쓰세요: We are training the staff ___ enhance customer service.",
+     "answer_text": "to",
+     "accepted_answers": [
+      "to"
+     ],
+     "explanation_ko": "'고객 서비스를 향상하려고'라는 목적이고 뒤에 동사원형 enhance 가 오므로 to 입니다(in order to 에서 in order 를 생략한 형태).",
+     "error_tag": "purpose-to-typing",
+     "id": "TOEIC-065-Q6"
+    }
+   ],
+   "output_task": {
+    "prompt_ko": "in order to 또는 so that 을 사용해 사무실에서 하는 일의 목적을 설명하는 영어 문장 하나를 써 보세요.",
+    "example_answer_en": "I made a checklist so that everyone can finish the task on time.",
+    "note_ko": "예시 정답만 가능한 것은 아닙니다."
+   },
+   "publish_date": "2026-12-27",
+   "estimated_minutes": 15,
+   "content_kind": "original_practice",
+   "review_status": "draft",
+   "revision": {
+    "version": 1,
+    "last_revised": "2026-12-27"
+   }
   }
  ]
 }

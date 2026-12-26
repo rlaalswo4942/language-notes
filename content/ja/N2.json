@@ -15376,6 +15376,224 @@
    "content_status": "draft",
    "schema_validation": "passed",
    "editor_note_ko": "AI 초안: 자동 형식 검사만 통과, 언어 교육자 검수 전. 단계 구분은 사이트 자체 기준이며 JLPT 공식 목록이 아님."
+  },
+  {
+   "id": "JP-N2-71",
+   "day_index": 71,
+   "week_index": 11,
+   "level": "N2",
+   "unit_id": "N2-W11",
+   "lesson_type": "new",
+   "title_ko": "〜わけにはいかない: ~할 수는 없다",
+   "objective_ko": "動詞{どうし}辞書形{じしょけい} + わけにはいかない 로 사정상 ~할 수 없다는 것을, ない形{けい} + わけにはいかない 로 반드시 ~해야 한다는 것을 말하고, 〜わけがない 와 구별한다.",
+   "estimated_minutes": 15,
+   "prerequisite_lesson_ids": [
+    "JP-N2-70"
+   ],
+   "explanation_ko": "동사 사전형 + わけにはいかない 는 ‘입장·도리·사정상 ~할 수는 없다’는 뜻입니다. 하고 싶어도 책임이나 약속 때문에 할 수 없을 때 씁니다: 約束{やくそく}した以上{いじょう}、断{ことわ}るわけにはいかない。 동사 ない형 + わけにはいかない 는 이중 부정으로 ‘~하지 않을 수는 없다, 즉 반드시 ~해야 한다’는 뜻입니다: 来客{らいきゃく}があるので、掃除{そうじ}をしないわけにはいかない。 ‘~할 수도 없다’고 덧붙일 때는 〜わけにもいかない 라고 합니다. 비교: 〜わけがない 는 ‘~일 리가 없다’(강한 부정 추측), 〜ざるを得{え}ない 는 ‘어쩔 수 없이 ~하다’, 〜わけにはいかない 는 ‘사정상 ~할 수 없다’입니다. 능력이 없어서 못 하는 것에는 쓰지 않습니다.",
+   "usage_notes": [
+    "동사 사전형 + わけにはいかない: 사정상 ~할 수는 없다",
+    "동사 ない형 + わけにはいかない: ~하지 않을 수는 없다(반드시 ~해야 한다)",
+    "〜わけにもいかない: ~할 수도 없다",
+    "〜わけがない 는 ‘~할 리가 없다’로 뜻이 다르다",
+    "능력·방법이 없어서 못 하는 경우는 〜ようがない"
+   ],
+   "common_mistakes": [
+    "休{やす}んだわけにはいかない(X) → 休{やす}むわけにはいかない(O) — 사전형(ない형)에 붙는다",
+    "漢字{かんじ}が読{よ}めないので、この本{ほん}を読{よ}むわけにはいかない(X) — 능력이 없어서 못 읽는 것은 わけにはいかない 가 아니다",
+    "彼{かれ}が約束{やくそく}を破{やぶ}るわけにはいかない(‘~할 리가 없다’의 뜻으로, X) → 破{やぶ}るわけがない(O)"
+   ],
+   "new_items": [
+    {
+     "kind": "word",
+     "text": "会議{かいぎ}",
+     "reading_kana": "かいぎ",
+     "reading_romanized": "kaigi",
+     "meaning_ko": "회의",
+     "part_of_speech": "명사",
+     "id": "w-JP-N2-71-01"
+    },
+    {
+     "kind": "word",
+     "text": "無理{むり}",
+     "reading_kana": "むり",
+     "reading_romanized": "muri",
+     "meaning_ko": "무리, 불가능함",
+     "part_of_speech": "명사・な형용사",
+     "id": "w-JP-N2-71-02"
+    },
+    {
+     "kind": "word",
+     "text": "任{まか}せる",
+     "reading_kana": "まかせる",
+     "reading_romanized": "makaseru",
+     "meaning_ko": "맡기다",
+     "part_of_speech": "동사",
+     "id": "w-JP-N2-71-03"
+    },
+    {
+     "kind": "word",
+     "text": "見捨{みす}てる",
+     "reading_kana": "みすてる",
+     "reading_romanized": "misuteru",
+     "meaning_ko": "버리다, 저버리다",
+     "part_of_speech": "동사",
+     "id": "w-JP-N2-71-04"
+    },
+    {
+     "kind": "word",
+     "text": "来客{らいきゃく}",
+     "reading_kana": "らいきゃく",
+     "reading_romanized": "raikyaku",
+     "meaning_ko": "손님(의 방문)",
+     "part_of_speech": "명사",
+     "id": "w-JP-N2-71-05"
+    },
+    {
+     "kind": "word",
+     "text": "欠{か}かす",
+     "reading_kana": "かかす",
+     "reading_romanized": "kakasu",
+     "meaning_ko": "거르다, 빠뜨리다",
+     "part_of_speech": "동사",
+     "id": "w-JP-N2-71-06"
+    }
+   ],
+   "examples": [
+    {
+     "japanese": "明日{あした}は大事{だいじ}な会議{かいぎ}があるので、今夜{こんや}は遅{おそ}くまで飲{の}むわけにはいかない。",
+     "meaning_ko": "내일은 중요한 회의가 있어서 오늘 밤은 늦게까지 마실 수는 없다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "熱{ねつ}があっても、今日{きょう}の会議{かいぎ}を休{やす}むわけにはいかない。",
+     "meaning_ko": "열이 있어도 오늘 회의를 쉴 수는 없다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "約束{やくそく}した以上{いじょう}、断{ことわ}るわけにはいかない。",
+     "meaning_ko": "약속한 이상 거절할 수는 없다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "大切{たいせつ}な仕事{しごと}を新人{しんじん}一人{ひとり}に任{まか}せるわけにはいかない。",
+     "meaning_ko": "중요한 일을 신입 한 명에게 맡길 수는 없다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "困{こま}っている友人{ゆうじん}を見捨{みす}てるわけにはいかない。",
+     "meaning_ko": "어려움에 처한 친구를 저버릴 수는 없다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "医者{いしゃ}に言{い}われているので、薬{くすり}を欠{か}かすわけにはいかない。",
+     "meaning_ko": "의사에게 지시를 받았기 때문에 약을 거를 수는 없다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "無理{むり}だと思{おも}っても、ここで諦{あきら}めるわけにはいかない。",
+     "meaning_ko": "무리라고 생각해도 여기서 포기할 수는 없다.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "来客{らいきゃく}があるので、掃除{そうじ}をしないわけにはいかない。",
+     "meaning_ko": "손님이 오기 때문에 청소를 하지 않을 수는 없다(꼭 해야 한다).",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "上司{じょうし}に頼{たの}まれたので、行{い}かないわけにはいかない。",
+     "meaning_ko": "상사가 부탁했기 때문에 가지 않을 수는 없다(꼭 가야 한다).",
+     "explanation_ko": ""
+    }
+   ],
+   "exercises": [
+    {
+     "type": "single_choice",
+     "prompt_ko": "「約束{やくそく}したので、行{い}か（　）。」 ( )에 알맞은 것은?",
+     "options": [
+      "ないわけにはいかない",
+      "ないわけがない",
+      "ないにすぎない",
+      "ないようがない"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "‘가지 않을 수는 없다(꼭 가야 한다)’는 〜ないわけにはいかない 입니다. 〜わけがない 는 ‘~할 리가 없다’, 〜ようがない 는 ‘~할 방법이 없다’ 입니다.",
+     "id": "JP-N2-71-Q1"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「風邪{かぜ}をひいても、今日{きょう}の発表{はっぴょう}を休{やす}むわけにはいかない。」의 뜻으로 알맞은 것은?",
+     "options": [
+      "감기에 걸려도 오늘 발표를 쉴 수는 없다",
+      "감기에 걸리면 오늘 발표를 쉬어도 된다",
+      "감기에 걸렸을 리가 없으니 오늘 발표를 한다",
+      "감기에 걸려서 오늘 발표를 할 방법이 없다"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "동사 사전형 + わけにはいかない 는 사정상 ‘~할 수는 없다’는 뜻입니다.",
+     "id": "JP-N2-71-Q2"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「明日{あした}の会議{かいぎ}の資料{しりょう}を、準備{じゅんび}しないわけにはいかない。」의 뜻으로 알맞은 것은?",
+     "options": [
+      "준비하지 않을 수는 없다, 즉 준비해야 한다",
+      "준비해서는 안 된다",
+      "준비하지 않아도 된다",
+      "준비할 방법이 없다"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "ない형 + わけにはいかない 는 이중 부정으로 ‘~하지 않을 수는 없다’, 즉 ‘반드시 ~해야 한다’는 뜻입니다.",
+     "id": "JP-N2-71-Q3"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「任{まか}せる」의 뜻은?",
+     "options": [
+      "맡기다",
+      "거르다, 빠뜨리다",
+      "버리다, 저버리다",
+      "쉬다"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "任せる 는 일이나 판단을 다른 사람에게 ‘맡기다’는 뜻입니다.",
+     "id": "JP-N2-71-Q4"
+    },
+    {
+     "type": "typing",
+     "prompt_ko": "「来客{らいきゃく}」를 로마자로 입력하세요.",
+     "answer_text": "raikyaku",
+     "accepted_answers": [
+      "raikyaku"
+     ],
+     "explanation_ko": "来客 → らいきゃく(raikyaku), ‘손님(의 방문)’입니다.",
+     "id": "JP-N2-71-Q5"
+    },
+    {
+     "type": "typing",
+     "prompt_ko": "「見捨{みす}てる」를 로마자로 입력하세요.",
+     "answer_text": "misuteru",
+     "accepted_answers": [
+      "misuteru"
+     ],
+     "explanation_ko": "見捨てる → みすてる(misuteru), ‘버리다, 저버리다’입니다.",
+     "id": "JP-N2-71-Q6"
+    }
+   ],
+   "review_offsets_days": [
+    1,
+    3,
+    7,
+    14,
+    30
+   ],
+   "source_refs": [
+    "JLPT_LEVELS",
+    "TADOKU"
+   ],
+   "content_status": "draft",
+   "schema_validation": "passed",
+   "editor_note_ko": "AI 초안: 자동 형식 검사만 통과, 언어 교육자 검수 전. 단계 구분은 사이트 자체 기준이며 JLPT 공식 목록이 아님."
   }
  ]
 }

@@ -12608,6 +12608,205 @@
     "version": 1,
     "last_revised": "2026-12-26"
    }
+  },
+  {
+   "id": "B1-066",
+   "level": "B1",
+   "track": "general",
+   "day": 66,
+   "title_ko": "although / even though / despite / in spite of: 그런데도, ~인데도 말하기",
+   "objective_ko": "‘비가 오는데도 경기를 했다’처럼 예상과 다른 결과를 although·even though(+ 문장)와 despite·in spite of(+ 명사·-ing)로 구별해 말한다.",
+   "reference_sources": [
+    {
+     "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2",
+     "publisher": "British Council",
+     "supports": "문법 학습 주제",
+     "checked_at": "2026-12-27"
+    }
+   ],
+   "grammar": {
+    "explanation_ko": "‘~인데도, ~이지만’처럼 예상과 반대되는 결과를 말할 때 쓰는 표현입니다. ① although / even though + 주어 + 동사(문장): Although it was raining, we played football outside. even though 는 although 보다 더 강하게 ‘그런데도’라는 느낌을 줍니다. ② despite / in spite of + 명사 또는 -ing: Despite the heavy rain, the match started on time. / In spite of her headache, she went to work. / Despite being tired, I finished the report. ③ despite 뒤에 문장을 쓰고 싶으면 the fact that 을 붙입니다: Despite the fact that he was tired, he finished the report. ④ 앞 절과 뒤 절은 쉼표로 이어 쓰며, 순서를 바꿔 뒤에 써도 됩니다: We played football although it was raining. ⑤ 한 문장에 although 와 but 을 함께 쓰지 않습니다. 하나만 고르세요. ⑥ because 는 이유, although 는 예상과 다른 결과를 말합니다.",
+    "common_mistake_ko": "Despite of the rain, we went out.(X) → Despite the rain, ... / In spite of the rain, ...(O) (despite 뒤에는 of 가 없고, in spite 는 of 가 꼭 필요합니다.) / Despite it was cold, I swam.(X) → Although it was cold, I swam. / In spite of the cold. 처럼 명사를 씁니다. / Although the rain, we went out.(X) → Although it rained, ... / Even although ...(X) → Even though ...(O) / Although he was tired, but he worked.(X) → Although he was tired, he worked."
+   },
+   "vocabulary": [
+    {
+     "word": "headache",
+     "part_of_speech": "명사",
+     "meaning_ko": "두통",
+     "example_en": "I have a terrible headache today.",
+     "example_ko": "오늘 두통이 심해요."
+    },
+    {
+     "word": "stadium",
+     "part_of_speech": "명사",
+     "meaning_ko": "경기장",
+     "example_en": "The stadium holds about fifty thousand people.",
+     "example_ko": "그 경기장은 약 5만 명을 수용해요."
+    },
+    {
+     "word": "refund",
+     "part_of_speech": "명사",
+     "meaning_ko": "환불",
+     "example_en": "You can ask for a refund within seven days.",
+     "example_ko": "7일 안에 환불을 요청할 수 있어요."
+    },
+    {
+     "word": "attempt",
+     "part_of_speech": "명사",
+     "meaning_ko": "시도",
+     "example_en": "It was my third attempt to pass the test.",
+     "example_ko": "그 시험에 합격하려는 저의 세 번째 시도였어요."
+    },
+    {
+     "word": "thunderstorm",
+     "part_of_speech": "명사",
+     "meaning_ko": "천둥을 동반한 폭풍우",
+     "example_en": "A thunderstorm is coming this evening.",
+     "example_ko": "오늘 저녁에 뇌우가 올 거예요."
+    },
+    {
+     "word": "salary",
+     "part_of_speech": "명사",
+     "meaning_ko": "월급, 급여",
+     "example_en": "She loves her job, but the salary is low.",
+     "example_ko": "그녀는 자기 일을 좋아하지만 월급은 적어요."
+    }
+   ],
+   "examples": [
+    {
+     "en": "Although it was raining, we played football outside.",
+     "ko": "비가 오고 있었는데도 우리는 밖에서 축구를 했어요."
+    },
+    {
+     "en": "Even though he had a headache, he went to work.",
+     "ko": "그는 두통이 있었는데도 출근했어요."
+    },
+    {
+     "en": "Despite the heavy rain, the match started on time.",
+     "ko": "폭우가 내렸는데도 경기는 제시간에 시작했어요."
+    },
+    {
+     "en": "In spite of her fever, she came to the party.",
+     "ko": "그녀는 열이 있었는데도 파티에 왔어요."
+    },
+    {
+     "en": "Despite being tired, I finished the report.",
+     "ko": "피곤했는데도 저는 보고서를 끝냈어요."
+    },
+    {
+     "en": "The stadium was full even though the tickets were expensive.",
+     "ko": "표가 비쌌는데도 경기장은 가득 찼어요."
+    },
+    {
+     "en": "She didn't get a refund, although she had the receipt.",
+     "ko": "그녀는 영수증이 있었는데도 환불을 받지 못했어요."
+    },
+    {
+     "en": "Despite the fact that he made three attempts, he didn't win.",
+     "ko": "그는 세 번이나 시도했는데도 이기지 못했어요."
+    },
+    {
+     "en": "In spite of the thunderstorm, the concert went ahead.",
+     "ko": "뇌우가 쳤는데도 콘서트는 그대로 진행되었어요."
+    },
+    {
+     "en": "She likes her job, even though the salary is low.",
+     "ko": "그녀는 월급이 적은데도 자기 일을 좋아해요."
+    }
+   ],
+   "questions": [
+    {
+     "type": "single_choice",
+     "stem": "빈칸에 알맞은 말을 고르세요: ___ it was raining, we played football outside.",
+     "choices": [
+      "Although",
+      "Despite",
+      "In spite of",
+      "Because"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "뒤에 ‘주어 + 동사’(it was raining)가 오므로 접속사 Although 가 알맞습니다. Despite 와 In spite of 는 뒤에 명사나 -ing 가 오고, Because 는 이유를 말해서 뜻이 맞지 않습니다.",
+     "error_tag": "although-clause",
+     "id": "B1-066-Q1"
+    },
+    {
+     "type": "single_choice",
+     "stem": "빈칸에 알맞은 말을 고르세요: ___ the heavy rain, the match started on time.",
+     "choices": [
+      "Despite",
+      "Although",
+      "Even though",
+      "Because"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "뒤에 명사구(the heavy rain)만 있으므로 Despite 입니다. Although 와 Even though 는 뒤에 문장이 와야 하고, Because 는 뜻이 맞지 않습니다.",
+     "error_tag": "despite-noun",
+     "id": "B1-066-Q2"
+    },
+    {
+     "type": "single_choice",
+     "stem": "올바른 문장은 무엇인가요?",
+     "choices": [
+      "In spite of his headache, he went to work.",
+      "In spite of he had a headache, he went to work.",
+      "Despite of his headache, he went to work.",
+      "Although his headache, he went to work."
+     ],
+     "answer_index": 0,
+     "explanation_ko": "In spite of 뒤에는 명사구(his headache)가 옵니다. 뒤에 문장이 오면 안 되고, Despite 에는 of 가 없으며, Although 뒤에는 문장이 필요합니다.",
+     "error_tag": "despite-form",
+     "id": "B1-066-Q3"
+    },
+    {
+     "type": "single_choice",
+     "stem": "‘Even though she studied hard, she failed the test.’ 의 뜻으로 알맞은 것은 무엇인가요?",
+     "choices": [
+      "그녀는 열심히 공부했는데도 시험에 떨어졌다.",
+      "그녀는 열심히 공부해서 시험에 합격했다.",
+      "그녀는 공부를 하지 않아서 시험에 떨어졌다.",
+      "그녀는 시험에 떨어졌기 때문에 열심히 공부했다."
+     ],
+     "answer_index": 0,
+     "explanation_ko": "Even though 는 예상과 반대되는 결과를 말합니다. 열심히 공부했지만(예상: 합격) 떨어졌다는 뜻입니다.",
+     "error_tag": "meaning",
+     "id": "B1-066-Q4"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 알맞은 한 단어를 쓰세요: Even ___ the tickets were expensive, we bought them. (~이었지만)",
+     "answer_text": "though",
+     "accepted_answers": [
+      "though"
+     ],
+     "explanation_ko": "even 뒤에는 though 를 씁니다: Even though the tickets were expensive, ... Even although 는 쓰지 않습니다.",
+     "error_tag": "even-though",
+     "id": "B1-066-Q5"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 알맞은 한 단어를 쓰세요: He passed the exam in spite ___ studying only a little. (조금만 공부했는데도)",
+     "answer_text": "of",
+     "accepted_answers": [
+      "of"
+     ],
+     "explanation_ko": "in spite 는 of 와 함께 in spite of 로 씁니다. 뒤에는 명사나 -ing(studying)가 옵니다.",
+     "error_tag": "in-spite-of",
+     "id": "B1-066-Q6"
+    }
+   ],
+   "output_task": {
+    "prompt_ko": "although 나 even though 로 예상과 다른 일을 한 문장 써 보세요. 그리고 despite 나 in spite of 로 같은 뜻의 문장을 한 문장 더 써 보세요.",
+    "example_answer_en": "Although I was sleepy, I studied English. Despite being sleepy, I studied English.",
+    "note_ko": "예시 정답만 가능한 것은 아닙니다."
+   },
+   "publish_date": "2026-12-27",
+   "estimated_minutes": 15,
+   "content_kind": "original_practice",
+   "review_status": "draft",
+   "revision": {
+    "version": 1,
+    "last_revised": "2026-12-27"
+   }
   }
  ]
 }

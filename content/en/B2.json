@@ -13788,6 +13788,205 @@
     "version": 1,
     "last_revised": "2026-12-26"
    }
+  },
+  {
+   "id": "B2-071",
+   "level": "B2",
+   "track": "general",
+   "day": 71,
+   "title_ko": "관계부사 where / when / why: 장소·시간·이유를 설명하는 관계절",
+   "objective_ko": "where / when / why 가 이끄는 관계절로 장소·시간·이유를 덧붙여 설명하고, 전치사를 중복해서 쓰는 실수를 피한다.",
+   "reference_sources": [
+    {
+     "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2",
+     "publisher": "British Council",
+     "supports": "문법 학습 주제",
+     "checked_at": "2026-12-27"
+    }
+   ],
+   "grammar": {
+    "explanation_ko": "관계부사는 접속사와 부사 역할을 함께 하며, 앞의 명사(선행사)를 설명하는 절을 이끕니다. ① where: 장소(place, house, city, situation 등) 뒤에 씁니다. = ‘in/at which’. This is the house where I grew up. (= ... in which I grew up.) ② when: 시간(day, year, time, moment 등) 뒤에 씁니다. = ‘in/on/at which’. I remember the day when we met. ③ why: reason 뒤에 씁니다. = ‘for which’. That is the reason why she left. ④ 관계부사 뒤에는 ‘주어 + 동사’가 이어지는 완전한 절이 옵니다(관계부사 자체가 부사 역할을 하기 때문). ⑤ 선행사와 관계부사 중 하나는 생략할 수 있습니다: That is why she left. / That is the reason she left. / I remember the day we met. 또한 when / why 대신 that 을 쓸 수도 있습니다: the reason that she left. ⑥ 관계대명사 which 로 바꿔 쓰면 전치사가 필요합니다: the house in which I grew up (O) / the house which I grew up (X). ⑦ where 는 situation, case, point 같은 추상적인 장소에도 쓰입니다: There are cases where the rule does not apply. ⑧ how 는 the way 와 함께 쓰지 않고 둘 중 하나만 씁니다: That is how it works. / That is the way it works.",
+    "common_mistake_ko": "This is the house where I grew up in.(X) → This is the house where I grew up.(O) 또는 the house which I grew up in(O) / This is the house which I grew up.(X) → in which I grew up(O) / the day where we met(X) → the day when we met(O) / the reason because she left(X) → the reason why she left(O) / the way how it works(X) → the way it works 또는 how it works(O)"
+   },
+   "vocabulary": [
+    {
+     "word": "neighborhood",
+     "part_of_speech": "명사",
+     "meaning_ko": "동네, 이웃",
+     "example_en": "I grew up in a quiet neighborhood near the river.",
+     "example_ko": "나는 강 근처의 조용한 동네에서 자랐다."
+    },
+    {
+     "word": "venue",
+     "part_of_speech": "명사",
+     "meaning_ko": "(행사의) 장소",
+     "example_en": "The venue where the concert will be held is still a secret.",
+     "example_ko": "콘서트가 열릴 장소는 아직 비밀이다."
+    },
+    {
+     "word": "era",
+     "part_of_speech": "명사",
+     "meaning_ko": "시대",
+     "example_en": "The era when people wrote letters by hand seems very distant now.",
+     "example_ko": "사람들이 손으로 편지를 쓰던 시대는 이제 아주 멀게 느껴진다."
+    },
+    {
+     "word": "occasion",
+     "part_of_speech": "명사",
+     "meaning_ko": "경우, 행사",
+     "example_en": "There are occasions when it is better to stay silent.",
+     "example_ko": "잠자코 있는 편이 나은 경우도 있다."
+    },
+    {
+     "word": "motive",
+     "part_of_speech": "명사",
+     "meaning_ko": "동기",
+     "example_en": "The police still do not know the motive for the crime.",
+     "example_ko": "경찰은 아직도 그 범죄의 동기를 알지 못한다."
+    },
+    {
+     "word": "workplace",
+     "part_of_speech": "명사",
+     "meaning_ko": "직장, 일터",
+     "example_en": "A workplace where people feel respected is more productive.",
+     "example_ko": "존중받는다고 느끼는 직장이 더 생산적이다."
+    }
+   ],
+   "examples": [
+    {
+     "en": "This is the neighborhood where I spent my childhood.",
+     "ko": "여기가 내가 어린 시절을 보낸 동네야."
+    },
+    {
+     "en": "I'll never forget the day when I got my first job.",
+     "ko": "나는 첫 직장을 얻은 날을 결코 잊지 못할 거야."
+    },
+    {
+     "en": "Nobody could explain the reason why the system failed.",
+     "ko": "그 시스템이 고장 난 이유를 아무도 설명하지 못했다."
+    },
+    {
+     "en": "That is why I always check the schedule twice.",
+     "ko": "그래서 나는 항상 일정을 두 번 확인해."
+    },
+    {
+     "en": "The venue where the conference takes place has room for five hundred people.",
+     "ko": "회의가 열리는 장소는 오백 명을 수용할 수 있다."
+    },
+    {
+     "en": "There was an era when few people owned a phone.",
+     "ko": "전화기를 가진 사람이 거의 없던 시대가 있었다."
+    },
+    {
+     "en": "The hotel is in a village where nobody locks their doors.",
+     "ko": "그 호텔은 아무도 문을 잠그지 않는 마을에 있다."
+    },
+    {
+     "en": "Winter is the season when this region gets most of its visitors.",
+     "ko": "겨울은 이 지역이 방문객 대부분을 맞는 계절이다."
+    },
+    {
+     "en": "There are situations where it is wiser to ask for help.",
+     "ko": "도움을 청하는 편이 더 현명한 상황도 있다."
+    },
+    {
+     "en": "The house in which she was born is now a museum.",
+     "ko": "그녀가 태어난 집은 지금 박물관이 되었다."
+    }
+   ],
+   "questions": [
+    {
+     "type": "single_choice",
+     "stem": "This is the café ___ we first met.",
+     "choices": [
+      "where",
+      "which",
+      "when",
+      "why"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "선행사 café 는 장소이고 뒤에 완전한 절(we first met)이 이어지므로 where 입니다. which 는 전치사 없이는 뒤가 완전한 절일 수 없습니다.",
+     "error_tag": "relative-where",
+     "id": "B2-071-Q1"
+    },
+    {
+     "type": "single_choice",
+     "stem": "I still remember the day ___ we moved to Busan.",
+     "choices": [
+      "when",
+      "where",
+      "why",
+      "how"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "선행사 the day 는 시간이므로 관계부사 when 을 씁니다.",
+     "error_tag": "relative-when",
+     "id": "B2-071-Q2"
+    },
+    {
+     "type": "single_choice",
+     "stem": "Nobody knows the reason ___ he quit his job so suddenly.",
+     "choices": [
+      "why",
+      "where",
+      "when",
+      "what"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "선행사 the reason 뒤에는 이유를 나타내는 관계부사 why 를 씁니다. what 은 선행사를 취하지 않습니다.",
+     "error_tag": "relative-why",
+     "id": "B2-071-Q3"
+    },
+    {
+     "type": "single_choice",
+     "stem": "올바른 문장은 무엇인가요?",
+     "choices": [
+      "This is the house where I grew up.",
+      "This is the house where I grew up in.",
+      "This is the house which I grew up.",
+      "This is the house when I grew up."
+     ],
+     "answer_index": 0,
+     "explanation_ko": "where 가 이미 ‘in which’ 의 뜻이므로 뒤에 in 을 또 쓰지 않습니다. which 를 쓰려면 in which I grew up 처럼 전치사가 필요하고, 장소 뒤에 when 은 쓸 수 없습니다.",
+     "error_tag": "relative-adverb-form",
+     "id": "B2-071-Q4"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 알맞은 한 단어를 쓰세요: That is the town ___ my grandparents live. (장소를 나타내는 관계부사)",
+     "answer_text": "where",
+     "accepted_answers": [
+      "where"
+     ],
+     "explanation_ko": "장소 town 을 설명하는 관계절이므로 관계부사 where 입니다.",
+     "error_tag": "where-fill",
+     "id": "B2-071-Q5"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 알맞은 한 단어를 쓰세요: I'll never forget the summer ___ we travelled across Europe. (시간을 나타내는 관계부사)",
+     "answer_text": "when",
+     "accepted_answers": [
+      "when"
+     ],
+     "explanation_ko": "시간 the summer 를 설명하는 관계절이므로 관계부사 when 입니다.",
+     "error_tag": "when-fill",
+     "id": "B2-071-Q6"
+    }
+   ],
+   "output_task": {
+    "prompt_ko": "내가 자란 곳이나 자주 가는 장소를 where 로, 기억에 남는 날을 when 으로 설명하는 영어 문장을 각각 하나씩 써 보세요.",
+    "example_answer_en": "This is the park where I used to play after school. I remember the day when I rode a bike for the first time.",
+    "note_ko": "예시 정답만 가능한 것은 아닙니다."
+   },
+   "publish_date": "2026-12-27",
+   "estimated_minutes": 15,
+   "content_kind": "original_practice",
+   "review_status": "draft",
+   "revision": {
+    "version": 1,
+    "last_revised": "2026-12-27"
+   }
   }
  ]
 }
