@@ -15891,6 +15891,235 @@
    "content_status": "draft",
    "schema_validation": "passed",
    "editor_note_ko": "AI 초안: 자동 형식 검사만 통과, 언어 교육자 검수 전. 단계 구분은 사이트 자체 기준이며 JLPT 공식 목록이 아님."
+  },
+  {
+   "id": "JP-N5-73",
+   "day_index": 73,
+   "week_index": 11,
+   "level": "N5",
+   "unit_id": "N5-W11",
+   "lesson_type": "new",
+   "title_ko": "〜だけ: 하나만 골라 한정해서 말하기",
+   "objective_ko": "명사나 수량 바로 뒤에 だけ 를 붙여 ‘~만, ~뿐’이라고 범위를 한정해 말하고, 〜も(추가)와 구별한다.",
+   "estimated_minutes": 15,
+   "prerequisite_lesson_ids": [
+    "JP-N5-72"
+   ],
+   "explanation_ko": "명사나 수량 바로 뒤에 だけ 를 붙이면 ‘~만, ~뿐’이라는 뜻이 됩니다. ① 쓰는 법: 명사 + だけ. コーヒーだけ 飲{の}みます。 (커피만 마셔요.) ② 수량·정도 뒤에도 붙입니다: 一回{いっかい}だけ (한 번만), 少{すこ}しだけ (조금만). ③ だけ 는 명사 바로 뒤에 붙고, 뒤에 오는 동사는 그대로 씁니다. 田中{たなか}さんだけ 来{き}ませんでした。 는 ‘다나카 씨만 오지 않았어요’입니다. ④ 앞에서 배운 〜も 는 ‘~도(추가)’, だけ 는 ‘~만(한정)’입니다: 日曜日{にちようび}も 休{やす}みです (일요일도 쉬는 날이에요) / 日曜日{にちようび}だけ 休{やす}みです (일요일만 쉬는 날이에요).",
+   "usage_notes": [
+    "名詞 + だけ: ~만, ~뿐 (猫{ねこ}だけ・水{みず}だけ)",
+    "数量・程度 + だけ: 一回{いっかい}だけ・少{すこ}しだけ",
+    "〜も 는 추가(~도), 〜だけ 는 한정(~만)"
+   ],
+   "common_mistakes": [
+    "猫{ねこ}だけ あります(X) → 猫{ねこ}だけ います(O) — だけ 가 붙어도 존재 동사는 그대로: 사람·동물은 います",
+    "だけ コーヒー 飲{の}みます(X) → コーヒーだけ 飲{の}みます(O) — だけ 는 명사 바로 뒤에 붙인다",
+    "だけ 와 だけど 는 다른 말: だけど 는 ‘그렇지만’ 이라는 연결어이므로 ‘~만’ 의 뜻으로 쓰지 않는다"
+   ],
+   "new_items": [
+    {
+     "kind": "word",
+     "text": "塩{しお}",
+     "reading_kana": "しお",
+     "reading_romanized": "shio",
+     "meaning_ko": "소금",
+     "part_of_speech": "명사",
+     "id": "w-JP-N5-73-01"
+    },
+    {
+     "kind": "word",
+     "text": "砂糖{さとう}",
+     "reading_kana": "さとう",
+     "reading_romanized": "satou",
+     "meaning_ko": "설탕",
+     "part_of_speech": "명사",
+     "id": "w-JP-N5-73-02"
+    },
+    {
+     "kind": "word",
+     "text": "水曜日{すいようび}",
+     "reading_kana": "すいようび",
+     "reading_romanized": "suiyoubi",
+     "meaning_ko": "수요일",
+     "part_of_speech": "명사",
+     "id": "w-JP-N5-73-03"
+    },
+    {
+     "kind": "word",
+     "text": "本棚{ほんだな}",
+     "reading_kana": "ほんだな",
+     "reading_romanized": "hondana",
+     "meaning_ko": "책장",
+     "part_of_speech": "명사",
+     "id": "w-JP-N5-73-04"
+    },
+    {
+     "kind": "word",
+     "text": "一回{いっかい}",
+     "reading_kana": "いっかい",
+     "reading_romanized": "ikkai",
+     "meaning_ko": "한 번",
+     "part_of_speech": "명사",
+     "id": "w-JP-N5-73-05"
+    },
+    {
+     "kind": "word",
+     "text": "今朝{けさ}",
+     "reading_kana": "けさ",
+     "reading_romanized": "kesa",
+     "meaning_ko": "오늘 아침",
+     "part_of_speech": "명사",
+     "id": "w-JP-N5-73-06"
+    }
+   ],
+   "examples": [
+    {
+     "japanese": "朝{あさ}は コーヒーだけ 飲{の}みます。",
+     "meaning_ko": "아침에는 커피만 마셔요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "私{わたし}の 家{いえ}には 猫{ねこ}だけ います。",
+     "meaning_ko": "우리 집에는 고양이만 있어요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "日曜日{にちようび}だけ 休{やす}みです。",
+     "meaning_ko": "일요일만 쉬는 날이에요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "今日{きょう}は 野菜{やさい}だけ 食{た}べました。",
+     "meaning_ko": "오늘은 채소만 먹었어요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "紅茶{こうちゃ}に 砂糖{さとう}を 少{すこ}しだけ 入{い}れます。",
+     "meaning_ko": "홍차에 설탕을 조금만 넣어요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "スープに 塩{しお}を 一回{いっかい}だけ 入{い}れました。",
+     "meaning_ko": "수프에 소금을 한 번만 넣었어요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "本棚{ほんだな}には 日本語{にほんご}の 本{ほん}だけ あります。",
+     "meaning_ko": "책장에는 일본어 책만 있어요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "水曜日{すいようび}は 午後{ごご}だけ 働{はたら}きます。",
+     "meaning_ko": "수요일은 오후에만 일해요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "今朝{けさ}は 時間{じかん}が ありませんでした。パンだけ 食{た}べました。",
+     "meaning_ko": "오늘 아침에는 시간이 없었어요. 빵만 먹었어요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "「何{なに}か 食{た}べますか。」「いいえ、水{みず}だけ 飲{の}みます。」",
+     "meaning_ko": "“뭔가 먹을래요?” “아니요, 물만 마실게요.”",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "友達{ともだち}の 中{なか}で 田中{たなか}さんだけ 来{き}ませんでした。",
+     "meaning_ko": "친구들 중에서 다나카 씨만 오지 않았어요.",
+     "explanation_ko": ""
+    }
+   ],
+   "exercises": [
+    {
+     "type": "single_choice",
+     "prompt_ko": "「朝{あさ}は コーヒー（　）飲{の}みます。」 (커피만 마셔요) ( )에 알맞은 것은?",
+     "options": [
+      "だけ",
+      "から",
+      "まで",
+      "へ"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "‘~만’은 명사 바로 뒤에 だけ 를 붙입니다. から(~부터), まで(~까지), へ(~로) 는 뜻이 맞지 않습니다.",
+     "id": "JP-N5-73-Q1"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「日曜日{にちようび}だけ 休{やす}みです」의 뜻으로 알맞은 것은?",
+     "options": [
+      "일요일만 쉬는 날이에요.",
+      "일요일도 쉬는 날이에요.",
+      "일요일은 쉬는 날이 아니에요.",
+      "일요일까지 쉬는 날이에요."
+     ],
+     "answer_index": 0,
+     "explanation_ko": "だけ 는 ‘~만’(한정)입니다. ‘~도’는 も, ‘~까지’는 まで 입니다.",
+     "id": "JP-N5-73-Q2"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "‘친구들 중에서 다나카 씨만 오지 않았어요’를 바르게 말한 것은?",
+     "options": [
+      "田中{たなか}さんだけ 来{き}ませんでした。",
+      "田中{たなか}さんだけ 来{き}ました。",
+      "田中{たなか}さんも 来{き}ませんでした。",
+      "田中{たなか}さんと 来{き}ませんでした。"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "だけ 뒤의 동사는 그대로 쓰므로 来ませんでした 와 이어 ‘다나카 씨만 오지 않았다’가 됩니다. 두 번째는 ‘다나카 씨만 왔다’, 세 번째는 ‘다나카 씨도 오지 않았다’, 네 번째는 ‘다나카 씨와 함께 오지 않았다’입니다.",
+     "id": "JP-N5-73-Q3"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「紅茶{こうちゃ}に 砂糖{さとう}を 少{すこ}しだけ 入{い}れます」의 뜻으로 알맞은 것은?",
+     "options": [
+      "홍차에 설탕을 조금만 넣어요.",
+      "홍차에 설탕을 많이 넣어요.",
+      "홍차에 설탕을 넣지 않아요.",
+      "홍차에 설탕을 조금씩 여러 번 넣어요."
+     ],
+     "answer_index": 0,
+     "explanation_ko": "少しだけ 는 ‘조금만’입니다. ‘많이’는 たくさん, ‘~씩’은 ずつ 입니다.",
+     "id": "JP-N5-73-Q4"
+    },
+    {
+     "type": "typing",
+     "prompt_ko": "「砂糖{さとう}」를 로마자로 입력하세요.",
+     "answer_text": "satou",
+     "accepted_answers": [
+      "satou",
+      "sato",
+      "satō"
+     ],
+     "explanation_ko": "砂糖 → さとう(satou), ‘설탕’입니다. 장음은 ou 로 쓰고, o 로 줄여 써도 인정합니다.",
+     "id": "JP-N5-73-Q5"
+    },
+    {
+     "type": "typing",
+     "prompt_ko": "「本棚{ほんだな}」를 로마자로 입력하세요.",
+     "answer_text": "hondana",
+     "accepted_answers": [
+      "hondana",
+      "honndana"
+     ],
+     "explanation_ko": "本棚 → ほんだな(hondana), ‘책장’입니다. ん 은 n 하나로 쓰는 것이 보통이며, 입력기처럼 nn 으로 써도 인정합니다.",
+     "id": "JP-N5-73-Q6"
+    }
+   ],
+   "review_offsets_days": [
+    1,
+    3,
+    7,
+    14,
+    30
+   ],
+   "source_refs": [
+    "JF_IRODORI",
+    "JLPT_LEVELS"
+   ],
+   "content_status": "draft",
+   "schema_validation": "passed",
+   "editor_note_ko": "AI 초안: 자동 형식 검사만 통과, 언어 교육자 검수 전. 단계 구분은 사이트 자체 기준이며 JLPT 공식 목록이 아님."
   }
  ]
 }

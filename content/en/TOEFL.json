@@ -12711,6 +12711,203 @@
     "version": 1,
     "last_revised": "2026-12-27"
    }
+  },
+  {
+   "id": "TOEFL-066",
+   "level": "TOEFL",
+   "track": "toefl",
+   "day": 66,
+   "title_ko": "TOEFL 2026 Read in Daily Life 7: 문자 메시지에서 변경 사항·요청·다음 행동 찾기",
+   "objective_ko": "짧은 문자 대화에서 누가 무엇을 요청했는지, 무엇이 바뀌었는지, 다음에 각자 무엇을 할지 구별해 읽는다.",
+   "reference_sources": [
+    {
+     "url": "https://www.ets.org/content/ets-org/language-master/ko/home/toefl/test-takers/ibt/about/content.html",
+     "publisher": "ETS",
+     "supports": "2026 형식 유형명",
+     "checked_at": "2026-12-28"
+    }
+   ],
+   "grammar": {
+    "explanation_ko": "2026-01-21 이후 TOEFL iBT 에는 Read in Daily Life 유형이 있습니다. 이 연습은 직접 쓴 짧은 문자 대화로 하는 비공식 자체 연습이며 점수를 예측하지 않습니다. 문자 대화는 이렇게 읽습니다. ① 누가 말했는지: 줄 맨 앞의 이름을 보고 사람별로 정보를 나눕니다. 같은 정보라도 누가 했는지에 따라 보기가 달라집니다. ② 변경 사항: Can we start at 4:30 instead? 처럼 instead 가 나오면 원래 계획과 바뀐 계획을 구별합니다. ③ 요청과 응답: Can I borrow ...?, Should I bring ...? 같은 질문과 Sure, Please do 같은 대답을 짝지어 무엇이 결정됐는지 확인합니다. ④ 시간 계산: 시작 시각과 끝 시각이 따로 나오면 직접 계산합니다(4:30부터 5:30까지는 한 시간). ⑤ 지문에 없는 내용은 그럴듯해도 정답이 아닙니다.",
+    "common_mistake_ko": "원래 시각(3:30)과 바뀐 시각(4:30)을 혼동하는 실수 / Mina 가 한 말을 Dan 이 한 말로 읽는 실수 / 요청한 사람(Mina)과 가져올 사람(Dan)을 바꿔 읽는 실수 / 문자에 나온 이유(치과 예약)와 나오지 않은 이유(몸이 아픔 등)를 섞는 실수"
+   },
+   "vocabulary": [
+    {
+     "word": "handout",
+     "part_of_speech": "명사",
+     "meaning_ko": "(수업 시간에 나눠 주는) 유인물",
+     "example_en": "The professor gave us a handout about the project.",
+     "example_ko": "교수님은 프로젝트에 관한 유인물을 나눠 주셨어요."
+    },
+    {
+     "word": "reschedule",
+     "part_of_speech": "동사",
+     "meaning_ko": "일정을 다시 잡다",
+     "example_en": "Can we reschedule the meeting for Thursday?",
+     "example_ko": "회의 일정을 목요일로 다시 잡을 수 있을까요?"
+    },
+    {
+     "word": "book",
+     "part_of_speech": "동사",
+     "meaning_ko": "예약하다",
+     "example_en": "I booked a study room for two hours.",
+     "example_ko": "나는 스터디룸을 두 시간 예약했어요."
+    },
+    {
+     "word": "lend",
+     "part_of_speech": "동사",
+     "meaning_ko": "빌려주다",
+     "example_en": "Could you lend me your charger?",
+     "example_ko": "충전기 좀 빌려주실래요?"
+    },
+    {
+     "word": "swap",
+     "part_of_speech": "동사",
+     "meaning_ko": "서로 바꾸다, 교환하다",
+     "example_en": "Let's swap notes after class.",
+     "example_ko": "수업 끝나고 필기를 서로 바꿔 봐요."
+    },
+    {
+     "word": "study group",
+     "part_of_speech": "명사",
+     "meaning_ko": "스터디 그룹",
+     "example_en": "Our study group meets in the library every week.",
+     "example_ko": "우리 스터디 그룹은 매주 도서관에서 모여요."
+    }
+   ],
+   "examples": [
+    {
+     "en": "Are you still coming to the study group tomorrow?",
+     "ko": "내일 스터디 그룹에 아직 올 거야?"
+    },
+    {
+     "en": "I have a dentist appointment at 3:00.",
+     "ko": "나는 3시에 치과 예약이 있어."
+    },
+    {
+     "en": "Can we start at 4:30 instead?",
+     "ko": "대신 4시 30분에 시작해도 될까?"
+    },
+    {
+     "en": "I booked the study room until 5:30.",
+     "ko": "나는 스터디룸을 5시 30분까지 예약해 뒀어."
+    },
+    {
+     "en": "That gives us one hour.",
+     "ko": "그러면 우리에게 한 시간이 있어."
+    },
+    {
+     "en": "Should I bring the handout from class?",
+     "ko": "수업 유인물을 가져갈까?"
+    },
+    {
+     "en": "Please do! I lost mine.",
+     "ko": "그래 줘! 내 건 잃어버렸어."
+    },
+    {
+     "en": "Can I borrow your notes? I missed the lecture.",
+     "ko": "네 필기 좀 빌려도 될까? 강의를 놓쳤거든."
+    },
+    {
+     "en": "Sure. I'll bring my notebook too.",
+     "ko": "물론이지. 내 공책도 가져갈게."
+    }
+   ],
+   "questions": [
+    {
+     "type": "single_choice",
+     "stem": "(Text messages between two classmates)\n\nMina: Hi Dan! Are you still coming to the study group tomorrow? It starts at 3:30.\nDan: I want to, but I have a dentist appointment at 3:00. Can we start at 4:30 instead?\nMina: Hmm, I booked the library study room until 5:30. That gives us one hour. Is that enough?\nDan: Yes, that works. Should I bring the handout from Prof. Park's class?\nMina: Please do! I lost mine. Also, can I borrow your notes? I missed Monday's lecture.\nDan: Sure. I'll bring my notebook too. See you at 4:30 in Room 3B.\n\nDan 이 시작 시각을 바꾸자고 한 이유는?",
+     "choices": [
+      "3시에 치과 예약이 있다",
+      "수업 유인물을 잃어버렸다",
+      "도서관이 문을 닫는다",
+      "월요일 강의를 놓쳤다"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "Dan 이 I have a dentist appointment at 3:00 라고 말했습니다. 유인물을 잃어버리고 강의를 놓친 사람은 Mina 이고, 도서관이 닫는다는 말은 없습니다.",
+     "error_tag": "detail-reason",
+     "id": "TOEFL-066-Q1"
+    },
+    {
+     "type": "single_choice",
+     "stem": "(Text messages between two classmates)\n\nMina: Hi Dan! Are you still coming to the study group tomorrow? It starts at 3:30.\nDan: I want to, but I have a dentist appointment at 3:00. Can we start at 4:30 instead?\nMina: Hmm, I booked the library study room until 5:30. That gives us one hour. Is that enough?\nDan: Yes, that works. Should I bring the handout from Prof. Park's class?\nMina: Please do! I lost mine. Also, can I borrow your notes? I missed Monday's lecture.\nDan: Sure. I'll bring my notebook too. See you at 4:30 in Room 3B.\n\n스터디 그룹은 새 일정으로 얼마 동안 스터디룸을 쓸 수 있는가?",
+     "choices": [
+      "한 시간",
+      "30분",
+      "두 시간",
+      "세 시간"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "새 시작 시각은 4:30 이고 방은 5:30 까지 예약되어 있으므로 한 시간입니다. 지문에도 That gives us one hour 라고 나옵니다.",
+     "error_tag": "time-calculation",
+     "id": "TOEFL-066-Q2"
+    },
+    {
+     "type": "single_choice",
+     "stem": "(Text messages between two classmates)\n\nMina: Hi Dan! Are you still coming to the study group tomorrow? It starts at 3:30.\nDan: I want to, but I have a dentist appointment at 3:00. Can we start at 4:30 instead?\nMina: Hmm, I booked the library study room until 5:30. That gives us one hour. Is that enough?\nDan: Yes, that works. Should I bring the handout from Prof. Park's class?\nMina: Please do! I lost mine. Also, can I borrow your notes? I missed Monday's lecture.\nDan: Sure. I'll bring my notebook too. See you at 4:30 in Room 3B.\n\nDan 은 무엇을 가져가겠다고 했는가?",
+     "choices": [
+      "수업 유인물과 자기 공책",
+      "충전기와 노트북",
+      "도서관 카드와 점심",
+      "아무것도 가져가지 않겠다"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "Mina 의 부탁에 Dan 은 유인물을 가져가고 공책(notebook)도 가져가겠다고 했습니다. 충전기, 노트북, 점심은 나오지 않습니다.",
+     "error_tag": "detail-action",
+     "id": "TOEFL-066-Q3"
+    },
+    {
+     "type": "single_choice",
+     "stem": "(Text messages between two classmates)\n\nMina: Hi Dan! Are you still coming to the study group tomorrow? It starts at 3:30.\nDan: I want to, but I have a dentist appointment at 3:00. Can we start at 4:30 instead?\nMina: Hmm, I booked the library study room until 5:30. That gives us one hour. Is that enough?\nDan: Yes, that works. Should I bring the handout from Prof. Park's class?\nMina: Please do! I lost mine. Also, can I borrow your notes? I missed Monday's lecture.\nDan: Sure. I'll bring my notebook too. See you at 4:30 in Room 3B.\n\nMina 가 Dan 의 필기를 빌리려는 이유는?",
+     "choices": [
+      "월요일 강의를 놓쳐서",
+      "공책을 잃어버려서",
+      "치과에 가야 해서",
+      "스터디 그룹을 취소하려고"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "I missed Monday's lecture 라고 이유를 말했습니다. 잃어버린 것은 공책이 아니라 유인물이고, 치과 예약은 Dan 의 일입니다.",
+     "error_tag": "detail-reason-notes",
+     "id": "TOEFL-066-Q4"
+    },
+    {
+     "type": "typing",
+     "stem": "(Text messages between two classmates)\n\nMina: Hi Dan! Are you still coming to the study group tomorrow? It starts at 3:30.\nDan: I want to, but I have a dentist appointment at 3:00. Can we start at 4:30 instead?\nMina: Hmm, I booked the library study room until 5:30. That gives us one hour. Is that enough?\nDan: Yes, that works. Should I bring the handout from Prof. Park's class?\nMina: Please do! I lost mine. Also, can I borrow your notes? I missed Monday's lecture.\nDan: Sure. I'll bring my notebook too. See you at 4:30 in Room 3B.\n\n빈칸에 알맞은 답을 쓰세요 (방 번호): They will meet at 4:30 in Room ___.",
+     "answer_text": "3B",
+     "accepted_answers": [
+      "3B",
+      "3b",
+      "room 3b"
+     ],
+     "explanation_ko": "마지막 줄에서 Dan 이 See you at 4:30 in Room 3B 라고 말했습니다.",
+     "error_tag": "detail-room",
+     "id": "TOEFL-066-Q5"
+    },
+    {
+     "type": "typing",
+     "stem": "(Text messages between two classmates)\n\nMina: Hi Dan! Are you still coming to the study group tomorrow? It starts at 3:30.\nDan: I want to, but I have a dentist appointment at 3:00. Can we start at 4:30 instead?\nMina: Hmm, I booked the library study room until 5:30. That gives us one hour. Is that enough?\nDan: Yes, that works. Should I bring the handout from Prof. Park's class?\nMina: Please do! I lost mine. Also, can I borrow your notes? I missed Monday's lecture.\nDan: Sure. I'll bring my notebook too. See you at 4:30 in Room 3B.\n\n빈칸에 알맞은 한 단어를 쓰세요 (b로 시작, 빌리다): Can I ___ your notes?",
+     "answer_text": "borrow",
+     "accepted_answers": [
+      "borrow"
+     ],
+     "explanation_ko": "‘빌리다’는 borrow 입니다. 반대로 ‘빌려주다’는 lend 입니다.",
+     "error_tag": "borrow-typing",
+     "id": "TOEFL-066-Q6"
+    }
+   ],
+   "output_task": {
+    "prompt_ko": "친구에게 약속 시간을 바꿔 달라고 부탁하는 문자를 영어로 한두 문장 써 보세요. instead 를 사용해 보세요.",
+    "example_answer_en": "Can we meet at 5:00 instead? I have a class until 4:30.",
+    "note_ko": "예시 정답만 가능한 것은 아닙니다."
+   },
+   "publish_date": "2026-12-28",
+   "estimated_minutes": 15,
+   "content_kind": "original_practice",
+   "review_status": "draft",
+   "revision": {
+    "version": 1,
+    "last_revised": "2026-12-28"
+   }
   }
  ]
 }

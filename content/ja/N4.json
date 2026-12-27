@@ -15667,6 +15667,242 @@
    "content_status": "draft",
    "schema_validation": "passed",
    "editor_note_ko": "AI 초안: 자동 형식 검사만 통과, 언어 교육자 검수 전. 단계 구분은 사이트 자체 기준이며 JLPT 공식 목록이 아님."
+  },
+  {
+   "id": "JP-N4-72",
+   "day_index": 72,
+   "week_index": 11,
+   "level": "N4",
+   "unit_id": "N4-W11",
+   "lesson_type": "new",
+   "title_ko": "〜なら: ~라면 (상대의 말·화제를 받아 조언하기)",
+   "objective_ko": "相手{あいて}の 話{はなし}や 話題{わだい}を 受{う}けて、名詞・辞書形・形容詞 + なら 로 ‘~라면’ 하고 조언·제안·의견을 말한다.",
+   "estimated_minutes": 15,
+   "prerequisite_lesson_ids": [
+    "JP-N4-71"
+   ],
+   "explanation_ko": "〜なら 는 상대가 말한 내용이나 지금 화제가 된 일을 받아 ‘그것이 ~라면, ~할 거라면’이라고 말한 뒤, 뒤에서 조언·제안·의견·내 생각을 말할 때 씁니다. ① 만드는 법: 명사 + なら (だ 는 붙이지 않음) 日曜日{にちようび}なら / 동사 辞書形 + なら 行{い}くなら / い형용사 + なら 痛{いた}いなら / な형용사 어간 + なら 好{す}きなら. ② 쓰는 법: 京都{きょうと}へ 行{い}くなら、秋{あき}が いいですよ。 (교토에 간다면 가을이 좋아요.) 뒤에는 조언·권유·의지·희망 등을 자유롭게 쓸 수 있습니다. ③ 명사 + なら 는 ‘그것이라면’이라고 화제를 골라 말합니다: コーヒーなら、冷蔵庫{れいぞうこ}に ありますよ。 ④ 앞에서 배운 〜たら 는 앞의 일이 끝난 뒤를 말할 때 자연스럽습니다: 日本{にほん}へ 行{い}ったら、連絡{れんらく}して ください。 (일본에 간 뒤에 연락해 주세요.)",
+   "usage_notes": [
+    "名詞 + なら: ~라면 (日曜日なら・コーヒーなら)",
+    "動詞 辞書形 + なら: ~할 거라면 (行くなら・買うなら)",
+    "い형용사 + なら / な형용사 어간 + なら: 痛いなら・好きなら",
+    "뒤에는 조언·제안·의견이 자주 온다 (〜ほうが いいですよ・〜が おすすめです)"
+   ],
+   "common_mistakes": [
+    "雨{あめ}だなら(X) → 雨{あめ}なら(O) — 명사 뒤의 なら 에는 だ 를 붙이지 않는다",
+    "行{い}きますなら(X) → 行{い}くなら(O) — なら 앞의 동사는 辞書形(ます형이 아님)",
+    "앞의 일이 끝난 뒤에 할 일을 말할 때는 行{い}ったら 가 자연스럽다: ‘行{い}くなら 連絡{れんらく}して’ 는 ‘갈 거라면’이라는 느낌이 된다"
+   ],
+   "new_items": [
+    {
+     "kind": "word",
+     "text": "観光{かんこう}",
+     "reading_kana": "かんこう",
+     "reading_romanized": "kankou",
+     "meaning_ko": "관광",
+     "part_of_speech": "명사・する동사",
+     "id": "w-JP-N4-72-01"
+    },
+    {
+     "kind": "word",
+     "text": "景色{けしき}",
+     "reading_kana": "けしき",
+     "reading_romanized": "keshiki",
+     "meaning_ko": "경치",
+     "part_of_speech": "명사",
+     "id": "w-JP-N4-72-02"
+    },
+    {
+     "kind": "word",
+     "text": "無料{むりょう}",
+     "reading_kana": "むりょう",
+     "reading_romanized": "muryou",
+     "meaning_ko": "무료",
+     "part_of_speech": "명사",
+     "id": "w-JP-N4-72-03"
+    },
+    {
+     "kind": "word",
+     "text": "営業{えいぎょう}",
+     "reading_kana": "えいぎょう",
+     "reading_romanized": "eigyou",
+     "meaning_ko": "영업",
+     "part_of_speech": "명사・する동사",
+     "id": "w-JP-N4-72-04"
+    },
+    {
+     "kind": "word",
+     "text": "地元{じもと}",
+     "reading_kana": "じもと",
+     "reading_romanized": "jimoto",
+     "meaning_ko": "(그) 고장, 현지",
+     "part_of_speech": "명사",
+     "id": "w-JP-N4-72-05"
+    },
+    {
+     "kind": "word",
+     "text": "詳{くわ}しい",
+     "reading_kana": "くわしい",
+     "reading_romanized": "kuwashii",
+     "meaning_ko": "자세하다, 잘 알고 있다",
+     "part_of_speech": "い형용사",
+     "id": "w-JP-N4-72-06"
+    }
+   ],
+   "examples": [
+    {
+     "japanese": "京都{きょうと}へ 行{い}くなら、秋{あき}が いいですよ。",
+     "meaning_ko": "교토에 간다면 가을이 좋아요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "パソコンを 買{か}うなら、駅前{えきまえ}の 店{みせ}が 安{やす}いです。",
+     "meaning_ko": "컴퓨터를 산다면 역 앞 가게가 싸요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "「頭{あたま}が 痛{いた}いです。」「頭{あたま}が 痛{いた}いなら、今日{きょう}は 休{やす}んだ ほうが いいですよ。」",
+     "meaning_ko": "“머리가 아파요.” “머리가 아프다면 오늘은 쉬는 편이 좋아요.”",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "「コーヒーは ありますか。」「コーヒーなら、冷蔵庫{れいぞうこ}に ありますよ。」",
+     "meaning_ko": "“커피는 있어요?” “커피라면 냉장고에 있어요.”",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "東京{とうきょう}を 観光{かんこう}するなら、地下鉄{ちかてつ}が 便利{べんり}です。",
+     "meaning_ko": "도쿄를 관광할 거라면 지하철이 편리해요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "景色{けしき}が きれいな ところなら、あの 山{やま}が いいですよ。",
+     "meaning_ko": "경치가 예쁜 곳이라면 저 산이 좋아요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "無料{むりょう}なら、私{わたし}も 参加{さんか}します。",
+     "meaning_ko": "무료라면 저도 참가할게요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "日曜日{にちようび}も 営業{えいぎょう}して いるなら、行{い}って みます。",
+     "meaning_ko": "일요일에도 영업한다면 가 볼게요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "地元{じもと}の 料理{りょうり}が 食{た}べたいなら、この 店{みせ}に 行{い}って みて ください。",
+     "meaning_ko": "그 고장 요리가 먹고 싶다면 이 가게에 가 보세요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "町{まち}の 歴史{れきし}を 詳{くわ}しく 知{し}りたいなら、図書館{としょかん}で 調{しら}べて みて ください。",
+     "meaning_ko": "마을의 역사를 자세히 알고 싶다면 도서관에서 조사해 보세요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "日曜日{にちようび}なら、時間{じかん}が あります。",
+     "meaning_ko": "일요일이라면 시간이 있어요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "日本{にほん}へ 行{い}ったら、連絡{れんらく}して ください。",
+     "meaning_ko": "일본에 간 뒤에 연락해 주세요. (끝난 뒤를 말하는 たら)",
+     "explanation_ko": ""
+    }
+   ],
+   "exercises": [
+    {
+     "type": "single_choice",
+     "prompt_ko": "「京都{きょうと}へ 行{い}く（　）、秋{あき}が いいですよ。」 (간다면) ( )에 알맞은 것은?",
+     "options": [
+      "なら",
+      "ながら",
+      "ずつ",
+      "でも"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "‘~라면’이라고 상대의 계획이나 화제를 받을 때는 辞書形 + なら 를 씁니다. ながら 는 ます형에, ずつ 는 수량에 붙고, 動詞 辞書形 + でも 는 쓰지 않습니다.",
+     "id": "JP-N4-72-Q1"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「天気{てんき}が いい（　）、散歩{さんぽ}に 行{い}きましょう。」 (날씨가 좋다면) ( )에 알맞은 것은?",
+     "options": [
+      "なら",
+      "だなら",
+      "くなら",
+      "ますなら"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "い형용사는 そのまま なら 를 붙여 いいなら 가 됩니다. だ・く・ます 를 끼우지 않습니다.",
+     "id": "JP-N4-72-Q2"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「パソコンを（　）なら、駅前{えきまえ}の 店{みせ}が 安{やす}いです。」 (산다면) ( )에 알맞은 것은?",
+     "options": [
+      "買{か}う",
+      "買{か}います",
+      "買{か}い",
+      "買{か}って"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "なら 앞의 동사는 辞書形입니다. 買う + なら 로 ‘산다면’이 됩니다.",
+     "id": "JP-N4-72-Q3"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「コーヒーなら、冷蔵庫{れいぞうこ}に ありますよ」의 뜻으로 알맞은 것은?",
+     "options": [
+      "커피라면 냉장고에 있어요.",
+      "커피를 마신 뒤에 냉장고에 넣어요.",
+      "커피는 냉장고에 없어요.",
+      "커피를 마시면서 냉장고를 봐요."
+     ],
+     "answer_index": 0,
+     "explanation_ko": "명사 + なら 는 ‘그것이라면’입니다. 상대가 찾는 커피를 받아 ‘그렇다면 냉장고에 있다’고 알려 주는 문장입니다.",
+     "id": "JP-N4-72-Q4"
+    },
+    {
+     "type": "typing",
+     "prompt_ko": "「景色{けしき}」를 로마자로 입력하세요.",
+     "answer_text": "keshiki",
+     "accepted_answers": [
+      "keshiki"
+     ],
+     "explanation_ko": "景色 → けしき(keshiki), ‘경치’입니다.",
+     "id": "JP-N4-72-Q5"
+    },
+    {
+     "type": "typing",
+     "prompt_ko": "「観光{かんこう}」를 로마자로 입력하세요.",
+     "answer_text": "kankou",
+     "accepted_answers": [
+      "kankou",
+      "kanko",
+      "kankō",
+      "kannkou",
+      "kannko"
+     ],
+     "explanation_ko": "観光 → かんこう(kankou), ‘관광’입니다. 장음은 ou 로 쓰고 o 로 줄여도 되며, 입력기처럼 ん 을 nn 으로 써도 인정합니다.",
+     "id": "JP-N4-72-Q6"
+    }
+   ],
+   "review_offsets_days": [
+    1,
+    3,
+    7,
+    14,
+    30
+   ],
+   "source_refs": [
+    "JF_IRODORI",
+    "JLPT_LEVELS"
+   ],
+   "content_status": "draft",
+   "schema_validation": "passed",
+   "editor_note_ko": "AI 초안: 자동 형식 검사만 통과, 언어 교육자 검수 전. 단계 구분은 사이트 자체 기준이며 JLPT 공식 목록이 아님."
   }
  ]
 }

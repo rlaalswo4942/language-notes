@@ -13987,6 +13987,205 @@
     "version": 1,
     "last_revised": "2026-12-27"
    }
+  },
+  {
+   "id": "B2-072",
+   "level": "B2",
+   "track": "general",
+   "day": 72,
+   "title_ko": "need / require + -ing: 사물이 ‘~될 필요가 있다’를 능동형 동명사로 말하기",
+   "objective_ko": "The car needs washing. 처럼 사물 주어 뒤에 -ing 를 써서 ‘~되어야 한다’는 뜻을 나타내고, 사람 주어일 때의 need to + 동사원형과 구별한다.",
+   "reference_sources": [
+    {
+     "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2",
+     "publisher": "British Council",
+     "supports": "문법 학습 주제",
+     "checked_at": "2026-12-28"
+    }
+   ],
+   "grammar": {
+    "explanation_ko": "need 와 require 는 뒤에 -ing 가 오면 ‘~될 필요가 있다’라는 수동의 뜻이 됩니다. ① 사물 + need / require + -ing: The kitchen needs repainting. (= The kitchen needs to be repainted. 부엌은 다시 칠해져야 한다.) 고치거나 손봐야 할 대상이 주어이고, 그 일을 누가 하는지는 말하지 않습니다. ② 위 문장은 need to be + 과거분사로 바꿔 쓸 수 있습니다: The software needs updating. = The software needs to be updated. ③ 사람이 직접 그 일을 해야 할 때는 need to + 동사원형을 씁니다: I need to repaint the kitchen. 주어가 하는 사람이면 -ing 형을 쓰지 않습니다. ④ require 는 더 격식 있는 말로 안내문·설명서에 자주 나옵니다: This jacket requires washing by hand. ⑤ 부정과 의문도 같은 틀입니다: The plan doesn't need changing. / Does your bike need servicing? ⑥ 이 -ing 앞에는 동사의 목적어 역할을 하는 말이 오지 않으므로 The kitchen needs repainting the walls. 처럼 목적어를 또 붙이지 않습니다.",
+    "common_mistake_ko": "The window needs to fix.(X) → The window needs fixing.(O) 또는 The window needs to be fixed.(O) / I need washing the car.(X) → I need to wash the car.(O) (사람 주어는 need to + 동사원형) / The report needs to checking.(X) → needs checking(O) (to 와 -ing 를 함께 쓰지 않음) / The roof needs repairing the tiles.(X) → The roof needs repairing. 또는 The roof needs its tiles repaired.(목적어를 따로 쓰려면 다른 구조를 사용)"
+   },
+   "vocabulary": [
+    {
+     "word": "overhaul",
+     "part_of_speech": "동사",
+     "meaning_ko": "정비하다, 전면 개편하다",
+     "example_en": "The company plans to overhaul its website next year.",
+     "example_ko": "회사는 내년에 웹사이트를 전면 개편할 계획이다."
+    },
+    {
+     "word": "tighten",
+     "part_of_speech": "동사",
+     "meaning_ko": "조이다, 강화하다",
+     "example_en": "Please tighten the screws on the shelf.",
+     "example_ko": "선반의 나사를 조여 주세요."
+    },
+    {
+     "word": "replenish",
+     "part_of_speech": "동사",
+     "meaning_ko": "다시 채우다, 보충하다",
+     "example_en": "We need to replenish the supplies in the first-aid kit.",
+     "example_ko": "우리는 구급상자의 물품을 다시 채워야 한다."
+    },
+    {
+     "word": "polish",
+     "part_of_speech": "동사",
+     "meaning_ko": "닦다, 윤을 내다",
+     "example_en": "He polished his shoes before the interview.",
+     "example_ko": "그는 면접 전에 구두를 닦았다."
+    },
+    {
+     "word": "refill",
+     "part_of_speech": "동사",
+     "meaning_ko": "다시 채우다",
+     "example_en": "Could you refill my water bottle, please?",
+     "example_ko": "제 물병 좀 다시 채워 주시겠어요?"
+    },
+    {
+     "word": "trim",
+     "part_of_speech": "동사",
+     "meaning_ko": "다듬다, 손질하다",
+     "example_en": "She trims the hedge every spring.",
+     "example_ko": "그녀는 봄마다 산울타리를 다듬는다."
+    }
+   ],
+   "examples": [
+    {
+     "en": "The kitchen needs repainting.",
+     "ko": "부엌은 다시 페인트칠을 해야 한다."
+    },
+    {
+     "en": "This jacket requires washing by hand.",
+     "ko": "이 재킷은 손빨래를 해야 한다."
+    },
+    {
+     "en": "The old software needs updating.",
+     "ko": "그 오래된 소프트웨어는 업데이트해야 한다."
+    },
+    {
+     "en": "Your essay needs revising before you submit it.",
+     "ko": "제출하기 전에 네 에세이는 고쳐 써야 해."
+    },
+    {
+     "en": "The old payment system needs overhauling.",
+     "ko": "그 낡은 결제 시스템은 전면 개편이 필요하다."
+    },
+    {
+     "en": "The loose screws need tightening.",
+     "ko": "헐거워진 나사는 조여야 한다."
+    },
+    {
+     "en": "The water tank needs refilling every morning.",
+     "ko": "물탱크는 매일 아침 다시 채워야 한다."
+    },
+    {
+     "en": "The plan doesn't need changing.",
+     "ko": "그 계획은 바꿀 필요가 없다."
+    },
+    {
+     "en": "I need to replenish the paper in the printer.",
+     "ko": "나는 프린터에 종이를 다시 채워 넣어야 한다."
+    },
+    {
+     "en": "Does your bike need servicing?",
+     "ko": "네 자전거는 점검을 받아야 하니?"
+    }
+   ],
+   "questions": [
+    {
+     "type": "single_choice",
+     "stem": "Your essay has several mistakes. It needs ___ before you submit it.",
+     "choices": [
+      "revising",
+      "to revise",
+      "revise",
+      "to revising"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "essay 는 고쳐 써져야 하는 대상이므로 사물 주어 + needs + -ing(revising) 입니다. needs to revise 는 에세이가 스스로 고친다는 뜻이 되어 맞지 않고, revise 와 to revising 은 형태가 틀립니다.",
+     "error_tag": "need-ing-form",
+     "id": "B2-072-Q1"
+    },
+    {
+     "type": "single_choice",
+     "stem": "다음 중 자연스럽고 올바른 문장은 무엇인가요?",
+     "choices": [
+      "The carpet needs cleaning.",
+      "The carpet needs clean.",
+      "The carpet is needing cleaned.",
+      "I need cleaning the carpet."
+     ],
+     "answer_index": 0,
+     "explanation_ko": "사물 주어 + needs + -ing 가 ‘카펫은 청소되어야 한다’는 뜻입니다. needs clean 과 is needing cleaned 는 형태가 틀렸고, 사람 주어(I)일 때는 need to clean 이라고 해야 합니다.",
+     "error_tag": "need-ing-choose",
+     "id": "B2-072-Q2"
+    },
+    {
+     "type": "single_choice",
+     "stem": "I'm busy this weekend because I ___ the garage.",
+     "choices": [
+      "need to clean",
+      "need cleaning",
+      "need to be cleaned",
+      "need being cleaned"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "청소를 하는 사람이 주어(I)이므로 need to + 동사원형을 씁니다. need cleaning 은 사물 주어일 때 쓰고, need to be cleaned 는 ‘내가 청소를 당해야 한다’는 뜻이 됩니다.",
+     "error_tag": "need-person-subject",
+     "id": "B2-072-Q3"
+    },
+    {
+     "type": "single_choice",
+     "stem": "The engine requires cleaning regularly. 와 가장 가까운 뜻의 문장은?",
+     "choices": [
+      "The engine has to be cleaned regularly.",
+      "The engine often cleans the other machines.",
+      "Someone is cleaning the engine right now.",
+      "The engine does not need to be cleaned regularly."
+     ],
+     "answer_index": 0,
+     "explanation_ko": "requires cleaning 은 ‘정기적으로 청소되어야 한다’는 뜻이므로 has to be cleaned 와 같습니다. 두 번째는 엔진이 청소하는 쪽이 되어 틀리고, 세 번째는 지금 하고 있다는 뜻이며, 네 번째는 부정이라 반대입니다.",
+     "error_tag": "require-ing-meaning",
+     "id": "B2-072-Q4"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 replace 를 알맞은 형태로 쓰세요: The tires are worn out and need ___ soon.",
+     "answer_text": "replacing",
+     "accepted_answers": [
+      "replacing"
+     ],
+     "explanation_ko": "타이어는 교체되어야 하는 대상이므로 need + -ing 형태인 replacing 입니다(replace 의 e 를 빼고 -ing).",
+     "error_tag": "replacing-typing",
+     "id": "B2-072-Q5"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 trim 을 알맞은 형태로 쓰세요: The hedge needs ___ twice a year.",
+     "answer_text": "trimming",
+     "accepted_answers": [
+      "trimming"
+     ],
+     "explanation_ko": "need + -ing 형태입니다. trim 은 짧은 모음 + 자음으로 끝나므로 마지막 자음 m 을 한 번 더 써서 trimming 이 됩니다.",
+     "error_tag": "trimming-typing",
+     "id": "B2-072-Q6"
+    }
+   ],
+   "output_task": {
+    "prompt_ko": "집이나 사무실에서 손봐야 할 물건을 하나 떠올려 ‘~이 필요하다’는 문장을 쓰고, 내가 직접 할 일은 need to 로 한 문장 더 써 보세요.",
+    "example_answer_en": "The bookshelf needs tightening. I need to buy new screws this weekend.",
+    "note_ko": "예시 정답만 가능한 것은 아닙니다."
+   },
+   "publish_date": "2026-12-28",
+   "estimated_minutes": 15,
+   "content_kind": "original_practice",
+   "review_status": "draft",
+   "revision": {
+    "version": 1,
+    "last_revised": "2026-12-28"
+   }
   }
  ]
 }
