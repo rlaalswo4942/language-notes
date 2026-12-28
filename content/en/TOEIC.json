@@ -12928,6 +12928,206 @@
     "version": 1,
     "last_revised": "2026-12-28"
    }
+  },
+  {
+   "id": "TOEIC-067",
+   "level": "TOEIC",
+   "track": "toeic",
+   "day": 67,
+   "title_ko": "TOEIC Part 7: 출장 일정표에서 시각·호텔 조건·비용 처리 규칙 찾기",
+   "objective_ko": "출장 일정표에서 날짜별 활동과 시각, 호텔 체크인·짐 보관 조건, 하단 Note 의 비용 처리 규칙을 구분해 찾고, 지문에 없는 내용은 소거법으로 가려낸다.",
+   "reference_sources": [
+    {
+     "url": "https://www.ets.org/toeic/about/listening-reading.html",
+     "publisher": "ETS",
+     "supports": "공식 시험 형식",
+     "checked_at": "2026-12-29"
+    }
+   ],
+   "grammar": {
+    "explanation_ko": "TOEIC L&R Part 7(공식 형식명)에는 이메일·공지·광고 외에 출장 일정표(itinerary)나 안내표 같은 지문도 나올 수 있습니다(비공식 자체 연습이며 ETS 문항이 아닙니다). 일정표는 이 순서로 읽습니다. ① 제목: 누구를 위한 일정인지, 어디로 가는지, 며칠인지 확인합니다. ② 날짜 구획: Monday, Tuesday 같은 날짜 제목 아래에 시각이 순서대로 나열됩니다. 질문이 어느 날 몇 시를 묻는지 먼저 찾습니다. ③ 동사: depart(출발하다), arrive(도착하다), check in(투숙·탑승 수속), meeting, demonstration 같은 동사와 명사가 각 줄의 활동을 알려 줍니다. 괄호 안 (local time)은 현지 시각이라는 뜻입니다. ④ 부가 조건: 시각과 함께 적힌 ‘Check-in opens at 3:00 P.M.’, ‘luggage may be stored’ 같은 조건이 세부 정보 문제로 자주 나옵니다. ⑤ Note: 맨 아래의 Note 에는 비용 처리·제출 기한 같은 규칙이 있는 경우가 많습니다. 포함되지 않는 것(Dinner is not included)도 놓치지 않습니다. ⑥ NOT 유형은 보기를 지문과 하나씩 대조합니다. 점수 예측과는 무관합니다.",
+    "common_mistake_ko": "체크인이 시작되는 시각(3:00 P.M.)과 일정표에 적힌 체크인 활동 시각(4:00 P.M.)을 혼동하는 실수 / 월요일 일정과 화요일 일정을 섞어 읽는 실수 / 점심은 고객사가 제공하지만 저녁은 포함되지 않는다는 구분을 놓치는 실수 / 지문에 없는 내용(호텔 조식, 호텔 주소)을 상식으로 추측하는 실수"
+   },
+   "vocabulary": [
+    {
+     "word": "itinerary",
+     "part_of_speech": "명사",
+     "meaning_ko": "여행 일정표",
+     "example_en": "Please send me the itinerary for the sales trip.",
+     "example_ko": "영업 출장 일정표를 보내 주세요."
+    },
+    {
+     "word": "depart",
+     "part_of_speech": "동사",
+     "meaning_ko": "출발하다",
+     "example_en": "The train departs from Platform 3 at 7:10 A.M.",
+     "example_ko": "열차는 오전 7시 10분에 3번 승강장에서 출발합니다."
+    },
+    {
+     "word": "reimburse",
+     "part_of_speech": "동사",
+     "meaning_ko": "(쓴 비용을) 변제하다, 환급해 주다",
+     "example_en": "The company will reimburse you for your travel expenses.",
+     "example_ko": "회사가 여러분의 출장 경비를 환급해 드립니다."
+    },
+    {
+     "word": "demonstration",
+     "part_of_speech": "명사",
+     "meaning_ko": "시연, 시범",
+     "example_en": "The demonstration of the new printer starts at nine.",
+     "example_ko": "새 프린터 시연은 9시에 시작합니다."
+    },
+    {
+     "word": "luggage",
+     "part_of_speech": "명사",
+     "meaning_ko": "(여행) 짐",
+     "example_en": "You may leave your luggage at the front desk.",
+     "example_ko": "짐은 프런트 데스크에 맡기셔도 됩니다."
+    },
+    {
+     "word": "check in",
+     "part_of_speech": "동사구",
+     "meaning_ko": "투숙·탑승 수속을 하다",
+     "example_en": "Guests can check in after 3:00 P.M.",
+     "example_ko": "투숙객은 오후 3시 이후에 체크인할 수 있습니다."
+    }
+   ],
+   "examples": [
+    {
+     "en": "Please send me the itinerary for the trip to Chicago.",
+     "ko": "시카고 출장 일정표를 보내 주세요."
+    },
+    {
+     "en": "Flight 214 departs Boston at 8:40 A.M.",
+     "ko": "214편은 오전 8시 40분에 보스턴을 출발합니다."
+    },
+    {
+     "en": "She will arrive in Chicago at 9:55 A.M. local time.",
+     "ko": "그녀는 현지 시각으로 오전 9시 55분에 시카고에 도착할 거예요."
+    },
+    {
+     "en": "The meeting with Mr. Evans is at 11:30 A.M.",
+     "ko": "에반스 씨와의 회의는 오전 11시 30분이에요."
+    },
+    {
+     "en": "Lunch will be hosted by the client.",
+     "ko": "점심은 고객사가 대접합니다."
+    },
+    {
+     "en": "Check-in opens at 3:00 P.M.",
+     "ko": "체크인은 오후 3시부터 시작됩니다."
+    },
+    {
+     "en": "Luggage may be stored at the front desk.",
+     "ko": "짐은 프런트 데스크에 보관할 수 있어요."
+    },
+    {
+     "en": "The product demonstration will be held in Room 5.",
+     "ko": "제품 시연은 5호실에서 열립니다."
+    },
+    {
+     "en": "The company will reimburse employees for travel expenses.",
+     "ko": "회사는 직원에게 출장 경비를 환급해 줍니다."
+    },
+    {
+     "en": "Please submit all meal receipts within ten days of returning.",
+     "ko": "돌아온 뒤 열흘 이내에 모든 식비 영수증을 제출해 주세요."
+    }
+   ],
+   "questions": [
+    {
+     "type": "single_choice",
+     "stem": "Itinerary for Ms. Karen Lopez, Sales Manager\nTrip to Chicago, May 5-6\n\nMonday, May 5\n8:40 A.M. Flight 214 departs Boston.\n9:55 A.M. Arrive in Chicago (local time). Car service to Delta Foods.\n11:30 A.M. Meeting with Mr. Evans, Delta Foods, 200 Wells Street.\n1:00 P.M. Lunch with the Delta Foods team (hosted by Delta Foods).\n4:00 P.M. Check in at the Lakeside Hotel. Check-in opens at 3:00 P.M.; luggage may be stored at the front desk.\n\nTuesday, May 6\n9:00 A.M. Product demonstration at Delta Foods, Room 5.\n6:20 P.M. Flight 227 departs Chicago. Arrives in Boston at 9:35 P.M.\n\nNote: Dinner is not included. Please submit all meal receipts to Accounting within ten days of returning.\n\nWhat is the main purpose of this document?",
+     "choices": [
+      "To outline the schedule for a business trip",
+      "To confirm payment for a hotel room",
+      "To invite clients to a product launch",
+      "To report the results of a completed sales trip"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "제목 Itinerary for Ms. Karen Lopez 와 날짜별 시각 목록으로 출장 일정을 안내하는 문서임을 알 수 있습니다. 호텔 요금 확인, 제품 출시 초대, 완료된 출장 결과 보고는 지문에 없습니다.",
+     "error_tag": "itinerary-purpose",
+     "id": "TOEIC-067-Q1"
+    },
+    {
+     "type": "single_choice",
+     "stem": "Itinerary for Ms. Karen Lopez, Sales Manager\nTrip to Chicago, May 5-6\n\nMonday, May 5\n8:40 A.M. Flight 214 departs Boston.\n9:55 A.M. Arrive in Chicago (local time). Car service to Delta Foods.\n11:30 A.M. Meeting with Mr. Evans, Delta Foods, 200 Wells Street.\n1:00 P.M. Lunch with the Delta Foods team (hosted by Delta Foods).\n4:00 P.M. Check in at the Lakeside Hotel. Check-in opens at 3:00 P.M.; luggage may be stored at the front desk.\n\nTuesday, May 6\n9:00 A.M. Product demonstration at Delta Foods, Room 5.\n6:20 P.M. Flight 227 departs Chicago. Arrives in Boston at 9:35 P.M.\n\nNote: Dinner is not included. Please submit all meal receipts to Accounting within ten days of returning.\n\nWhat will Ms. Lopez do at 11:30 A.M. on Monday?",
+     "choices": [
+      "Meet with a client",
+      "Fly to Chicago",
+      "Check in at the hotel",
+      "Give a product demonstration"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "월요일 11:30 A.M. 줄에 Meeting with Mr. Evans, Delta Foods 라고 적혀 있습니다. 비행기는 8:40 A.M., 호텔 체크인은 4:00 P.M., 제품 시연은 화요일 9:00 A.M. 입니다.",
+     "error_tag": "itinerary-time-detail",
+     "id": "TOEIC-067-Q2"
+    },
+    {
+     "type": "single_choice",
+     "stem": "Itinerary for Ms. Karen Lopez, Sales Manager\nTrip to Chicago, May 5-6\n\nMonday, May 5\n8:40 A.M. Flight 214 departs Boston.\n9:55 A.M. Arrive in Chicago (local time). Car service to Delta Foods.\n11:30 A.M. Meeting with Mr. Evans, Delta Foods, 200 Wells Street.\n1:00 P.M. Lunch with the Delta Foods team (hosted by Delta Foods).\n4:00 P.M. Check in at the Lakeside Hotel. Check-in opens at 3:00 P.M.; luggage may be stored at the front desk.\n\nTuesday, May 6\n9:00 A.M. Product demonstration at Delta Foods, Room 5.\n6:20 P.M. Flight 227 departs Chicago. Arrives in Boston at 9:35 P.M.\n\nNote: Dinner is not included. Please submit all meal receipts to Accounting within ten days of returning.\n\nWhat is indicated about the Lakeside Hotel?",
+     "choices": [
+      "Breakfast is included in the room rate.",
+      "Luggage can be left there before check-in.",
+      "It is located on Wells Street.",
+      "Check-in opens at noon."
+     ],
+     "answer_index": 1,
+     "explanation_ko": "4:00 P.M. 줄에 luggage may be stored at the front desk 라고 되어 있어 체크인 전에 짐을 맡길 수 있습니다. 조식은 언급이 없고, Wells Street 는 Delta Foods 의 주소이며, 체크인은 3:00 P.M. 에 시작합니다.",
+     "error_tag": "itinerary-hotel-detail",
+     "id": "TOEIC-067-Q3"
+    },
+    {
+     "type": "single_choice",
+     "stem": "Itinerary for Ms. Karen Lopez, Sales Manager\nTrip to Chicago, May 5-6\n\nMonday, May 5\n8:40 A.M. Flight 214 departs Boston.\n9:55 A.M. Arrive in Chicago (local time). Car service to Delta Foods.\n11:30 A.M. Meeting with Mr. Evans, Delta Foods, 200 Wells Street.\n1:00 P.M. Lunch with the Delta Foods team (hosted by Delta Foods).\n4:00 P.M. Check in at the Lakeside Hotel. Check-in opens at 3:00 P.M.; luggage may be stored at the front desk.\n\nTuesday, May 6\n9:00 A.M. Product demonstration at Delta Foods, Room 5.\n6:20 P.M. Flight 227 departs Chicago. Arrives in Boston at 9:35 P.M.\n\nNote: Dinner is not included. Please submit all meal receipts to Accounting within ten days of returning.\n\nAccording to the note, what should Ms. Lopez do after returning?",
+     "choices": [
+      "Book a hotel for the next trip",
+      "Send the itinerary to Mr. Evans",
+      "Submit her meal receipts to Accounting",
+      "Pay for Monday's lunch"
+     ],
+     "answer_index": 2,
+     "explanation_ko": "Note 에 Please submit all meal receipts to Accounting within ten days of returning 이 있습니다. 월요일 점심은 Delta Foods 가 대접하고, 나머지 보기는 지문에 없습니다.",
+     "error_tag": "itinerary-note",
+     "id": "TOEIC-067-Q4"
+    },
+    {
+     "type": "typing",
+     "stem": "Itinerary for Ms. Karen Lopez, Sales Manager\nTrip to Chicago, May 5-6\n\nMonday, May 5\n8:40 A.M. Flight 214 departs Boston.\n9:55 A.M. Arrive in Chicago (local time). Car service to Delta Foods.\n11:30 A.M. Meeting with Mr. Evans, Delta Foods, 200 Wells Street.\n1:00 P.M. Lunch with the Delta Foods team (hosted by Delta Foods).\n4:00 P.M. Check in at the Lakeside Hotel. Check-in opens at 3:00 P.M.; luggage may be stored at the front desk.\n\nTuesday, May 6\n9:00 A.M. Product demonstration at Delta Foods, Room 5.\n6:20 P.M. Flight 227 departs Chicago. Arrives in Boston at 9:35 P.M.\n\nNote: Dinner is not included. Please submit all meal receipts to Accounting within ten days of returning.\n\n빈칸에 알맞은 숫자를 쓰세요: The return flight to Boston is Flight ___.",
+     "answer_text": "227",
+     "accepted_answers": [
+      "227",
+      "flight 227"
+     ],
+     "explanation_ko": "화요일 6:20 P.M. 줄에서 Flight 227 departs Chicago 라고 했습니다. 214편은 월요일 보스턴발 가는 비행기입니다.",
+     "error_tag": "itinerary-flight-number",
+     "id": "TOEIC-067-Q5"
+    },
+    {
+     "type": "typing",
+     "stem": "Itinerary for Ms. Karen Lopez, Sales Manager\nTrip to Chicago, May 5-6\n\nMonday, May 5\n8:40 A.M. Flight 214 departs Boston.\n9:55 A.M. Arrive in Chicago (local time). Car service to Delta Foods.\n11:30 A.M. Meeting with Mr. Evans, Delta Foods, 200 Wells Street.\n1:00 P.M. Lunch with the Delta Foods team (hosted by Delta Foods).\n4:00 P.M. Check in at the Lakeside Hotel. Check-in opens at 3:00 P.M.; luggage may be stored at the front desk.\n\nTuesday, May 6\n9:00 A.M. Product demonstration at Delta Foods, Room 5.\n6:20 P.M. Flight 227 departs Chicago. Arrives in Boston at 9:35 P.M.\n\nNote: Dinner is not included. Please submit all meal receipts to Accounting within ten days of returning.\n\n빈칸에 알맞은 한 단어를 쓰세요: Luggage may be stored at the front ___.",
+     "answer_text": "desk",
+     "accepted_answers": [
+      "desk"
+     ],
+     "explanation_ko": "지문에 luggage may be stored at the front desk 라고 적혀 있습니다.",
+     "error_tag": "itinerary-front-desk",
+     "id": "TOEIC-067-Q6"
+    }
+   ],
+   "output_task": {
+    "prompt_ko": "가까운 미래의 출장이나 여행 일정 중 하루를 골라, 시각과 함께 depart 또는 arrive 를 사용한 영어 문장을 두 개 써 보세요.",
+    "example_answer_en": "Flight 120 departs Seoul at 7:30 A.M. We arrive in Osaka at 9:20 A.M. local time.",
+    "note_ko": "예시 정답만 가능한 것은 아닙니다."
+   },
+   "publish_date": "2026-12-29",
+   "estimated_minutes": 15,
+   "content_kind": "original_practice",
+   "review_status": "draft",
+   "revision": {
+    "version": 1,
+    "last_revised": "2026-12-29"
+   }
   }
  ]
 }

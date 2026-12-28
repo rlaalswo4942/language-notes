@@ -16120,6 +16120,239 @@
    "content_status": "draft",
    "schema_validation": "passed",
    "editor_note_ko": "AI 초안: 자동 형식 검사만 통과, 언어 교육자 검수 전. 단계 구분은 사이트 자체 기준이며 JLPT 공식 목록이 아님."
+  },
+  {
+   "id": "JP-N5-74",
+   "day_index": 74,
+   "week_index": 11,
+   "level": "N5",
+   "unit_id": "N5-W11",
+   "lesson_type": "new",
+   "title_ko": "〜ずつ: 같은 수량씩 말하기",
+   "objective_ko": "수량 뒤에 ずつ 를 붙여 ‘하나씩, 두 사람씩, 조금씩’처럼 같은 양씩 말하고, 〜だけ(한정)와 구별한다.",
+   "estimated_minutes": 15,
+   "prerequisite_lesson_ids": [
+    "JP-N5-73"
+   ],
+   "explanation_ko": "수량 바로 뒤에 ずつ 를 붙이면 ‘~씩’, 즉 같은 수량을 되풀이하거나 똑같이 나눈다는 뜻이 됩니다. ① 쓰는 법: 수량 + ずつ. 飴{あめ}を 一{ひと}つずつ 食{た}べます。 (사탕을 하나씩 먹어요.) 一人{ひとり}ずつ・二{ふた}つずつ・一日{いちにち}に 一時間{いちじかん}ずつ 처럼 쓰고, 뒤의 동사는 그대로 씁니다. ② 나눠 주고받을 때: 一人{ひとり}に 本{ほん}を 一冊{いっさつ}ずつ あげます。 (한 사람에게 책을 한 권씩 줄게요.) 반씩은 半分{はんぶん}ずつ 입니다. ③ 少{すこ}しずつ 는 ‘조금씩’으로, 조금씩 변해 가는 모습을 말합니다: 日本語{にほんご}は 少{すこ}しずつ 上手{じょうず}に なります。 ④ 앞에서 배운 〜だけ 는 ‘~만’(한정), 〜ずつ 는 ‘~씩’(같은 양)입니다: 二{ふた}つだけ 食{た}べました (두 개만 먹었어요) / 二{ふた}つずつ 食{た}べました (두 개씩 먹었어요).",
+   "usage_notes": [
+    "数量{すうりょう} + ずつ: ~씩 (一{ひと}つずつ・二人{ふたり}ずつ・一日{いちにち}に 一時間{いちじかん}ずつ)",
+    "少{すこ}しずつ: 조금씩 (조금씩 변해 가는 모습)",
+    "〜に 〜を 数量{すうりょう}ずつ: 한 사람에게 하나씩 주고받기",
+    "〜だけ 는 한정(~만), 〜ずつ 는 같은 양씩(~씩)"
+   ],
+   "common_mistakes": [
+    "飴{あめ}ずつ 食{た}べます(X) → 飴{あめ}を 一{ひと}つずつ 食{た}べます(O) — ずつ 는 명사가 아니라 수량 뒤에 붙인다",
+    "一{ひと}つだけ(하나만)과 一{ひと}つずつ(하나씩)를 혼동하지 않는다: 飴{あめ}を 一{ひと}つだけ 食{た}べました 는 ‘하나만 먹었다’, 一{ひと}つずつ 는 ‘하나씩 먹는다’",
+    "少{すこ}しずつ 는 ‘조금씩(조금씩 계속)’이고 少{すこ}しだけ 는 ‘조금만’이다. 뜻이 다르다"
+   ],
+   "new_items": [
+    {
+     "kind": "word",
+     "text": "飴{あめ}",
+     "reading_kana": "あめ",
+     "reading_romanized": "ame",
+     "meaning_ko": "사탕",
+     "part_of_speech": "명사",
+     "id": "w-JP-N5-74-01"
+    },
+    {
+     "kind": "word",
+     "text": "みかん",
+     "reading_kana": "みかん",
+     "reading_romanized": "mikan",
+     "meaning_ko": "귤",
+     "part_of_speech": "명사",
+     "id": "w-JP-N5-74-02"
+    },
+    {
+     "kind": "word",
+     "text": "順番{じゅんばん}",
+     "reading_kana": "じゅんばん",
+     "reading_romanized": "junban",
+     "meaning_ko": "순서, 차례",
+     "part_of_speech": "명사",
+     "id": "w-JP-N5-74-03"
+    },
+    {
+     "kind": "word",
+     "text": "二人{ふたり}",
+     "reading_kana": "ふたり",
+     "reading_romanized": "futari",
+     "meaning_ko": "두 사람",
+     "part_of_speech": "명사",
+     "id": "w-JP-N5-74-04"
+    },
+    {
+     "kind": "word",
+     "text": "半分{はんぶん}",
+     "reading_kana": "はんぶん",
+     "reading_romanized": "hanbun",
+     "meaning_ko": "절반",
+     "part_of_speech": "명사",
+     "id": "w-JP-N5-74-05"
+    },
+    {
+     "kind": "word",
+     "text": "分{わ}けます",
+     "reading_kana": "わけます",
+     "reading_romanized": "wakemasu",
+     "meaning_ko": "나눕니다, 나누어 가집니다",
+     "part_of_speech": "동사",
+     "id": "w-JP-N5-74-06"
+    }
+   ],
+   "examples": [
+    {
+     "japanese": "飴{あめ}を 一{ひと}つずつ 食{た}べます。",
+     "meaning_ko": "사탕을 하나씩 먹어요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "みかんを 二{ふた}つずつ 買{か}いました。",
+     "meaning_ko": "귤을 두 개씩 샀어요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "一人{ひとり}に 本{ほん}を 一冊{いっさつ}ずつ あげます。",
+     "meaning_ko": "한 사람에게 책을 한 권씩 줄게요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "毎日{まいにち} 漢字{かんじ}を 五{いつ}つずつ 練習{れんしゅう}します。",
+     "meaning_ko": "매일 한자를 다섯 개씩 연습해요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "学生{がくせい}が 一人{ひとり}ずつ 自己紹介{じこしょうかい}を します。",
+     "meaning_ko": "학생이 한 사람씩 자기소개를 해요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "順番{じゅんばん}に 二人{ふたり}ずつ 入{はい}って ください。",
+     "meaning_ko": "순서대로 두 사람씩 들어가 주세요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "日本語{にほんご}は 少{すこ}しずつ 上手{じょうず}に なります。",
+     "meaning_ko": "일본어는 조금씩 능숙해져요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "ケーキを 二人{ふたり}で 半分{はんぶん}ずつ 食{た}べます。",
+     "meaning_ko": "케이크를 둘이서 반씩 먹어요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "日本語{にほんご}と 英語{えいご}を 一日{いちにち}に 一時間{いちじかん}ずつ 勉強{べんきょう}します。",
+     "meaning_ko": "일본어와 영어를 하루에 한 시간씩 공부해요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "「もう 一{ひと}つ ください。」「一人{ひとり}に 一{ひと}つずつです。」",
+     "meaning_ko": "“하나 더 주세요.” “한 사람에 하나씩이에요.”",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "飴{あめ}を 二{ふた}つだけ 食{た}べました。",
+     "meaning_ko": "사탕을 두 개만 먹었어요. (한정의 だけ)",
+     "explanation_ko": ""
+    }
+   ],
+   "exercises": [
+    {
+     "type": "single_choice",
+     "prompt_ko": "「みかんを 二{ふた}つ（　）買{か}いました。」 (두 개씩) ( )에 알맞은 것은?",
+     "options": [
+      "ずつ",
+      "まで",
+      "ごろ",
+      "より"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "‘같은 수량씩’이라고 할 때는 수량 바로 뒤에 ずつ 를 붙입니다. まで(~까지), ごろ(~쯤), より(~보다) 는 뜻이 맞지 않습니다.",
+     "id": "JP-N5-74-Q1"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「飴{あめ}を 一{ひと}つずつ 食{た}べます」의 뜻으로 알맞은 것은?",
+     "options": [
+      "사탕을 하나만 먹어요.",
+      "사탕을 하나도 먹지 않아요.",
+      "사탕을 하나씩 먹어요.",
+      "사탕을 하나 먹고 나서 가요."
+     ],
+     "answer_index": 2,
+     "explanation_ko": "수량 + ずつ 는 ‘~씩’입니다. ‘하나만’은 一つだけ, ‘하나도 ~ 않다’는 一つも + 부정, ‘먹고 나서’는 〜てから 입니다.",
+     "id": "JP-N5-74-Q2"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "‘한 사람에게 책을 한 권씩 줄게요’를 바르게 말한 것은?",
+     "options": [
+      "一人{ひとり}に 本{ほん}を ずつ 一冊{いっさつ} あげます。",
+      "一人{ひとり}に 本{ほん}を 一冊{いっさつ}ずつ あげます。",
+      "一人{ひとり}に 本{ほん}ずつを 一冊{いっさつ} あげます。",
+      "ずつ 一人{ひとり}に 本{ほん}を 一冊{いっさつ} あげます。"
+     ],
+     "answer_index": 1,
+     "explanation_ko": "ずつ 는 반드시 수량(一冊) 바로 뒤에 붙습니다. 나머지는 ずつ 의 위치가 수량 뒤가 아니라서 맞지 않습니다.",
+     "id": "JP-N5-74-Q3"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「日本語{にほんご}と 英語{えいご}を 一日{いちにち}に 一時間{いちじかん}（　）勉強{べんきょう}します。」 (한 시간씩) ( )에 알맞은 것은?",
+     "options": [
+      "だけ",
+      "まで",
+      "から",
+      "ずつ"
+     ],
+     "answer_index": 3,
+     "explanation_ko": "‘~씩’은 ずつ 입니다. だけ 를 넣으면 ‘한 시간만’, まで 는 ‘한 시간까지’, から 는 ‘한 시간부터’가 되어 뜻이 달라집니다.",
+     "id": "JP-N5-74-Q4"
+    },
+    {
+     "type": "typing",
+     "prompt_ko": "「順番{じゅんばん}」를 로마자로 입력하세요.",
+     "answer_text": "junban",
+     "accepted_answers": [
+      "junban",
+      "junnban",
+      "jumban"
+     ],
+     "explanation_ko": "順番 → じゅんばん(junban), ‘순서, 차례’입니다. ん 은 n 하나로 쓰는 것이 보통이며, 입력기처럼 nn 으로 써도, 헵번식 m 으로 써도 인정합니다.",
+     "id": "JP-N5-74-Q5"
+    },
+    {
+     "type": "typing",
+     "prompt_ko": "「半分{はんぶん}」를 로마자로 입력하세요.",
+     "answer_text": "hanbun",
+     "accepted_answers": [
+      "hanbun",
+      "hanbunn",
+      "hambun",
+      "hannbun",
+      "hannbunn"
+     ],
+     "explanation_ko": "半分 → はんぶん(hanbun), ‘절반’입니다. 반씩은 半分ずつ 입니다. ん 은 n 하나 또는 입력기처럼 nn 으로 써도 인정합니다.",
+     "id": "JP-N5-74-Q6"
+    }
+   ],
+   "review_offsets_days": [
+    1,
+    3,
+    7,
+    14,
+    30
+   ],
+   "source_refs": [
+    "JF_IRODORI",
+    "JLPT_LEVELS"
+   ],
+   "content_status": "draft",
+   "schema_validation": "passed",
+   "editor_note_ko": "AI 초안: 자동 형식 검사만 통과, 언어 교육자 검수 전. 단계 구분은 사이트 자체 기준이며 JLPT 공식 목록이 아님."
   }
  ]
 }

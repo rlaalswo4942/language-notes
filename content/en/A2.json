@@ -14214,6 +14214,205 @@
     "version": 1,
     "last_revised": "2026-12-28"
    }
+  },
+  {
+   "id": "A2-073",
+   "level": "A2",
+   "track": "foundation",
+   "day": 73,
+   "title_ko": "before / after + -ing: ~하기 전에, ~한 뒤에 (Before leaving home, I check the windows.)",
+   "objective_ko": "before / after 뒤에 명사나 -ing 를 붙여, 하루 습관과 순서를 짧게 말한다.",
+   "reference_sources": [
+    {
+     "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2",
+     "publisher": "British Council",
+     "supports": "문법 학습 주제",
+     "checked_at": "2026-12-29"
+    }
+   ],
+   "grammar": {
+    "explanation_ko": "before(~하기 전에)와 after(~한 뒤에) 뒤에는 명사나 동사의 -ing 형을 쓸 수 있습니다. ① before / after + 명사: before dinner, after class. ② before / after + -ing: 앞뒤 문장의 주어가 같을 때 주어를 반복하지 않고 말할 수 있습니다. Before leaving home, I check the windows. (집을 나서기 전에 창문을 확인해요.) ③ 문장 끝에도 쓸 수 있습니다: I brush my teeth before going to bed. 문장 앞에 오면 쉼표를 찍습니다. ④ after + -ing: After eating dinner, my father washes the dishes. ⑤ -ing 앞에는 to 를 쓰지 않습니다. ⑥ 앞뒤 주어가 다르면 절을 씁니다: Before you leave, please check your bag. (A2-027 의 시간 접속사)",
+    "common_mistake_ko": "Before to go out, I lock the door.(X) → Before going out, I lock the door.(O) (before 뒤에 to 를 붙이지 않습니다.) / Wash your hands before eat.(X) → Wash your hands before eating.(O) (동사원형이 아니라 -ing) / After I finishing my homework, I play games.(X) → After finishing my homework, I play games. / After I finish my homework, I play games.(O)"
+   },
+   "vocabulary": [
+    {
+     "word": "brush",
+     "part_of_speech": "동사",
+     "meaning_ko": "(이·머리 등을) 닦다, 솔질하다",
+     "example_en": "I brush my teeth twice a day.",
+     "example_ko": "저는 하루에 두 번 이를 닦아요."
+    },
+    {
+     "word": "lock",
+     "part_of_speech": "동사",
+     "meaning_ko": "잠그다",
+     "example_en": "Please lock the door when you leave.",
+     "example_ko": "나갈 때 문을 잠가 주세요."
+    },
+    {
+     "word": "window",
+     "part_of_speech": "명사",
+     "meaning_ko": "창문",
+     "example_en": "Can you open the window?",
+     "example_ko": "창문을 열어 줄래요?"
+    },
+    {
+     "word": "stretch",
+     "part_of_speech": "동사",
+     "meaning_ko": "스트레칭하다, 몸을 늘이다",
+     "example_en": "I stretch for five minutes every morning.",
+     "example_ko": "저는 매일 아침 5분 동안 스트레칭을 해요."
+    },
+    {
+     "word": "check",
+     "part_of_speech": "동사",
+     "meaning_ko": "확인하다, 점검하다",
+     "example_en": "Let me check my bag again.",
+     "example_ko": "가방을 다시 확인해 볼게요."
+    },
+    {
+     "word": "dishes",
+     "part_of_speech": "명사",
+     "meaning_ko": "그릇, 설거지거리",
+     "example_en": "Who is going to wash the dishes?",
+     "example_ko": "누가 설거지를 할 거예요?"
+    }
+   ],
+   "examples": [
+    {
+     "en": "Before leaving home, I check the windows.",
+     "ko": "집을 나서기 전에 저는 창문을 확인해요."
+    },
+    {
+     "en": "I always lock the door before going out.",
+     "ko": "저는 나가기 전에 항상 문을 잠가요."
+    },
+    {
+     "en": "After eating dinner, my father washes the dishes.",
+     "ko": "저녁을 먹은 뒤에 아버지는 설거지를 하세요."
+    },
+    {
+     "en": "Wash your hands before eating.",
+     "ko": "먹기 전에 손을 씻으세요."
+    },
+    {
+     "en": "She stretches for ten minutes after waking up.",
+     "ko": "그녀는 일어난 뒤 10분 동안 스트레칭을 해요."
+    },
+    {
+     "en": "Before dinner, we usually take a short walk.",
+     "ko": "저녁 식사 전에 우리는 보통 짧게 산책해요."
+    },
+    {
+     "en": "After class, I'm meeting my friend at the library.",
+     "ko": "수업이 끝난 뒤에 저는 도서관에서 친구를 만나요."
+    },
+    {
+     "en": "Brush your teeth after having breakfast.",
+     "ko": "아침을 먹은 뒤에는 이를 닦으세요."
+    },
+    {
+     "en": "Before you leave, please check your bag.",
+     "ko": "떠나기 전에 가방을 확인해 주세요."
+    },
+    {
+     "en": "He listens to music after finishing his homework.",
+     "ko": "그는 숙제를 끝낸 뒤에 음악을 들어요."
+    }
+   ],
+   "questions": [
+    {
+     "type": "single_choice",
+     "stem": "‘저는 자기 전에 책을 읽어요.’를 영어로 바르게 말한 문장을 고르세요.",
+     "choices": [
+      "I read a book before to sleep.",
+      "I read a book before sleeping.",
+      "I read a book before I sleeping.",
+      "I read a book before sleep to."
+     ],
+     "answer_index": 1,
+     "explanation_ko": "before 뒤에는 -ing 형을 씁니다. before to sleep 처럼 to 를 붙이거나 before I sleeping 처럼 주어와 -ing 를 함께 쓰지 않습니다.",
+     "error_tag": "before-ing",
+     "id": "A2-073-Q1"
+    },
+    {
+     "type": "single_choice",
+     "stem": "빈칸에 알맞은 말을 고르세요: After ___ lunch, we went back to the office.",
+     "choices": [
+      "eat",
+      "to eat",
+      "eating",
+      "ate"
+     ],
+     "answer_index": 2,
+     "explanation_ko": "after 뒤에 동사를 바로 쓸 때는 -ing 형입니다. eat·to eat·ate 는 모두 알맞지 않습니다.",
+     "error_tag": "after-ing",
+     "id": "A2-073-Q2"
+    },
+    {
+     "type": "single_choice",
+     "stem": "‘먼저 손을 씻고, 그다음에 먹는다’는 뜻과 같은 문장을 고르세요.",
+     "choices": [
+      "I wash my hands after eating.",
+      "I wash my hands before eating.",
+      "I wash my hands before to eat.",
+      "I wash my hands eating before."
+     ],
+     "answer_index": 1,
+     "explanation_ko": "손을 씻는 것이 먹는 것보다 먼저이므로 before eating 입니다. after eating 은 순서가 반대이고, before to eat 과 eating before 는 어법이 맞지 않습니다.",
+     "error_tag": "before-after-order",
+     "id": "A2-073-Q3"
+    },
+    {
+     "type": "single_choice",
+     "stem": "I stretch after getting up. 의 뜻으로 알맞은 것을 고르세요.",
+     "choices": [
+      "일어나기 전에 스트레칭을 해요.",
+      "일어난 뒤에 스트레칭을 해요.",
+      "스트레칭을 한 뒤에 일어나요.",
+      "일어나는 동안 스트레칭을 해요."
+     ],
+     "answer_index": 1,
+     "explanation_ko": "after getting up 은 ‘일어난 뒤에’라는 뜻이라 일어나는 일이 먼저, 스트레칭이 나중입니다.",
+     "error_tag": "after-meaning",
+     "id": "A2-073-Q4"
+    },
+    {
+     "type": "typing",
+     "stem": "go 를 알맞은 형태로 바꿔 빈칸에 쓰세요: I brush my teeth before ___ to bed.",
+     "answer_text": "going",
+     "accepted_answers": [
+      "going"
+     ],
+     "explanation_ko": "before 뒤에 동사를 쓸 때는 -ing 형이므로 going 입니다. before going to bed(자기 전에).",
+     "error_tag": "before-ing",
+     "id": "A2-073-Q5"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 before 또는 after 중 알맞은 말을 쓰세요: We wash the dishes ___ eating dinner. (저녁을 먹은 뒤에)",
+     "answer_text": "after",
+     "accepted_answers": [
+      "after"
+     ],
+     "explanation_ko": "‘먹은 뒤에’ 설거지를 하므로 after eating 입니다.",
+     "error_tag": "before-after-order",
+     "id": "A2-073-Q6"
+    }
+   ],
+   "output_task": {
+    "prompt_ko": "before 또는 after + -ing 를 써서 내 하루 습관을 두 문장 써 보세요.",
+    "example_answer_en": "Before leaving home, I check the windows. After having dinner, I wash the dishes.",
+    "note_ko": "예시 정답만 가능한 것은 아닙니다."
+   },
+   "publish_date": "2026-12-29",
+   "estimated_minutes": 15,
+   "content_kind": "original_practice",
+   "review_status": "draft",
+   "revision": {
+    "version": 1,
+    "last_revised": "2026-12-29"
+   }
   }
  ]
 }
