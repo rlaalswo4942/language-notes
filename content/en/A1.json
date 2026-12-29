@@ -14654,6 +14654,209 @@
     "version": 1,
     "last_revised": "2026-12-29"
    }
+  },
+  {
+   "id": "A1-075",
+   "level": "A1",
+   "track": "foundation",
+   "day": 75,
+   "title_ko": "many / much / a lot of: 많은 수·양 말하기 (I don't have much time.)",
+   "objective_ko": "many·much·a lot of 를 셀 수 있는 명사와 셀 수 없는 명사에 맞게 골라 ‘많다’고 말한다.",
+   "reference_sources": [
+    {
+     "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2",
+     "publisher": "British Council",
+     "supports": "문법 학습 주제",
+     "checked_at": "2026-12-30"
+    }
+   ],
+   "grammar": {
+    "explanation_ko": "‘많은’은 세 가지로 말합니다. ① many + 셀 수 있는 복수명사: many books, many people ② much + 셀 수 없는 명사: much time, much water, much money ③ a lot of + 셀 수 있는 명사·셀 수 없는 명사 모두: a lot of books, a lot of water. 부정문·의문문에서는 many / much 를 자주 쓰고(I don't have many books. / Do you have much time?), 긍정문에서는 a lot of 가 더 자연스럽습니다(I have a lot of books.). 양을 묻는 How many ...? / How much ...? 도 같은 구별입니다: How many people? / How much money?",
+    "common_mistake_ko": "I have many money.(X) → I have a lot of money.(O) (money 는 셀 수 없는 명사라 many 를 쓰지 않습니다.) / I don't have many time.(X) → I don't have much time. / She has a lot books.(X) → She has a lot of books. (a lot 뒤에는 of 가 필요합니다.) / much friends(X) → many friends"
+   },
+   "vocabulary": [
+    {
+     "word": "a lot of",
+     "part_of_speech": "한정사",
+     "meaning_ko": "많은",
+     "example_en": "She has a lot of books.",
+     "example_ko": "그녀는 책이 많아요."
+    },
+    {
+     "word": "many",
+     "part_of_speech": "한정사",
+     "meaning_ko": "(수가) 많은",
+     "example_en": "Many people go to the park on Sunday.",
+     "example_ko": "일요일에는 많은 사람이 공원에 가요."
+    },
+    {
+     "word": "much",
+     "part_of_speech": "한정사",
+     "meaning_ko": "(양이) 많은",
+     "example_en": "We don't have much time.",
+     "example_ko": "우리는 시간이 많지 않아요."
+    },
+    {
+     "word": "money",
+     "part_of_speech": "명사",
+     "meaning_ko": "돈",
+     "example_en": "How much money do you need?",
+     "example_ko": "돈이 얼마나 필요해요?"
+    },
+    {
+     "word": "traffic",
+     "part_of_speech": "명사",
+     "meaning_ko": "교통량, 차량 흐름",
+     "example_en": "There is a lot of traffic in the morning.",
+     "example_ko": "아침에는 차가 많아요."
+    },
+    {
+     "word": "people",
+     "part_of_speech": "명사",
+     "meaning_ko": "사람들",
+     "example_en": "How many people are in the room?",
+     "example_ko": "방에 사람이 몇 명 있어요?"
+    }
+   ],
+   "examples": [
+    {
+     "en": "She has a lot of books.",
+     "ko": "그녀는 책이 많아요."
+    },
+    {
+     "en": "I don't have many books.",
+     "ko": "저는 책이 많지 않아요."
+    },
+    {
+     "en": "We don't have much time.",
+     "ko": "우리는 시간이 많지 않아요."
+    },
+    {
+     "en": "Do you have many friends?",
+     "ko": "친구가 많아요?"
+    },
+    {
+     "en": "Yes, I have a lot of friends.",
+     "ko": "네, 친구가 많아요."
+    },
+    {
+     "en": "There is a lot of traffic in the morning.",
+     "ko": "아침에는 차가 많아요."
+    },
+    {
+     "en": "How much money do you have?",
+     "ko": "돈이 얼마나 있어요?"
+    },
+    {
+     "en": "I don't have much money.",
+     "ko": "저는 돈이 많지 않아요."
+    },
+    {
+     "en": "Many people go to the park on Sunday.",
+     "ko": "일요일에는 많은 사람이 공원에 가요."
+    },
+    {
+     "en": "Is there much water in the bottle?",
+     "ko": "병에 물이 많이 들어 있어요?"
+    },
+    {
+     "en": "No, there isn't much water.",
+     "ko": "아니요, 물이 많지 않아요."
+    }
+   ],
+   "questions": [
+    {
+     "type": "single_choice",
+     "stem": "빈칸에 알맞은 말을 고르세요: We don't have ___ time.",
+     "choices": [
+      "many",
+      "much",
+      "a few",
+      "these"
+     ],
+     "answer_index": 1,
+     "explanation_ko": "time 은 셀 수 없는 명사이므로 부정문에서 much 를 씁니다. many 는 셀 수 있는 복수명사 앞에 옵니다.",
+     "error_tag": "much-many",
+     "id": "A1-075-Q1"
+    },
+    {
+     "type": "single_choice",
+     "stem": "Do you have ___ friends? 의 빈칸에 알맞은 말을 고르세요.",
+     "choices": [
+      "much",
+      "many",
+      "one",
+      "a bit"
+     ],
+     "answer_index": 1,
+     "explanation_ko": "friends 는 셀 수 있는 복수명사이므로 many 가 알맞습니다. one 뒤에는 단수명사가 오고, a bit 는 셀 수 없는 양에 씁니다.",
+     "error_tag": "many-count",
+     "id": "A1-075-Q2"
+    },
+    {
+     "type": "single_choice",
+     "stem": "자연스럽고 바른 문장을 고르세요.",
+     "choices": [
+      "I have many money.",
+      "I have a lot of money.",
+      "I have a lot money.",
+      "I have much moneys."
+     ],
+     "answer_index": 1,
+     "explanation_ko": "money 는 셀 수 없는 명사라 many 를 쓰지 않고 복수형도 만들지 않습니다. a lot 뒤에는 of 가 필요하므로 a lot of money 가 맞습니다.",
+     "error_tag": "a-lot-of",
+     "id": "A1-075-Q3"
+    },
+    {
+     "type": "single_choice",
+     "stem": "틀린 문장을 고르세요.",
+     "choices": [
+      "We have a lot of homework.",
+      "Many students are late today.",
+      "She doesn't have many bags.",
+      "I don't have many time."
+     ],
+     "answer_index": 3,
+     "explanation_ko": "time 은 셀 수 없는 명사이므로 many time 이 아니라 much time 이라고 해야 합니다.",
+     "error_tag": "many-time",
+     "id": "A1-075-Q4"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 알맞은 한 단어를 쓰세요: How ___ people are in the room?",
+     "answer_text": "many",
+     "accepted_answers": [
+      "many"
+     ],
+     "explanation_ko": "people 은 셀 수 있는 복수명사이므로 How many people ...? 로 수를 묻습니다.",
+     "error_tag": "how-many",
+     "id": "A1-075-Q5"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 알맞은 한 단어를 쓰세요: How ___ money do you have?",
+     "answer_text": "much",
+     "accepted_answers": [
+      "much"
+     ],
+     "explanation_ko": "money 는 셀 수 없는 명사이므로 How much money ...? 로 양을 묻습니다.",
+     "error_tag": "how-much",
+     "id": "A1-075-Q6"
+    }
+   ],
+   "output_task": {
+    "prompt_ko": "many / much / a lot of 중 하나를 넣어 우리 집이나 내 가방에 있는 것에 대해 한 문장 써 보세요.",
+    "example_answer_en": "I have a lot of books in my bag.",
+    "note_ko": "예시 정답만 가능한 것은 아닙니다."
+   },
+   "publish_date": "2026-12-30",
+   "estimated_minutes": 15,
+   "content_kind": "original_practice",
+   "review_status": "draft",
+   "revision": {
+    "version": 1,
+    "last_revised": "2026-12-30"
+   }
   }
  ]
 }

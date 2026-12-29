@@ -14413,6 +14413,205 @@
     "version": 1,
     "last_revised": "2026-12-29"
    }
+  },
+  {
+   "id": "A2-074",
+   "level": "A2",
+   "track": "foundation",
+   "day": 74,
+   "title_ko": "부사의 비교급·최상급: faster / more carefully / the best (Please speak more slowly.)",
+   "objective_ko": "동작을 꾸미는 부사를 비교급·최상급으로 바꾸어 ‘더 ~하게’, ‘가장 ~하게’ 말한다.",
+   "reference_sources": [
+    {
+     "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2",
+     "publisher": "British Council",
+     "supports": "문법 학습 주제",
+     "checked_at": "2026-12-30"
+    }
+   ],
+   "grammar": {
+    "explanation_ko": "부사도 형용사처럼 비교합니다. ① 짧은 부사(fast, hard, early, late)는 -er / the -est: Tom runs faster than his brother. Mina studies the hardest. (early 는 y 를 i 로 바꿔 earlier / the earliest) ② -ly 로 끝나는 부사는 more / the most: more slowly, more carefully, more clearly, the most carefully ③ 불규칙: well – better – best, badly – worse – worst. 비교하는 대상은 than 뒤에 씁니다: She speaks English better than I do. 부탁할 때 Please speak more slowly. 처럼 비교급을 쓰면 ‘지금보다 더 ~하게’라는 뜻이 됩니다.",
+    "common_mistake_ko": "She drives more careful than me.(X) → She drives more carefully than me.(O) (동작을 꾸미는 말은 부사 carefully) / He plays badder than me.(X) → He plays worse than me. / Please speak slowlier.(X) → Please speak more slowly. (-ly 부사는 more) / She speaks English more well than I do.(X) → better"
+   },
+   "vocabulary": [
+    {
+     "word": "carefully",
+     "part_of_speech": "부사",
+     "meaning_ko": "조심스럽게",
+     "example_en": "Please carry the glasses carefully.",
+     "example_ko": "유리잔을 조심해서 옮겨 주세요."
+    },
+    {
+     "word": "clearly",
+     "part_of_speech": "부사",
+     "meaning_ko": "또렷하게, 분명하게",
+     "example_en": "The teacher speaks clearly.",
+     "example_ko": "선생님은 또렷하게 말해요."
+    },
+    {
+     "word": "early",
+     "part_of_speech": "부사",
+     "meaning_ko": "일찍",
+     "example_en": "I get up early on weekdays.",
+     "example_ko": "저는 평일에 일찍 일어나요."
+    },
+    {
+     "word": "hard",
+     "part_of_speech": "부사",
+     "meaning_ko": "열심히",
+     "example_en": "They practice hard every day.",
+     "example_ko": "그들은 매일 열심히 연습해요."
+    },
+    {
+     "word": "quietly",
+     "part_of_speech": "부사",
+     "meaning_ko": "조용히",
+     "example_en": "Please talk quietly in the library.",
+     "example_ko": "도서관에서는 조용히 이야기해 주세요."
+    },
+    {
+     "word": "badly",
+     "part_of_speech": "부사",
+     "meaning_ko": "못, 서투르게, 나쁘게",
+     "example_en": "He sings badly, but he loves music.",
+     "example_ko": "그는 노래를 못하지만 음악을 좋아해요."
+    }
+   ],
+   "examples": [
+    {
+     "en": "Tom runs faster than his brother.",
+     "ko": "톰은 형보다 더 빨리 달려요."
+    },
+    {
+     "en": "Please speak more slowly.",
+     "ko": "좀 더 천천히 말해 주세요."
+    },
+    {
+     "en": "She drives more carefully than her father.",
+     "ko": "그녀는 아버지보다 더 조심스럽게 운전해요."
+    },
+    {
+     "en": "I get up earlier than my sister.",
+     "ko": "저는 언니보다 더 일찍 일어나요."
+    },
+    {
+     "en": "Of all the students, Mina studies the hardest.",
+     "ko": "학생들 중에서 미나가 가장 열심히 공부해요."
+    },
+    {
+     "en": "He sings the best in our class.",
+     "ko": "그는 우리 반에서 노래를 가장 잘 불러요."
+    },
+    {
+     "en": "She speaks English better than I do.",
+     "ko": "그녀는 저보다 영어를 더 잘해요."
+    },
+    {
+     "en": "He played worse than yesterday.",
+     "ko": "그는 어제보다 더 못했어요."
+    },
+    {
+     "en": "Can you speak more clearly?",
+     "ko": "좀 더 또렷하게 말해 줄 수 있어요?"
+    },
+    {
+     "en": "Please talk more quietly in the library.",
+     "ko": "도서관에서는 좀 더 조용히 이야기해 주세요."
+    }
+   ],
+   "questions": [
+    {
+     "type": "single_choice",
+     "stem": "‘그녀는 나보다 더 조심스럽게 운전해요.’를 영어로 바르게 말한 문장을 고르세요.",
+     "choices": [
+      "She drives more careful than me.",
+      "She drives more carefully than me.",
+      "She drives carefullier than me.",
+      "She drives most carefully than me."
+     ],
+     "answer_index": 1,
+     "explanation_ko": "동작(drives)을 꾸미므로 부사 carefully 를 쓰고, -ly 부사의 비교급은 more carefully 입니다.",
+     "error_tag": "adv-comp-more",
+     "id": "A2-074-Q1"
+    },
+    {
+     "type": "single_choice",
+     "stem": "빈칸에 알맞은 말을 고르세요: Tom runs ___ than his brother.",
+     "choices": [
+      "fast",
+      "faster",
+      "more fast",
+      "the fastest"
+     ],
+     "answer_index": 1,
+     "explanation_ko": "fast 는 짧은 부사이므로 faster 이고, 비교 대상을 than 으로 잇습니다. the fastest 는 than 과 함께 쓰지 않습니다.",
+     "error_tag": "adv-comp-er",
+     "id": "A2-074-Q2"
+    },
+    {
+     "type": "single_choice",
+     "stem": "‘그는 우리 반에서 노래를 가장 잘 불러요.’가 되도록 빈칸을 고르세요: He sings ___ in our class.",
+     "choices": [
+      "well",
+      "better",
+      "the best",
+      "more good"
+     ],
+     "answer_index": 2,
+     "explanation_ko": "‘가장 잘’은 well 의 최상급 the best 입니다. 한 반 전체 중에서 가장 잘하므로 최상급을 씁니다.",
+     "error_tag": "adv-superlative",
+     "id": "A2-074-Q3"
+    },
+    {
+     "type": "single_choice",
+     "stem": "틀린 문장을 고르세요.",
+     "choices": [
+      "Please speak more slowly.",
+      "I get up earlier than my sister.",
+      "He plays badder than me.",
+      "She speaks English better than I do."
+     ],
+     "answer_index": 2,
+     "explanation_ko": "badly 의 비교급은 badder 가 아니라 worse 입니다: He plays worse than me.",
+     "error_tag": "adv-irregular",
+     "id": "A2-074-Q4"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 알맞은 한 단어를 쓰세요: She speaks English ___ than I do. (더 잘)",
+     "answer_text": "better",
+     "accepted_answers": [
+      "better"
+     ],
+     "explanation_ko": "well 의 비교급은 better 입니다.",
+     "error_tag": "well-better",
+     "id": "A2-074-Q5"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 알맞은 한 단어를 쓰세요: Please speak more ___. (좀 더 천천히)",
+     "answer_text": "slowly",
+     "accepted_answers": [
+      "slowly"
+     ],
+     "explanation_ko": "동사 speak 를 꾸미는 말이므로 slow 가 아니라 부사 slowly 를 씁니다.",
+     "error_tag": "slowly",
+     "id": "A2-074-Q6"
+    }
+   ],
+   "output_task": {
+    "prompt_ko": "나와 가족이나 친구를 비교하는 문장을 부사의 비교급(-er 또는 more ~ly)으로 한 문장 써 보세요.",
+    "example_answer_en": "I get up earlier than my brother.",
+    "note_ko": "예시 정답만 가능한 것은 아닙니다."
+   },
+   "publish_date": "2026-12-30",
+   "estimated_minutes": 15,
+   "content_kind": "original_practice",
+   "review_status": "draft",
+   "revision": {
+    "version": 1,
+    "last_revised": "2026-12-30"
+   }
   }
  ]
 }

@@ -14381,6 +14381,209 @@
     "version": 1,
     "last_revised": "2026-12-29"
    }
+  },
+  {
+   "id": "B2-074",
+   "level": "B2",
+   "track": "general",
+   "day": 74,
+   "title_ko": "동명사의 수동형·완료형: being + 과거분사 / having + 과거분사 (She hates being told what to do.)",
+   "objective_ko": "동명사를 being + p.p.(수동), having + p.p.(앞선 일), having been + p.p.(둘 다)로 바꿔 쓴다.",
+   "reference_sources": [
+    {
+     "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2",
+     "publisher": "British Council",
+     "supports": "문법 학습 주제",
+     "checked_at": "2026-12-30"
+    }
+   ],
+   "grammar": {
+    "explanation_ko": "동명사는 동사 뒤나 전치사 뒤에서 ‘~하는 것’을 나타내며, 모양을 바꾸면 뜻이 더해집니다. ① 수동형 being + 과거분사: ‘~당하는 것, ~받는 것’ — She hates being told what to do. / I don't like being interrupted. ② 완료형 having + 과거분사: 주절의 동사보다 앞선 일 — He admitted having lied to the police. (= He admitted that he had lied.) ③ 완료 수동형 having been + 과거분사: She denies having been paid for the work. ④ admit, deny, recall, regret, resent 같은 동사나 전치사(for, of) 뒤에서 자주 쓰입니다: He was accused of having leaked the information. ⑤ 앞뒤 순서가 문맥으로 분명하면 단순형도 가능합니다: He admitted lying to the police.",
+    "common_mistake_ko": "She hates telling what to do.(X) → She hates being told what to do. (지시를 ‘받는’ 쪽이므로 수동형) / He admitted having lie to the police.(X) → having lied (having 뒤에는 과거분사) / She denies having paid.(△) → 돈을 ‘받은’ 것을 부인하는 문장이면 having been paid / I remember to be taken to the zoo.(X) → I remember being taken to the zoo."
+   },
+   "vocabulary": [
+    {
+     "word": "resent",
+     "part_of_speech": "동사",
+     "meaning_ko": "분개하다, 불쾌하게 여기다",
+     "example_en": "He resents being treated like a child.",
+     "example_ko": "그는 아이 취급받는 것에 분개해요."
+    },
+    {
+     "word": "recall",
+     "part_of_speech": "동사",
+     "meaning_ko": "기억해 내다, 상기하다",
+     "example_en": "I clearly recall having met her at a conference.",
+     "example_ko": "저는 학회에서 그녀를 만났던 것이 또렷이 기억나요."
+    },
+    {
+     "word": "criticize",
+     "part_of_speech": "동사",
+     "meaning_ko": "비판하다",
+     "example_en": "The manager criticized the team for having missed the deadline.",
+     "example_ko": "관리자는 마감을 놓친 것에 대해 팀을 질책했어요."
+    },
+    {
+     "word": "interrupt",
+     "part_of_speech": "동사",
+     "meaning_ko": "방해하다, 말을 끊다",
+     "example_en": "I don't like being interrupted while I'm working.",
+     "example_ko": "저는 일하는 중에 방해받는 것을 좋아하지 않아요."
+    },
+    {
+     "word": "overlook",
+     "part_of_speech": "동사",
+     "meaning_ko": "간과하다, 못 보고 지나치다",
+     "example_en": "She regrets having overlooked the error in the report.",
+     "example_ko": "그녀는 보고서의 오류를 못 보고 지나친 것을 후회해요."
+    },
+    {
+     "word": "leak",
+     "part_of_speech": "동사",
+     "meaning_ko": "(정보를) 유출하다, 새다",
+     "example_en": "The employee was accused of having leaked the information.",
+     "example_ko": "그 직원은 정보를 유출했다는 의심을 받았어요."
+    }
+   ],
+   "examples": [
+    {
+     "en": "She hates being told what to do.",
+     "ko": "그녀는 이래라저래라 지시받는 것을 싫어해요."
+    },
+    {
+     "en": "I remember being taken to the zoo as a child.",
+     "ko": "저는 어릴 때 동물원에 데려가졌던 일이 기억나요."
+    },
+    {
+     "en": "He admitted having lied to the police.",
+     "ko": "그는 경찰에 거짓말을 했던 것을 인정했어요."
+    },
+    {
+     "en": "She denies having been paid for the work.",
+     "ko": "그녀는 그 일에 대한 보수를 받은 적이 없다고 말해요."
+    },
+    {
+     "en": "I clearly recall having met her at a conference.",
+     "ko": "저는 학회에서 그녀를 만났던 것이 또렷이 기억나요."
+    },
+    {
+     "en": "He resents being treated like a child.",
+     "ko": "그는 아이 취급받는 것에 분개해요."
+    },
+    {
+     "en": "The manager criticized the team for having missed the deadline.",
+     "ko": "관리자는 마감을 놓친 것에 대해 팀을 질책했어요."
+    },
+    {
+     "en": "I don't like being interrupted while I'm working.",
+     "ko": "저는 일하는 중에 방해받는 것을 좋아하지 않아요."
+    },
+    {
+     "en": "She regrets having overlooked the error in the report.",
+     "ko": "그녀는 보고서의 오류를 못 보고 지나친 것을 후회해요."
+    },
+    {
+     "en": "The employee was accused of having leaked the information.",
+     "ko": "그 직원은 정보를 유출했다는 혐의를 받았어요."
+    },
+    {
+     "en": "He admitted lying to the police.",
+     "ko": "그는 경찰에 거짓말을 한 것을 인정했어요."
+    }
+   ],
+   "questions": [
+    {
+     "type": "single_choice",
+     "stem": "빈칸에 알맞은 말을 고르세요: She hates ___ what to do.",
+     "choices": [
+      "telling",
+      "to tell",
+      "being told",
+      "having told"
+     ],
+     "answer_index": 2,
+     "explanation_ko": "‘지시를 받는 것’이므로 수동형 동명사 being told 가 알맞습니다. telling 은 ‘말해 주는’ 쪽의 능동입니다.",
+     "error_tag": "gerund-passive",
+     "id": "B2-074-Q1"
+    },
+    {
+     "type": "single_choice",
+     "stem": "‘그는 경찰에 거짓말을 했던 것을 인정했다’에서 빈칸에 알맞은 말은? He admitted ___ to the police.",
+     "choices": [
+      "to lie",
+      "having lied",
+      "being lied",
+      "having lie"
+     ],
+     "answer_index": 1,
+     "explanation_ko": "admit 뒤에는 동명사가 오고, 인정한 시점보다 앞선 일이므로 완료형 having + 과거분사(lied) 입니다.",
+     "error_tag": "gerund-perfect",
+     "id": "B2-074-Q2"
+    },
+    {
+     "type": "single_choice",
+     "stem": "빈칸에 알맞은 말을 고르세요: She denies ___ paid for the work.",
+     "choices": [
+      "having been",
+      "being have",
+      "to have been",
+      "having be"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "‘보수를 받은 적이 없다’는 앞선 일이면서 수동이므로 having been + 과거분사(paid) 입니다. deny 는 to부정사를 취하지 않습니다.",
+     "error_tag": "gerund-perfect-passive",
+     "id": "B2-074-Q3"
+    },
+    {
+     "type": "single_choice",
+     "stem": "틀린 문장을 고르세요.",
+     "choices": [
+      "I don't like being interrupted.",
+      "He resents being treated like a child.",
+      "She regrets having overlooked the error.",
+      "He admitted having lie to the police."
+     ],
+     "answer_index": 3,
+     "explanation_ko": "having 뒤에는 과거분사가 옵니다: having lied. 나머지 세 문장은 형태가 바릅니다.",
+     "error_tag": "gerund-participle-form",
+     "id": "B2-074-Q4"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 알맞은 한 단어를 쓰세요: I don't like ___ interrupted while I'm working.",
+     "answer_text": "being",
+     "accepted_answers": [
+      "being"
+     ],
+     "explanation_ko": "‘방해받는 것’은 수동형 동명사이므로 being + 과거분사(interrupted) 입니다.",
+     "error_tag": "being-pp",
+     "id": "B2-074-Q5"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 알맞은 한 단어를 쓰세요: He admitted ___ lied to the police. (완료형 동명사)",
+     "answer_text": "having",
+     "accepted_answers": [
+      "having"
+     ],
+     "explanation_ko": "주절보다 앞선 일을 나타내는 완료형 동명사는 having + 과거분사입니다.",
+     "error_tag": "having-pp",
+     "id": "B2-074-Q6"
+    }
+   ],
+   "output_task": {
+    "prompt_ko": "being + 과거분사나 having + 과거분사를 써서, 싫어하는 일이나 후회하는 일을 한 문장 써 보세요.",
+    "example_answer_en": "I hate being kept waiting. / I regret having said that.",
+    "note_ko": "예시 정답만 가능한 것은 아닙니다."
+   },
+   "publish_date": "2026-12-30",
+   "estimated_minutes": 15,
+   "content_kind": "original_practice",
+   "review_status": "draft",
+   "revision": {
+    "version": 1,
+    "last_revised": "2026-12-30"
+   }
   }
  ]
 }

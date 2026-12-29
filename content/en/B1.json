@@ -13206,6 +13206,208 @@
     "version": 1,
     "last_revised": "2026-12-29"
    }
+  },
+  {
+   "id": "B1-069",
+   "level": "B1",
+   "track": "foundation",
+   "day": 69,
+   "title_ko": "목적어가 둘인 동사의 수동태: I was given a ticket / A ticket was given to me",
+   "objective_ko": "give·send·show·offer 처럼 목적어가 둘인 동사를 수동태로 바꿔, 사람을 주어로 한 문장과 사물을 주어로 한 문장을 만든다.",
+   "reference_sources": [
+    {
+     "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2",
+     "publisher": "British Council",
+     "supports": "문법 학습 주제",
+     "checked_at": "2026-12-30"
+    }
+   ],
+   "grammar": {
+    "explanation_ko": "give, send, show, offer, tell, lend 처럼 ‘사람 + 사물’ 목적어를 두 개 갖는 동사는 수동태를 두 가지로 만들 수 있습니다. 능동: They gave me a ticket. ① 사람을 주어로: I was given a ticket. (가장 자연스럽고 자주 씀) ② 사물을 주어로: A ticket was given to me. (사람 앞에 to 가 붙음) 누가 했는지가 중요하지 않으면 by + 행위자는 생략합니다: She was offered a job in Busan. 의문문은 be동사를 앞으로 보냅니다: Were you shown the way? 부정문은 be동사 뒤에 not: We weren't told the truth.",
+    "common_mistake_ko": "I was given to a ticket.(X) → I was given a ticket. (사람이 주어일 때는 to 를 쓰지 않습니다.) / A ticket was given me.(△) → A ticket was given to me. (사물이 주어면 to + 사람) / Was you given a map?(X) → Were you given a map? / We didn't told the truth.(X) → We weren't told the truth. (수동태 부정은 be동사 + not)"
+   },
+   "vocabulary": [
+    {
+     "word": "offer",
+     "part_of_speech": "동사",
+     "meaning_ko": "제안하다, 제공하다",
+     "example_en": "She was offered a job in Busan.",
+     "example_ko": "그녀는 부산에서 일자리를 제안받았어요."
+    },
+    {
+     "word": "prize",
+     "part_of_speech": "명사",
+     "meaning_ko": "상, 상품",
+     "example_en": "The winners were given a small prize.",
+     "example_ko": "우승자들은 작은 상품을 받았어요."
+    },
+    {
+     "word": "invitation",
+     "part_of_speech": "명사",
+     "meaning_ko": "초대(장)",
+     "example_en": "We were sent an invitation to the opening.",
+     "example_ko": "우리는 개업식 초대장을 받았어요."
+    },
+    {
+     "word": "refund",
+     "part_of_speech": "명사",
+     "meaning_ko": "환불(금)",
+     "example_en": "The customers were given a full refund.",
+     "example_ko": "고객들은 전액을 환불받았어요."
+    },
+    {
+     "word": "lend",
+     "part_of_speech": "동사",
+     "meaning_ko": "빌려주다",
+     "example_en": "Ben was lent a laptop for the trip.",
+     "example_ko": "벤은 여행에 쓸 노트북을 빌렸어요(빌림을 받았어요)."
+    },
+    {
+     "word": "truth",
+     "part_of_speech": "명사",
+     "meaning_ko": "진실",
+     "example_en": "We weren't told the truth about the delay.",
+     "example_ko": "우리는 지연에 대한 사실을 듣지 못했어요."
+    }
+   ],
+   "examples": [
+    {
+     "en": "My teacher gave me a book.",
+     "ko": "선생님이 제게 책을 주셨어요."
+    },
+    {
+     "en": "I was given a book by my teacher.",
+     "ko": "저는 선생님께 책을 받았어요."
+    },
+    {
+     "en": "A book was given to me by my teacher.",
+     "ko": "책은 선생님이 제게 주신 거예요."
+    },
+    {
+     "en": "She was offered a job in Busan.",
+     "ko": "그녀는 부산에서 일자리를 제안받았어요."
+    },
+    {
+     "en": "The winners were given a small prize.",
+     "ko": "우승자들은 작은 상품을 받았어요."
+    },
+    {
+     "en": "We were sent an invitation to the opening.",
+     "ko": "우리는 개업식 초대장을 받았어요."
+    },
+    {
+     "en": "Were you shown the way to the station?",
+     "ko": "역으로 가는 길을 안내받았어요?"
+    },
+    {
+     "en": "We weren't told the truth about the delay.",
+     "ko": "우리는 지연에 대한 사실을 듣지 못했어요."
+    },
+    {
+     "en": "The customers were given a full refund.",
+     "ko": "고객들은 전액을 환불받았어요."
+    },
+    {
+     "en": "A free ticket was sent to every member.",
+     "ko": "모든 회원에게 무료 입장권이 발송되었어요."
+    }
+   ],
+   "questions": [
+    {
+     "type": "single_choice",
+     "stem": "They offered her a new job. 를 사람(her)을 주어로 하는 수동태로 바꾼 문장을 고르세요.",
+     "choices": [
+      "She offered a new job.",
+      "She was offered a new job.",
+      "She was offering a new job.",
+      "A new job offered her."
+     ],
+     "answer_index": 1,
+     "explanation_ko": "‘그녀가 제안받았다’는 She was + offered(과거분사) + a new job 입니다. 목적어 a new job 은 그대로 남습니다.",
+     "error_tag": "double-obj-passive",
+     "id": "B1-069-Q1"
+    },
+    {
+     "type": "single_choice",
+     "stem": "빈칸에 알맞은 말을 고르세요: A ticket ___ to every member.",
+     "choices": [
+      "was sent",
+      "sent",
+      "was send",
+      "is sending"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "사물(A ticket)이 주어이고 과거의 일이므로 was + 과거분사(sent) 입니다. 사람 앞에는 to 가 붙습니다.",
+     "error_tag": "passive-to",
+     "id": "B1-069-Q2"
+    },
+    {
+     "type": "single_choice",
+     "stem": "‘지도를 받았나요?’라는 질문으로 바른 문장을 고르세요.",
+     "choices": [
+      "Did you given a map?",
+      "Were you given a map?",
+      "Was you given a map?",
+      "Were given you a map?"
+     ],
+     "answer_index": 1,
+     "explanation_ko": "수동태 의문문은 be동사를 주어 앞으로 보냅니다. 주어가 you 이므로 Were you given a map? 입니다.",
+     "error_tag": "passive-question",
+     "id": "B1-069-Q3"
+    },
+    {
+     "type": "single_choice",
+     "stem": "틀린 문장을 고르세요.",
+     "choices": [
+      "He was lent a bike by his uncle.",
+      "The prizes were given to the winners.",
+      "We weren't told the truth.",
+      "I was given to a ticket."
+     ],
+     "answer_index": 3,
+     "explanation_ko": "사람이 주어인 수동태에서는 to 를 쓰지 않습니다: I was given a ticket. (사물이 주어일 때만 A ticket was given to me.)",
+     "error_tag": "passive-no-to",
+     "id": "B1-069-Q4"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 알맞은 한 단어를 쓰세요: They gave the winners a prize. → The winners were ___ a prize.",
+     "answer_text": "given",
+     "accepted_answers": [
+      "given"
+     ],
+     "explanation_ko": "give 의 과거분사는 given 입니다. were + given 으로 수동태가 됩니다.",
+     "error_tag": "given",
+     "id": "B1-069-Q5"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 알맞은 말을 쓰세요: We ___ told the truth about the delay. (과거 수동태 부정, 줄임형 가능)",
+     "answer_text": "weren't",
+     "accepted_answers": [
+      "weren't",
+      "weren’t",
+      "were not",
+      "werent"
+     ],
+     "explanation_ko": "주어가 We 이고 과거이므로 were 에 not 을 붙인 weren't(were not) 를 씁니다.",
+     "error_tag": "passive-negative",
+     "id": "B1-069-Q6"
+    }
+   ],
+   "output_task": {
+    "prompt_ko": "give·send·show·offer 중 하나를 써서 ‘나는 ~을 받았다’는 뜻의 수동태 문장을 한 문장 써 보세요.",
+    "example_answer_en": "I was given a nice present on my birthday.",
+    "note_ko": "예시 정답만 가능한 것은 아닙니다."
+   },
+   "publish_date": "2026-12-30",
+   "estimated_minutes": 15,
+   "content_kind": "original_practice",
+   "review_status": "draft",
+   "revision": {
+    "version": 1,
+    "last_revised": "2026-12-30"
+   }
   }
  ]
 }

@@ -13107,6 +13107,205 @@
     "version": 1,
     "last_revised": "2026-12-29"
    }
+  },
+  {
+   "id": "TOEFL-068",
+   "level": "TOEFL",
+   "track": "toefl",
+   "day": 68,
+   "title_ko": "TOEFL 2026 Listen to an Announcement 5: 정류장 변경·이유·운행 간격·막차·확인 방법 찾기",
+   "objective_ko": "셔틀버스 공지에서 바뀐 정류장과 변경 이유, 운행 간격, 막차 시각, 실시간 시간표를 확인하는 방법을 구별해 찾는다.",
+   "reference_sources": [
+    {
+     "url": "https://www.ets.org/content/ets-org/language-master/ko/home/toefl/test-takers/ibt/about/content.html",
+     "publisher": "ETS",
+     "supports": "2026 형식 유형명",
+     "checked_at": "2026-12-30"
+    }
+   ],
+   "grammar": {
+    "explanation_ko": "2026-01-21 이후 TOEFL iBT Listening에는 Listen to an Announcement 유형이 안내되어 있습니다(공식 안내 유형명). 이 사이트는 소리가 없으므로 아래는 공지문을 글로 읽는 비공식 자체 연습입니다. 이번에는 교내 셔틀버스 공지에서 다섯 가지를 차례로 찾습니다. ① 목적: 무엇이 바뀌었는가 — will stop at A instead of B 에서 instead of 앞(A)이 새 정류장입니다. ② 이유: because 뒤 — construction is closing the road. ③ 간격: every twenty minutes 는 20분마다입니다. ④ 막차: the last bus leaves ... at ten thirty 에서 시각과 출발 장소를 함께 확인합니다. ⑤ 확인 방법: download the app 또는 call the office. 숫자가 여러 개 나오므로(twenty, ten thirty, midnight) 질문이 무엇의 숫자를 묻는지 먼저 확인하세요. 점수를 예측하는 자료가 아닙니다.",
+    "common_mistake_ko": "바뀌기 전 정류장(Old Library)을 새 정류장으로 착각하는 실수 → instead of 앞의 Science Building 이 새 정류장입니다. / 막차 시각(ten thirty)과 파란 노선의 금요일 운행 종료 시각(midnight)을 섞는 실수 / every twenty minutes 를 ‘20분 동안’으로 읽는 실수 / 앱 이름과 전화 안내를 섞어 답하는 실수"
+   },
+   "vocabulary": [
+    {
+     "word": "shuttle",
+     "part_of_speech": "명사",
+     "meaning_ko": "셔틀버스, 순환 버스",
+     "example_en": "The campus shuttle runs every twenty minutes.",
+     "example_ko": "교내 셔틀버스는 20분마다 다녀요."
+    },
+    {
+     "word": "construction",
+     "part_of_speech": "명사",
+     "meaning_ko": "공사",
+     "example_en": "Construction will close the road for two weeks.",
+     "example_ko": "공사로 도로가 2주 동안 막힐 거예요."
+    },
+    {
+     "word": "route",
+     "part_of_speech": "명사",
+     "meaning_ko": "노선, 경로",
+     "example_en": "The new route is shorter than the old one.",
+     "example_ko": "새 노선은 옛 노선보다 짧아요."
+    },
+    {
+     "word": "stop",
+     "part_of_speech": "명사",
+     "meaning_ko": "정류장",
+     "example_en": "The bus stop is in front of the library.",
+     "example_ko": "버스 정류장은 도서관 앞에 있어요."
+    },
+    {
+     "word": "interval",
+     "part_of_speech": "명사",
+     "meaning_ko": "간격",
+     "example_en": "The buses run at ten-minute intervals.",
+     "example_ko": "버스는 10분 간격으로 다녀요."
+    },
+    {
+     "word": "download",
+     "part_of_speech": "동사",
+     "meaning_ko": "내려받다",
+     "example_en": "You can download the app for free.",
+     "example_ko": "그 앱은 무료로 내려받을 수 있어요."
+    }
+   ],
+   "examples": [
+    {
+     "en": "The announcement is about a change in the evening shuttle stop.",
+     "ko": "공지는 저녁 셔틀버스 정류장의 변경에 대한 거예요."
+    },
+    {
+     "en": "The shuttle will stop at the Science Building instead of the Old Library.",
+     "ko": "셔틀버스는 올드 라이브러리 대신 과학관에 설 거예요."
+    },
+    {
+     "en": "Construction is closing the road near the library.",
+     "ko": "공사로 도서관 근처 도로가 막혀요."
+    },
+    {
+     "en": "The shuttle will run every twenty minutes.",
+     "ko": "셔틀버스는 20분마다 운행해요."
+    },
+    {
+     "en": "The last bus leaves the Student Center at ten thirty.",
+     "ko": "막차는 10시 30분에 학생회관에서 출발해요."
+    },
+    {
+     "en": "Students in West Hall can take the blue line.",
+     "ko": "웨스트 홀에 사는 학생은 파란 노선을 탈 수 있어요."
+    },
+    {
+     "en": "The blue line now runs until midnight on Fridays.",
+     "ko": "파란 노선은 이제 금요일에는 자정까지 운행해요."
+    },
+    {
+     "en": "Students can download the Campus Ride app to check live bus times.",
+     "ko": "학생들은 캠퍼스 라이드 앱을 내려받아 실시간 버스 시간을 확인할 수 있어요."
+    },
+    {
+     "en": "Students can also call the transportation office.",
+     "ko": "학생들은 교통과에 전화할 수도 있어요."
+    }
+   ],
+   "questions": [
+    {
+     "type": "single_choice",
+     "stem": "공지(글로 읽는 연습): 'Attention students. This is a message from Campus Transportation. Starting Monday, the evening shuttle will stop at the Science Building instead of the Old Library, because construction is closing the road near the library. The shuttle will run every twenty minutes, and the last bus leaves the Student Center at ten thirty. Students who live in West Hall can take the blue line, which now runs until midnight on Fridays. To check live bus times, download the Campus Ride app or call the transportation office. Thank you.' 질문: What is the main purpose of the announcement?",
+     "choices": [
+      "To announce a changed shuttle stop",
+      "To introduce a new bus driver",
+      "To explain how to buy a bus pass",
+      "To ask students to walk to class"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "공지의 중심 내용은 저녁 셔틀이 Old Library 대신 Science Building 에 선다는 정류장 변경입니다.",
+     "error_tag": "main-purpose",
+     "id": "TOEFL-068-Q1"
+    },
+    {
+     "type": "single_choice",
+     "stem": "공지(글로 읽는 연습): 'Attention students. This is a message from Campus Transportation. Starting Monday, the evening shuttle will stop at the Science Building instead of the Old Library, because construction is closing the road near the library. The shuttle will run every twenty minutes, and the last bus leaves the Student Center at ten thirty. Students who live in West Hall can take the blue line, which now runs until midnight on Fridays. To check live bus times, download the Campus Ride app or call the transportation office. Thank you.' 질문: Why is the stop changing?",
+     "choices": [
+      "Construction is closing the road near the library.",
+      "The library is closing for the winter.",
+      "Fewer students use the shuttle.",
+      "The bus is too large for the road."
+     ],
+     "answer_index": 0,
+     "explanation_ko": "because 뒤에 이유가 나옵니다: construction is closing the road near the library.",
+     "error_tag": "reason",
+     "id": "TOEFL-068-Q2"
+    },
+    {
+     "type": "single_choice",
+     "stem": "공지(글로 읽는 연습): 'Attention students. This is a message from Campus Transportation. Starting Monday, the evening shuttle will stop at the Science Building instead of the Old Library, because construction is closing the road near the library. The shuttle will run every twenty minutes, and the last bus leaves the Student Center at ten thirty. Students who live in West Hall can take the blue line, which now runs until midnight on Fridays. To check live bus times, download the Campus Ride app or call the transportation office. Thank you.' 질문: How often will the shuttle run?",
+     "choices": [
+      "Every ten minutes",
+      "Every twenty minutes",
+      "Every thirty minutes",
+      "Every forty minutes"
+     ],
+     "answer_index": 1,
+     "explanation_ko": "every twenty minutes 이므로 20분마다 운행합니다.",
+     "error_tag": "detail-interval",
+     "id": "TOEFL-068-Q3"
+    },
+    {
+     "type": "single_choice",
+     "stem": "공지(글로 읽는 연습): 'Attention students. This is a message from Campus Transportation. Starting Monday, the evening shuttle will stop at the Science Building instead of the Old Library, because construction is closing the road near the library. The shuttle will run every twenty minutes, and the last bus leaves the Student Center at ten thirty. Students who live in West Hall can take the blue line, which now runs until midnight on Fridays. To check live bus times, download the Campus Ride app or call the transportation office. Thank you.' 질문: What time does the last bus leave the Student Center?",
+     "choices": [
+      "10:00",
+      "10:30",
+      "11:30",
+      "Midnight"
+     ],
+     "answer_index": 1,
+     "explanation_ko": "the last bus leaves the Student Center at ten thirty 이므로 10시 30분입니다. midnight 은 금요일 파란 노선의 운행 종료 시각입니다.",
+     "error_tag": "detail-time",
+     "id": "TOEFL-068-Q4"
+    },
+    {
+     "type": "typing",
+     "stem": "공지(글로 읽는 연습): 'Attention students. This is a message from Campus Transportation. Starting Monday, the evening shuttle will stop at the Science Building instead of the Old Library, because construction is closing the road near the library. The shuttle will run every twenty minutes, and the last bus leaves the Student Center at ten thirty. Students who live in West Hall can take the blue line, which now runs until midnight on Fridays. To check live bus times, download the Campus Ride app or call the transportation office. Thank you.' 질문: 새 정류장은 어디인가요? 영어 두 단어로 쓰세요.",
+     "answer_text": "Science Building",
+     "accepted_answers": [
+      "science building",
+      "the science building",
+      "Science building"
+     ],
+     "explanation_ko": "instead of 앞이 새 정류장이므로 Science Building 입니다.",
+     "error_tag": "new-stop-typing",
+     "id": "TOEFL-068-Q5"
+    },
+    {
+     "type": "typing",
+     "stem": "공지(글로 읽는 연습): 'Attention students. This is a message from Campus Transportation. Starting Monday, the evening shuttle will stop at the Science Building instead of the Old Library, because construction is closing the road near the library. The shuttle will run every twenty minutes, and the last bus leaves the Student Center at ten thirty. Students who live in West Hall can take the blue line, which now runs until midnight on Fridays. To check live bus times, download the Campus Ride app or call the transportation office. Thank you.' 질문: 실시간 버스 시간을 확인하기 위해 내려받는 앱의 이름을 쓰세요.",
+     "answer_text": "Campus Ride",
+     "accepted_answers": [
+      "campus ride",
+      "the campus ride app",
+      "Campus Ride app"
+     ],
+     "explanation_ko": "download the Campus Ride app 이라고 안내합니다.",
+     "error_tag": "app-name-typing",
+     "id": "TOEFL-068-Q6"
+    }
+   ],
+   "output_task": {
+    "prompt_ko": "공지에서 바뀐 정류장과 이유를 because 를 써서 한 문장으로 영어로 써 보세요.",
+    "example_answer_en": "The shuttle will stop at the Science Building because construction is closing the road near the library.",
+    "note_ko": "예시 정답만 가능한 것은 아닙니다."
+   },
+   "publish_date": "2026-12-30",
+   "estimated_minutes": 15,
+   "content_kind": "original_practice",
+   "review_status": "draft",
+   "revision": {
+    "version": 1,
+    "last_revised": "2026-12-30"
+   }
   }
  ]
 }
