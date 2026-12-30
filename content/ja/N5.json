@@ -16578,6 +16578,238 @@
    "content_status": "draft",
    "schema_validation": "passed",
    "editor_note_ko": "AI 초안: 자동 형식 검사만 통과, 언어 교육자 검수 전. 단계 구분은 사이트 자체 기준이며 JLPT 공식 목록이 아님."
+  },
+  {
+   "id": "JP-N5-76",
+   "day_index": 76,
+   "week_index": 11,
+   "level": "N5",
+   "unit_id": "N5-W11",
+   "lesson_type": "practice",
+   "title_ko": "적용: 일요일에 친구가 놀러 온 날 이야기 읽기",
+   "objective_ko": "11주차에 배운 문형(〜に かします・かります・〜たり 〜たり します・〜だけ・〜ずつ・〜前に)이 들어 있는 짧은 이야기를 읽고 내용을 확인한다.",
+   "estimated_minutes": 15,
+   "prerequisite_lesson_ids": [
+    "JP-N5-75"
+   ],
+   "explanation_ko": "이번 주에 배운 문형을 ‘일요일에 친구가 놀러 온 하루’ 이야기로 복습합니다. 貸{か}します 는 ‘빌려주다’, 借{か}ります 는 ‘빌리다’이고, 빌려주는 사람·빌리는 사람 모두 に 로 나타냅니다: 私{わたし}は 田中{たなか}さんに 辞書{じしょ}を 貸{か}しました (제가 다나카 씨에게 사전을 빌려줬어요) / 田中{たなか}さんは 私{わたし}に 辞書{じしょ}を 借{か}りました (다나카 씨는 저에게 사전을 빌렸어요). 〜たり 〜たり します 는 하는 일을 예로 들어 말하고, 〜だけ 는 ‘~만’, 〜ずつ 는 ‘~씩’, 辞書形{じしょけい} + 前{まえ}に 는 ‘~하기 전에’입니다. 이야기를 읽고 누가 무엇을 했는지, 어떤 순서였는지를 확인하세요.",
+   "usage_notes": [
+    "〜に 貸{か}します: ~에게 빌려주다 / 〜に 借{か}ります: ~에게 빌리다",
+    "〜たり 〜たり します: ~하기도 하고 ~하기도 하다 (예를 들어 말하기)",
+    "〜だけ: ~만 (한정) / 数量{すうりょう}ずつ: ~씩",
+    "辞書形{じしょけい} + 前{まえ}に: ~하기 전에 (문장이 과거여도 앞 동사는 사전형)"
+   ],
+   "common_mistakes": [
+    "田中{たなか}さんが 私{わたし}に 辞書{じしょ}を 貸{か}しました(X) → 私{わたし}が 田中{たなか}さんに 貸{か}しました / 田中{たなか}さんが 私{わたし}に 借{か}りました — 貸す 는 주는 쪽, 借りる 는 받는 쪽이 주어다",
+    "勉強{べんきょう}した 前{まえ}に(X) → 勉強{べんきょう}する 前{まえ}に(O) — 前に 앞은 사전형",
+    "ラーメンずつ 食{た}べました(X) → ラーメンだけ 食{た}べました(O) — ‘~만’은 だけ, ずつ 는 수량 뒤에 붙인다"
+   ],
+   "new_items": [
+    {
+     "kind": "word",
+     "text": "忘{わす}れます",
+     "reading_kana": "わすれます",
+     "reading_romanized": "wasuremasu",
+     "meaning_ko": "잊어버립니다, 두고 옵니다",
+     "part_of_speech": "동사",
+     "id": "w-JP-N5-76-01"
+    },
+    {
+     "kind": "word",
+     "text": "ラーメン",
+     "reading_kana": "ラーメン",
+     "reading_romanized": "raamen",
+     "meaning_ko": "라면",
+     "part_of_speech": "명사",
+     "id": "w-JP-N5-76-02"
+    },
+    {
+     "kind": "word",
+     "text": "漢字{かんじ}",
+     "reading_kana": "かんじ",
+     "reading_romanized": "kanji",
+     "meaning_ko": "한자",
+     "part_of_speech": "명사",
+     "id": "w-JP-N5-76-03"
+    },
+    {
+     "kind": "word",
+     "text": "練習{れんしゅう}",
+     "reading_kana": "れんしゅう",
+     "reading_romanized": "renshuu",
+     "meaning_ko": "연습",
+     "part_of_speech": "명사・する동사",
+     "id": "w-JP-N5-76-04"
+    },
+    {
+     "kind": "word",
+     "text": "お菓子{かし}",
+     "reading_kana": "おかし",
+     "reading_romanized": "okashi",
+     "meaning_ko": "과자",
+     "part_of_speech": "명사",
+     "id": "w-JP-N5-76-05"
+    },
+    {
+     "kind": "word",
+     "text": "一緒{いっしょ}",
+     "reading_kana": "いっしょ",
+     "reading_romanized": "issho",
+     "meaning_ko": "함께",
+     "part_of_speech": "명사・부사",
+     "id": "w-JP-N5-76-06"
+    }
+   ],
+   "examples": [
+    {
+     "japanese": "日曜日{にちようび}、友達{ともだち}の 田中{たなか}さんが 私{わたし}の 家{いえ}に 来{き}ました。",
+     "meaning_ko": "일요일에 친구 다나카 씨가 제 집에 왔어요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "田中{たなか}さんは 辞書{じしょ}を 忘{わす}れました。",
+     "meaning_ko": "다나카 씨는 사전을 두고 왔어요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "私{わたし}は 田中{たなか}さんに 辞書{じしょ}を 貸{か}しました。",
+     "meaning_ko": "저는 다나카 씨에게 사전을 빌려줬어요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "田中{たなか}さんは 私{わたし}に 辞書{じしょ}を 借{か}りました。",
+     "meaning_ko": "다나카 씨는 저에게 사전을 빌렸어요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "勉強{べんきょう}する 前{まえ}に、二人{ふたり}で お茶{ちゃ}を 飲{の}みました。",
+     "meaning_ko": "공부하기 전에 둘이서 차를 마셨어요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "漢字{かんじ}を 五{いつ}つずつ 練習{れんしゅう}しました。",
+     "meaning_ko": "한자를 다섯 개씩 연습했어요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "お菓子{かし}を 二人{ふたり}で 半分{はんぶん}ずつ 食{た}べました。",
+     "meaning_ko": "과자를 둘이서 반씩 먹었어요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "昼{ひる}ご飯{はん}は ラーメンだけ 食{た}べました。",
+     "meaning_ko": "점심은 라면만 먹었어요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "休{やす}みの 日{ひ}は、一緒{いっしょ}に 本{ほん}を 読{よ}んだり、音楽{おんがく}を 聞{き}いたり します。",
+     "meaning_ko": "쉬는 날에는 함께 책을 읽기도 하고 음악을 듣기도 해요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "田中{たなか}さんは 帰{かえ}る 前{まえ}に、「ありがとう。また 来{き}ます。」と 言{い}いました。",
+     "meaning_ko": "다나카 씨는 돌아가기 전에 “고마워요. 또 올게요.”라고 말했어요.",
+     "explanation_ko": ""
+    }
+   ],
+   "exercises": [
+    {
+     "type": "single_choice",
+     "prompt_ko": "「勉強{べんきょう}する（　）、お茶{ちゃ}を 飲{の}みました。」 (공부하기 전에) ( )에 알맞은 것은?",
+     "options": [
+      "前{まえ}に",
+      "ながら",
+      "ずつ",
+      "たり"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "‘~하기 전에’는 辞書形 + 前に 입니다. ながら 는 ます형 어간에 붙고, ずつ 는 수량 뒤에, たり 는 〜たり 〜たり 로 짝을 이루어 쓰므로 맞지 않습니다.",
+     "id": "JP-N5-76-Q1"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「私{わたし}は 田中{たなか}さんに 辞書{じしょ}を 貸{か}しました」 辞書를 빌린 사람은 누구인가요?",
+     "options": [
+      "田中{たなか}さん",
+      "私{わたし}",
+      "先生{せんせい}",
+      "辞書{じしょ}"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "貸します 는 주는 사람(私)이 주어이고, に 앞의 田中さん이 받아서 빌린 사람입니다.",
+     "id": "JP-N5-76-Q2"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「お菓子{かし}を 二人{ふたり}で 半分{はんぶん}（　）食{た}べました。」 (반씩) ( )에 알맞은 것은?",
+     "options": [
+      "ずつ",
+      "だけ",
+      "から",
+      "まで"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "‘반씩’은 半分ずつ 입니다. だけ 를 넣으면 ‘반만’, から·まで 는 ‘~부터·~까지’로 뜻이 달라집니다.",
+     "id": "JP-N5-76-Q3"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「休{やす}みの 日{ひ}は、本{ほん}を 読{よ}んだり、音楽{おんがく}を 聞{き}いたり します」의 뜻으로 알맞은 것은?",
+     "options": [
+      "책을 읽기도 하고 음악을 듣기도 해요.",
+      "책을 읽으면서 음악만 들어요.",
+      "책을 읽은 뒤에 음악을 들어요.",
+      "책만 읽고 음악은 듣지 않아요."
+     ],
+     "answer_index": 0,
+     "explanation_ko": "〜たり 〜たり します 는 하는 일을 예로 들어 ‘~하기도 하고 ~하기도 해요’라고 말합니다. 동시에 하면 ながら, 순서가 있으면 〜てから, 한정은 だけ 입니다.",
+     "id": "JP-N5-76-Q4"
+    },
+    {
+     "type": "typing",
+     "prompt_ko": "「漢字{かんじ}」를 로마자로 입력하세요.",
+     "answer_text": "kanji",
+     "accepted_answers": [
+      "kanji",
+      "kanzi",
+      "kannji",
+      "kannzi"
+     ],
+     "explanation_ko": "漢字 → かんじ(kanji), ‘한자’입니다.",
+     "id": "JP-N5-76-Q5"
+    },
+    {
+     "type": "typing",
+     "prompt_ko": "「練習{れんしゅう}」를 로마자로 입력하세요.",
+     "answer_text": "renshuu",
+     "accepted_answers": [
+      "renshuu",
+      "renshu",
+      "rensyuu",
+      "rensyu",
+      "rennshuu",
+      "rennshu",
+      "rennsyuu",
+      "rennsyu"
+     ],
+     "explanation_ko": "練習 → れんしゅう(renshuu), ‘연습’입니다. 장음 u 를 생략한 renshu, 훈령식 rensyuu, ん 을 nn 으로 쓴 입력도 인정합니다.",
+     "id": "JP-N5-76-Q6"
+    }
+   ],
+   "review_offsets_days": [
+    1,
+    3,
+    7,
+    14,
+    30
+   ],
+   "source_refs": [
+    "JF_IRODORI",
+    "JLPT_LEVELS"
+   ],
+   "content_status": "draft",
+   "schema_validation": "passed",
+   "editor_note_ko": "AI 초안: 자동 형식 검사만 통과, 언어 교육자 검수 전. 단계 구분은 사이트 자체 기준이며 JLPT 공식 목록이 아님."
   }
  ]
 }

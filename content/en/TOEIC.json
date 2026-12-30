@@ -13327,6 +13327,209 @@
     "version": 1,
     "last_revised": "2026-12-30"
    }
+  },
+  {
+   "id": "TOEIC-069",
+   "level": "TOEIC",
+   "track": "toeic",
+   "day": 69,
+   "title_ko": "TOEIC Part 5: 과거분사 + 전치사 짝 be equipped with / be located in / be scheduled for / be known for / be satisfied with / be attached to",
+   "objective_ko": "빈칸 앞의 과거분사(equipped, located 등)를 보고 함께 쓰는 전치사를 고르고, 짝이 틀린 문장을 찾는다.",
+   "reference_sources": [
+    {
+     "url": "https://www.ets.org/toeic/about/listening-reading.html",
+     "publisher": "ETS",
+     "supports": "공식 시험 형식",
+     "checked_at": "2026-12-31"
+    }
+   ],
+   "grammar": {
+    "explanation_ko": "Part 5 에는 be + 과거분사 뒤에 어떤 전치사가 오는지를 묻는 문제가 나옵니다(자체 제작 연습이며 실제 시험 문항이 아닙니다). 과거분사와 전치사를 한 덩어리로 외워 두면 빈칸 앞 단어만 보고 고를 수 있습니다. ① be equipped with: ~을 갖추고 있다 — The room is equipped with a projector. ② be located in / at: ~에 위치해 있다 (in 은 도시·지역·건물 안, at 은 구체적인 주소·지점) — The office is located in Seoul. ③ be scheduled for: ~로 예정되어 있다 — The audit is scheduled for next month. ④ be known for: ~로 유명하다 — The city is known for its seafood. ⑤ be satisfied with: ~에 만족하다 — We are satisfied with the results. ⑥ be attached to: ~에 첨부되어 있다 — The invoice is attached to this e-mail. 풀이 순서: ① 빈칸 바로 앞 과거분사를 확인한다 ② 외운 짝을 떠올린다 ③ 뒤 명사의 종류(장비·장소·날짜·평판·결과·문서)가 짝과 맞는지 확인한다.",
+    "common_mistake_ko": "equipped by a projector(X) → equipped with a projector / satisfied of the service(X) → satisfied with the service / known to its seafood(X: 유명한 이유) → known for its seafood / scheduled to Friday(X) → scheduled for Friday / attached with this e-mail(X) → attached to this e-mail / located to Seoul(X) → located in Seoul"
+   },
+   "vocabulary": [
+    {
+     "word": "equipped",
+     "part_of_speech": "형용사",
+     "meaning_ko": "갖추고 있는",
+     "example_en": "All meeting rooms are equipped with projectors.",
+     "example_ko": "모든 회의실에는 프로젝터가 갖춰져 있어요."
+    },
+    {
+     "word": "located",
+     "part_of_speech": "형용사",
+     "meaning_ko": "위치해 있는",
+     "example_en": "The new branch is located in Busan.",
+     "example_ko": "새 지점은 부산에 있어요."
+    },
+    {
+     "word": "scheduled",
+     "part_of_speech": "형용사",
+     "meaning_ko": "예정된",
+     "example_en": "The inspection is scheduled for Monday.",
+     "example_ko": "점검은 월요일로 예정되어 있어요."
+    },
+    {
+     "word": "known",
+     "part_of_speech": "형용사",
+     "meaning_ko": "알려진, 유명한",
+     "example_en": "The hotel is known for its friendly staff.",
+     "example_ko": "그 호텔은 친절한 직원으로 유명해요."
+    },
+    {
+     "word": "satisfied",
+     "part_of_speech": "형용사",
+     "meaning_ko": "만족한",
+     "example_en": "Most customers are satisfied with the new service.",
+     "example_ko": "대부분의 고객이 새 서비스에 만족해요."
+    },
+    {
+     "word": "attached",
+     "part_of_speech": "형용사",
+     "meaning_ko": "첨부된",
+     "example_en": "Please see the schedule attached to this e-mail.",
+     "example_ko": "이 이메일에 첨부된 일정표를 봐 주세요."
+    }
+   ],
+   "examples": [
+    {
+     "en": "All meeting rooms are equipped with projectors.",
+     "ko": "모든 회의실에는 프로젝터가 갖춰져 있어요."
+    },
+    {
+     "en": "The new branch is located in Busan.",
+     "ko": "새 지점은 부산에 있어요."
+    },
+    {
+     "en": "The store is located at 25 Main Street.",
+     "ko": "그 가게는 메인 가 25번지에 있어요."
+    },
+    {
+     "en": "The inspection is scheduled for Monday morning.",
+     "ko": "점검은 월요일 오전으로 예정되어 있어요."
+    },
+    {
+     "en": "The hotel is known for its friendly staff.",
+     "ko": "그 호텔은 친절한 직원으로 유명해요."
+    },
+    {
+     "en": "Most customers are satisfied with the new service.",
+     "ko": "대부분의 고객이 새 서비스에 만족해요."
+    },
+    {
+     "en": "Please see the schedule attached to this e-mail.",
+     "ko": "이 이메일에 첨부된 일정표를 봐 주세요."
+    },
+    {
+     "en": "The kitchen is equipped with modern appliances.",
+     "ko": "주방에는 최신 가전제품이 갖춰져 있어요."
+    },
+    {
+     "en": "The training session is scheduled for 2 p.m.",
+     "ko": "교육은 오후 2시로 예정되어 있어요."
+    },
+    {
+     "en": "The company is known for its fast delivery.",
+     "ko": "그 회사는 빠른 배송으로 유명해요."
+    },
+    {
+     "en": "The receipt is attached to the report.",
+     "ko": "영수증은 보고서에 첨부되어 있어요."
+    }
+   ],
+   "questions": [
+    {
+     "type": "single_choice",
+     "stem": "Our new branch is located ___ the Gangnam business district.",
+     "choices": [
+      "in",
+      "to",
+      "for",
+      "with"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "located 는 located in 으로 ‘~에 위치해 있다’는 뜻입니다. 지역·구역 앞에는 in 을 씁니다.",
+     "error_tag": "pp-prep-located",
+     "id": "TOEIC-069-Q1"
+    },
+    {
+     "type": "single_choice",
+     "stem": "The product launch is scheduled ___ the first week of May.",
+     "choices": [
+      "for",
+      "with",
+      "of",
+      "by"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "schedule 의 수동 표현은 be scheduled for 로 ‘~로 예정되어 있다’는 뜻입니다.",
+     "error_tag": "pp-prep-scheduled",
+     "id": "TOEIC-069-Q2"
+    },
+    {
+     "type": "single_choice",
+     "stem": "The restaurant is well known ___ its fresh seafood.",
+     "choices": [
+      "for",
+      "in",
+      "with",
+      "at"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "be known for 는 ‘~로 유명하다’(유명한 이유)입니다.",
+     "error_tag": "pp-prep-known",
+     "id": "TOEIC-069-Q3"
+    },
+    {
+     "type": "single_choice",
+     "stem": "전치사 짝이 틀린 문장을 고르세요.",
+     "choices": [
+      "All rooms are equipped with air conditioning.",
+      "The agenda is attached to this e-mail.",
+      "The festival is scheduled for next Friday.",
+      "Our guests are satisfied of the service."
+     ],
+     "answer_index": 3,
+     "explanation_ko": "be satisfied 뒤에는 with 를 씁니다: satisfied with the service. 나머지 세 문장의 전치사는 알맞습니다.",
+     "error_tag": "pp-prep-satisfied",
+     "id": "TOEIC-069-Q4"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 알맞은 한 단어를 쓰세요: The conference rooms are equipped ___ projectors and video systems.",
+     "answer_text": "with",
+     "accepted_answers": [
+      "with"
+     ],
+     "explanation_ko": "be equipped with 는 ‘~을 갖추고 있다’입니다.",
+     "error_tag": "pp-prep-equipped",
+     "id": "TOEIC-069-Q5"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 알맞은 한 단어를 쓰세요: Please see the invoice attached ___ this e-mail.",
+     "answer_text": "to",
+     "accepted_answers": [
+      "to"
+     ],
+     "explanation_ko": "be attached to 는 ‘~에 첨부되어 있다’입니다.",
+     "error_tag": "pp-prep-attached",
+     "id": "TOEIC-069-Q6"
+    }
+   ],
+   "output_task": {
+    "prompt_ko": "equipped with / located in / scheduled for / known for 중 하나를 써서 우리 회사나 학교에 대한 문장을 한 문장 써 보세요.",
+    "example_answer_en": "Our school is known for its large library.",
+    "note_ko": "예시 정답만 가능한 것은 아닙니다."
+   },
+   "publish_date": "2026-12-31",
+   "estimated_minutes": 15,
+   "content_kind": "original_practice",
+   "review_status": "draft",
+   "revision": {
+    "version": 1,
+    "last_revised": "2026-12-31"
+   }
   }
  ]
 }

@@ -13408,6 +13408,185 @@
     "version": 1,
     "last_revised": "2026-12-30"
    }
+  },
+  {
+   "id": "B1-070",
+   "level": "B1",
+   "track": "general",
+   "day": 70,
+   "title_ko": "10주 복습: the + 비교급·must/mustn't/don't have to·although/despite·in case·by/until·이중 목적어 수동태",
+   "objective_ko": "B1 열째 주에 배운 여섯 가지 문법(B1-064~069)을 섞어서 문제에 적용한다.",
+   "reference_sources": [
+    {
+     "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2",
+     "publisher": "British Council",
+     "supports": "문법 학습 주제",
+     "checked_at": "2026-12-31"
+    }
+   ],
+   "grammar": {
+    "explanation_ko": "이번 주에 배운 여섯 가지를 한 번에 복습합니다. ① The + 비교급 ..., the + 비교급 ...: ‘~할수록 더 ~하다’ — The more you practice, the better you speak. ② must(의무) / mustn't(금지) / don't have to·needn't(불필요): You mustn't smoke here. / You don't have to pay. ③ 양보: although·even though + 문장, despite·in spite of + 명사·-ing — Although it rained, we went out. / Despite the rain, we went out. ④ in case + 문장: 미리 대비해 두는 것 — Take an umbrella in case it rains. ⑤ until(그때까지 계속) / by(늦어도 그때까지 완료) — Wait until six. / Send it by six. ⑥ 이중 목적어 동사의 수동태: I was given a ticket. / A ticket was given to me. 사람을 주어로 한 쪽이 더 자연스럽습니다.",
+    "common_mistake_ko": "More you practice, better you speak.(X) → The more you practice, the better you speak. / You mustn't pay. It's free.(X) → You don't have to pay. / Despite it rained, we went out.(X) → Although it rained, ... 또는 Despite the rain, ... / I'll take a map in case I will get lost.(X) → in case I get lost. / Please reply until Friday.(X) → by Friday. / I was given to a ticket.(X) → I was given a ticket."
+   },
+   "vocabulary": [
+    {
+     "word": "deadline",
+     "part_of_speech": "명사",
+     "meaning_ko": "마감 기한",
+     "example_en": "The deadline for the report is Friday.",
+     "example_ko": "보고서 마감은 금요일이에요."
+    },
+    {
+     "word": "forecast",
+     "part_of_speech": "명사",
+     "meaning_ko": "예보",
+     "example_en": "The forecast says it will rain tomorrow.",
+     "example_ko": "예보에 따르면 내일 비가 와요."
+    }
+   ],
+   "examples": [
+    {
+     "en": "The more you practice, the better you speak.",
+     "ko": "연습할수록 더 잘 말하게 돼요."
+    },
+    {
+     "en": "The earlier we leave, the less traffic we meet.",
+     "ko": "일찍 떠날수록 차를 덜 만나요."
+    },
+    {
+     "en": "You mustn't use your phone during the exam.",
+     "ko": "시험 중에는 휴대폰을 쓰면 안 돼요."
+    },
+    {
+     "en": "You don't have to pay. It's free.",
+     "ko": "돈을 낼 필요 없어요. 무료예요."
+    },
+    {
+     "en": "Although it was raining, we played football outside.",
+     "ko": "비가 오고 있었지만 우리는 밖에서 축구를 했어요."
+    },
+    {
+     "en": "Despite the heavy rain, the match started on time.",
+     "ko": "폭우에도 불구하고 경기는 제시간에 시작했어요."
+    },
+    {
+     "en": "I'll take an umbrella in case it rains.",
+     "ko": "비가 올 때를 대비해 우산을 가져갈게요."
+    },
+    {
+     "en": "I waited until six o'clock.",
+     "ko": "저는 여섯 시까지 기다렸어요."
+    },
+    {
+     "en": "Please send the form by Friday.",
+     "ko": "양식은 금요일까지 보내 주세요."
+    },
+    {
+     "en": "She was offered a job in Busan.",
+     "ko": "그녀는 부산에서 일자리를 제안받았어요."
+    },
+    {
+     "en": "We weren't told the truth.",
+     "ko": "우리는 사실을 듣지 못했어요."
+    },
+    {
+     "en": "The deadline is tomorrow, so we must finish by tonight.",
+     "ko": "마감이 내일이라 우리는 오늘 밤까지 끝내야 해요."
+    }
+   ],
+   "questions": [
+    {
+     "type": "single_choice",
+     "stem": "빈칸에 알맞은 말을 고르세요: The ___ you practice, the better you speak.",
+     "choices": [
+      "more",
+      "most",
+      "much",
+      "many"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "‘The + 비교급, the + 비교급’ 구문이므로 비교급 more 를 씁니다. most(최상급)는 이 구문에 쓰지 않습니다.",
+     "error_tag": "the-comparative",
+     "id": "B1-070-Q1"
+    },
+    {
+     "type": "single_choice",
+     "stem": "‘이 박물관은 무료라서 돈을 낼 필요가 없어요’를 바르게 말한 것은?",
+     "choices": [
+      "You mustn't pay.",
+      "You don't have to pay.",
+      "You can't have to pay.",
+      "You haven't to pay."
+     ],
+     "answer_index": 1,
+     "explanation_ko": "불필요는 don't have to 입니다. mustn't 는 ‘해서는 안 된다’(금지)라는 뜻이라 맞지 않습니다.",
+     "error_tag": "dont-have-to",
+     "id": "B1-070-Q2"
+    },
+    {
+     "type": "single_choice",
+     "stem": "빈칸에 알맞은 말을 고르세요: ___ it was raining, we went for a walk.",
+     "choices": [
+      "Although",
+      "Despite",
+      "In spite of",
+      "Because"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "뒤에 문장(it was raining)이 오므로 접속사 Although 를 씁니다. Despite·In spite of 는 명사나 -ing 앞에 쓰고, Because 는 뜻이 맞지 않습니다.",
+     "error_tag": "although-despite",
+     "id": "B1-070-Q3"
+    },
+    {
+     "type": "single_choice",
+     "stem": "빈칸에 알맞은 말을 고르세요: Take a coat ___ it gets cold tonight.",
+     "choices": [
+      "in case",
+      "in case of",
+      "if of",
+      "by case"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "‘추워질 때를 대비해서’는 in case + 문장입니다. in case of 뒤에는 명사가 옵니다.",
+     "error_tag": "in-case",
+     "id": "B1-070-Q4"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 알맞은 한 단어를 쓰세요: Please send the form ___ Friday. (늦어도 금요일까지)",
+     "answer_text": "by",
+     "accepted_answers": [
+      "by"
+     ],
+     "explanation_ko": "한 번에 끝나는 일(보내기)의 기한은 by 입니다. until 은 그때까지 계속되는 일에 씁니다.",
+     "error_tag": "by-until",
+     "id": "B1-070-Q5"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 알맞은 한 단어를 쓰세요: We weren't ___ the truth. (tell 의 과거분사)",
+     "answer_text": "told",
+     "accepted_answers": [
+      "told"
+     ],
+     "explanation_ko": "‘사실을 듣지 못했다’는 수동태 부정이므로 weren't + 과거분사 told 입니다.",
+     "error_tag": "passive-told",
+     "id": "B1-070-Q6"
+    }
+   ],
+   "output_task": {
+    "prompt_ko": "이번 주에 배운 문법 중 두 가지를 골라 나의 이야기를 두 문장으로 써 보세요.",
+    "example_answer_en": "The earlier I get up, the more I can do. I take a snack in case I get hungry.",
+    "note_ko": "예시 정답만 가능한 것은 아닙니다."
+   },
+   "publish_date": "2026-12-31",
+   "estimated_minutes": 15,
+   "content_kind": "original_practice",
+   "review_status": "draft",
+   "revision": {
+    "version": 1,
+    "last_revised": "2026-12-31"
+   }
   }
  ]
 }

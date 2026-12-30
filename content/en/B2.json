@@ -14584,6 +14584,210 @@
     "version": 1,
     "last_revised": "2026-12-30"
    }
+  },
+  {
+   "id": "B2-075",
+   "level": "B2",
+   "track": "general",
+   "day": 75,
+   "title_ko": "not so much A as B / A rather than B: ‘A라기보다 B’ 말하기 (It was not so much the price as the quality.)",
+   "objective_ko": "not so much A as B 와 rather than 으로 두 가지를 견주어 ‘A보다는 B’라고 말하고, A·B 의 문법 형태를 맞춰 쓴다.",
+   "reference_sources": [
+    {
+     "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2",
+     "publisher": "British Council",
+     "supports": "문법 학습 주제",
+     "checked_at": "2026-12-31"
+    }
+   ],
+   "grammar": {
+    "explanation_ko": "두 가지를 견주어 ‘A라기보다는 B다’라고 말하는 표현입니다. ① not so much A as B: ‘A라기보다는 B’. He is not so much a teacher as a friend. (그는 선생님이라기보다 친구예요.) ② B rather than A: 같은 뜻으로 순서가 반대입니다. He is a friend rather than a teacher. ③ 병렬 구조: A 와 B 는 같은 형태로 맞춥니다 — 명사끼리(the price / the quality), 동사원형끼리, -ing 끼리, 전치사구끼리. ④ 문장 앞쪽을 강조하는 분열문과 함께 씁니다: It was not so much the price as the quality that attracted customers. ⑤ rather than + 동사원형·-ing: She chose to walk rather than take the bus. / Rather than complain, he asked for help. ⑥ not so much A as B 는 ‘정도의 비교’이므로 not only A but also B(A뿐 아니라 B도)와 뜻이 전혀 다릅니다.",
+    "common_mistake_ko": "He is not so much a teacher but a friend.(X) → as a friend (뒤에는 but 이 아니라 as) / It was not so much the price as the quality was important.(X) → ... as the quality that mattered. / not so much the price as quickly(X: 형태가 다름) → not so much the price as the speed / She chose to walk rather than taking the bus.(△) → rather than take the bus (앞 to walk 와 형태를 맞춘 동사원형) / not so much A as B 를 ‘A뿐 아니라 B도’로 해석하는 실수"
+   },
+   "vocabulary": [
+    {
+     "word": "attract",
+     "part_of_speech": "동사",
+     "meaning_ko": "끌다, 끌어들이다",
+     "example_en": "The low price attracted many customers.",
+     "example_ko": "낮은 가격이 많은 손님을 끌어들였어요."
+    },
+    {
+     "word": "reputation",
+     "part_of_speech": "명사",
+     "meaning_ko": "평판",
+     "example_en": "The shop's reputation is more important than its size.",
+     "example_ko": "그 가게는 크기보다 평판이 더 중요해요."
+    },
+    {
+     "word": "flexibility",
+     "part_of_speech": "명사",
+     "meaning_ko": "유연성",
+     "example_en": "The job offers flexibility rather than a high salary.",
+     "example_ko": "그 일은 높은 월급이라기보다 유연성을 줍니다."
+    },
+    {
+     "word": "matter",
+     "part_of_speech": "동사",
+     "meaning_ko": "중요하다",
+     "example_en": "It is not the price but the quality that matters.",
+     "example_ko": "중요한 것은 가격이 아니라 품질이에요."
+    },
+    {
+     "word": "complain",
+     "part_of_speech": "동사",
+     "meaning_ko": "불평하다",
+     "example_en": "Rather than complain, he asked for help.",
+     "example_ko": "불평하는 대신 그는 도움을 청했어요."
+    },
+    {
+     "word": "motivate",
+     "part_of_speech": "동사",
+     "meaning_ko": "동기를 부여하다",
+     "example_en": "Curiosity rather than pressure motivated her to study.",
+     "example_ko": "그녀가 공부하게 된 동기는 압박이라기보다 호기심이었어요."
+    }
+   ],
+   "examples": [
+    {
+     "en": "He is not so much a teacher as a friend.",
+     "ko": "그는 선생님이라기보다 친구예요."
+    },
+    {
+     "en": "He is a friend rather than a teacher.",
+     "ko": "그는 선생님이라기보다 친구예요. (같은 뜻, 순서만 다름)"
+    },
+    {
+     "en": "It was not so much the price as the quality that attracted customers.",
+     "ko": "손님을 끈 것은 가격이라기보다 품질이었어요."
+    },
+    {
+     "en": "She chose to walk rather than take the bus.",
+     "ko": "그녀는 버스를 타지 않고 걷기로 했어요."
+    },
+    {
+     "en": "Rather than complain, he asked for help.",
+     "ko": "불평하기보다 그는 도움을 청했어요."
+    },
+    {
+     "en": "The problem is not so much the cost as the time it takes.",
+     "ko": "문제는 비용이라기보다 걸리는 시간이에요."
+    },
+    {
+     "en": "Curiosity rather than pressure motivated her to study.",
+     "ko": "그녀가 공부한 동기는 압박이라기보다 호기심이었어요."
+    },
+    {
+     "en": "She was not so much angry as disappointed.",
+     "ko": "그녀는 화가 났다기보다 실망했어요."
+    },
+    {
+     "en": "Success depends not so much on talent as on effort.",
+     "ko": "성공은 재능이라기보다 노력에 달려 있어요."
+    },
+    {
+     "en": "The report is not so much wrong as incomplete.",
+     "ko": "그 보고서는 틀렸다기보다 불완전해요."
+    },
+    {
+     "en": "I prefer to rest at home rather than go out on weekends.",
+     "ko": "저는 주말에 나가기보다 집에서 쉬는 것을 더 좋아해요."
+    }
+   ],
+   "questions": [
+    {
+     "type": "single_choice",
+     "stem": "빈칸에 알맞은 말을 고르세요: He is not so much a teacher ___ a friend.",
+     "choices": [
+      "as",
+      "but",
+      "than",
+      "for"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "not so much A as B 구문이므로 as 가 알맞습니다. but 이나 than 은 이 구문에 쓰지 않습니다.",
+     "error_tag": "not-so-much-as",
+     "id": "B2-075-Q1"
+    },
+    {
+     "type": "single_choice",
+     "stem": "‘문제는 비용이라기보다 걸리는 시간이에요’와 같은 뜻의 문장은?",
+     "choices": [
+      "The problem is not only the cost but also the time.",
+      "The problem is not so much the cost as the time it takes.",
+      "The problem is the cost as much as the time it takes.",
+      "The problem is neither the cost nor the time."
+     ],
+     "answer_index": 1,
+     "explanation_ko": "not so much A as B 는 ‘A라기보다 B’입니다. not only A but also B 는 ‘둘 다’라는 뜻이라 다릅니다.",
+     "error_tag": "not-only-vs-not-so-much",
+     "id": "B2-075-Q2"
+    },
+    {
+     "type": "single_choice",
+     "stem": "형태가 알맞게 짝지어진 문장을 고르세요.",
+     "choices": [
+      "She was not so much angry as disappointed.",
+      "She was not so much angry as disappointing.",
+      "She was not so much angry as she disappointed.",
+      "She was not so much angrily as disappointed."
+     ],
+     "answer_index": 0,
+     "explanation_ko": "A 와 B 의 형태를 맞춥니다. angry 와 disappointed 는 둘 다 형용사입니다.",
+     "error_tag": "parallel-form",
+     "id": "B2-075-Q3"
+    },
+    {
+     "type": "single_choice",
+     "stem": "틀린 문장을 고르세요.",
+     "choices": [
+      "Rather than complain, he asked for help.",
+      "She chose to walk rather than take the bus.",
+      "Success depends not so much on talent as on effort.",
+      "He is not so much a teacher but a friend."
+     ],
+     "answer_index": 3,
+     "explanation_ko": "not so much A as B 에서는 but 이 아니라 as 를 씁니다: not so much a teacher as a friend.",
+     "error_tag": "not-so-much-but",
+     "id": "B2-075-Q4"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 알맞은 한 단어를 쓰세요: It was not so much the price ___ the quality that attracted customers.",
+     "answer_text": "as",
+     "accepted_answers": [
+      "as"
+     ],
+     "explanation_ko": "not so much A as B 구문이므로 as 입니다.",
+     "error_tag": "as-typing",
+     "id": "B2-075-Q5"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 알맞은 한 단어를 쓰세요: Rather than ___ at home, she decided to go out. (stay)",
+     "answer_text": "stay",
+     "accepted_answers": [
+      "stay",
+      "staying"
+     ],
+     "explanation_ko": "rather than 뒤에는 동사원형(또는 -ing)이 오므로 stay 입니다. 뒤 문장 she decided to go out 과 형태가 이어지도록 동사원형 stay 가 가장 자연스럽습니다.",
+     "error_tag": "rather-than-verb",
+     "id": "B2-075-Q6"
+    }
+   ],
+   "output_task": {
+    "prompt_ko": "not so much A as B 나 rather than 을 써서 내가 어떤 일을 하는 진짜 이유를 한 문장으로 써 보세요.",
+    "example_answer_en": "I study English not so much for work as for fun.",
+    "note_ko": "예시 정답만 가능한 것은 아닙니다."
+   },
+   "publish_date": "2026-12-31",
+   "estimated_minutes": 15,
+   "content_kind": "original_practice",
+   "review_status": "draft",
+   "revision": {
+    "version": 1,
+    "last_revised": "2026-12-31"
+   }
   }
  ]
 }

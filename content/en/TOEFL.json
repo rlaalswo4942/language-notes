@@ -13306,6 +13306,207 @@
     "version": 1,
     "last_revised": "2026-12-30"
    }
+  },
+  {
+   "id": "TOEFL-069",
+   "level": "TOEFL",
+   "track": "toefl",
+   "day": 69,
+   "title_ko": "TOEFL 2026 Take an Interview 5: 조언을 묻는 질문에 I would recommend -ing 로 답하고 이유와 예시 더하기",
+   "objective_ko": "조언을 구하는 질문에 I would recommend + -ing 와 It is a good idea to + 동사원형으로 바로 답하고, 이유 두 가지와 예시를 구별한다.",
+   "reference_sources": [
+    {
+     "url": "https://www.ets.org/content/ets-org/language-master/ko/home/toefl/test-takers/ibt/about/content.html",
+     "publisher": "ETS",
+     "supports": "2026 형식 유형명",
+     "checked_at": "2026-12-31"
+    }
+   ],
+   "grammar": {
+    "explanation_ko": "2026-01-21 이후 TOEFL iBT Speaking에는 Take an Interview 유형이 안내되어 있습니다(공식 안내 유형명). 이 사이트는 녹음 기능이 없으므로 아래는 인터뷰 답변을 글로 읽고 쓰는 비공식 자체 연습이며 점수를 예측하지 않습니다. 이번에는 조언을 묻는 질문을 다룹니다. ① What advice would you give ...? 처럼 조언을 구하면 첫 문장에서 바로 권합니다: I would recommend + -ing (I would recommend joining a club.) ② 다른 권유 표현: It is a good idea to + 동사원형 / You should + 동사원형 / I would suggest + -ing. ③ There are two reasons. First, ... Second, ... 로 이유를 정리합니다. ④ For example, ... 로 내 경험에서 나온 짧은 예시를 더합니다. ⑤ although 로 단점을 짧게 인정하면 답변이 균형 잡혀 보입니다.",
+    "common_mistake_ko": "I recommend to join a club.(X) → I recommend joining a club. (recommend 뒤에는 to부정사가 아니라 -ing) / I would give you an advice.(X) → some advice (advice 는 셀 수 없는 명사라 an 과 복수형을 쓰지 않습니다.) / 이유 대신 예시만 말하는 실수 → First / Second 로 이유를 먼저 말하고 For example 로 뒷받침합니다. / 질문에 답하지 않고 자기 이야기만 길게 하는 실수"
+   },
+   "vocabulary": [
+    {
+     "word": "recommend",
+     "part_of_speech": "동사",
+     "meaning_ko": "권하다, 추천하다",
+     "example_en": "I would recommend joining a club.",
+     "example_ko": "동아리에 가입하기를 권해요."
+    },
+    {
+     "word": "advice",
+     "part_of_speech": "명사",
+     "meaning_ko": "조언",
+     "example_en": "My advice is to start early.",
+     "example_ko": "제 조언은 일찍 시작하라는 거예요."
+    },
+    {
+     "word": "regularly",
+     "part_of_speech": "부사",
+     "meaning_ko": "정기적으로",
+     "example_en": "The club meets regularly on Fridays.",
+     "example_ko": "그 동아리는 금요일마다 정기적으로 모여요."
+    },
+    {
+     "word": "interest",
+     "part_of_speech": "명사",
+     "meaning_ko": "관심사, 흥미",
+     "example_en": "We share an interest in music.",
+     "example_ko": "우리는 음악에 대한 관심사가 같아요."
+    },
+    {
+     "word": "closest",
+     "part_of_speech": "형용사",
+     "meaning_ko": "가장 친한",
+     "example_en": "She is one of my closest friends.",
+     "example_ko": "그녀는 제 가장 친한 친구 중 한 명이에요."
+    },
+    {
+     "word": "crowded",
+     "part_of_speech": "형용사",
+     "meaning_ko": "붐비는",
+     "example_en": "The welcome event was crowded.",
+     "example_ko": "환영 행사는 붐볐어요."
+    }
+   ],
+   "examples": [
+    {
+     "en": "What advice would you give to a new student?",
+     "ko": "새로 온 학생에게 어떤 조언을 하겠느냐는 질문이에요."
+    },
+    {
+     "en": "I would recommend joining a club in the first two weeks.",
+     "ko": "처음 두 주 안에 동아리에 가입하기를 권해요."
+    },
+    {
+     "en": "It is a good idea to go to the welcome events.",
+     "ko": "환영 행사에 가는 것도 좋은 생각이에요."
+    },
+    {
+     "en": "There are two reasons.",
+     "ko": "이유는 두 가지예요."
+    },
+    {
+     "en": "First, clubs meet regularly, so you see the same people every week.",
+     "ko": "첫째, 동아리는 정기적으로 모여서 매주 같은 사람들을 만나요."
+    },
+    {
+     "en": "Second, you share an interest, so it is easy to start a conversation.",
+     "ko": "둘째, 관심사가 같아서 대화를 시작하기 쉬워요."
+    },
+    {
+     "en": "For example, I joined the hiking club and met three close friends.",
+     "ko": "예를 들어 저는 등산 동아리에 가입해서 친한 친구 세 명을 만났어요."
+    },
+    {
+     "en": "The welcome events can feel crowded, although they are fun.",
+     "ko": "환영 행사는 붐빌 수 있지만 재미있어요."
+    },
+    {
+     "en": "You should ask your classmates for study tips.",
+     "ko": "같은 반 친구들에게 공부 요령을 물어보세요."
+    },
+    {
+     "en": "I would suggest visiting the library in the first week.",
+     "ko": "첫 주에 도서관을 방문해 보기를 권해요."
+    }
+   ],
+   "questions": [
+    {
+     "type": "single_choice",
+     "stem": "인터뷰 답변(글로 읽는 연습): Interviewer: 'What advice would you give to a new student who wants to make friends on campus?' Student: 'I would recommend joining a club in the first two weeks. There are two reasons. First, clubs meet regularly, so you see the same people every week. Second, you share an interest, so it is easy to start a conversation. For example, in my first semester I joined the hiking club, and I met three of my closest friends on the first trip. It is also a good idea to go to the welcome events, although they can feel crowded.' — What is the interviewer asking about?",
+     "choices": [
+      "Advice for making friends on campus",
+      "The student's favorite class",
+      "The cost of joining a club",
+      "How to find a part-time job"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "인터뷰어는 What advice would you give ... make friends on campus? 라고 묻습니다.",
+     "error_tag": "interview-topic",
+     "id": "TOEFL-069-Q1"
+    },
+    {
+     "type": "single_choice",
+     "stem": "인터뷰 답변(글로 읽는 연습): Interviewer: 'What advice would you give to a new student who wants to make friends on campus?' Student: 'I would recommend joining a club in the first two weeks. There are two reasons. First, clubs meet regularly, so you see the same people every week. Second, you share an interest, so it is easy to start a conversation. For example, in my first semester I joined the hiking club, and I met three of my closest friends on the first trip. It is also a good idea to go to the welcome events, although they can feel crowded.' — What does the student recommend first?",
+     "choices": [
+      "Joining a club in the first two weeks",
+      "Studying in the library every night",
+      "Moving to a new dormitory",
+      "Skipping the welcome events"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "I would recommend joining a club in the first two weeks 가 첫 번째 권유입니다.",
+     "error_tag": "interview-main-advice",
+     "id": "TOEFL-069-Q2"
+    },
+    {
+     "type": "single_choice",
+     "stem": "인터뷰 답변(글로 읽는 연습): Interviewer: 'What advice would you give to a new student who wants to make friends on campus?' Student: 'I would recommend joining a club in the first two weeks. There are two reasons. First, clubs meet regularly, so you see the same people every week. Second, you share an interest, so it is easy to start a conversation. For example, in my first semester I joined the hiking club, and I met three of my closest friends on the first trip. It is also a good idea to go to the welcome events, although they can feel crowded.' — According to the student, why does a club help students meet people?",
+     "choices": [
+      "Clubs meet regularly, so students see the same people every week.",
+      "Clubs give students free meals.",
+      "Clubs are required for all new students.",
+      "Clubs are quiet and have only two members."
+     ],
+     "answer_index": 0,
+     "explanation_ko": "First 뒤의 이유: clubs meet regularly, so you see the same people every week.",
+     "error_tag": "interview-reason",
+     "id": "TOEFL-069-Q3"
+    },
+    {
+     "type": "single_choice",
+     "stem": "인터뷰 답변(글로 읽는 연습): Interviewer: 'What advice would you give to a new student who wants to make friends on campus?' Student: 'I would recommend joining a club in the first two weeks. There are two reasons. First, clubs meet regularly, so you see the same people every week. Second, you share an interest, so it is easy to start a conversation. For example, in my first semester I joined the hiking club, and I met three of my closest friends on the first trip. It is also a good idea to go to the welcome events, although they can feel crowded.' — Why does the student mention the hiking club trip?",
+     "choices": [
+      "To give an example of making close friends through a club",
+      "To complain that the trip was crowded",
+      "To add a third reason for joining",
+      "To say the club costs too much"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "For example 뒤의 이야기는 동아리에서 친한 친구를 사귄 구체적인 예시입니다. 붐빈다는 말은 환영 행사에 대한 설명입니다.",
+     "error_tag": "interview-example",
+     "id": "TOEFL-069-Q4"
+    },
+    {
+     "type": "typing",
+     "stem": "인터뷰 답변(글로 읽는 연습): Interviewer: 'What advice would you give to a new student who wants to make friends on campus?' Student: 'I would recommend joining a club in the first two weeks. There are two reasons. First, clubs meet regularly, so you see the same people every week. Second, you share an interest, so it is easy to start a conversation. For example, in my first semester I joined the hiking club, and I met three of my closest friends on the first trip. It is also a good idea to go to the welcome events, although they can feel crowded.' — 학생이 이유를 몇 가지 말하나요? 영어 한 단어로 쓰세요.",
+     "answer_text": "two",
+     "accepted_answers": [
+      "two",
+      "2"
+     ],
+     "explanation_ko": "There are two reasons. 라고 말하고 First, Second 로 이유 두 가지를 말합니다.",
+     "error_tag": "reason-count-typing",
+     "id": "TOEFL-069-Q5"
+    },
+    {
+     "type": "typing",
+     "stem": "인터뷰 답변(글로 읽는 연습): Interviewer: 'What advice would you give to a new student who wants to make friends on campus?' Student: 'I would recommend joining a club in the first two weeks. There are two reasons. First, clubs meet regularly, so you see the same people every week. Second, you share an interest, so it is easy to start a conversation. For example, in my first semester I joined the hiking club, and I met three of my closest friends on the first trip. It is also a good idea to go to the welcome events, although they can feel crowded.' — 학생이 가입한 동아리는 무엇인가요? 영어 두 단어로 쓰세요.",
+     "answer_text": "hiking club",
+     "accepted_answers": [
+      "hiking club",
+      "the hiking club"
+     ],
+     "explanation_ko": "I joined the hiking club 이라고 말합니다.",
+     "error_tag": "club-name-typing",
+     "id": "TOEFL-069-Q6"
+    }
+   ],
+   "output_task": {
+    "prompt_ko": "새 학생에게 주는 조언을 I would recommend -ing 로 시작해 이유 한 가지를 because 로 붙여 영어로 써 보세요.",
+    "example_answer_en": "I would recommend visiting the library in the first week because it is quiet and has many study spaces.",
+    "note_ko": "예시 정답만 가능한 것은 아닙니다."
+   },
+   "publish_date": "2026-12-31",
+   "estimated_minutes": 15,
+   "content_kind": "original_practice",
+   "review_status": "draft",
+   "revision": {
+    "version": 1,
+    "last_revised": "2026-12-31"
+   }
   }
  ]
 }
