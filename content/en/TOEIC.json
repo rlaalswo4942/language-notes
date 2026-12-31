@@ -13530,6 +13530,210 @@
     "version": 1,
     "last_revised": "2026-12-31"
    }
+  },
+  {
+   "id": "TOEIC-070",
+   "level": "TOEIC",
+   "track": "toeic",
+   "day": 70,
+   "title_ko": "10주 복습: TOEIC Part 5 접속부사·목적 표현·동사 + 전치사·과거분사 + 전치사 + Part 7 초대장·출장 일정표",
+   "objective_ko": "TOEIC 64~69일차(접속부사, 목적 표현, 초대장, 출장 일정표, 동사 + 전치사 짝, 과거분사 + 전치사 짝)를 섞어 다시 확인한다.",
+   "reference_sources": [
+    {
+     "url": "https://www.ets.org/toeic/about/listening-reading.html",
+     "publisher": "ETS",
+     "supports": "공식 시험 형식",
+     "checked_at": "2027-01-01"
+    }
+   ],
+   "grammar": {
+    "explanation_ko": "이번 주에 배운 여섯 가지를 복습합니다(자체 제작 연습이며 ETS 공식 문항이 아닙니다). ① 접속부사: however 는 대조, therefore 는 결과, moreover 는 추가, otherwise 는 ‘그렇지 않으면’입니다. 접속사가 아니므로 마침표 뒤에 쓰고 콤마를 붙입니다(TOEIC-064). ② 목적 표현: in order to / so as to + 동사원형, so that + 주어 + 동사, for + 명사 또는 -ing 를 빈칸 뒤의 모양으로 구별합니다(TOEIC-065). ③ 초대장은 목적 → 일시·장소 → 참석 조건 → 회신 방법과 기한(RSVP by ...) 순서로 읽고, 회신 마감일과 행사일을 혼동하지 않습니다(TOEIC-066). ④ 출장 일정표는 날짜 구획과 시각, 동사(depart, arrive, check in), 맨 아래 Note 를 확인합니다(TOEIC-067). ⑤ 동사 + 전치사 짝: participate in, refer to, apply for, depend on, consist of, benefit from (TOEIC-068). ⑥ 과거분사 + 전치사 짝: be equipped with, be located in, be scheduled for, be known for, be satisfied with, be attached to (TOEIC-069). 점수 예측과는 무관합니다.",
+    "common_mistake_ko": "The room is free on Monday. Therefore, it is booked on Tuesday.(X) → However, (앞과 반대되는 내용) / We hired two assistants so that finish the project.(X) → in order to finish (so that 뒤에는 주어 + 동사) / She participated the workshop.(X) → participated in the workshop / The invoice is attached with this e-mail.(X) → attached to this e-mail / RSVP 기한(March 7)을 행사일(March 14)로 착각하는 실수"
+   },
+   "vocabulary": [
+    {
+     "word": "otherwise",
+     "part_of_speech": "접속부사",
+     "meaning_ko": "그렇지 않으면",
+     "example_en": "Please bring your ID. Otherwise, you cannot enter.",
+     "example_ko": "신분증을 가져오세요. 그렇지 않으면 입장할 수 없어요."
+    },
+    {
+     "word": "inspect",
+     "part_of_speech": "동사",
+     "meaning_ko": "점검하다",
+     "example_en": "Technicians inspect the machines every month.",
+     "example_ko": "기술자들이 매달 기계를 점검해요."
+    },
+    {
+     "word": "RSVP",
+     "part_of_speech": "명사·동사",
+     "meaning_ko": "참석 여부 회신(을 요청함)",
+     "example_en": "Please RSVP by March 7.",
+     "example_ko": "3월 7일까지 참석 여부를 알려 주세요."
+    },
+    {
+     "word": "itinerary",
+     "part_of_speech": "명사",
+     "meaning_ko": "여행·출장 일정표",
+     "example_en": "The itinerary shows a meeting on Tuesday morning.",
+     "example_ko": "일정표에는 화요일 아침에 회의가 있다고 나와 있어요."
+    },
+    {
+     "word": "depend",
+     "part_of_speech": "동사",
+     "meaning_ko": "달려 있다",
+     "example_en": "The schedule depends on the weather.",
+     "example_ko": "일정은 날씨에 달려 있어요."
+    },
+    {
+     "word": "attach",
+     "part_of_speech": "동사",
+     "meaning_ko": "첨부하다",
+     "example_en": "Please see the attached invoice.",
+     "example_ko": "첨부된 청구서를 확인해 주세요."
+    }
+   ],
+   "examples": [
+    {
+     "en": "The room is free on Monday. However, it is booked on Tuesday.",
+     "ko": "그 방은 월요일에는 비어 있어요. 하지만 화요일에는 예약되어 있어요."
+    },
+    {
+     "en": "The shipment was delayed. Therefore, customers will receive a discount.",
+     "ko": "배송이 지연되었어요. 따라서 고객들은 할인을 받게 돼요."
+    },
+    {
+     "en": "The software is easy to install. Moreover, it runs faster than the old version.",
+     "ko": "그 소프트웨어는 설치하기 쉬워요. 게다가 이전 버전보다 빨리 작동해요."
+    },
+    {
+     "en": "We hired two assistants in order to finish the project on time.",
+     "ko": "우리는 프로젝트를 제때 끝내기 위해 보조 직원 두 명을 고용했어요."
+    },
+    {
+     "en": "Please keep your receipt so that we can process your refund.",
+     "ko": "환불을 처리할 수 있도록 영수증을 보관해 주세요."
+    },
+    {
+     "en": "You are invited to our open house. Please RSVP by March 7.",
+     "ko": "저희 오픈 하우스에 초대합니다. 3월 7일까지 참석 여부를 알려 주세요."
+    },
+    {
+     "en": "The bus departs at 8:15 A.M. and arrives in Busan at noon.",
+     "ko": "버스는 오전 8시 15분에 출발해서 정오에 부산에 도착해요."
+    },
+    {
+     "en": "Employees are encouraged to participate in the safety workshop.",
+     "ko": "직원들은 안전 워크숍에 참여하도록 권장돼요."
+    },
+    {
+     "en": "The final schedule depends on the weather.",
+     "ko": "최종 일정은 날씨에 달려 있어요."
+    },
+    {
+     "en": "The meeting room is equipped with a projector and a screen.",
+     "ko": "회의실에는 프로젝터와 스크린이 갖춰져 있어요."
+    },
+    {
+     "en": "The invoice is attached to this e-mail.",
+     "ko": "청구서는 이 이메일에 첨부되어 있어요."
+    }
+   ],
+   "questions": [
+    {
+     "type": "single_choice",
+     "stem": "The conference room is free on Monday. ___, it is already booked on Tuesday.",
+     "choices": [
+      "However",
+      "Therefore",
+      "Moreover",
+      "Otherwise"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "월요일은 비어 있지만 화요일은 예약되어 있어 앞뒤가 반대되는 내용이므로 however 입니다. therefore 는 결과, moreover 는 추가, otherwise 는 ‘그렇지 않으면’입니다.",
+     "error_tag": "connector-however",
+     "id": "TOEIC-070-Q1"
+    },
+    {
+     "type": "single_choice",
+     "stem": "The company hired two assistants ___ finish the project on time.",
+     "choices": [
+      "in order to",
+      "so that",
+      "for",
+      "because"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "빈칸 뒤가 동사원형(finish)이므로 in order to 입니다. so that 뒤에는 주어 + 동사, for 뒤에는 명사나 -ing, because 뒤에는 절이 옵니다.",
+     "error_tag": "purpose-in-order-to",
+     "id": "TOEIC-070-Q2"
+    },
+    {
+     "type": "single_choice",
+     "stem": "All employees are encouraged to participate ___ the safety workshop.",
+     "choices": [
+      "in",
+      "to",
+      "at",
+      "for"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "participate 는 participate in 으로 짝을 이룹니다.",
+     "error_tag": "participate-in",
+     "id": "TOEIC-070-Q3"
+    },
+    {
+     "type": "single_choice",
+     "stem": "You are invited to the Harbor Tech Open House.\nDate: Friday, March 14\nDoors open: 5:30 P.M. / Program begins: 6:00 P.M.\nPlace: Harbor Tech Building, Room 2B\nPlease RSVP by March 7 at events@harbortech.example or call extension 214.\n\nBy when should guests reply?",
+     "choices": [
+      "March 7",
+      "March 14",
+      "March 5",
+      "March 21"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "RSVP by March 7 에서 회신 기한이 3월 7일임을 알 수 있습니다. March 14 는 행사일입니다.",
+     "error_tag": "detail-rsvp-deadline",
+     "id": "TOEIC-070-Q4"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 알맞은 한 단어를 쓰세요: The invoice is attached ___ this e-mail.",
+     "answer_text": "to",
+     "accepted_answers": [
+      "to"
+     ],
+     "explanation_ko": "‘~에 첨부되어 있다’는 be attached to 입니다.",
+     "error_tag": "attached-to",
+     "id": "TOEIC-070-Q5"
+    },
+    {
+     "type": "typing",
+     "stem": "ITINERARY — Ms. Park's Trip to Osaka\nMonday, June 2: Depart Seoul 8:00 A.M. / Arrive Osaka 9:45 A.M. / Hotel check-in 3:00 P.M.\nTuesday, June 3: Client meeting 10:00 A.M.\nWednesday, June 4: Factory visit 1:00 P.M.\nThursday, June 5: Hotel check-out 11:00 A.M. / Depart Osaka 4:30 P.M.\n\nHow many nights will Ms. Park stay at the hotel? Write the number only.",
+     "answer_text": "3",
+     "accepted_answers": [
+      "3",
+      "three"
+     ],
+     "explanation_ko": "6월 2일(월)에 체크인해서 6월 5일(목)에 체크아웃하므로 월·화·수 밤, 모두 3박입니다.",
+     "error_tag": "detail-itinerary-nights",
+     "id": "TOEIC-070-Q6"
+    }
+   ],
+   "output_task": {
+    "prompt_ko": "however 또는 depend on 을 사용해 사무실 공지에 어울리는 영어 문장 하나를 써 보세요.",
+    "example_answer_en": "The meeting room is available on Monday. However, it is booked on Tuesday.",
+    "note_ko": "예시 정답만 가능한 것은 아닙니다."
+   },
+   "publish_date": "2027-01-01",
+   "estimated_minutes": 15,
+   "content_kind": "original_practice",
+   "review_status": "draft",
+   "revision": {
+    "version": 1,
+    "last_revised": "2027-01-01"
+   }
   }
  ]
 }

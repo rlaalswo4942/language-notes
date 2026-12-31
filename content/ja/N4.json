@@ -16588,6 +16588,236 @@
    "content_status": "draft",
    "schema_validation": "passed",
    "editor_note_ko": "AI 초안: 자동 형식 검사만 통과, 언어 교육자 검수 전. 단계 구분은 사이트 자체 기준이며 JLPT 공식 목록이 아님."
+  },
+  {
+   "id": "JP-N4-76",
+   "day_index": 76,
+   "week_index": 11,
+   "level": "N4",
+   "unit_id": "N4-W11",
+   "lesson_type": "practice",
+   "title_ko": "적용: 오사카로 전근 가는 야마다 씨 이야기 읽기",
+   "objective_ko": "11주차에 배운 문형(〜ことに なりました・〜なら・〜か どうか・疑問詞 + 〜か・〜て いく/くる・使役形)이 들어 있는 오사카 전근 이야기를 읽고 내용을 확인한다.",
+   "estimated_minutes": 15,
+   "prerequisite_lesson_ids": [
+    "JP-N4-75"
+   ],
+   "explanation_ko": "이번 주에 배운 〜ことに なりました(정해진 결과)・〜なら(상대의 말을 받아 조언하기)・〜か どうか(~인지 어떤지)・〜て きました(변화의 흐름)・使役形(〜させる·〜させて ください)를 오사카로 전근 가는 야마다 씨 이야기에서 복습합니다. 〜ことに なりました 는 회사 등 다른 쪽에서 정해진 결과를 전하고, 〜なら 는 상대가 말한 일을 받아 ‘~라면’이라고 조언합니다. 〜か どうか 는 ‘~인지 어떤지’이고, 何時{なんじ}・どこ 같은 의문사가 있으면 どうか 를 붙이지 않습니다. 〜て きました 는 지금까지 변해 온 흐름을 나타냅니다. 使役形{しえきけい}는 시키기와 허락하기에 쓰이며, 자동사는 사람에 を, 타동사는 사람에 に 를 씁니다.",
+   "usage_notes": [
+    "〜ことに なりました: ~하게 되었어요 (정해진 결과)",
+    "〜なら: ~라면 (상대의 말을 받아 조언)",
+    "〜か どうか: ~인지 어떤지 / 疑問詞{ぎもんし} + 〜か: 의문사가 있으면 どうか 불필요",
+    "〜て きました: 지금까지의 변화 / 買{か}って 来{き}ます: 사 오다",
+    "使役形{しえきけい}: 1그룹 あ단 + せる / 2그룹 る → させる / 〜させて ください: ~하게 해 주세요"
+   ],
+   "common_mistakes": [
+    "来月{らいげつ} 働{はたら}く ことを なりました(X) → 働{はたら}く ことに なりました(O) — 조사는 に",
+    "店{みせ}が どこに あるか どうか 調{しら}べました(X) → どこに あるか 調{しら}べました(O) — 의문사가 있으면 どうか 를 붙이지 않는다",
+    "帰{かえ}るさせて ください(X) → 帰{かえ}らせて ください(O) — 1그룹은 어미를 あ단으로 바꾼 뒤 せる"
+   ],
+   "new_items": [
+    {
+     "kind": "word",
+     "text": "働{はたら}く",
+     "reading_kana": "はたらく",
+     "reading_romanized": "hataraku",
+     "meaning_ko": "일하다",
+     "part_of_speech": "동사",
+     "id": "w-JP-N4-76-01"
+    },
+    {
+     "kind": "word",
+     "text": "お好{この}み焼{や}き",
+     "reading_kana": "おこのみやき",
+     "reading_romanized": "okonomiyaki",
+     "meaning_ko": "오코노미야키(일본식 철판 요리)",
+     "part_of_speech": "명사",
+     "id": "w-JP-N4-76-02"
+    },
+    {
+     "kind": "word",
+     "text": "荷物{にもつ}",
+     "reading_kana": "にもつ",
+     "reading_romanized": "nimotsu",
+     "meaning_ko": "짐",
+     "part_of_speech": "명사",
+     "id": "w-JP-N4-76-03"
+    },
+    {
+     "kind": "word",
+     "text": "最近{さいきん}",
+     "reading_kana": "さいきん",
+     "reading_romanized": "saikin",
+     "meaning_ko": "최근",
+     "part_of_speech": "명사・부사",
+     "id": "w-JP-N4-76-04"
+    },
+    {
+     "kind": "word",
+     "text": "調{しら}べる",
+     "reading_kana": "しらべる",
+     "reading_romanized": "shiraberu",
+     "meaning_ko": "조사하다, 알아보다",
+     "part_of_speech": "동사",
+     "id": "w-JP-N4-76-05"
+    },
+    {
+     "kind": "word",
+     "text": "引{ひ}っ越{こ}し",
+     "reading_kana": "ひっこし",
+     "reading_romanized": "hikkoshi",
+     "meaning_ko": "이사",
+     "part_of_speech": "명사",
+     "id": "w-JP-N4-76-06"
+    }
+   ],
+   "examples": [
+    {
+     "japanese": "山田{やまだ}さんは 来月{らいげつ}から 大阪{おおさか}の 店{みせ}で 働{はたら}く ことに なりました。",
+     "meaning_ko": "야마다 씨는 다음 달부터 오사카의 가게에서 일하게 되었어요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "「大阪{おおさか}へ 行{い}くなら、お好{この}み焼{や}きを 食{た}べた ほうが いいですよ。」と 友達{ともだち}が 言{い}いました。",
+     "meaning_ko": "“오사카에 간다면 오코노미야키를 먹는 게 좋아요.”라고 친구가 말했어요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "山田{やまだ}さんは 新{あたら}しい 店{みせ}が どこに あるか、調{しら}べました。",
+     "meaning_ko": "야마다 씨는 새 가게가 어디에 있는지 알아봤어요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "店{みせ}が 駅{えき}から 近{ちか}いか どうか、まだ 分{わ}かりません。",
+     "meaning_ko": "가게가 역에서 가까운지 어떤지 아직 모르겠어요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "最近{さいきん}、朝{あさ}は 寒{さむ}く なって きました。",
+     "meaning_ko": "최근 아침은 점점 추워졌어요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "引{ひ}っ越{こ}しの 日{ひ}に、友達{ともだち}が 荷物{にもつ}を 運{はこ}んで 来{き}ました。",
+     "meaning_ko": "이사하는 날 친구가 짐을 옮겨 왔어요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "「コンビニで お茶{ちゃ}を 買{か}って 来{き}ます。」と 友達{ともだち}が 言{い}いました。",
+     "meaning_ko": "“편의점에서 차를 사 올게요.”라고 친구가 말했어요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "電話{でんわ}を しなかったので、山田{やまだ}さんは 母{はは}を 心配{しんぱい}させました。",
+     "meaning_ko": "전화를 하지 않아서 야마다 씨는 어머니를 걱정시켰어요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "「今日{きょう}は 早{はや}く 帰{かえ}らせて ください。」と 山田{やまだ}さんは 部長{ぶちょう}に 言{い}いました。",
+     "meaning_ko": "“오늘은 일찍 돌아가게 해 주세요.”라고 야마다 씨는 부장에게 말했어요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "部長{ぶちょう}は 山田{やまだ}さんを 早{はや}く 帰{かえ}らせました。",
+     "meaning_ko": "부장은 야마다 씨를 일찍 돌아가게 했어요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "引{ひ}っ越{こ}しが 終{お}わるか どうか、山田{やまだ}さんは 心配{しんぱい}して います。",
+     "meaning_ko": "이사가 끝날지 어떨지 야마다 씨는 걱정하고 있어요.",
+     "explanation_ko": ""
+    }
+   ],
+   "exercises": [
+    {
+     "type": "single_choice",
+     "prompt_ko": "「来月{らいげつ}から 大阪{おおさか}で 働{はたら}く（　）なりました。」 (일하게 되었어요) ( )에 알맞은 것은?",
+     "options": [
+      "ことに",
+      "ことを",
+      "ことが",
+      "ことで"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "회사 등에서 정해진 결과를 전할 때는 〜ことに なりました 입니다. 조사는 に 를 씁니다.",
+     "id": "JP-N4-76-Q1"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「大阪{おおさか}へ 行{い}く（　）、お好{この}み焼{や}きを 食{た}べた ほうが いいですよ。」 (간다면) ( )에 알맞은 것은?",
+     "options": [
+      "なら",
+      "のに",
+      "ても",
+      "ながら"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "상대의 이야기를 받아 조언할 때는 辞書形 + なら 입니다. 뒤의 〜ほうが いいですよ 는 조언입니다.",
+     "id": "JP-N4-76-Q2"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「店{みせ}が 駅{えき}から 近{ちか}いか（　）、分{わ}かりません。」 (가까운지 어떤지) ( )에 알맞은 것은?",
+     "options": [
+      "どうか",
+      "ですか",
+      "だか",
+      "なら"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "‘~인지 어떤지’는 普通形 + か どうか 입니다. 近いか どうか 分かりません.",
+     "id": "JP-N4-76-Q3"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「今日{きょう}は 早{はや}く 帰{かえ}（　）ください。」 (돌아가게 해 주세요) ( )에 알맞은 것은?",
+     "options": [
+      "らせて",
+      "らさせて",
+      "って",
+      "りせて"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "帰る 는 1그룹 동사이므로 ない형 어미를 あ단으로 바꿔 せる: 帰らせる → 帰らせて ください. 帰らさせて 는 맞지 않습니다.",
+     "id": "JP-N4-76-Q4"
+    },
+    {
+     "type": "typing",
+     "prompt_ko": "「荷物{にもつ}」를 로마자로 입력하세요.",
+     "answer_text": "nimotsu",
+     "accepted_answers": [
+      "nimotsu",
+      "nimotu"
+     ],
+     "explanation_ko": "荷物 → にもつ(nimotsu), ‘짐’입니다.",
+     "id": "JP-N4-76-Q5"
+    },
+    {
+     "type": "typing",
+     "prompt_ko": "「最近{さいきん}」을 로마자로 입력하세요.",
+     "answer_text": "saikin",
+     "accepted_answers": [
+      "saikin",
+      "saikinn"
+     ],
+     "explanation_ko": "最近 → さいきん(saikin), ‘최근’입니다. 끝의 ん 을 nn 으로 쓴 입력도 인정합니다.",
+     "id": "JP-N4-76-Q6"
+    }
+   ],
+   "review_offsets_days": [
+    1,
+    3,
+    7,
+    14,
+    30
+   ],
+   "source_refs": [
+    "JF_IRODORI",
+    "JLPT_LEVELS"
+   ],
+   "content_status": "draft",
+   "schema_validation": "passed",
+   "editor_note_ko": "AI 초안: 자동 형식 검사만 통과, 언어 교육자 검수 전. 단계 구분은 사이트 자체 기준이며 JLPT 공식 목록이 아님."
   }
  ]
 }

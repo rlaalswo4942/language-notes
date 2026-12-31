@@ -13507,6 +13507,210 @@
     "version": 1,
     "last_revised": "2026-12-31"
    }
+  },
+  {
+   "id": "TOEFL-070",
+   "level": "TOEFL",
+   "track": "toefl",
+   "day": 70,
+   "title_ko": "TOEFL 2026 10주 복습: 상담 대화·학술 지문·문자 메시지·이메일 쓰기·공지·인터뷰",
+   "objective_ko": "TOEFL 64~69일차(Listen to a Conversation, Read an Academic Passage, Read in Daily Life, Write an Email, Listen to an Announcement, Take an Interview)를 섞어 다시 확인한다.",
+   "reference_sources": [
+    {
+     "url": "https://www.ets.org/content/ets-org/language-master/ko/home/toefl/test-takers/ibt/about/content.html",
+     "publisher": "ETS",
+     "supports": "2026 형식 유형명",
+     "checked_at": "2027-01-01"
+    }
+   ],
+   "grammar": {
+    "explanation_ko": "이번 주에 배운 여섯 가지를 복습합니다(2026-01-21 이후 TOEFL iBT 유형명을 쓴 비공식 자체 연습이며 점수를 예측하지 않습니다). ① 상담 대화: One option is ... The other is ... 로 선택지가 나오고, 마지막에 학생이 한 말(I'll go with ...)이 결정입니다(TOEFL-064). ② 학술 지문: 요지는 한 문장으로 말해 보고, by contrast / however 앞뒤에는 서로 다른 두 대상이 나옵니다(TOEFL-065). ③ 문자 메시지: 줄 맨 앞의 이름으로 말한 사람을 나누고, instead 가 나오면 바뀐 계획을 구별합니다(TOEFL-066). ④ 이메일 쓰기: 교수에게는 Dear Professor ..., 로 시작해 I was wondering if I could ... 처럼 공손하게 부탁하고 Sincerely, 로 마칩니다(TOEFL-067). ⑤ 공지: instead of 앞이 새 장소이고, every twenty minutes 는 20분마다이며, 막차는 시각과 출발 장소를 함께 확인합니다(TOEFL-068). ⑥ 인터뷰: 조언을 구하면 첫 문장에서 I would recommend + -ing 로 바로 권하고 이유와 예시를 더합니다(TOEFL-069).",
+    "common_mistake_ko": "대화에서 먼저 나온 선택지를 결정으로 읽는다 → 마지막에 학생이 한 말을 확인합니다. / instead of 뒤의 값을 새 값으로 읽는다 → instead of 앞이 새 값입니다. / 교수에게 Give me two more days. 처럼 명령문으로 쓴다 → I was wondering if I could have two more days. / I would recommend to join.(X) → I would recommend joining. / 지문에 없는 내용을 그럴듯하다는 이유로 고른다."
+   },
+   "vocabulary": [
+    {
+     "word": "option",
+     "part_of_speech": "명사",
+     "meaning_ko": "선택지",
+     "example_en": "You have two options for the project.",
+     "example_ko": "프로젝트에는 두 가지 선택지가 있어요."
+    },
+    {
+     "word": "extend",
+     "part_of_speech": "동사",
+     "meaning_ko": "연장하다",
+     "example_en": "The library will extend its hours this week.",
+     "example_ko": "도서관은 이번 주에 운영 시간을 연장할 거예요."
+    },
+    {
+     "word": "reschedule",
+     "part_of_speech": "동사",
+     "meaning_ko": "일정을 다시 잡다",
+     "example_en": "Can we reschedule the meeting for Thursday?",
+     "example_ko": "회의를 목요일로 다시 잡을 수 있을까요?"
+    },
+    {
+     "word": "regarding",
+     "part_of_speech": "전치사",
+     "meaning_ko": "~에 관해",
+     "example_en": "I am writing regarding the homework.",
+     "example_ko": "숙제에 관해 이메일을 씁니다."
+    },
+    {
+     "word": "interval",
+     "part_of_speech": "명사",
+     "meaning_ko": "간격",
+     "example_en": "The buses run at ten-minute intervals.",
+     "example_ko": "버스는 10분 간격으로 운행해요."
+    },
+    {
+     "word": "recommend",
+     "part_of_speech": "동사",
+     "meaning_ko": "권하다",
+     "example_en": "I would recommend joining a club.",
+     "example_ko": "동아리에 가입하기를 권해요."
+    }
+   ],
+   "examples": [
+    {
+     "en": "One option is to submit an outline. The other is to ask for an extension.",
+     "ko": "한 가지 선택지는 개요를 내는 거예요. 다른 하나는 연장을 요청하는 거예요."
+    },
+    {
+     "en": "A short outline won't work for me, so I'll ask for the extension.",
+     "ko": "짧은 개요는 저에게 맞지 않아서 연장을 요청할게요."
+    },
+    {
+     "en": "Rooftop gardens help bees. By contrast, empty roofs give them no food.",
+     "ko": "옥상 정원은 벌에게 도움이 돼요. 반대로 빈 옥상은 먹이를 주지 못해요."
+    },
+    {
+     "en": "Can we start at 4:00 instead of 3:30?",
+     "ko": "3시 30분 대신 4시에 시작할 수 있을까요?"
+    },
+    {
+     "en": "Should I bring the handout? — Yes, please.",
+     "ko": "유인물을 가져갈까요? — 네, 그래 주세요."
+    },
+    {
+     "en": "Dear Professor Moore, I am writing regarding the essay deadline.",
+     "ko": "무어 교수님께, 에세이 마감에 관해 메일을 씁니다."
+    },
+    {
+     "en": "I was wondering if I could have two more days.",
+     "ko": "이틀 더 주실 수 있을까 해서요."
+    },
+    {
+     "en": "Thank you for your time. Sincerely, Mina Lee",
+     "ko": "시간 내 주셔서 감사합니다. 이미나 드림"
+    },
+    {
+     "en": "The shuttle will stop at the library instead of the main gate.",
+     "ko": "셔틀은 정문 대신 도서관에 정차해요."
+    },
+    {
+     "en": "Buses run every twenty minutes, and the last bus leaves at ten thirty.",
+     "ko": "버스는 20분마다 다니고 막차는 10시 30분에 떠나요."
+    },
+    {
+     "en": "I would recommend joining a club in your first week.",
+     "ko": "첫 주에 동아리에 가입하기를 권해요."
+    }
+   ],
+   "questions": [
+    {
+     "type": "single_choice",
+     "stem": "상담 대화(글로 읽는 연습): Professor: 'You have two options. You can submit a short outline on Friday, or you can ask for a three-day extension and submit the full draft on Monday.' Student: 'A short outline won't work for me because my lab report is due on Friday, too. I'll ask for the extension.' 학생은 무엇을 하기로 했나요?",
+     "choices": [
+      "연장을 요청한다",
+      "짧은 개요를 낸다",
+      "초안을 내지 않는다",
+      "실험 보고서 마감을 바꾼다"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "학생은 마지막에 I'll ask for the extension 이라고 말했습니다. 개요는 won't work for me 로 거절했고, 나머지는 대화에 없습니다.",
+     "error_tag": "conversation-decision",
+     "id": "TOEFL-070-Q1"
+    },
+    {
+     "type": "single_choice",
+     "stem": "문자 메시지: Mina: 'Can we start the study group at 4:00 instead of 3:30?' / Jun: 'Sure. I'll book room B for one hour.' 스터디 그룹은 몇 시에 시작하나요?",
+     "choices": [
+      "4시",
+      "3시 30분",
+      "5시",
+      "4시 30분"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "instead of 앞의 4:00 이 새 시작 시각입니다. 3:30 은 바뀌기 전 시각입니다.",
+     "error_tag": "text-change",
+     "id": "TOEFL-070-Q2"
+    },
+    {
+     "type": "single_choice",
+     "stem": "교수에게 마감 연장을 부탁하는 이메일에서 가장 알맞은 문장은?",
+     "choices": [
+      "Dear Professor Moore, I was wondering if I could have two more days for the essay.",
+      "Hey Prof, give me two more days for the essay.",
+      "Hi!!! I gonna need two more days lol.",
+      "Professor, you must give me more time."
+     ],
+     "answer_index": 0,
+     "explanation_ko": "교수에게는 Dear Professor ..., 로 시작해 I was wondering if I could ... 처럼 공손하게 부탁합니다. 나머지는 명령문이거나 구어체입니다.",
+     "error_tag": "email-register",
+     "id": "TOEFL-070-Q3"
+    },
+    {
+     "type": "single_choice",
+     "stem": "인터뷰 질문: 'What advice would you give a new student?' 첫 문장으로 질문에 가장 바로 답하는 것은?",
+     "choices": [
+      "I would recommend joining a club in the first week.",
+      "I like new students very much.",
+      "My school is near a big station.",
+      "Last year, it rained a lot."
+     ],
+     "answer_index": 0,
+     "explanation_ko": "조언을 구하는 질문이므로 첫 문장에서 I would recommend + -ing 로 바로 권합니다. 나머지는 질문과 이어지지 않습니다.",
+     "error_tag": "interview-advice",
+     "id": "TOEFL-070-Q4"
+    },
+    {
+     "type": "typing",
+     "stem": "공지: 'Because of construction, the campus shuttle will stop at the library instead of the main gate from Monday. Buses run every twenty minutes, and the last bus leaves the library at ten thirty p.m.' 버스 사이의 간격은 몇 분인가요? 숫자만 쓰세요.",
+     "answer_text": "20",
+     "accepted_answers": [
+      "20",
+      "twenty"
+     ],
+     "explanation_ko": "every twenty minutes 는 20분마다라는 뜻입니다. 10:30 은 막차 시각입니다.",
+     "error_tag": "announcement-interval",
+     "id": "TOEFL-070-Q5"
+    },
+    {
+     "type": "typing",
+     "stem": "괄호 안의 동사를 알맞은 형태로 쓰세요: I would recommend ___ a club. (join)",
+     "answer_text": "joining",
+     "accepted_answers": [
+      "joining"
+     ],
+     "explanation_ko": "recommend 뒤에는 -ing 를 씁니다: I would recommend joining a club.",
+     "error_tag": "recommend-ing",
+     "id": "TOEFL-070-Q6"
+    }
+   ],
+   "output_task": {
+    "prompt_ko": "I would recommend 로 시작해 새 학생에게 주는 조언을 영어로 한두 문장 써 보세요.",
+    "example_answer_en": "I would recommend joining a club in your first week. For example, I made two friends in the chess club.",
+    "note_ko": "예시 정답만 가능한 것은 아닙니다."
+   },
+   "publish_date": "2027-01-01",
+   "estimated_minutes": 15,
+   "content_kind": "original_practice",
+   "review_status": "draft",
+   "revision": {
+    "version": 1,
+    "last_revised": "2027-01-01"
+   }
   }
  ]
 }

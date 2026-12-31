@@ -13587,6 +13587,209 @@
     "version": 1,
     "last_revised": "2026-12-31"
    }
+  },
+  {
+   "id": "B1-071",
+   "level": "B1",
+   "track": "general",
+   "day": 71,
+   "title_ko": "동사 뒤의 -ing 와 to부정사 2: avoid / finish / keep / suggest + -ing, decide / hope / manage / promise + to",
+   "objective_ko": "동사에 따라 뒤에 -ing 가 오는지 to부정사가 오는지를 구별해 문장을 만든다.",
+   "reference_sources": [
+    {
+     "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2",
+     "publisher": "British Council",
+     "supports": "문법 학습 주제",
+     "checked_at": "2027-01-01"
+    }
+   ],
+   "grammar": {
+    "explanation_ko": "동사 뒤에 다른 동사가 올 때의 모양은 앞 동사가 정합니다. ① -ing 가 오는 동사: avoid(피하다), finish(끝내다), keep(계속하다), suggest(제안하다), consider(고려하다), practise(연습하다), mind(꺼리다), enjoy: She avoids eating sweets. / We finished painting the room. / He keeps asking questions. / I suggest taking a taxi. ② to부정사가 오는 동사: decide(결정하다), hope(바라다), manage(해내다), promise(약속하다), refuse(거절하다), agree(동의하다), plan(계획하다), want: We decided to stay home. / I hope to see you soon. / She managed to open the door. / He promised to call me. ③ to부정사를 부정할 때는 to 앞에 not 을 둡니다: We decided not to go. (가지 않기로 결정했어요.) ④ 암기 요령: 하고 있는 일·실제로 하는 행동을 가리키면 -ing(finish, keep, avoid)가, 앞으로 할 일·목표·약속을 가리키면 to부정사(decide, hope, plan, promise)가 많습니다. 처음에는 동사와 함께 통째로 외우세요.",
+    "common_mistake_ko": "She avoids to eat sweets.(X) → She avoids eating sweets. / We finished to paint the room.(X) → We finished painting the room. / He suggested to take a taxi.(X) → He suggested taking a taxi. / We decided going home.(X) → We decided to go home. / I hope seeing you soon.(X) → I hope to see you soon. / She promised calling me.(X) → She promised to call me."
+   },
+   "vocabulary": [
+    {
+     "word": "avoid",
+     "part_of_speech": "동사",
+     "meaning_ko": "피하다",
+     "example_en": "He avoids driving at night.",
+     "example_ko": "그는 밤에 운전하는 것을 피해요."
+    },
+    {
+     "word": "suggest",
+     "part_of_speech": "동사",
+     "meaning_ko": "제안하다",
+     "example_en": "I suggest taking the early train.",
+     "example_ko": "이른 기차를 타는 것을 제안해요."
+    },
+    {
+     "word": "consider",
+     "part_of_speech": "동사",
+     "meaning_ko": "고려하다",
+     "example_en": "She is considering changing her job.",
+     "example_ko": "그녀는 직업을 바꾸는 것을 고려하고 있어요."
+    },
+    {
+     "word": "manage",
+     "part_of_speech": "동사",
+     "meaning_ko": "간신히 해내다",
+     "example_en": "We managed to catch the last bus.",
+     "example_ko": "우리는 간신히 막차를 탔어요."
+    },
+    {
+     "word": "promise",
+     "part_of_speech": "동사",
+     "meaning_ko": "약속하다",
+     "example_en": "He promised to help me move.",
+     "example_ko": "그는 제가 이사하는 것을 돕겠다고 약속했어요."
+    },
+    {
+     "word": "refuse",
+     "part_of_speech": "동사",
+     "meaning_ko": "거절하다",
+     "example_en": "She refused to answer the question.",
+     "example_ko": "그녀는 그 질문에 답하기를 거절했어요."
+    }
+   ],
+   "examples": [
+    {
+     "en": "My brother avoids eating fast food.",
+     "ko": "제 형은 패스트푸드 먹는 것을 피해요."
+    },
+    {
+     "en": "We finished cleaning the kitchen at nine.",
+     "ko": "우리는 9시에 부엌 청소를 끝냈어요."
+    },
+    {
+     "en": "The baby keeps crying, so I can't work.",
+     "ko": "아기가 계속 울어서 저는 일을 할 수 없어요."
+    },
+    {
+     "en": "She suggested meeting at the station.",
+     "ko": "그녀는 역에서 만나자고 제안했어요."
+    },
+    {
+     "en": "Have you considered moving to a smaller flat?",
+     "ko": "더 작은 아파트로 이사하는 것을 고려해 봤어요?"
+    },
+    {
+     "en": "We decided to leave early because of the rain.",
+     "ko": "우리는 비 때문에 일찍 떠나기로 결정했어요."
+    },
+    {
+     "en": "I hope to visit Japan next year.",
+     "ko": "저는 내년에 일본을 방문하고 싶어요."
+    },
+    {
+     "en": "He managed to fix the bike by himself.",
+     "ko": "그는 혼자서 간신히 자전거를 고쳤어요."
+    },
+    {
+     "en": "They promised to arrive before noon.",
+     "ko": "그들은 정오 전에 도착하겠다고 약속했어요."
+    },
+    {
+     "en": "The manager refused to change the plan.",
+     "ko": "매니저는 계획을 바꾸기를 거절했어요."
+    },
+    {
+     "en": "We decided not to buy the sofa.",
+     "ko": "우리는 그 소파를 사지 않기로 결정했어요."
+    }
+   ],
+   "questions": [
+    {
+     "type": "single_choice",
+     "stem": "빈칸에 알맞은 말을 고르세요: She avoids ___ sweets.",
+     "choices": [
+      "eating",
+      "to eat",
+      "eat",
+      "eats"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "avoid 뒤에는 -ing 를 씁니다: She avoids eating sweets.",
+     "error_tag": "avoid-ing",
+     "id": "B1-071-Q1"
+    },
+    {
+     "type": "single_choice",
+     "stem": "빈칸에 알맞은 말을 고르세요: We decided ___ the trip because of the weather.",
+     "choices": [
+      "to cancel",
+      "cancelling",
+      "cancel",
+      "cancelled"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "decide 뒤에는 to부정사를 씁니다: We decided to cancel the trip.",
+     "error_tag": "decide-to",
+     "id": "B1-071-Q2"
+    },
+    {
+     "type": "single_choice",
+     "stem": "빈칸에 알맞은 말을 고르세요: He suggested ___ a taxi to the airport.",
+     "choices": [
+      "taking",
+      "to take",
+      "take",
+      "took"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "suggest 뒤에는 -ing 를 씁니다: He suggested taking a taxi.",
+     "error_tag": "suggest-ing",
+     "id": "B1-071-Q3"
+    },
+    {
+     "type": "single_choice",
+     "stem": "틀린 문장을 고르세요.",
+     "choices": [
+      "I managed to finish the report.",
+      "She promised to call me.",
+      "They finished to eat dinner.",
+      "He keeps asking questions."
+     ],
+     "answer_index": 2,
+     "explanation_ko": "finish 뒤에는 -ing 를 씁니다: They finished eating dinner. 나머지 세 문장은 알맞습니다.",
+     "error_tag": "finish-ing",
+     "id": "B1-071-Q4"
+    },
+    {
+     "type": "typing",
+     "stem": "괄호 안의 동사를 알맞은 형태로 쓰세요: She keeps ___ me the same question. (ask)",
+     "answer_text": "asking",
+     "accepted_answers": [
+      "asking"
+     ],
+     "explanation_ko": "keep 뒤에는 -ing 를 씁니다: keeps asking.",
+     "error_tag": "keep-ing",
+     "id": "B1-071-Q5"
+    },
+    {
+     "type": "typing",
+     "stem": "괄호 안의 동사를 알맞은 형태로 쓰세요: He refused ___ the money. (take) — to 를 포함해서 쓰세요.",
+     "answer_text": "to take",
+     "accepted_answers": [
+      "to take"
+     ],
+     "explanation_ko": "refuse 뒤에는 to부정사를 씁니다: refused to take.",
+     "error_tag": "refuse-to",
+     "id": "B1-071-Q6"
+    }
+   ],
+   "output_task": {
+    "prompt_ko": "avoid / suggest / decide / hope 중 두 개를 골라, 이번 주말이나 다음 달 계획에 대해 두 문장을 써 보세요.",
+    "example_answer_en": "I decided to start running this month. I avoid staying up late on weekdays.",
+    "note_ko": "예시 정답만 가능한 것은 아닙니다."
+   },
+   "publish_date": "2027-01-01",
+   "estimated_minutes": 15,
+   "content_kind": "original_practice",
+   "review_status": "draft",
+   "revision": {
+    "version": 1,
+    "last_revised": "2027-01-01"
+   }
   }
  ]
 }

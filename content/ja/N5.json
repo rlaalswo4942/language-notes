@@ -16810,6 +16810,235 @@
    "content_status": "draft",
    "schema_validation": "passed",
    "editor_note_ko": "AI 초안: 자동 형식 검사만 통과, 언어 교육자 검수 전. 단계 구분은 사이트 자체 기준이며 JLPT 공식 목록이 아님."
+  },
+  {
+   "id": "JP-N5-77",
+   "day_index": 77,
+   "week_index": 11,
+   "level": "N5",
+   "unit_id": "N5-W11",
+   "lesson_type": "checkpoint",
+   "title_ko": "11주 점검: 도서관에 간 토요일 이야기",
+   "objective_ko": "N5 열한째 주 문형(〜に かします・かります・〜たり 〜たり します・〜だけ・〜ずつ・〜前{まえ}に)을 도서관 이야기 속에서 종합 점검한다.",
+   "estimated_minutes": 15,
+   "prerequisite_lesson_ids": [
+    "JP-N5-76"
+   ],
+   "explanation_ko": "11주 차에 배운 〜に 貸{か}します・借{か}ります(빌려주기·빌리기)・〜たり 〜たり します(하는 일을 예로 들기)・〜だけ(한정)・〜ずつ(~씩)・辞書形{じしょけい} + 前{まえ}に(~하기 전에)를 도서관 이야기에서 한 번에 점검합니다. 貸{か}します 는 빌려주는 사람이, 借{か}ります 는 빌리는 사람이 주어이고 상대는 に 로 나타냅니다. 〜たり 〜たり します 는 하는 일을 예로 들어 ‘~하기도 하고 ~하기도 해요’라고 말합니다. だけ 는 ‘~만’, ずつ 는 수량 뒤에 붙어 ‘~씩’입니다. 前{まえ}に 앞의 동사는 문장이 과거여도 사전형입니다.",
+   "usage_notes": [
+    "〜に 貸{か}します: ~에게 빌려주다 / 〜に 借{か}ります: ~에게 빌리다",
+    "〜たり 〜たり します: ~하기도 하고 ~하기도 하다",
+    "〜だけ: ~만 (한정) / 数量{すうりょう} + ずつ: ~씩",
+    "辞書形{じしょけい} + 前{まえ}に: ~하기 전에 (문장이 과거여도 앞 동사는 사전형)"
+   ],
+   "common_mistakes": [
+    "山田{やまだ}さんが 私{わたし}に ペンを 貸{か}しました 를 ‘야마다 씨가 나에게 펜을 빌렸다’로 읽는다(X) → 貸{か}します 는 주는 쪽이 주어: 야마다 씨가 나에게 빌려줬다",
+    "書{か}いた 前{まえ}に(X) → 書{か}く 前{まえ}に(O) — 前に 앞은 사전형",
+    "ケーキを 半分{はんぶん}だけ 食{た}べました 와 半分{はんぶん}ずつ 食{た}べました 를 같은 뜻으로 읽는다(X) → だけ 는 ‘반만’, ずつ 는 ‘반씩’"
+   ],
+   "new_items": [
+    {
+     "kind": "word",
+     "text": "図書館{としょかん}",
+     "reading_kana": "としょかん",
+     "reading_romanized": "toshokan",
+     "meaning_ko": "도서관",
+     "part_of_speech": "명사",
+     "id": "w-JP-N5-77-01"
+    },
+    {
+     "kind": "word",
+     "text": "宿題{しゅくだい}",
+     "reading_kana": "しゅくだい",
+     "reading_romanized": "shukudai",
+     "meaning_ko": "숙제",
+     "part_of_speech": "명사・する동사",
+     "id": "w-JP-N5-77-02"
+    },
+    {
+     "kind": "word",
+     "text": "名前{なまえ}",
+     "reading_kana": "なまえ",
+     "reading_romanized": "namae",
+     "meaning_ko": "이름",
+     "part_of_speech": "명사",
+     "id": "w-JP-N5-77-03"
+    },
+    {
+     "kind": "word",
+     "text": "映画{えいが}",
+     "reading_kana": "えいが",
+     "reading_romanized": "eiga",
+     "meaning_ko": "영화",
+     "part_of_speech": "명사",
+     "id": "w-JP-N5-77-04"
+    },
+    {
+     "kind": "word",
+     "text": "ケーキ",
+     "reading_kana": "ケーキ",
+     "reading_romanized": "keeki",
+     "meaning_ko": "케이크",
+     "part_of_speech": "명사",
+     "id": "w-JP-N5-77-05"
+    },
+    {
+     "kind": "word",
+     "text": "カフェ",
+     "reading_kana": "カフェ",
+     "reading_romanized": "kafe",
+     "meaning_ko": "카페",
+     "part_of_speech": "명사",
+     "id": "w-JP-N5-77-06"
+    }
+   ],
+   "examples": [
+    {
+     "japanese": "土曜日{どようび}、私{わたし}は 友達{ともだち}の 山田{やまだ}さんと 図書館{としょかん}へ 行{い}きました。",
+     "meaning_ko": "토요일에 저는 친구 야마다 씨와 도서관에 갔어요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "山田{やまだ}さんは 私{わたし}に ペンを 借{か}りました。",
+     "meaning_ko": "야마다 씨는 저에게 펜을 빌렸어요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "私{わたし}は 山田{やまだ}さんに ペンを 貸{か}しました。",
+     "meaning_ko": "저는 야마다 씨에게 펜을 빌려줬어요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "本{ほん}を 借{か}りる 前{まえ}に、名前{なまえ}を 書{か}きました。",
+     "meaning_ko": "책을 빌리기 전에 이름을 썼어요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "山田{やまだ}さんは 本{ほん}を 一冊{いっさつ}だけ 借{か}りました。",
+     "meaning_ko": "야마다 씨는 책을 한 권만 빌렸어요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "私{わたし}は 雑誌{ざっし}を 読{よ}んだり、宿題{しゅくだい}を したり しました。",
+     "meaning_ko": "저는 잡지를 읽기도 하고 숙제를 하기도 했어요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "山田{やまだ}さんは 休{やす}みの 日{ひ}に、映画{えいが}を 見{み}たり、本{ほん}を 読{よ}んだり します。",
+     "meaning_ko": "야마다 씨는 쉬는 날에 영화를 보기도 하고 책을 읽기도 해요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "帰{かえ}る 前{まえ}に、カフェで ケーキを 食{た}べました。",
+     "meaning_ko": "돌아가기 전에 카페에서 케이크를 먹었어요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "二人{ふたり}で ケーキを 半分{はんぶん}ずつ 食{た}べました。",
+     "meaning_ko": "둘이서 케이크를 반씩 먹었어요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "私{わたし}は コーヒーだけ 飲{の}みました。",
+     "meaning_ko": "저는 커피만 마셨어요.",
+     "explanation_ko": ""
+    },
+    {
+     "japanese": "山田{やまだ}さんは ジュースを 一杯{いっぱい}だけ 飲{の}みました。",
+     "meaning_ko": "야마다 씨는 주스를 한 잔만 마셨어요.",
+     "explanation_ko": ""
+    }
+   ],
+   "exercises": [
+    {
+     "type": "single_choice",
+     "prompt_ko": "「本{ほん}を 借{か}りる（　）、名前{なまえ}を 書{か}きました。」 (빌리기 전에) ( )에 알맞은 것은?",
+     "options": [
+      "前{まえ}に",
+      "ながら",
+      "ずつ",
+      "たり"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "‘~하기 전에’는 辞書形 + 前に 입니다. 借りる 前に 名前を 書きました(빌리기 전에 이름을 썼어요).",
+     "id": "JP-N5-77-Q1"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「山田{やまだ}さんは 私{わたし}に ペンを 借{か}りました」 펜을 빌려준 사람은 누구인가요?",
+     "options": [
+      "私{わたし}",
+      "山田{やまだ}さん",
+      "先生{せんせい}",
+      "図書館{としょかん}"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "借ります 는 빌리는 사람이 주어이므로 山田さんが 私に 借りました 입니다. 빌려준 사람은 私입니다.",
+     "id": "JP-N5-77-Q2"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「ケーキを 半分{はんぶん}（　）食{た}べました。」 (반씩) ( )에 알맞은 것은?",
+     "options": [
+      "ずつ",
+      "だけ",
+      "から",
+      "まで"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "‘반씩’은 半分ずつ 입니다. だけ 를 넣으면 ‘반만’, から·まで 는 ‘~부터·~까지’로 뜻이 달라집니다.",
+     "id": "JP-N5-77-Q3"
+    },
+    {
+     "type": "single_choice",
+     "prompt_ko": "「山田{やまだ}さんは 本{ほん}を 一冊{いっさつ}だけ 借{か}りました」의 뜻으로 알맞은 것은?",
+     "options": [
+      "야마다 씨는 책을 한 권만 빌렸어요.",
+      "야마다 씨는 책을 한 권씩 빌렸어요.",
+      "야마다 씨는 책을 한 권 빌려줬어요.",
+      "야마다 씨는 책을 한 권 읽었어요."
+     ],
+     "answer_index": 0,
+     "explanation_ko": "〜だけ 는 ‘~만’이라는 한정, 借ります 는 ‘빌리다’입니다. ずつ 는 ‘~씩’, 貸します 는 ‘빌려주다’입니다.",
+     "id": "JP-N5-77-Q4"
+    },
+    {
+     "type": "typing",
+     "prompt_ko": "「図書館{としょかん}」를 로마자로 입력하세요.",
+     "answer_text": "toshokan",
+     "accepted_answers": [
+      "toshokan",
+      "tosyokan"
+     ],
+     "explanation_ko": "図書館 → としょかん(toshokan), ‘도서관’입니다. 훈령식 tosyokan 도 인정합니다.",
+     "id": "JP-N5-77-Q5"
+    },
+    {
+     "type": "typing",
+     "prompt_ko": "「宿題{しゅくだい}」를 로마자로 입력하세요.",
+     "answer_text": "shukudai",
+     "accepted_answers": [
+      "shukudai",
+      "syukudai"
+     ],
+     "explanation_ko": "宿題 → しゅくだい(shukudai), ‘숙제’입니다. 훈령식 syukudai 도 인정합니다.",
+     "id": "JP-N5-77-Q6"
+    }
+   ],
+   "review_offsets_days": [
+    1,
+    3,
+    7,
+    14,
+    30
+   ],
+   "source_refs": [
+    "JF_IRODORI",
+    "JLPT_LEVELS"
+   ],
+   "content_status": "draft",
+   "schema_validation": "passed",
+   "editor_note_ko": "AI 초안: 자동 형식 검사만 통과, 언어 교육자 검수 전. 단계 구분은 사이트 자체 기준이며 JLPT 공식 목록이 아님."
   }
  ]
 }
