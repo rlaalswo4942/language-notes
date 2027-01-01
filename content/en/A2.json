@@ -15018,6 +15018,205 @@
     "version": 1,
     "last_revised": "2027-01-01"
    }
+  },
+  {
+   "id": "A2-077",
+   "level": "A2",
+   "track": "general",
+   "day": 77,
+   "title_ko": "11주 복습: used to·one of the + 최상급·before/after + -ing·부사의 비교급·재귀대명사·구동사 3",
+   "objective_ko": "A2 열한째 주에 배운 여섯 가지(A2-071~076)를 섞어서 문제에 적용한다.",
+   "reference_sources": [
+    {
+     "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2",
+     "publisher": "British Council",
+     "supports": "문법 학습 주제",
+     "checked_at": "2027-01-02"
+    }
+   ],
+   "grammar": {
+    "explanation_ko": "이번 주에 배운 것을 한 번에 복습합니다. ① used to + 동사원형은 지금은 아닌 과거의 습관·상태를 말합니다: I used to walk to school. 부정·의문에서는 use to: Did you use to live here?(A2-071) ② one of the + 최상급 + 복수명사는 ‘가장 ~한 것 중 하나’입니다: one of the tallest buildings(A2-072). ③ before / after + -ing 는 앞뒤 주어가 같을 때 ‘~하기 전에 / ~한 뒤에’를 짧게 말합니다: Before leaving home, I check the windows.(A2-073) ④ 부사도 비교합니다: faster, more slowly, better(A2-074). ⑤ 주어가 한 동작이 자기에게 돌아오면 myself, yourself, themselves 같은 재귀대명사를 씁니다: Be careful, you'll hurt yourself.(A2-075) ⑥ 구동사: wake up(눈을 뜨다), get up(일어나다), go out, come in, find out(알아내다), give up(포기하다)(A2-076).",
+    "common_mistake_ko": "I use to walk to school.(X) → I used to walk to school. / one of the best singer(X) → one of the best singers / Before to leave home, ...(X) → Before leaving home, ... / Please speak more slow.(X) → Please speak more slowly. / He hurt him.(X, 자기 자신을 다쳤다는 뜻이면) → He hurt himself. / Don't give up it.(X) → Don't give it up."
+   },
+   "vocabulary": [
+    {
+     "word": "used to",
+     "part_of_speech": "조동사구",
+     "meaning_ko": "~하곤 했다",
+     "example_en": "I used to play football every weekend.",
+     "example_ko": "저는 예전에 주말마다 축구를 하곤 했어요."
+    },
+    {
+     "word": "nowadays",
+     "part_of_speech": "부사",
+     "meaning_ko": "요즘에는",
+     "example_en": "Nowadays I usually cycle to work.",
+     "example_ko": "요즘 저는 주로 자전거로 출근해요."
+    },
+    {
+     "word": "carefully",
+     "part_of_speech": "부사",
+     "meaning_ko": "조심스럽게",
+     "example_en": "Please drive more carefully.",
+     "example_ko": "더 조심해서 운전해 주세요."
+    },
+    {
+     "word": "introduce",
+     "part_of_speech": "동사",
+     "meaning_ko": "소개하다",
+     "example_en": "Let me introduce myself.",
+     "example_ko": "제 소개를 할게요."
+    },
+    {
+     "word": "find out",
+     "part_of_speech": "동사구",
+     "meaning_ko": "알아내다",
+     "example_en": "I want to find out the time of the concert.",
+     "example_ko": "저는 콘서트 시간을 알아내고 싶어요."
+    },
+    {
+     "word": "give up",
+     "part_of_speech": "동사구",
+     "meaning_ko": "포기하다",
+     "example_en": "Don't give up. Try again!",
+     "example_ko": "포기하지 마세요. 다시 해 보세요!"
+    }
+   ],
+   "examples": [
+    {
+     "en": "I used to play football every weekend, but now I don't have time.",
+     "ko": "저는 예전에 주말마다 축구를 하곤 했지만 지금은 시간이 없어요."
+    },
+    {
+     "en": "Did you use to live in a small village?",
+     "ko": "예전에 작은 마을에 살았어요?"
+    },
+    {
+     "en": "Mount Halla is one of the highest mountains in Korea.",
+     "ko": "한라산은 한국에서 가장 높은 산 중 하나예요."
+    },
+    {
+     "en": "Before leaving home, I check the windows.",
+     "ko": "집을 나서기 전에 저는 창문을 확인해요."
+    },
+    {
+     "en": "After eating dinner, my father washes the dishes.",
+     "ko": "저녁을 먹은 뒤 아버지는 설거지를 해요."
+    },
+    {
+     "en": "Please speak more slowly. I can't understand.",
+     "ko": "더 천천히 말해 주세요. 이해가 안 돼요."
+    },
+    {
+     "en": "She sings better than I do.",
+     "ko": "그녀는 저보다 노래를 더 잘해요."
+    },
+    {
+     "en": "Be careful, or you'll hurt yourself.",
+     "ko": "조심하지 않으면 다칠 거예요."
+    },
+    {
+     "en": "I woke up at six, but I got up at six thirty.",
+     "ko": "저는 6시에 눈을 떴지만 6시 30분에 일어났어요."
+    },
+    {
+     "en": "Don't give up! You can find out the answer.",
+     "ko": "포기하지 마세요! 답을 알아낼 수 있어요."
+    }
+   ],
+   "questions": [
+    {
+     "type": "single_choice",
+     "stem": "빈칸에 알맞은 말을 고르세요: I ___ play tennis every weekend, but now I don't have time.",
+     "choices": [
+      "used to",
+      "use to",
+      "used",
+      "was use to"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "지금은 아닌 과거의 습관은 used to + 동사원형 입니다.",
+     "error_tag": "used-to",
+     "id": "A2-077-Q1"
+    },
+    {
+     "type": "single_choice",
+     "stem": "빈칸에 알맞은 말을 고르세요: The Han River is one of the ___ rivers in Korea.",
+     "choices": [
+      "longest",
+      "longer",
+      "long",
+      "most long"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "one of the + 최상급 + 복수명사: one of the longest rivers. long 은 짧은 형용사라 -est 를 씁니다.",
+     "error_tag": "one-of-the",
+     "id": "A2-077-Q2"
+    },
+    {
+     "type": "single_choice",
+     "stem": "빈칸에 알맞은 말을 고르세요: Please speak ___. I can't understand you.",
+     "choices": [
+      "more slowly",
+      "more slow",
+      "slowlier",
+      "most slowly"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "-ly 로 끝나는 부사의 비교급은 more + 부사 입니다: more slowly.",
+     "error_tag": "adverb-comparative",
+     "id": "A2-077-Q3"
+    },
+    {
+     "type": "single_choice",
+     "stem": "빈칸에 알맞은 말을 고르세요: I need to ___ what time the train leaves. (알아내다)",
+     "choices": [
+      "find out",
+      "find up",
+      "look out",
+      "give up"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "‘알아내다’는 find out 입니다. give up 은 포기하다, look out 은 조심하다라는 뜻입니다.",
+     "error_tag": "find-out",
+     "id": "A2-077-Q4"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 알맞은 한 단어를 쓰세요: Be careful, you'll hurt ___.",
+     "answer_text": "yourself",
+     "accepted_answers": [
+      "yourself"
+     ],
+     "explanation_ko": "주어 you 가 자기 자신을 다치게 하는 것이므로 재귀대명사 yourself 입니다.",
+     "error_tag": "reflexive",
+     "id": "A2-077-Q5"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 leave 를 알맞은 형태로 쓰세요: Before ___ home, I check the windows.",
+     "answer_text": "leaving",
+     "accepted_answers": [
+      "leaving"
+     ],
+     "explanation_ko": "before 뒤에 동사를 쓸 때는 -ing 형입니다: Before leaving home.",
+     "error_tag": "before-ing",
+     "id": "A2-077-Q6"
+    }
+   ],
+   "output_task": {
+    "prompt_ko": "이번 주에 배운 것 중 두 가지를 골라, 예전에 자주 하던 일과 지금 하는 일을 대조해 써 보세요.",
+    "example_answer_en": "I used to play games every night. Nowadays I read books before going to bed.",
+    "note_ko": "예시 정답만 가능한 것은 아닙니다."
+   },
+   "publish_date": "2027-01-02",
+   "estimated_minutes": 15,
+   "content_kind": "original_practice",
+   "review_status": "draft",
+   "revision": {
+    "version": 1,
+    "last_revised": "2027-01-02"
+   }
   }
  ]
 }

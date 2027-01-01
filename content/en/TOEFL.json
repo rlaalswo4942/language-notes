@@ -13711,6 +13711,203 @@
     "version": 1,
     "last_revised": "2027-01-01"
    }
+  },
+  {
+   "id": "TOEFL-071",
+   "level": "TOEFL",
+   "track": "toefl",
+   "day": 71,
+   "title_ko": "TOEFL 2026 Build a Sentence 6: to부정사와 동명사가 들어간 문장의 어순",
+   "objective_ko": "decide to + 동사원형, 전치사 + -ing, 동명사 주어가 들어간 문장을 알맞은 어순으로 배열한다.",
+   "reference_sources": [
+    {
+     "url": "https://www.ets.org/content/ets-org/language-master/ko/home/toefl/test-takers/ibt/about/content.html",
+     "publisher": "ETS",
+     "supports": "2026 형식 유형명",
+     "checked_at": "2027-01-02"
+    }
+   ],
+   "grammar": {
+    "explanation_ko": "Build a Sentence는 2026-01-21 이후 TOEFL iBT Writing에 포함된 유형명입니다(비공식 자체 연습이며 점수를 예측하지 않습니다). 이번에는 to부정사와 동명사가 들어간 문장의 어순을 확인합니다. ① 동사 + to + 동사원형: She decided to apply for the scholarship. (decided 바로 뒤에 to apply) ② 전치사 + -ing: Students are interested in joining the new club. (전치사 in 뒤에는 동명사) ③ 동명사가 주어: Studying in a group helps students remember new words. 동명사구 전체가 하나의 주어이고 동사 helps 는 단수입니다. ④ 목적의 to: He went to the library to borrow a reference book. (to + 동사원형이 목적) 배열할 때는 ‘주어 → 동사 → to + 동사원형 → 목적어’ 순서의 덩어리로 생각하세요.",
+    "common_mistake_ko": "She decided apply to for the scholarship.(X) → She decided to apply for the scholarship. / Students are interested in to join the club.(X) → interested in joining the club / Helps studying in a group students remember words.(X) → Studying in a group helps students remember words. / He went to the library borrow to a book.(X) → to borrow a book"
+   },
+   "vocabulary": [
+    {
+     "word": "scholarship",
+     "part_of_speech": "명사",
+     "meaning_ko": "장학금",
+     "example_en": "She applied for a scholarship.",
+     "example_ko": "그녀는 장학금을 신청했어요."
+    },
+    {
+     "word": "apply for",
+     "part_of_speech": "동사구",
+     "meaning_ko": "~을 신청하다, 지원하다",
+     "example_en": "Students can apply for the program online.",
+     "example_ko": "학생들은 온라인으로 프로그램에 신청할 수 있어요."
+    },
+    {
+     "word": "borrow",
+     "part_of_speech": "동사",
+     "meaning_ko": "빌리다",
+     "example_en": "You can borrow up to five books.",
+     "example_ko": "책을 최대 다섯 권까지 빌릴 수 있어요."
+    },
+    {
+     "word": "improve",
+     "part_of_speech": "동사",
+     "meaning_ko": "향상시키다",
+     "example_en": "Daily practice can improve your writing.",
+     "example_ko": "매일 연습하면 쓰기 실력이 향상될 수 있어요."
+    },
+    {
+     "word": "vocabulary",
+     "part_of_speech": "명사",
+     "meaning_ko": "어휘",
+     "example_en": "Reading helps students build their vocabulary.",
+     "example_ko": "읽기는 학생들이 어휘를 늘리도록 도와요."
+    },
+    {
+     "word": "reference",
+     "part_of_speech": "명사",
+     "meaning_ko": "참고 자료",
+     "example_en": "The reference section is on the second floor.",
+     "example_ko": "참고 자료 구역은 2층에 있어요."
+    }
+   ],
+   "examples": [
+    {
+     "en": "She decided to apply for the scholarship.",
+     "ko": "그녀는 장학금을 신청하기로 결정했어요."
+    },
+    {
+     "en": "We decided to postpone the meeting.",
+     "ko": "우리는 회의를 미루기로 결정했어요."
+    },
+    {
+     "en": "Students are interested in joining the new club.",
+     "ko": "학생들은 새 동아리에 가입하는 데 관심이 있어요."
+    },
+    {
+     "en": "She is good at explaining difficult ideas.",
+     "ko": "그녀는 어려운 개념을 설명하는 데 능숙해요."
+    },
+    {
+     "en": "Studying in a group helps students remember new words.",
+     "ko": "그룹으로 공부하면 학생들이 새 단어를 기억하는 데 도움이 돼요."
+    },
+    {
+     "en": "Reading helps students improve their vocabulary.",
+     "ko": "읽기는 학생들이 어휘력을 높이는 데 도움이 돼요."
+    },
+    {
+     "en": "He went to the library to borrow a reference book.",
+     "ko": "그는 참고 도서를 빌리러 도서관에 갔어요."
+    },
+    {
+     "en": "Many students want to study abroad next year.",
+     "ko": "많은 학생이 내년에 해외에서 공부하고 싶어 해요."
+    },
+    {
+     "en": "They plan to visit the writing center before the deadline.",
+     "ko": "그들은 마감 전에 글쓰기 센터를 방문할 계획이에요."
+    }
+   ],
+   "questions": [
+    {
+     "type": "single_choice",
+     "stem": "어순이 올바른 문장은?",
+     "choices": [
+      "She decided to apply for the scholarship.",
+      "She decided apply to for the scholarship.",
+      "She to decided apply for the scholarship.",
+      "She decided for apply to the scholarship."
+     ],
+     "answer_index": 0,
+     "explanation_ko": "decided 뒤에 to + 동사원형(to apply), 그 뒤에 for the scholarship 이 옵니다.",
+     "error_tag": "inf-order",
+     "id": "TOEFL-071-Q1"
+    },
+    {
+     "type": "single_choice",
+     "stem": "어순이 올바른 문장은?",
+     "choices": [
+      "Students are interested in joining the new club.",
+      "Students are in interested joining the new club.",
+      "Students interested are in joining the new club.",
+      "Students are interested the new club in joining."
+     ],
+     "answer_index": 0,
+     "explanation_ko": "be interested in + -ing 의 덩어리를 유지합니다: are interested in joining.",
+     "error_tag": "gerund-after-prep",
+     "id": "TOEFL-071-Q2"
+    },
+    {
+     "type": "single_choice",
+     "stem": "어순이 올바른 문장은?",
+     "choices": [
+      "Studying in a group helps students remember new words.",
+      "Studying helps in a group students remember new words.",
+      "Helps studying in a group students remember new words.",
+      "Students remember studying in a group helps new words."
+     ],
+     "answer_index": 0,
+     "explanation_ko": "동명사구 Studying in a group 이 주어이고, 그 뒤에 helps + 목적어 + 동사원형 이 이어집니다.",
+     "error_tag": "gerund-subject",
+     "id": "TOEFL-071-Q3"
+    },
+    {
+     "type": "single_choice",
+     "stem": "어순이 올바른 문장은?",
+     "choices": [
+      "He went to the library to borrow a reference book.",
+      "He went to the library borrow to a reference book.",
+      "He went borrow to the library to a reference book.",
+      "He to went the library to borrow a reference book."
+     ],
+     "answer_index": 0,
+     "explanation_ko": "목적을 나타내는 to borrow 는 장소 the library 뒤에 오고, 그 뒤에 목적어 a reference book 이 옵니다.",
+     "error_tag": "purpose-to",
+     "id": "TOEFL-071-Q4"
+    },
+    {
+     "type": "typing",
+     "stem": "단어를 알맞은 순서로 배열해 한 문장을 쓰세요(We 로 시작, 마침표는 생략 가능). 뜻: 우리는 회의를 미루기로 결정했다. [ to / decided / We / the / postpone / meeting ]",
+     "answer_text": "We decided to postpone the meeting",
+     "accepted_answers": [
+      "We decided to postpone the meeting",
+      "We decided to postpone the meeting."
+     ],
+     "explanation_ko": "주어 We + decided + to postpone + the meeting 순서입니다.",
+     "error_tag": "order-typing-inf",
+     "id": "TOEFL-071-Q5"
+    },
+    {
+     "type": "typing",
+     "stem": "단어를 알맞은 순서로 배열해 한 문장을 쓰세요(Reading 으로 시작, 마침표는 생략 가능). 뜻: 읽기는 학생들이 어휘력을 높이는 데 도움이 된다. [ helps / Reading / improve / students / their / vocabulary ]",
+     "answer_text": "Reading helps students improve their vocabulary",
+     "accepted_answers": [
+      "Reading helps students improve their vocabulary",
+      "Reading helps students improve their vocabulary."
+     ],
+     "explanation_ko": "동명사 주어 Reading + helps + students + improve + their vocabulary 순서입니다.",
+     "error_tag": "order-typing-gerund",
+     "id": "TOEFL-071-Q6"
+    }
+   ],
+   "output_task": {
+    "prompt_ko": "decided to 또는 interested in 을 넣어 내 계획이나 관심사를 영어로 한 문장 써 보세요.",
+    "example_answer_en": "I decided to apply for the writing course next month.",
+    "note_ko": "예시 정답만 가능한 것은 아닙니다."
+   },
+   "publish_date": "2027-01-02",
+   "estimated_minutes": 15,
+   "content_kind": "original_practice",
+   "review_status": "draft",
+   "revision": {
+    "version": 1,
+    "last_revised": "2027-01-02"
+   }
   }
  ]
 }

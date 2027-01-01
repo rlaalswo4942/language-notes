@@ -13790,6 +13790,205 @@
     "version": 1,
     "last_revised": "2027-01-01"
    }
+  },
+  {
+   "id": "B1-072",
+   "level": "B1",
+   "track": "general",
+   "day": 72,
+   "title_ko": "제3조건문: If + had + 과거분사, would have + 과거분사 — 과거에 일어나지 않은 일 상상하기",
+   "objective_ko": "과거 사실과 다른 상상을 If + 과거완료, would have + 과거분사로 말하고 제2조건문과 구별한다.",
+   "reference_sources": [
+    {
+     "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2",
+     "publisher": "British Council",
+     "supports": "문법 학습 주제",
+     "checked_at": "2027-01-02"
+    }
+   ],
+   "grammar": {
+    "explanation_ko": "이미 지나간 일을 ‘그때 ~했다면 ~했을 텐데’라고 상상할 때 제3조건문을 씁니다. ① 형태: If + 주어 + had + 과거분사, 주어 + would have + 과거분사. If I had studied harder, I would have passed the exam. (더 열심히 공부했다면 시험에 붙었을 텐데 — 실제로는 공부를 덜 해서 떨어졌다.) ② 실제로는 일어나지 않은 일이므로 if 절의 내용과 반대가 사실입니다. ③ 부정: If she hadn't missed the bus, she wouldn't have been late. (그 버스를 놓치지 않았다면 늦지 않았을 텐데.) ④ would 대신 could / might 도 씁니다: If we had left earlier, we could have caught the train. ⑤ 주절을 앞에 두면 쉼표가 필요 없습니다: I would have called you if I had known. ⑥ 현재 사실과 반대인 제2조건문(If + 과거형, would + 동사원형)과 구별하세요: If I had money, I would buy it.(지금) / If I had had money, I would have bought it.(그때) ⑦ 대화에서는 What would you have done if ...? 처럼 묻습니다.",
+    "common_mistake_ko": "If I would have known, I would have helped.(X) → If I had known, I would have helped. (if 절에는 would 를 쓰지 않습니다) / If I had know the answer, ...(X) → If I had known ... (had + 과거분사) / If she studied harder, she would have passed.(X) → If she had studied harder, she would have passed. / If we had left earlier, we would caught the train.(X) → would have caught"
+   },
+   "vocabulary": [
+    {
+     "word": "realize",
+     "part_of_speech": "동사",
+     "meaning_ko": "깨닫다",
+     "example_en": "I realized my mistake too late.",
+     "example_ko": "저는 제 실수를 너무 늦게 깨달았어요."
+    },
+    {
+     "word": "miss",
+     "part_of_speech": "동사",
+     "meaning_ko": "놓치다",
+     "example_en": "If I hadn't missed the bus, I would have arrived on time.",
+     "example_ko": "그 버스를 놓치지 않았다면 제시간에 도착했을 거예요."
+    },
+    {
+     "word": "lucky",
+     "part_of_speech": "형용사",
+     "meaning_ko": "운이 좋은",
+     "example_en": "We were lucky to get the last tickets.",
+     "example_ko": "우리는 운 좋게 마지막 표를 구했어요."
+    },
+    {
+     "word": "invite",
+     "part_of_speech": "동사",
+     "meaning_ko": "초대하다",
+     "example_en": "If he had invited me, I would have gone.",
+     "example_ko": "그가 나를 초대했다면 나는 갔을 거예요."
+    },
+    {
+     "word": "lose",
+     "part_of_speech": "동사",
+     "meaning_ko": "잃어버리다",
+     "example_en": "She lost her phone on the train.",
+     "example_ko": "그녀는 기차에서 휴대폰을 잃어버렸어요."
+    },
+    {
+     "word": "warn",
+     "part_of_speech": "동사",
+     "meaning_ko": "경고하다, 미리 알려 주다",
+     "example_en": "If someone had warned me, I would have stayed home.",
+     "example_ko": "누군가 미리 알려 줬다면 나는 집에 있었을 거예요."
+    }
+   ],
+   "examples": [
+    {
+     "en": "If I had studied harder, I would have passed the exam.",
+     "ko": "더 열심히 공부했다면 시험에 붙었을 텐데요."
+    },
+    {
+     "en": "If she hadn't missed the bus, she wouldn't have been late.",
+     "ko": "그녀가 버스를 놓치지 않았다면 늦지 않았을 텐데요."
+    },
+    {
+     "en": "If we had left earlier, we could have caught the train.",
+     "ko": "우리가 더 일찍 출발했다면 기차를 탈 수 있었을 텐데요."
+    },
+    {
+     "en": "I would have called you if I had known your number.",
+     "ko": "네 번호를 알았다면 전화했을 텐데."
+    },
+    {
+     "en": "If they had invited me, I would have gone to the party.",
+     "ko": "그들이 나를 초대했다면 파티에 갔을 텐데요."
+    },
+    {
+     "en": "If he hadn't lost his keys, he wouldn't have waited outside.",
+     "ko": "그가 열쇠를 잃어버리지 않았다면 밖에서 기다리지 않았을 텐데요."
+    },
+    {
+     "en": "What would you have done if you had missed the flight?",
+     "ko": "비행기를 놓쳤다면 어떻게 했을 것 같아요?"
+    },
+    {
+     "en": "If someone had warned us, we might have stayed home.",
+     "ko": "누군가 우리에게 미리 알려 줬다면 집에 있었을지도 몰라요."
+    },
+    {
+     "en": "If I had realized the problem earlier, I would have fixed it.",
+     "ko": "그 문제를 더 일찍 깨달았다면 고쳤을 텐데요."
+    },
+    {
+     "en": "If I had money now, I would buy that bag.",
+     "ko": "지금 돈이 있다면 그 가방을 살 텐데요. (제2조건문 — 현재)"
+    }
+   ],
+   "questions": [
+    {
+     "type": "single_choice",
+     "stem": "빈칸에 알맞은 말을 고르세요: If I ___ the alarm, I wouldn't have been late.",
+     "choices": [
+      "had heard",
+      "heard",
+      "would hear",
+      "have heard"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "제3조건문의 if 절은 had + 과거분사 입니다: If I had heard.",
+     "error_tag": "third-conditional-if",
+     "id": "B1-072-Q1"
+    },
+    {
+     "type": "single_choice",
+     "stem": "빈칸에 알맞은 말을 고르세요: If she had studied harder, she ___ the exam.",
+     "choices": [
+      "would have passed",
+      "would passed",
+      "will pass",
+      "has passed"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "주절은 would have + 과거분사 입니다: would have passed.",
+     "error_tag": "third-conditional-main",
+     "id": "B1-072-Q2"
+    },
+    {
+     "type": "single_choice",
+     "stem": "If I had taken an umbrella, I wouldn't have got wet. 실제로 일어난 일은?",
+     "choices": [
+      "우산을 가져가지 않아서 젖었다",
+      "우산을 가져가서 젖지 않았다",
+      "우산을 가져갔지만 젖었다",
+      "비가 오지 않았다"
+     ],
+     "answer_index": 0,
+     "explanation_ko": "제3조건문은 실제와 반대를 말합니다. 우산을 가져가지 않았고 그래서 젖었다는 뜻입니다.",
+     "error_tag": "reality-opposite",
+     "id": "B1-072-Q3"
+    },
+    {
+     "type": "single_choice",
+     "stem": "틀린 문장을 고르세요.",
+     "choices": [
+      "If he had called, I would have answered.",
+      "If they had left earlier, they would have arrived on time.",
+      "If I would have known, I would have helped.",
+      "If she hadn't lied, he wouldn't have been angry."
+     ],
+     "answer_index": 2,
+     "explanation_ko": "if 절에는 would have 를 쓰지 않습니다. If I had known, I would have helped. 가 맞습니다.",
+     "error_tag": "no-would-in-if",
+     "id": "B1-072-Q4"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 알맞은 두 단어를 쓰세요: If I ___ the answer, I would have told you. (know 의 과거완료)",
+     "answer_text": "had known",
+     "accepted_answers": [
+      "had known"
+     ],
+     "explanation_ko": "if 절은 had + 과거분사 입니다. know 의 과거분사는 known 입니다.",
+     "error_tag": "had-known",
+     "id": "B1-072-Q5"
+    },
+    {
+     "type": "typing",
+     "stem": "빈칸에 알맞은 한 단어를 쓰세요: If it hadn't rained, we would ___ gone to the park.",
+     "answer_text": "have",
+     "accepted_answers": [
+      "have"
+     ],
+     "explanation_ko": "would have + 과거분사 형태입니다: would have gone.",
+     "error_tag": "would-have",
+     "id": "B1-072-Q6"
+    }
+   ],
+   "output_task": {
+    "prompt_ko": "지난주에 일어난 일 하나를 떠올리고, ‘그때 ~했다면 ~했을 텐데’ 문장을 If + had + 과거분사 로 써 보세요.",
+    "example_answer_en": "If I had left home earlier, I would have caught the train.",
+    "note_ko": "예시 정답만 가능한 것은 아닙니다."
+   },
+   "publish_date": "2027-01-02",
+   "estimated_minutes": 15,
+   "content_kind": "original_practice",
+   "review_status": "draft",
+   "revision": {
+    "version": 1,
+    "last_revised": "2027-01-02"
+   }
   }
  ]
 }
